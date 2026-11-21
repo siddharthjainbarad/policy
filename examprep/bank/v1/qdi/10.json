@@ -1,0 +1,408 @@
+{
+ "chapter": "qdi/10",
+ "title": "Data Sufficiency (Quant)",
+ "concepts": {
+  "qds.basic": {
+   "concept": "qds.basic",
+   "title": "Is it enough?",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "What is the cost price of the shirt?<br>I. It was sold for 600 at a 20% profit.<br>II. It was marked at 750.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 0,
+     "steps": [
+      "I: CP = 600 ÷ 1.2 = 500. II alone gives no cost.",
+      "Answer: <b>Statement I alone is sufficient</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the simple interest rate?<br>I. The sum doubles in 8 years.<br>II. The interest for 4 years is 5,000.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 0,
+     "steps": [
+      "I: R = 100 ÷ 8 = 12.5%. II needs the principal.",
+      "Answer: <b>Statement I alone is sufficient</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the speed of the train?<br>I. It crosses a pole in 12 seconds.<br>II. It is 240 m long.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "Together: 240 ÷ 12 = 20 m/s.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "How many days will A and B take together?<br>I. A alone takes 12 days.<br>II. B alone takes 24 days.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "Together: 12 × 24 ÷ 36 = 8 days.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the area of the circle?<br>I. Its circumference is 44 cm.<br>II. Its diameter is 14 cm.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 2,
+     "steps": [
+      "Either gives r = 7, so the area is 154 cm².",
+      "Answer: <b>Either statement alone is sufficient</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the average of five numbers?<br>I. Their sum is 250.<br>II. The largest is 70.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 0,
+     "steps": [
+      "I: 250 ÷ 5 = 50.",
+      "Answer: <b>Statement I alone is sufficient</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the ratio of A’s age to B’s?<br>I. A is twice as old as C.<br>II. B is three times as old as C.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "Together A : B = 2 : 3.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the profit percentage?<br>I. The cost price is 400.<br>II. The selling price is 25% more than the cost price.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 1,
+     "steps": [
+      "II gives the profit % directly: 25%.",
+      "Answer: <b>Statement II alone is sufficient</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the value of x?<br>I. x² = 49.<br>II. x is negative.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "I gives ±7; II picks −7.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "How many students are in the class?<br>I. There are 18 girls.<br>II. Girls are 45% of the class.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "18 = 45% → 40 students.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the length of the rectangle?<br>I. Its area is 120 cm².<br>II. Its breadth is 8 cm.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "120 ÷ 8 = 15 cm.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the compound interest for 2 years?<br>I. The principal is 10,000.<br>II. The rate is 10% a year.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "CI = 10,000 × (1.1² − 1) = 2,100.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the speed of the boat in still water?<br>I. Downstream speed is 15 km/h.<br>II. Upstream speed is 9 km/h.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "(15 + 9) ÷ 2 = 12 km/h.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Is the number even?<br>I. It is divisible by 6.<br>II. It is divisible by 3.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 0,
+     "steps": [
+      "I: divisible by 6 means even. II says nothing about evenness.",
+      "Answer: <b>Statement I alone is sufficient</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "How much does one pen cost?<br>I. 3 pens and 2 pencils cost 40.<br>II. 2 pens and 3 pencils cost 35.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "Solve together: pen = 10, pencil = 5.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the volume of the cube?<br>I. Its surface area is 150 cm².<br>II. Its diagonal is 5√3 cm.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 2,
+     "steps": [
+      "Either gives edge 5 cm: volume 125 cm³.",
+      "Answer: <b>Either statement alone is sufficient</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the population now?<br>I. It grows by 10% a year.<br>II. Two years ago it was 50,000.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "50,000 × 1.1² = 60,500.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the mean of the data?<br>I. The median is 20.<br>II. The mode is 18.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 4,
+     "steps": [
+      "Neither the median nor the mode fixes the mean.",
+      "Answer: <b>Both together are not sufficient</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "How long does pipe A take to fill the tank?<br>I. A and B together take 6 hours.<br>II. B alone takes 10 hours.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "1/6 − 1/10 = 1/15 → 15 hours.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the selling price?<br>I. The cost price is 800.<br>II. The marked price is 1,000.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 4,
+     "steps": [
+      "No discount or profit is given.",
+      "Answer: <b>Both together are not sufficient</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the third angle of the triangle?<br>I. One angle is 50°.<br>II. The triangle is isosceles with its top angle 50°.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 1,
+     "steps": [
+      "II: base angles are 65° each, so the other angles are fixed.",
+      "Answer: <b>Statement II alone is sufficient</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the distance between the two towns?<br>I. A car takes 3 hours.<br>II. The car travels at 60 km/h.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "3 × 60 = 180 km.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "qds.basic.22"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,365 @@
+{
+ "chapter": "qnumber/1",
+ "title": "Speed Maths",
+ "concepts": {
+  "sm.x11": {
+   "concept": "sm.x11",
+   "title": "Multiplying by 11",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       12,
+       99
+      ]
+     },
+     "q": "{a} × 11 = ?",
+     "answer": "a*11",
+     "wrong": [
+      "a*10",
+      "a*12",
+      "a*11+10"
+     ],
+     "steps": [
+      "Write the first digit, the sum of the digits, then the last digit: {answer}."
+     ],
+     "id": "sm.x11.1"
+    }
+   ]
+  },
+  "sm.x5": {
+   "concept": "sm.x5",
+   "title": "Multiplying by 5, 25 and 125",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       12,
+       400,
+       4
+      ]
+     },
+     "q": "{a} × 25 = ?",
+     "answer": "a*25",
+     "wrong": [
+      "a*20",
+      "a*24",
+      "a*25+25"
+     ],
+     "steps": [
+      "× 100 ÷ 4: {a*100} ÷ 4 = {answer}."
+     ],
+     "id": "sm.x5.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       12,
+       998,
+       2
+      ]
+     },
+     "q": "{a} × 5 = ?",
+     "answer": "a*5",
+     "wrong": [
+      "a*4",
+      "a*6"
+     ],
+     "steps": [
+      "× 10 ÷ 2: {a*10} ÷ 2 = {answer}."
+     ],
+     "id": "sm.x5.2"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       8,
+       400,
+       8
+      ]
+     },
+     "q": "{a} × 125 = ?",
+     "answer": "a*125",
+     "wrong": [
+      "a*100",
+      "a*120"
+     ],
+     "steps": [
+      "× 1000 ÷ 8: {a*1000} ÷ 8 = {answer}."
+     ],
+     "id": "sm.x5.3"
+    }
+   ]
+  },
+  "sm.sq5": {
+   "concept": "sm.sq5",
+   "title": "Squares of numbers ending in 5",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       15,
+       195,
+       10
+      ]
+     },
+     "q": "{a}² = ?",
+     "answer": "a*a",
+     "wrong": [
+      "a*a+100",
+      "a*a-100",
+      "a*2"
+     ],
+     "steps": [
+      "{(a-5)/10} × {(a-5)/10+1} = {(a-5)/10*((a-5)/10+1)}; add 25: {answer}."
+     ],
+     "id": "sm.sq5.1"
+    }
+   ]
+  },
+  "sm.near100": {
+   "concept": "sm.near100",
+   "title": "Multiplying numbers near 100",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       88,
+       112
+      ],
+      "b": [
+       88,
+       112
+      ]
+     },
+     "q": "{a} × {b} = ?",
+     "answer": "a*b",
+     "wrong": [
+      "a*b+100",
+      "a*b-100",
+      "a*b+10"
+     ],
+     "steps": [
+      "Both are near 100: {a-100} and {b-100} from 100.",
+      "Cross-add: {a+b-100}; multiply the differences: {(a-100)*(b-100)}. Result {answer}."
+     ],
+     "where": "a!=100 && b!=100",
+     "id": "sm.near100.1"
+    }
+   ]
+  },
+  "sm.2digit": {
+   "concept": "sm.2digit",
+   "title": "Two-digit by two-digit",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       12,
+       99
+      ],
+      "b": [
+       12,
+       99
+      ]
+     },
+     "q": "{a} × {b} = ?",
+     "answer": "a*b",
+     "wrong": [
+      "a*b+10",
+      "a*b-10",
+      "a*b+100"
+     ],
+     "steps": [
+      "Units: {a%10} × {b%10}; cross: {floor(a/10)} × {b%10} + {a%10} × {floor(b/10)}; tens: {floor(a/10)} × {floor(b/10)}.",
+      "Combine with carries: {answer}."
+     ],
+     "id": "sm.2digit.1"
+    }
+   ]
+  },
+  "sm.square": {
+   "concept": "sm.square",
+   "title": "Squares up to 50",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       11,
+       50
+      ]
+     },
+     "q": "{a}² = ?",
+     "answer": "a*a",
+     "wrong": [
+      "a*a+a",
+      "a*a-1",
+      "a*2*10"
+     ],
+     "steps": [
+      "Use a nearby round number: the answer is {answer}."
+     ],
+     "id": "sm.square.1"
+    }
+   ]
+  },
+  "sm.cube": {
+   "concept": "sm.cube",
+   "title": "Cubes up to 20",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       2,
+       20
+      ]
+     },
+     "q": "{a}³ = ?",
+     "answer": "a*a*a",
+     "wrong": [
+      "a*a*3",
+      "a*a*a+a",
+      "a*a*(a-1)"
+     ],
+     "steps": [
+      "{a} × {a} × {a} = {answer}."
+     ],
+     "id": "sm.cube.1"
+    }
+   ]
+  },
+  "sm.sqrt": {
+   "concept": "sm.sqrt",
+   "title": "Square roots of perfect squares",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       11,
+       99
+      ]
+     },
+     "q": "√{a*a} = ?",
+     "answer": "a",
+     "wrong": [
+      "a+1",
+      "a-1",
+      "a+10"
+     ],
+     "steps": [
+      "{a} × {a} = {a*a}, so the root is {answer}."
+     ],
+     "id": "sm.sqrt.1"
+    }
+   ]
+  },
+  "sm.cbrt": {
+   "concept": "sm.cbrt",
+   "title": "Cube roots of perfect cubes",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       11,
+       49
+      ]
+     },
+     "q": "∛{a*a*a} = ?",
+     "answer": "a",
+     "wrong": [
+      "a+1",
+      "a-1",
+      "a+10"
+     ],
+     "steps": [
+      "{a}³ = {a*a*a}."
+     ],
+     "id": "sm.cbrt.1"
+    }
+   ]
+  },
+  "sm.pctfrac": {
+   "concept": "sm.pctfrac",
+   "title": "Percentages as fractions",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "p": {
+       "list": [
+        12.5,
+        37.5,
+        62.5,
+        87.5,
+        25,
+        75,
+        20,
+        40,
+        60
+       ]
+      },
+      "y": [
+       8,
+       960,
+       8
+      ]
+     },
+     "q": "{p}% of {y} = ?",
+     "answer": "p*y/100",
+     "wrong": [
+      "p*y/10",
+      "y/p",
+      "p*y/100+y/8"
+     ],
+     "steps": [
+      "{p}% is an easy fraction: the result is {answer}."
+     ],
+     "where": "int(p*y/100)",
+     "id": "sm.pctfrac.1"
+    }
+   ]
+  },
+  "sm.squarediff": {
+   "concept": "sm.squarediff",
+   "title": "Difference of two squares",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       20,
+       99
+      ],
+      "b": [
+       5,
+       80
+      ]
+     },
+     "q": "{a}² − {b}² = ?",
+     "answer": "a*a-b*b",
+     "wrong": [
+      "(a-b)^2",
+      "a*a+b*b",
+      "(a+b)^2"
+     ],
+     "steps": [
+      "({a} + {b}) × ({a} − {b}) = {a+b} × {a-b} = {answer}."
+     ],
+     "where": "a>b",
+     "id": "sm.squarediff.1"
+    }
+   ]
+  }
+ }
+}

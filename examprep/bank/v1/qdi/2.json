@@ -1,0 +1,17 @@
+{
+ "chapter": "qdi/2",
+ "title": "Table DI",
+ "concepts": {
+  "di.table": {
+   "concept": "di.table",
+   "title": "Reading a table",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "di.table",
+     "id": "di.table.1"
+    }
+   ]
+  }
+ }
+}

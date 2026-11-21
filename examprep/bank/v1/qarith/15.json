@@ -1,0 +1,245 @@
+{
+ "chapter": "qarith/15",
+ "title": "Boats & Streams",
+ "concepts": {
+  "boat.speeds": {
+   "concept": "boat.speeds",
+   "title": "Downstream and upstream speeds",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "b": [
+       6,
+       30
+      ],
+      "s": [
+       1,
+       6
+      ]
+     },
+     "q": "A boat goes {b} km/h in still water and the stream flows at {s} km/h. What is its upstream speed?",
+     "answer": "b-s",
+     "wrong": [
+      "b+s",
+      "(b+s)/2",
+      "b"
+     ],
+     "steps": [
+      "Upstream = {b} − {s} = {answer} km/h."
+     ],
+     "where": "b>s+1",
+     "unit": " km/h",
+     "id": "boat.speeds.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "b": [
+       6,
+       30
+      ],
+      "s": [
+       1,
+       6
+      ],
+      "t": [
+       1,
+       6
+      ]
+     },
+     "q": "A boat goes {b} km/h in still water and the stream flows at {s} km/h. How long does it take to go {d} km downstream?",
+     "answer": "d/(b+s)",
+     "wrong": [
+      "d/(b-s)",
+      "d/b"
+     ],
+     "steps": [
+      "Downstream speed = {b+s} km/h.",
+      "{d} ÷ {b+s} = {answer} hours."
+     ],
+     "calc": {
+      "d": "(b+s)*t"
+     },
+     "unit": " hours",
+     "id": "boat.speeds.2"
+    }
+   ]
+  },
+  "boat.still": {
+   "concept": "boat.still",
+   "title": "Speed in still water from two trips",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "b": [
+       6,
+       30
+      ],
+      "s": [
+       1,
+       8
+      ]
+     },
+     "q": "A boat goes {D} km/h downstream and {U} km/h upstream. What is its speed in still water?",
+     "answer": "(D+U)/2",
+     "wrong": [
+      "(D-U)/2",
+      "D-U",
+      "D+U"
+     ],
+     "steps": [
+      "({D} + {U}) ÷ 2 = {answer} km/h."
+     ],
+     "calc": {
+      "D": "b+s",
+      "U": "b-s"
+     },
+     "where": "U>0",
+     "unit": " km/h",
+     "id": "boat.still.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "b": [
+       6,
+       20
+      ],
+      "s": [
+       1,
+       5
+      ],
+      "k": [
+       1,
+       4
+      ]
+     },
+     "q": "A boat goes {x} km downstream in {t1} hours and the same distance upstream in {t2} hours. What is its speed in still water?",
+     "answer": "(x/t1+x/t2)/2",
+     "wrong": [
+      "(x/t1-x/t2)/2"
+     ],
+     "steps": [
+      "Down = {x/t1} km/h, up = {x/t2} km/h.",
+      "Still water = ({x/t1} + {x/t2}) ÷ 2 = {answer} km/h."
+     ],
+     "calc": {
+      "x": "(b+s)*(b-s)*k",
+      "t1": "(b-s)*k",
+      "t2": "(b+s)*k"
+     },
+     "where": "b>s+1 && x<=600",
+     "unit": " km/h",
+     "id": "boat.still.2"
+    }
+   ]
+  },
+  "boat.stream": {
+   "concept": "boat.stream",
+   "title": "Speed of the stream",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "b": [
+       4,
+       20
+      ],
+      "s": [
+       1,
+       6
+      ]
+     },
+     "q": "A swimmer goes {D} km/h downstream and {U} km/h upstream. How fast is the current?",
+     "answer": "(D-U)/2",
+     "wrong": [
+      "(D+U)/2",
+      "D-U"
+     ],
+     "steps": [
+      "({D} − {U}) ÷ 2 = {answer} km/h."
+     ],
+     "calc": {
+      "D": "b+s",
+      "U": "b-s"
+     },
+     "where": "U>0",
+     "unit": " km/h",
+     "id": "boat.stream.1"
+    }
+   ]
+  },
+  "boat.round": {
+   "concept": "boat.round",
+   "title": "There and back",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "b": [
+       6,
+       20
+      ],
+      "s": [
+       1,
+       5
+      ]
+     },
+     "q": "A boat goes {b} km/h in still water on a river flowing at {s} km/h. How long does a {d} km trip there and back take?",
+     "answer": "d/(b+s)+d/(b-s)",
+     "wrong": [
+      "2*d/b",
+      "d/(b+s)*2"
+     ],
+     "steps": [
+      "Down: {d} ÷ {b+s} = {d/(b+s)} h. Up: {d} ÷ {b-s} = {d/(b-s)} h.",
+      "Total = {answer} hours."
+     ],
+     "calc": {
+      "d": "(b+s)*(b-s)"
+     },
+     "where": "b>s+1 && d<=400",
+     "fmt": "1dp",
+     "unit": " hours",
+     "id": "boat.round.1"
+    }
+   ]
+  },
+  "boat.ratio": {
+   "concept": "boat.ratio",
+   "title": "Upstream takes k times as long",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "k": [
+       2,
+       5
+      ],
+      "m": [
+       1,
+       6
+      ]
+     },
+     "q": "A boat’s speed in still water is {b} km/h. It takes {k} times as long to go upstream as downstream over the same distance. How fast is the stream?",
+     "answer": "b*(k-1)/(k+1)",
+     "wrong": [
+      "b*(k+1)/(k-1)",
+      "b/k"
+     ],
+     "steps": [
+      "b : s = ({k} + 1) : ({k} − 1) = {k+1} : {k-1}.",
+      "s = {b} × {k-1} ÷ {k+1} = {answer} km/h."
+     ],
+     "calc": {
+      "b": "m*(k+1)"
+     },
+     "unit": " km/h",
+     "id": "boat.ratio.1"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "chapter": "qdi/9",
+ "title": "Quantity Comparison",
+ "concepts": {
+  "qc.compare": {
+   "concept": "qc.compare",
+   "title": "Quantity I vs Quantity II",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "qc.compare",
+     "id": "qc.compare.1"
+    }
+   ]
+  },
+  "quad.compare2": {
+   "concept": "quad.compare2",
+   "title": "Quadratic comparison",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "quad.compare",
+     "id": "quad.compare2.1"
+    }
+   ]
+  }
+ }
+}

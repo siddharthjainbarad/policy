@@ -1,0 +1,17 @@
+{
+ "chapter": "qnumber/3",
+ "title": "Approximation",
+ "concepts": {
+  "approx.calc": {
+   "concept": "approx.calc",
+   "title": "Round, then calculate",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "approx.calc",
+     "id": "approx.calc.1"
+    }
+   ]
+  }
+ }
+}

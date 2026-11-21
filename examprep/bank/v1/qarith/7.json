@@ -1,0 +1,141 @@
+{
+ "chapter": "qarith/7",
+ "title": "Partnership",
+ "concepts": {
+  "part.simple": {
+   "concept": "part.simple",
+   "title": "Same time, different capital",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "x": [
+       1000,
+       9000,
+       1000
+      ],
+      "y": [
+       1000,
+       9000,
+       1000
+      ],
+      "k": [
+       100,
+       900,
+       100
+      ]
+     },
+     "q": "A and B invest {x} and {y} in a business for the same time. Out of a profit of {P}, what is B’s share?",
+     "answer": "P*y/(x+y)",
+     "wrong": [
+      "P*x/(x+y)",
+      "P/2"
+     ],
+     "steps": [
+      "Ratio {x} : {y}.",
+      "B gets {P} × {y} ÷ {x+y} = {answer}."
+     ],
+     "calc": {
+      "P": "k*(x+y)/gcd(x,y)"
+     },
+     "where": "x!=y",
+     "id": "part.simple.1"
+    }
+   ]
+  },
+  "part.time": {
+   "concept": "part.time",
+   "title": "Different capital and time",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "x": [
+       1000,
+       9000,
+       1000
+      ],
+      "y": [
+       1000,
+       9000,
+       1000
+      ],
+      "m": [
+       3,
+       12
+      ],
+      "n": [
+       3,
+       12
+      ],
+      "k": [
+       10,
+       90,
+       10
+      ]
+     },
+     "q": "A invests {x} for {m} months and B invests {y} for {n} months. Out of a profit of {P}, what is A’s share?",
+     "answer": "P*x*m/(x*m+y*n)",
+     "wrong": [
+      "P*x/(x+y)",
+      "P*y*n/(x*m+y*n)"
+     ],
+     "steps": [
+      "Ratio {x} × {m} : {y} × {n} = {x*m} : {y*n}.",
+      "A gets {P} × {x*m} ÷ {x*m+y*n} = {answer}."
+     ],
+     "calc": {
+      "P": "k*(x*m+y*n)/gcd(x*m,y*n)"
+     },
+     "where": "x*m!=y*n && P<1000000",
+     "id": "part.time.1"
+    }
+   ]
+  },
+  "part.join": {
+   "concept": "part.join",
+   "title": "A partner who joins later",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "x": [
+       1000,
+       9000,
+       1000
+      ],
+      "y": [
+       1000,
+       12000,
+       1000
+      ],
+      "k": [
+       2,
+       9
+      ],
+      "q": [
+       10,
+       90,
+       10
+      ]
+     },
+     "q": "A starts a business with {x}. After {k} months B joins with {y}. Out of a year’s profit of {P}, what is B’s share?",
+     "answer": "P*y*(12-k)/(x*12+y*(12-k))",
+     "wrong": [
+      "P*y/(x+y)",
+      "P*x*12/(x*12+y*(12-k))"
+     ],
+     "steps": [
+      "A: {x} × 12 = {x*12}. B: {y} × {12-k} = {y*(12-k)}.",
+      "B gets {P} × {y*(12-k)} ÷ {x*12+y*(12-k)} = {answer}."
+     ],
+     "calc": {
+      "P": "q*(x*12+y*(12-k))/gcd(x*12,y*(12-k))"
+     },
+     "where": "P<1000000",
+     "id": "part.join.1"
+    }
+   ]
+  }
+ }
+}

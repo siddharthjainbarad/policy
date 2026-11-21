@@ -1,0 +1,188 @@
+{
+ "chapter": "qadvanced/1",
+ "title": "Algebraic Identities",
+ "concepts": {
+  "alg.x1x": {
+   "concept": "alg.x1x",
+   "title": "x + 1/x given: find x² + 1/x²",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       3,
+       15
+      ]
+     },
+     "q": "If x + 1/x = {a}, what is x² + 1/x²?",
+     "answer": "a*a-2",
+     "wrong": [
+      "a*a",
+      "a*a+2",
+      "2*a"
+     ],
+     "steps": [
+      "({a})² − 2 = {answer}."
+     ],
+     "id": "alg.x1x.1"
+    }
+   ]
+  },
+  "alg.x1x3": {
+   "concept": "alg.x1x3",
+   "title": "x + 1/x given: find x³ + 1/x³",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       3,
+       12
+      ]
+     },
+     "q": "If x + 1/x = {a}, what is x³ + 1/x³?",
+     "answer": "a^3-3*a",
+     "wrong": [
+      "a^3",
+      "a^3+3*a",
+      "a*a-2"
+     ],
+     "steps": [
+      "{a}³ − 3 × {a} = {answer}."
+     ],
+     "id": "alg.x1x3.1"
+    }
+   ]
+  },
+  "alg.sq": {
+   "concept": "alg.sq",
+   "title": "a + b and ab given: find a² + b²",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "x": [
+       1,
+       12
+      ],
+      "y": [
+       1,
+       12
+      ]
+     },
+     "q": "If a + b = {s} and ab = {p}, what is a² + b²?",
+     "answer": "s*s-2*p",
+     "wrong": [
+      "s*s",
+      "s*s+2*p",
+      "s*s-p"
+     ],
+     "steps": [
+      "{s}² − 2 × {p} = {answer}."
+     ],
+     "calc": {
+      "s": "x+y",
+      "p": "x*y"
+     },
+     "id": "alg.sq.1"
+    }
+   ]
+  },
+  "alg.cube": {
+   "concept": "alg.cube",
+   "title": "a + b and ab given: find a³ + b³",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "x": [
+       1,
+       9
+      ],
+      "y": [
+       1,
+       9
+      ]
+     },
+     "q": "If a + b = {s} and ab = {p}, what is a³ + b³?",
+     "answer": "s^3-3*p*s",
+     "wrong": [
+      "s^3",
+      "s^3-3*p",
+      "s^3+3*p*s"
+     ],
+     "steps": [
+      "{s}³ − 3 × {p} × {s} = {answer}."
+     ],
+     "calc": {
+      "s": "x+y",
+      "p": "x*y"
+     },
+     "id": "alg.cube.1"
+    }
+   ]
+  },
+  "alg.diffsq": {
+   "concept": "alg.diffsq",
+   "title": "Difference of squares in disguise",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       20,
+       200
+      ],
+      "b": [
+       5,
+       150
+      ]
+     },
+     "q": "({a}² − {b}²) ÷ ({a} − {b}) = ?",
+     "answer": "a+b",
+     "wrong": [
+      "a-b",
+      "a*b",
+      "a+b+1"
+     ],
+     "steps": [
+      "({a} + {b})({a} − {b}) ÷ ({a} − {b}) = {answer}."
+     ],
+     "where": "a>b",
+     "id": "alg.diffsq.1"
+    }
+   ]
+  },
+  "alg.eval": {
+   "concept": "alg.eval",
+   "title": "Value of an expression",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       3,
+       40
+      ],
+      "b": [
+       1,
+       30
+      ]
+     },
+     "q": "If x = {a} and y = {b}, what is x² − 2xy + y²?",
+     "answer": "(a-b)^2",
+     "wrong": [
+      "a*a+b*b",
+      "(a+b)^2",
+      "a*a-b*b"
+     ],
+     "steps": [
+      "It is (x − y)² = ({a} − {b})² = {answer}."
+     ],
+     "where": "a!=b",
+     "id": "alg.eval.1"
+    }
+   ]
+  }
+ }
+}

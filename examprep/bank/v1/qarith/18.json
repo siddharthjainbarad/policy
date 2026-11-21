@@ -1,0 +1,262 @@
+{
+ "chapter": "qarith/18",
+ "title": "Probability",
+ "concepts": {
+  "prob.dice": {
+   "concept": "prob.dice",
+   "title": "Two dice",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "s": [
+       2,
+       12
+      ]
+     },
+     "q": "Two fair dice are rolled. How many of the 36 outcomes give a total of {s}?",
+     "answer": "min(s-1,13-s)",
+     "wrong": [
+      "s",
+      "s-2",
+      "6"
+     ],
+     "steps": [
+      "Totals from 2 to 7 have (total − 1) ways; from 7 to 12, (13 − total).",
+      "Total {s}: {answer} ways, so the probability is {answer}/36."
+     ],
+     "id": "prob.dice.1"
+    }
+   ]
+  },
+  "prob.coins": {
+   "concept": "prob.coins",
+   "title": "Tossing coins",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       2,
+       4
+      ],
+      "k": [
+       0,
+       4
+      ]
+     },
+     "q": "{n} fair coins are tossed. What is the probability of exactly {k} heads, as a percentage?",
+     "answer": "ncr(n,k)/2^n*100",
+     "wrong": [
+      "k/n*100",
+      "100/2^n"
+     ],
+     "steps": [
+      "ⁿCₖ = {ncr(n,k)} favourable out of {2^n}.",
+      "= {answer}%."
+     ],
+     "where": "k<=n",
+     "fmt": "2dp",
+     "unit": "%",
+     "id": "prob.coins.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       2,
+       4
+      ]
+     },
+     "q": "{n} fair coins are tossed. What is the probability of at least one head, as a percentage?",
+     "answer": "(1-1/2^n)*100",
+     "wrong": [
+      "50",
+      "100/2^n"
+     ],
+     "steps": [
+      "P(no heads) = 1/{2^n}.",
+      "1 − 1/{2^n} = {answer}%."
+     ],
+     "fmt": "2dp",
+     "unit": "%",
+     "id": "prob.coins.2"
+    }
+   ]
+  },
+  "prob.balls": {
+   "concept": "prob.balls",
+   "title": "Drawing balls from a bag",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "r": [
+       1,
+       9
+      ],
+      "b": [
+       1,
+       9
+      ]
+     },
+     "q": "A bag has {r} red and {b} blue balls. One ball is drawn at random. What is the probability it is red, as a percentage?",
+     "answer": "r/(r+b)*100",
+     "wrong": [
+      "b/(r+b)*100",
+      "r/b*100"
+     ],
+     "steps": [
+      "{r} ÷ {r+b} = {answer}%."
+     ],
+     "where": "int(r/(r+b)*1000)",
+     "fmt": "1dp",
+     "unit": "%",
+     "id": "prob.balls.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "r": [
+       2,
+       8
+      ],
+      "b": [
+       1,
+       8
+      ]
+     },
+     "q": "A bag has {r} red and {b} blue balls. Two balls are drawn together. What is the probability both are red, as a percentage?",
+     "answer": "ncr(r,2)/ncr(r+b,2)*100",
+     "wrong": [
+      "(r/(r+b))^2*100",
+      "r/(r+b)*100"
+     ],
+     "steps": [
+      "Ways to pick two reds: ʳC₂ = {ncr(r,2)}; all ways: {ncr(r+b,2)}.",
+      "{ncr(r,2)} ÷ {ncr(r+b,2)} = {answer}%."
+     ],
+     "where": "int(ncr(r,2)/ncr(r+b,2)*1000)",
+     "fmt": "1dp",
+     "unit": "%",
+     "id": "prob.balls.2"
+    }
+   ]
+  },
+  "prob.complement": {
+   "concept": "prob.complement",
+   "title": "“At least one” using the complement",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "p": [
+       10,
+       90,
+       10
+      ]
+     },
+     "q": "The chance of rain on any day is {p}%. What is the chance of rain on at least one of two days (days independent)? (As a percentage.)",
+     "answer": "100-(100-p)^2/100",
+     "wrong": [
+      "2*p",
+      "p"
+     ],
+     "steps": [
+      "P(no rain both days) = ({100-p}%)² = {(100-p)^2/100}%.",
+      "100 − {(100-p)^2/100} = {answer}%."
+     ],
+     "fmt": "1dp",
+     "unit": "%",
+     "id": "prob.complement.1"
+    }
+   ]
+  },
+  "prob.cards": {
+   "concept": "prob.cards",
+   "title": "Drawing a card",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {},
+     "q": "One card is drawn from a standard pack. The chance that it is an ace is 1 in how many?",
+     "answer": "52/4",
+     "wrong": [
+      "4",
+      "52",
+      "26"
+     ],
+     "steps": [
+      "4 aces in 52 cards: 4/52 = 1/13.",
+      "1 in {answer}."
+     ],
+     "id": "prob.cards.1"
+    },
+    {
+     "kind": "template",
+     "vars": {},
+     "q": "One card is drawn from a standard pack. The chance that it is a heart is 1 in how many?",
+     "answer": "52/13",
+     "wrong": [
+      "13",
+      "2",
+      "52"
+     ],
+     "steps": [
+      "13 hearts in 52: 1/4.",
+      "1 in {answer}."
+     ],
+     "id": "prob.cards.2"
+    },
+    {
+     "kind": "template",
+     "vars": {},
+     "q": "One card is drawn from a standard pack. The chance that it is red is 1 in how many?",
+     "answer": "52/26",
+     "wrong": [
+      "4",
+      "26",
+      "13"
+     ],
+     "steps": [
+      "26 red cards in 52: 1/2.",
+      "1 in {answer}."
+     ],
+     "id": "prob.cards.3"
+    },
+    {
+     "kind": "template",
+     "vars": {},
+     "q": "One card is drawn from a standard pack. The chance that it is a red king is 1 in how many?",
+     "answer": "52/2",
+     "wrong": [
+      "13",
+      "52",
+      "4"
+     ],
+     "steps": [
+      "2 red kings in 52: 1/26.",
+      "1 in {answer}."
+     ],
+     "id": "prob.cards.4"
+    },
+    {
+     "kind": "template",
+     "vars": {},
+     "q": "One card is drawn from a standard pack. The chance that it is the queen of spades is 1 in how many?",
+     "answer": "52/1",
+     "wrong": [
+      "13",
+      "4",
+      "26"
+     ],
+     "steps": [
+      "One such card: 1/52.",
+      "1 in {answer}."
+     ],
+     "id": "prob.cards.5"
+    }
+   ]
+  }
+ }
+}

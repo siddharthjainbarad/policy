@@ -1,0 +1,586 @@
+{
+ "chapter": "qarith/17",
+ "title": "Permutations & Combinations",
+ "concepts": {
+  "pnc.arrange": {
+   "concept": "pnc.arrange",
+   "title": "Arranging all or some",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       3,
+       8
+      ]
+     },
+     "q": "In how many ways can {n} different books be arranged on a shelf?",
+     "answer": "fact(n)",
+     "wrong": [
+      "fact(n-1)",
+      "n*n",
+      "fact(n)/2"
+     ],
+     "steps": [
+      "{n}! = {answer}."
+     ],
+     "id": "pnc.arrange.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       5,
+       12
+      ],
+      "r": [
+       2,
+       3
+      ]
+     },
+     "q": "In how many ways can {r} of {n} runners take the first {r} places?",
+     "answer": "npr(n,r)",
+     "wrong": [
+      "ncr(n,r)",
+      "n^r"
+     ],
+     "steps": [
+      "ⁿPᵣ = {answer}."
+     ],
+     "id": "pnc.arrange.2"
+    }
+   ]
+  },
+  "pnc.words": {
+   "concept": "pnc.words",
+   "title": "Arranging letters with repeats",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>APPLE</b> be arranged?",
+     "o": [
+      "60",
+      "120",
+      "30",
+      "65"
+     ],
+     "a": 0,
+     "steps": [
+      "5 letters, P twice: 5! ÷ 2!.",
+      "Answer: <b>60</b>."
+     ],
+     "id": "pnc.words.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>LETTER</b> be arranged?",
+     "o": [
+      "180",
+      "720",
+      "360",
+      "90"
+     ],
+     "a": 0,
+     "steps": [
+      "6 letters, E twice and T twice: 6! ÷ (2! 2!).",
+      "Answer: <b>180</b>."
+     ],
+     "id": "pnc.words.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>BANANA</b> be arranged?",
+     "o": [
+      "60",
+      "720",
+      "120",
+      "30"
+     ],
+     "a": 0,
+     "steps": [
+      "6 letters, A three times, N twice: 6! ÷ (3! 2!).",
+      "Answer: <b>60</b>."
+     ],
+     "id": "pnc.words.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>COFFEE</b> be arranged?",
+     "o": [
+      "180",
+      "720",
+      "360",
+      "90"
+     ],
+     "a": 0,
+     "steps": [
+      "6 letters, F twice, E twice: 6! ÷ (2! 2!).",
+      "Answer: <b>180</b>."
+     ],
+     "id": "pnc.words.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>SUCCESS</b> be arranged?",
+     "o": [
+      "420",
+      "5040",
+      "840",
+      "210"
+     ],
+     "a": 0,
+     "steps": [
+      "7 letters, S three times, C twice: 7! ÷ (3! 2!).",
+      "Answer: <b>420</b>."
+     ],
+     "id": "pnc.words.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>PEPPER</b> be arranged?",
+     "o": [
+      "60",
+      "720",
+      "120",
+      "30"
+     ],
+     "a": 0,
+     "steps": [
+      "6 letters, P three times, E twice: 6! ÷ (3! 2!).",
+      "Answer: <b>60</b>."
+     ],
+     "id": "pnc.words.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>GARDEN</b> be arranged?",
+     "o": [
+      "720",
+      "1440",
+      "360",
+      "726"
+     ],
+     "a": 0,
+     "steps": [
+      "6 different letters: 6!.",
+      "Answer: <b>720</b>."
+     ],
+     "id": "pnc.words.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>BALLOON</b> be arranged?",
+     "o": [
+      "1260",
+      "5040",
+      "2520",
+      "630"
+     ],
+     "a": 0,
+     "steps": [
+      "7 letters, L twice, O twice: 7! ÷ (2! 2!).",
+      "Answer: <b>1260</b>."
+     ],
+     "id": "pnc.words.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>TOMATO</b> be arranged?",
+     "o": [
+      "180",
+      "720",
+      "360",
+      "90"
+     ],
+     "a": 0,
+     "steps": [
+      "6 letters, T twice, O twice: 6! ÷ (2! 2!).",
+      "Answer: <b>180</b>."
+     ],
+     "id": "pnc.words.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>PIZZA</b> be arranged?",
+     "o": [
+      "60",
+      "120",
+      "30",
+      "65"
+     ],
+     "a": 0,
+     "steps": [
+      "5 letters, Z twice: 5! ÷ 2!.",
+      "Answer: <b>60</b>."
+     ],
+     "id": "pnc.words.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>CHEESE</b> be arranged?",
+     "o": [
+      "120",
+      "720",
+      "240",
+      "60"
+     ],
+     "a": 0,
+     "steps": [
+      "6 letters, E three times: 6! ÷ 3!.",
+      "Answer: <b>120</b>."
+     ],
+     "id": "pnc.words.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>ROTATOR</b> be arranged?",
+     "o": [
+      "630",
+      "5040",
+      "1260",
+      "315"
+     ],
+     "a": 0,
+     "steps": [
+      "7 letters, R twice, O twice, T twice: 7! ÷ (2! 2! 2!).",
+      "Answer: <b>630</b>."
+     ],
+     "id": "pnc.words.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>DEEPER</b> be arranged?",
+     "o": [
+      "120",
+      "720",
+      "240",
+      "60"
+     ],
+     "a": 0,
+     "steps": [
+      "6 letters, E three times: 6! ÷ 3!.",
+      "Answer: <b>120</b>."
+     ],
+     "id": "pnc.words.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>MAMMAL</b> be arranged?",
+     "o": [
+      "60",
+      "720",
+      "120",
+      "30"
+     ],
+     "a": 0,
+     "steps": [
+      "6 letters, M three times, A twice: 6! ÷ (3! 2!).",
+      "Answer: <b>60</b>."
+     ],
+     "id": "pnc.words.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>LEVEL</b> be arranged?",
+     "o": [
+      "30",
+      "120",
+      "60",
+      "15"
+     ],
+     "a": 0,
+     "steps": [
+      "5 letters, L twice, E twice: 5! ÷ (2! 2!).",
+      "Answer: <b>30</b>."
+     ],
+     "id": "pnc.words.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>ACCESS</b> be arranged?",
+     "o": [
+      "180",
+      "720",
+      "360",
+      "90"
+     ],
+     "a": 0,
+     "steps": [
+      "6 letters, C twice, S twice: 6! ÷ (2! 2!).",
+      "Answer: <b>180</b>."
+     ],
+     "id": "pnc.words.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>PUPPY</b> be arranged?",
+     "o": [
+      "20",
+      "120",
+      "40",
+      "10"
+     ],
+     "a": 0,
+     "steps": [
+      "5 letters, P three times: 5! ÷ 3!.",
+      "Answer: <b>20</b>."
+     ],
+     "id": "pnc.words.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>ORANGE</b> be arranged?",
+     "o": [
+      "720",
+      "1440",
+      "360",
+      "726"
+     ],
+     "a": 0,
+     "steps": [
+      "6 different letters: 6!.",
+      "Answer: <b>720</b>."
+     ],
+     "id": "pnc.words.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>NOON</b> be arranged?",
+     "o": [
+      "6",
+      "24",
+      "12",
+      "3"
+     ],
+     "a": 0,
+     "steps": [
+      "4 letters, N twice, O twice: 4! ÷ (2! 2!).",
+      "Answer: <b>6</b>."
+     ],
+     "id": "pnc.words.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>ADDRESS</b> be arranged?",
+     "o": [
+      "1260",
+      "5040",
+      "2520",
+      "630"
+     ],
+     "a": 0,
+     "steps": [
+      "7 letters, D twice, S twice: 7! ÷ (2! 2!).",
+      "Answer: <b>1260</b>."
+     ],
+     "id": "pnc.words.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "In how many different ways can the letters of <b>ATTEMPT</b> be arranged?",
+     "o": [
+      "840",
+      "5040",
+      "1680",
+      "420"
+     ],
+     "a": 0,
+     "steps": [
+      "7 letters, T three times: 7! ÷ 3!.",
+      "Answer: <b>840</b>."
+     ],
+     "id": "pnc.words.21"
+    }
+   ]
+  },
+  "pnc.choose": {
+   "concept": "pnc.choose",
+   "title": "Choosing a group",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       5,
+       15
+      ],
+      "r": [
+       2,
+       5
+      ]
+     },
+     "q": "In how many ways can a team of {r} be chosen from {n} players?",
+     "answer": "ncr(n,r)",
+     "wrong": [
+      "npr(n,r)",
+      "n*r"
+     ],
+     "steps": [
+      "ⁿCᵣ = {answer}."
+     ],
+     "where": "r<n",
+     "id": "pnc.choose.1"
+    }
+   ]
+  },
+  "pnc.mixed": {
+   "concept": "pnc.mixed",
+   "title": "Choosing from two groups",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "m": [
+       4,
+       9
+      ],
+      "w": [
+       3,
+       8
+      ],
+      "a": [
+       1,
+       3
+      ],
+      "b": [
+       1,
+       3
+      ]
+     },
+     "q": "A committee of {a} men and {b} women is to be chosen from {m} men and {w} women. In how many ways?",
+     "answer": "ncr(m,a)*ncr(w,b)",
+     "wrong": [
+      "ncr(m+w,a+b)",
+      "ncr(m,a)+ncr(w,b)"
+     ],
+     "steps": [
+      "ᵐCₐ × ʷC_b = {ncr(m,a)} × {ncr(w,b)} = {answer}."
+     ],
+     "where": "a<m && b<w",
+     "id": "pnc.mixed.1"
+    }
+   ]
+  },
+  "pnc.handshake": {
+   "concept": "pnc.handshake",
+   "title": "Handshakes, matches and lines",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       4,
+       40
+      ]
+     },
+     "q": "{n} people each shake hands with every other person once. How many handshakes are there?",
+     "answer": "n*(n-1)/2",
+     "wrong": [
+      "n*(n-1)",
+      "n*n/2"
+     ],
+     "steps": [
+      "ⁿC₂ = {n} × {n-1} ÷ 2 = {answer}."
+     ],
+     "id": "pnc.handshake.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       5,
+       20
+      ]
+     },
+     "q": "How many diagonals does a polygon with {n} sides have?",
+     "answer": "n*(n-3)/2",
+     "wrong": [
+      "n*(n-1)/2",
+      "n*(n-3)"
+     ],
+     "steps": [
+      "{n} × {n-3} ÷ 2 = {answer}."
+     ],
+     "id": "pnc.handshake.2"
+    }
+   ]
+  },
+  "pnc.circle": {
+   "concept": "pnc.circle",
+   "title": "Arrangements in a circle",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       4,
+       8
+      ]
+     },
+     "q": "In how many ways can {n} people sit round a circular table?",
+     "answer": "fact(n-1)",
+     "wrong": [
+      "fact(n)",
+      "fact(n-1)/2"
+     ],
+     "steps": [
+      "({n} − 1)! = {answer}."
+     ],
+     "id": "pnc.circle.1"
+    }
+   ]
+  },
+  "pnc.digits": {
+   "concept": "pnc.digits",
+   "title": "Forming numbers from digits",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       5,
+       9
+      ],
+      "r": [
+       2,
+       4
+      ]
+     },
+     "q": "How many {r}-digit numbers can be formed from the digits 1 to {n} if no digit repeats?",
+     "answer": "npr(n,r)",
+     "wrong": [
+      "n^r",
+      "ncr(n,r)"
+     ],
+     "steps": [
+      "{n} choices, then {n-1}, … : ⁿPᵣ = {answer}."
+     ],
+     "id": "pnc.digits.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       3,
+       9
+      ],
+      "r": [
+       2,
+       4
+      ]
+     },
+     "q": "How many {r}-digit numbers can be formed from the digits 1 to {n} if digits may repeat?",
+     "answer": "n^r",
+     "wrong": [
+      "npr(n,r)",
+      "n*r"
+     ],
+     "steps": [
+      "{n} choices for each place: {n}^{r} = {answer}."
+     ],
+     "id": "pnc.digits.2"
+    }
+   ]
+  }
+ }
+}

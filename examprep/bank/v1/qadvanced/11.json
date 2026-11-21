@@ -1,0 +1,116 @@
+{
+ "chapter": "qadvanced/11",
+ "title": "Statistics",
+ "concepts": {
+  "stat.mean": {
+   "concept": "stat.mean",
+   "title": "Mean",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       60
+      ],
+      "b": [
+       1,
+       60
+      ],
+      "c": [
+       1,
+       60
+      ],
+      "d": [
+       1,
+       60
+      ]
+     },
+     "q": "Find the mean of {a}, {b}, {c}, {d}.",
+     "answer": "(a+b+c+d)/4",
+     "wrong": [
+      "(a+b+c+d)/3",
+      "(a+d)/2"
+     ],
+     "steps": [
+      "({a} + {b} + {c} + {d}) ÷ 4 = {answer}."
+     ],
+     "where": "int((a+b+c+d)/4)",
+     "id": "stat.mean.1"
+    }
+   ]
+  },
+  "stat.median": {
+   "concept": "stat.median",
+   "title": "Median",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       50
+      ],
+      "s": [
+       1,
+       9
+      ]
+     },
+     "q": "Find the median of {a+3*s}, {a}, {a+4*s}, {a+s}, {a+2*s}.",
+     "answer": "a+2*s",
+     "wrong": [
+      "a+3*s",
+      "a+s",
+      "a+4*s"
+     ],
+     "steps": [
+      "In order: {a}, {a+s}, {a+2*s}, {a+3*s}, {a+4*s}.",
+      "Middle value: {answer}."
+     ],
+     "id": "stat.median.1"
+    }
+   ]
+  },
+  "stat.range": {
+   "concept": "stat.range",
+   "title": "Range",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       99
+      ],
+      "b": [
+       1,
+       99
+      ],
+      "c": [
+       1,
+       99
+      ],
+      "d": [
+       1,
+       99
+      ],
+      "e": [
+       1,
+       99
+      ]
+     },
+     "q": "Find the range of {a}, {b}, {c}, {d}, {e}.",
+     "answer": "max(max(max(a,b),max(c,d)),e)-min(min(min(a,b),min(c,d)),e)",
+     "wrong": [
+      "max(max(max(a,b),max(c,d)),e)",
+      "(a+b+c+d+e)/5"
+     ],
+     "steps": [
+      "Largest − smallest = {answer}."
+     ],
+     "id": "stat.range.1"
+    }
+   ]
+  }
+ }
+}

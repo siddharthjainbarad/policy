@@ -1,0 +1,145 @@
+{
+ "chapter": "qarith/3",
+ "title": "Discounts & Marked Price",
+ "concepts": {
+  "disc.sp": {
+   "concept": "disc.sp",
+   "title": "Price after a discount",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "m": [
+       100,
+       5000,
+       50
+      ],
+      "d": [
+       5,
+       50,
+       5
+      ]
+     },
+     "q": "A jacket is marked at {m}. What is its price after a {d}% discount?",
+     "answer": "m*(100-d)/100",
+     "wrong": [
+      "m*d/100",
+      "m-d",
+      "m*(100+d)/100"
+     ],
+     "steps": [
+      "{m} × {100-d} ÷ 100 = {answer}."
+     ],
+     "where": "int(m*(100-d)/100)",
+     "id": "disc.sp.1"
+    }
+   ]
+  },
+  "disc.rate": {
+   "concept": "disc.rate",
+   "title": "Finding the discount rate",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "m": [
+       100,
+       3000,
+       50
+      ],
+      "d": [
+       5,
+       50,
+       5
+      ]
+     },
+     "q": "An item marked at {m} is sold for {s}. What discount was given?",
+     "answer": "(m-s)/m*100",
+     "wrong": [
+      "(m-s)/s*100",
+      "m-s"
+     ],
+     "steps": [
+      "Discount = {m-s}.",
+      "{m-s} ÷ {m} × 100 = {answer}%."
+     ],
+     "calc": {
+      "s": "m*(100-d)/100"
+     },
+     "where": "int(s)",
+     "fmt": "1dp",
+     "unit": "%",
+     "id": "disc.rate.1"
+    }
+   ]
+  },
+  "disc.successive": {
+   "concept": "disc.successive",
+   "title": "Successive discounts",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       5,
+       40,
+       5
+      ],
+      "b": [
+       5,
+       40,
+       5
+      ]
+     },
+     "q": "What single discount equals successive discounts of {a}% and {b}%?",
+     "answer": "a+b-a*b/100",
+     "wrong": [
+      "a+b",
+      "a*b/100",
+      "a+b+a*b/100"
+     ],
+     "steps": [
+      "{a} + {b} − {a} × {b} ÷ 100 = {answer}%."
+     ],
+     "where": "int(a*b/10)",
+     "fmt": "1dp",
+     "unit": "%",
+     "id": "disc.successive.1"
+    }
+   ]
+  },
+  "disc.buyget": {
+   "concept": "disc.buyget",
+   "title": "“Buy x, get y free”",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "x": [
+       1,
+       9
+      ],
+      "y": [
+       1,
+       4
+      ]
+     },
+     "q": "A shop offers “buy {x}, get {y} free”. What is the effective discount?",
+     "answer": "y/(x+y)*100",
+     "wrong": [
+      "y/x*100",
+      "x/(x+y)*100"
+     ],
+     "steps": [
+      "You pay for {x} and get {x+y}.",
+      "{y} ÷ {x+y} × 100 = {answer}%."
+     ],
+     "where": "int(y/(x+y)*10000)",
+     "fmt": "2dp",
+     "unit": "%",
+     "id": "disc.buyget.1"
+    }
+   ]
+  }
+ }
+}

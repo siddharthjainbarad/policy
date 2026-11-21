@@ -1,0 +1,17 @@
+{
+ "chapter": "qdi/5",
+ "title": "Pie Chart DI",
+ "concepts": {
+  "di.pie": {
+   "concept": "di.pie",
+   "title": "Reading a pie chart",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "di.pie",
+     "id": "di.pie.1"
+    }
+   ]
+  }
+ }
+}

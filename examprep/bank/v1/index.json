@@ -3,6 +3,288 @@
  "generated": "2026-11-21",
  "chapters": [
   {
+   "path": "qadvanced/1.json",
+   "title": "Algebraic Identities",
+   "concepts": 6,
+   "questions": 6
+  },
+  {
+   "path": "qadvanced/2.json",
+   "title": "Linear Equations",
+   "concepts": 4,
+   "questions": 4
+  },
+  {
+   "path": "qadvanced/3.json",
+   "title": "Quadratic Equations",
+   "concepts": 3,
+   "questions": 3
+  },
+  {
+   "path": "qadvanced/4.json",
+   "title": "Lines, Angles & Triangles",
+   "concepts": 6,
+   "questions": 10
+  },
+  {
+   "path": "qadvanced/5.json",
+   "title": "Circles & Polygons",
+   "concepts": 6,
+   "questions": 7
+  },
+  {
+   "path": "qadvanced/6.json",
+   "title": "Mensuration: Flat Shapes",
+   "concepts": 8,
+   "questions": 11
+  },
+  {
+   "path": "qadvanced/7.json",
+   "title": "Mensuration: Solids",
+   "concepts": 7,
+   "questions": 17
+  },
+  {
+   "path": "qadvanced/8.json",
+   "title": "Trigonometry",
+   "concepts": 4,
+   "questions": 8
+  },
+  {
+   "path": "qadvanced/9.json",
+   "title": "Heights & Distances",
+   "concepts": 3,
+   "questions": 3
+  },
+  {
+   "path": "qadvanced/10.json",
+   "title": "Coordinate Geometry",
+   "concepts": 4,
+   "questions": 4
+  },
+  {
+   "path": "qadvanced/11.json",
+   "title": "Statistics",
+   "concepts": 3,
+   "questions": 3
+  },
+  {
+   "path": "qarith/1.json",
+   "title": "Percentage",
+   "concepts": 13,
+   "questions": 18
+  },
+  {
+   "path": "qarith/2.json",
+   "title": "Profit & Loss",
+   "concepts": 8,
+   "questions": 11
+  },
+  {
+   "path": "qarith/3.json",
+   "title": "Discounts & Marked Price",
+   "concepts": 4,
+   "questions": 4
+  },
+  {
+   "path": "qarith/4.json",
+   "title": "Simple Interest",
+   "concepts": 5,
+   "questions": 7
+  },
+  {
+   "path": "qarith/5.json",
+   "title": "Compound Interest",
+   "concepts": 6,
+   "questions": 8
+  },
+  {
+   "path": "qarith/6.json",
+   "title": "Ratio & Proportion",
+   "concepts": 8,
+   "questions": 11
+  },
+  {
+   "path": "qarith/7.json",
+   "title": "Partnership",
+   "concepts": 3,
+   "questions": 3
+  },
+  {
+   "path": "qarith/8.json",
+   "title": "Averages",
+   "concepts": 6,
+   "questions": 6
+  },
+  {
+   "path": "qarith/9.json",
+   "title": "Problems on Ages",
+   "concepts": 4,
+   "questions": 4
+  },
+  {
+   "path": "qarith/10.json",
+   "title": "Mixtures & Alligation",
+   "concepts": 4,
+   "questions": 4
+  },
+  {
+   "path": "qarith/11.json",
+   "title": "Time & Work",
+   "concepts": 8,
+   "questions": 9
+  },
+  {
+   "path": "qarith/12.json",
+   "title": "Pipes & Cisterns",
+   "concepts": 4,
+   "questions": 4
+  },
+  {
+   "path": "qarith/13.json",
+   "title": "Time, Speed & Distance",
+   "concepts": 9,
+   "questions": 14
+  },
+  {
+   "path": "qarith/14.json",
+   "title": "Problems on Trains",
+   "concepts": 7,
+   "questions": 10
+  },
+  {
+   "path": "qarith/15.json",
+   "title": "Boats & Streams",
+   "concepts": 5,
+   "questions": 7
+  },
+  {
+   "path": "qarith/16.json",
+   "title": "Races & Circular Tracks",
+   "concepts": 4,
+   "questions": 5
+  },
+  {
+   "path": "qarith/17.json",
+   "title": "Permutations & Combinations",
+   "concepts": 7,
+   "questions": 30
+  },
+  {
+   "path": "qarith/18.json",
+   "title": "Probability",
+   "concepts": 5,
+   "questions": 11
+  },
+  {
+   "path": "qdi/2.json",
+   "title": "Table DI",
+   "concepts": 1,
+   "questions": 1
+  },
+  {
+   "path": "qdi/3.json",
+   "title": "Bar Chart DI",
+   "concepts": 1,
+   "questions": 1
+  },
+  {
+   "path": "qdi/4.json",
+   "title": "Line Chart DI",
+   "concepts": 1,
+   "questions": 1
+  },
+  {
+   "path": "qdi/5.json",
+   "title": "Pie Chart DI",
+   "concepts": 1,
+   "questions": 1
+  },
+  {
+   "path": "qdi/6.json",
+   "title": "Radar Chart DI",
+   "concepts": 1,
+   "questions": 1
+  },
+  {
+   "path": "qdi/7.json",
+   "title": "Caselet DI",
+   "concepts": 1,
+   "questions": 1
+  },
+  {
+   "path": "qdi/8.json",
+   "title": "Missing Data DI",
+   "concepts": 1,
+   "questions": 1
+  },
+  {
+   "path": "qdi/9.json",
+   "title": "Quantity Comparison",
+   "concepts": 2,
+   "questions": 2
+  },
+  {
+   "path": "qdi/10.json",
+   "title": "Data Sufficiency (Quant)",
+   "concepts": 1,
+   "questions": 22
+  },
+  {
+   "path": "qnumber/1.json",
+   "title": "Speed Maths",
+   "concepts": 11,
+   "questions": 13
+  },
+  {
+   "path": "qnumber/2.json",
+   "title": "Simplification & BODMAS",
+   "concepts": 5,
+   "questions": 5
+  },
+  {
+   "path": "qnumber/3.json",
+   "title": "Approximation",
+   "concepts": 1,
+   "questions": 1
+  },
+  {
+   "path": "qnumber/4.json",
+   "title": "Divisibility",
+   "concepts": 5,
+   "questions": 5
+  },
+  {
+   "path": "qnumber/5.json",
+   "title": "Unit Digits, Remainders & Zeros",
+   "concepts": 5,
+   "questions": 6
+  },
+  {
+   "path": "qnumber/6.json",
+   "title": "Factors, HCF & LCM",
+   "concepts": 7,
+   "questions": 8
+  },
+  {
+   "path": "qnumber/7.json",
+   "title": "Number Series (Quant)",
+   "concepts": 3,
+   "questions": 3
+  },
+  {
+   "path": "qnumber/8.json",
+   "title": "Powers, Roots & Surds",
+   "concepts": 5,
+   "questions": 5
+  },
+  {
+   "path": "qnumber/9.json",
+   "title": "Sums & Progressions",
+   "concepts": 7,
+   "questions": 10
+  },
+  {
    "path": "rlogical/1.json",
    "title": "Syllogism",
    "concepts": 12,

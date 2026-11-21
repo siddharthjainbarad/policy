@@ -1,0 +1,242 @@
+{
+ "chapter": "qarith/8",
+ "title": "Averages",
+ "concepts": {
+  "avg.basic": {
+   "concept": "avg.basic",
+   "title": "Average of a list",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       10,
+       99
+      ],
+      "b": [
+       10,
+       99
+      ],
+      "c": [
+       10,
+       99
+      ],
+      "d": [
+       10,
+       99
+      ],
+      "e": [
+       10,
+       99
+      ]
+     },
+     "q": "Find the average of {a}, {b}, {c}, {d} and {e}.",
+     "answer": "(a+b+c+d+e)/5",
+     "wrong": [
+      "(a+b+c+d+e)/4",
+      "(a+e)/2"
+     ],
+     "steps": [
+      "Sum = {a+b+c+d+e}.",
+      "{a+b+c+d+e} ÷ 5 = {answer}."
+     ],
+     "where": "int((a+b+c+d+e)/5)",
+     "id": "avg.basic.1"
+    }
+   ]
+  },
+  "avg.add": {
+   "concept": "avg.add",
+   "title": "A new item changes the average",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       4,
+       30
+      ],
+      "a": [
+       10,
+       80
+      ],
+      "d": [
+       -3,
+       5
+      ]
+     },
+     "q": "The average of {n} numbers is {a}. When one more number is added, the average becomes {b}. What is the new number?",
+     "answer": "b*(n+1)-a*n",
+     "wrong": [
+      "b",
+      "b+d",
+      "b*n-a*n"
+     ],
+     "steps": [
+      "Old total = {n} × {a} = {n*a}. New total = {n+1} × {b} = {(n+1)*b}.",
+      "New number = {answer}."
+     ],
+     "calc": {
+      "b": "a+d"
+     },
+     "where": "d!=0 && b*(n+1)-a*n>0",
+     "id": "avg.add.1"
+    }
+   ]
+  },
+  "avg.replace": {
+   "concept": "avg.replace",
+   "title": "Replacing one item",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       4,
+       20
+      ],
+      "d": {
+       "list": [
+        1,
+        2,
+        3,
+        0.5,
+        1.5
+       ]
+      },
+      "w": [
+       40,
+       80
+      ]
+     },
+     "q": "The average weight of {n} people goes up by {d} kg when a person weighing {w} kg is replaced by a new person. What does the new person weigh?",
+     "answer": "w+n*d",
+     "wrong": [
+      "w+d",
+      "w-n*d",
+      "w*d"
+     ],
+     "steps": [
+      "Total rises by {n} × {d} = {n*d} kg.",
+      "New person = {w} + {n*d} = {answer} kg."
+     ],
+     "where": "int(n*d)",
+     "unit": " kg",
+     "id": "avg.replace.1"
+    }
+   ]
+  },
+  "avg.consecutive": {
+   "concept": "avg.consecutive",
+   "title": "Consecutive numbers",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "k": {
+       "list": [
+        3,
+        5,
+        7,
+        9
+       ]
+      },
+      "m": [
+       10,
+       90
+      ]
+     },
+     "q": "The average of {k} consecutive whole numbers is {m}. What is the largest of them?",
+     "answer": "m+(k-1)/2",
+     "wrong": [
+      "m+k",
+      "m+k-1",
+      "m"
+     ],
+     "steps": [
+      "The middle number is {m}.",
+      "Largest = {m} + {(k-1)/2} = {answer}."
+     ],
+     "id": "avg.consecutive.1"
+    }
+   ]
+  },
+  "avg.cricket": {
+   "concept": "avg.cricket",
+   "title": "Runs needed to change an average",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       8,
+       30
+      ],
+      "a": [
+       20,
+       60
+      ],
+      "d": [
+       1,
+       5
+      ]
+     },
+     "q": "A batter has an average of {a} after {n} innings. How many runs are needed in the next innings to raise the average to {b}?",
+     "answer": "b*(n+1)-a*n",
+     "wrong": [
+      "b",
+      "b+d",
+      "b*n-a*n"
+     ],
+     "steps": [
+      "Needed total = {b} × {n+1} = {b*(n+1)}.",
+      "Current total = {a*n}. Runs needed = {answer}."
+     ],
+     "calc": {
+      "b": "a+d"
+     },
+     "id": "avg.cricket.1"
+    }
+   ]
+  },
+  "avg.groups": {
+   "concept": "avg.groups",
+   "title": "Combined average of two groups",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "m": [
+       5,
+       30
+      ],
+      "f": [
+       5,
+       30
+      ],
+      "a": [
+       40,
+       90
+      ],
+      "b": [
+       40,
+       90
+      ]
+     },
+     "q": "A class has {m} boys with an average of {a} marks and {f} girls with an average of {b}. What is the class average?",
+     "answer": "(m*a+f*b)/(m+f)",
+     "wrong": [
+      "(a+b)/2",
+      "(m*b+f*a)/(m+f)"
+     ],
+     "steps": [
+      "Total = {m} × {a} + {f} × {b} = {m*a+f*b}.",
+      "{m*a+f*b} ÷ {m+f} = {answer}."
+     ],
+     "where": "int((m*a+f*b)/(m+f)) && a!=b",
+     "id": "avg.groups.1"
+    }
+   ]
+  }
+ }
+}

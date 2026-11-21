@@ -1,0 +1,182 @@
+{
+ "chapter": "qnumber/4",
+ "title": "Divisibility",
+ "concepts": {
+  "div.d9": {
+   "concept": "div.d9",
+   "title": "Missing digit for 9",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       9
+      ],
+      "b": [
+       0,
+       9
+      ],
+      "c": [
+       0,
+       9
+      ]
+     },
+     "q": "What is the smallest digit that can replace * so that {a}{b}*{c} is divisible by 9?",
+     "answer": "(9-(a+b+c)%9)%9",
+     "wrong": [
+      "9-(a+b+c)%9",
+      "(a+b+c)%9",
+      "(3-(a+b+c)%3)%3"
+     ],
+     "steps": [
+      "Digit sum without * = {a+b+c}.",
+      "Add {answer} to reach a multiple of 9."
+     ],
+     "id": "div.d9.1"
+    }
+   ]
+  },
+  "div.d3": {
+   "concept": "div.d3",
+   "title": "Missing digit for 3",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       9
+      ],
+      "b": [
+       0,
+       9
+      ],
+      "c": [
+       0,
+       9
+      ],
+      "d": [
+       0,
+       9
+      ]
+     },
+     "q": "What is the smallest digit that can replace * so that {a}{b}*{c}{d} is divisible by 3?",
+     "answer": "(3-(a+b+c+d)%3)%3",
+     "wrong": [
+      "3-(a+b+c+d)%3+3",
+      "(a+b+c+d)%3+1",
+      "9"
+     ],
+     "steps": [
+      "Digit sum without * = {a+b+c+d}.",
+      "Add {answer}."
+     ],
+     "id": "div.d3.1"
+    }
+   ]
+  },
+  "div.d11": {
+   "concept": "div.d11",
+   "title": "Missing digit for 11",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       9
+      ],
+      "b": [
+       0,
+       9
+      ],
+      "c": [
+       0,
+       9
+      ]
+     },
+     "q": "Which digit replaces * so that {a}{b}*{c} is divisible by 11?",
+     "answer": "(b+c-a+22)%11",
+     "wrong": [
+      "(a+b+c)%10",
+      "(b+c-a+23)%11",
+      "(a+c-b+22)%11"
+     ],
+     "steps": [
+      "Digits in odd places (from the left): {a} and *; even places: {b} and {c}.",
+      "Need {a} + * − ({b} + {c}) to be 0 or 11: * = {answer}."
+     ],
+     "where": "(b+c-a+22)%11<10",
+     "id": "div.d11.1"
+    }
+   ]
+  },
+  "div.d4": {
+   "concept": "div.d4",
+   "title": "Missing digit for 4 or 8",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       9
+      ],
+      "b": [
+       0,
+       9
+      ],
+      "c": [
+       0,
+       9
+      ]
+     },
+     "q": "What is the smallest digit that can replace * so that {a}{b}{c}* is divisible by 4?",
+     "answer": "(4-(10*c)%4)%4",
+     "wrong": [
+      "(4-(10*c)%4)%4+4",
+      "(4-c%4)%4+1",
+      "8"
+     ],
+     "steps": [
+      "Last two digits: {c}*.",
+      "The smallest * that makes {c}* divisible by 4 is {answer}."
+     ],
+     "id": "div.d4.1"
+    }
+   ]
+  },
+  "div.rem": {
+   "concept": "div.rem",
+   "title": "Remainders",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       100,
+       9999
+      ],
+      "d": [
+       3,
+       19
+      ]
+     },
+     "q": "What is the remainder when {n} is divided by {d}?",
+     "answer": "n%d",
+     "wrong": [
+      "floor(n/d)",
+      "(n+1)%d",
+      "d-n%d"
+     ],
+     "steps": [
+      "{n} = {d} × {floor(n/d)} + {answer}."
+     ],
+     "where": "n%d!=0",
+     "id": "div.rem.1"
+    }
+   ]
+  }
+ }
+}

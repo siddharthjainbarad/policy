@@ -1,0 +1,186 @@
+{
+ "chapter": "qnumber/5",
+ "title": "Unit Digits, Remainders & Zeros",
+ "concepts": {
+  "unit.power": {
+   "concept": "unit.power",
+   "title": "Unit digit of a power",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       2,
+       99
+      ],
+      "n": [
+       10,
+       300
+      ]
+     },
+     "q": "What is the unit digit of {a}^{n}?",
+     "answer": "(a%10)^(((n-1)%4)+1)%10",
+     "wrong": [
+      "(a%10)*n%10",
+      "(a%10)^(n%4)%10+1",
+      "a%10"
+     ],
+     "steps": [
+      "Only the last digit {a%10} matters; its powers repeat every 4.",
+      "{n} leaves {((n-1)%4)+1} in the cycle, so the unit digit is {answer}."
+     ],
+     "where": "a%10!=0 && a%10!=1 && a%10!=5 && a%10!=6",
+     "id": "unit.power.1"
+    }
+   ]
+  },
+  "unit.product": {
+   "concept": "unit.product",
+   "title": "Unit digit of a product",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       11,
+       999
+      ],
+      "b": [
+       11,
+       999
+      ],
+      "c": [
+       11,
+       999
+      ]
+     },
+     "q": "What is the unit digit of {a} × {b} × {c}?",
+     "answer": "(a%10)*(b%10)*(c%10)%10",
+     "wrong": [
+      "(a+b+c)%10",
+      "(a%10)*(b%10)%10",
+      "((a%10)*(b%10)*(c%10)+1)%10"
+     ],
+     "steps": [
+      "Last digits: {a%10} × {b%10} × {c%10} = {(a%10)*(b%10)*(c%10)}.",
+      "Unit digit {answer}."
+     ],
+     "id": "unit.product.1"
+    }
+   ]
+  },
+  "rem.power": {
+   "concept": "rem.power",
+   "title": "Remainder of a power",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       10,
+       500
+      ]
+     },
+     "q": "What is the remainder when 2^{n} is divided by 7?",
+     "answer": "2^(((n-1)%3)+1)%7",
+     "wrong": [
+      "n%7",
+      "(2*n)%7",
+      "2^((n%3)+1)%7"
+     ],
+     "steps": [
+      "Powers of 2 leave 2, 4, 1, 2, 4, 1 … when divided by 7 (cycle of 3).",
+      "{n} is position {((n-1)%3)+1} in the cycle: remainder {answer}."
+     ],
+     "id": "rem.power.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       10,
+       500
+      ]
+     },
+     "q": "What is the remainder when 3^{n} is divided by 4?",
+     "answer": "3^(((n-1)%2)+1)%4",
+     "wrong": [
+      "n%4",
+      "2",
+      "0"
+     ],
+     "steps": [
+      "Powers of 3 leave 3, 1, 3, 1 … when divided by 4.",
+      "Odd power → 3, even power → 1: {answer}."
+     ],
+     "id": "rem.power.2"
+    }
+   ]
+  },
+  "rem.divisor": {
+   "concept": "rem.divisor",
+   "title": "Same number, smaller divisor",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "d": [
+       3,
+       13
+      ],
+      "m": [
+       2,
+       6
+      ],
+      "r": [
+       5,
+       60
+      ]
+     },
+     "q": "A number leaves remainder {r} when divided by {D}. What remainder does it leave when divided by {d}?",
+     "answer": "r%d",
+     "wrong": [
+      "r",
+      "d-r%d",
+      "(r+1)%d"
+     ],
+     "steps": [
+      "{d} divides {D}, so only {r} matters.",
+      "{r} ÷ {d} leaves {answer}."
+     ],
+     "calc": {
+      "D": "d*m"
+     },
+     "where": "r<D && r>d",
+     "id": "rem.divisor.1"
+    }
+   ]
+  },
+  "zeros.fact": {
+   "concept": "zeros.fact",
+   "title": "Zeros at the end of n!",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       10,
+       600
+      ]
+     },
+     "q": "How many zeros are at the end of {n}! (n factorial)?",
+     "answer": "floor(n/5)+floor(n/25)+floor(n/125)",
+     "wrong": [
+      "floor(n/5)",
+      "floor(n/10)",
+      "floor(n/5)+floor(n/25)+floor(n/125)+1"
+     ],
+     "steps": [
+      "⌊{n}/5⌋ + ⌊{n}/25⌋ + ⌊{n}/125⌋ = {floor(n/5)} + {floor(n/25)} + {floor(n/125)} = {answer}."
+     ],
+     "id": "zeros.fact.1"
+    }
+   ]
+  }
+ }
+}

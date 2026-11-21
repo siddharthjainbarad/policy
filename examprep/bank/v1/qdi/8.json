@@ -1,0 +1,17 @@
+{
+ "chapter": "qdi/8",
+ "title": "Missing Data DI",
+ "concepts": {
+  "di.missing": {
+   "concept": "di.missing",
+   "title": "Find the missing value",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "di.missing",
+     "id": "di.missing.1"
+    }
+   ]
+  }
+ }
+}
