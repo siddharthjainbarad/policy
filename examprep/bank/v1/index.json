@@ -1,0 +1,216 @@
+{
+ "version": 1,
+ "generated": "2026-11-21",
+ "chapters": [
+  {
+   "path": "rlogical/1.json",
+   "title": "Syllogism",
+   "concepts": 12,
+   "questions": 12
+  },
+  {
+   "path": "rlogical/2.json",
+   "title": "Syllogism: Possibility Questions",
+   "concepts": 3,
+   "questions": 3
+  },
+  {
+   "path": "rlogical/3.json",
+   "title": "Venn Diagrams",
+   "concepts": 2,
+   "questions": 2
+  },
+  {
+   "path": "rlogical/4.json",
+   "title": "Statement & Conclusions",
+   "concepts": 1,
+   "questions": 24
+  },
+  {
+   "path": "rlogical/5.json",
+   "title": "Statement & Assumptions",
+   "concepts": 1,
+   "questions": 26
+  },
+  {
+   "path": "rlogical/6.json",
+   "title": "Arguments & Courses of Action",
+   "concepts": 2,
+   "questions": 45
+  },
+  {
+   "path": "rlogical/7.json",
+   "title": "Cause & Effect, Inferences",
+   "concepts": 2,
+   "questions": 43
+  },
+  {
+   "path": "rlogical/8.json",
+   "title": "Data Sufficiency",
+   "concepts": 1,
+   "questions": 26
+  },
+  {
+   "path": "rlogical/9.json",
+   "title": "Machine Input-Output",
+   "concepts": 3,
+   "questions": 3
+  },
+  {
+   "path": "rlogical/10.json",
+   "title": "Critical Reasoning",
+   "concepts": 2,
+   "questions": 40
+  },
+  {
+   "path": "rpuzzles/2.json",
+   "title": "Linear Seating",
+   "concepts": 1,
+   "questions": 1
+  },
+  {
+   "path": "rpuzzles/3.json",
+   "title": "Two Parallel Rows",
+   "concepts": 1,
+   "questions": 1
+  },
+  {
+   "path": "rpuzzles/4.json",
+   "title": "Circular Seating",
+   "concepts": 2,
+   "questions": 2
+  },
+  {
+   "path": "rpuzzles/5.json",
+   "title": "Square & Rectangular Tables",
+   "concepts": 1,
+   "questions": 1
+  },
+  {
+   "path": "rpuzzles/6.json",
+   "title": "Floor Puzzles",
+   "concepts": 1,
+   "questions": 1
+  },
+  {
+   "path": "rpuzzles/7.json",
+   "title": "Box & Stacking Puzzles",
+   "concepts": 1,
+   "questions": 1
+  },
+  {
+   "path": "rpuzzles/8.json",
+   "title": "Scheduling Puzzles",
+   "concepts": 2,
+   "questions": 2
+  },
+  {
+   "path": "rpuzzles/9.json",
+   "title": "Comparison & Ranking Puzzles",
+   "concepts": 1,
+   "questions": 1
+  },
+  {
+   "path": "rpuzzles/10.json",
+   "title": "Two-Variable Puzzles",
+   "concepts": 1,
+   "questions": 1
+  },
+  {
+   "path": "rverbal/1.json",
+   "title": "Analogy",
+   "concepts": 10,
+   "questions": 35
+  },
+  {
+   "path": "rverbal/2.json",
+   "title": "Classification (Odd One Out)",
+   "concepts": 9,
+   "questions": 33
+  },
+  {
+   "path": "rverbal/3.json",
+   "title": "Number Series",
+   "concepts": 39,
+   "questions": 39
+  },
+  {
+   "path": "rverbal/4.json",
+   "title": "Letter & Alphanumeric Series",
+   "concepts": 10,
+   "questions": 10
+  },
+  {
+   "path": "rverbal/5.json",
+   "title": "Alphabet Test",
+   "concepts": 7,
+   "questions": 7
+  },
+  {
+   "path": "rverbal/6.json",
+   "title": "Dictionary & Logical Order",
+   "concepts": 2,
+   "questions": 24
+  },
+  {
+   "path": "rverbal/7.json",
+   "title": "Coding-Decoding: Letter Codes",
+   "concepts": 13,
+   "questions": 13
+  },
+  {
+   "path": "rverbal/8.json",
+   "title": "Coding-Decoding: Number Codes",
+   "concepts": 10,
+   "questions": 10
+  },
+  {
+   "path": "rverbal/9.json",
+   "title": "Coding-Decoding: Sentence Codes",
+   "concepts": 1,
+   "questions": 1
+  },
+  {
+   "path": "rverbal/10.json",
+   "title": "Blood Relations",
+   "concepts": 6,
+   "questions": 6
+  },
+  {
+   "path": "rverbal/11.json",
+   "title": "Direction Sense",
+   "concepts": 4,
+   "questions": 4
+  },
+  {
+   "path": "rverbal/12.json",
+   "title": "Order & Ranking",
+   "concepts": 4,
+   "questions": 4
+  },
+  {
+   "path": "rverbal/13.json",
+   "title": "Mathematical Operations",
+   "concepts": 1,
+   "questions": 1
+  },
+  {
+   "path": "rverbal/14.json",
+   "title": "Inequalities",
+   "concepts": 2,
+   "questions": 2
+  },
+  {
+   "path": "rverbal/15.json",
+   "title": "Missing Numbers in Figures",
+   "concepts": 1,
+   "questions": 1
+  },
+  {
+   "path": "rverbal/16.json",
+   "title": "Calendar & Clock",
+   "concepts": 10,
+   "questions": 10
+  }
+ ]
+}

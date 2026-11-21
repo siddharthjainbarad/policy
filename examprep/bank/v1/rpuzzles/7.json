@@ -1,0 +1,17 @@
+{
+ "chapter": "rpuzzles/7",
+ "title": "Box & Stacking Puzzles",
+ "concepts": {
+  "puz.box": {
+   "concept": "puz.box",
+   "title": "Stacked boxes",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "puz.box",
+     "id": "puz.box.1"
+    }
+   ]
+  }
+ }
+}

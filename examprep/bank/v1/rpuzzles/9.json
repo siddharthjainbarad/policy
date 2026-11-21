@@ -1,0 +1,17 @@
+{
+ "chapter": "rpuzzles/9",
+ "title": "Comparison & Ranking Puzzles",
+ "concepts": {
+  "puz.compare": {
+   "concept": "puz.compare",
+   "title": "Who is tallest, second, last?",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "puz.compare",
+     "id": "puz.compare.1"
+    }
+   ]
+  }
+ }
+}

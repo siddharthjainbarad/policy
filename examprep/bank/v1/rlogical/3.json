@@ -1,0 +1,28 @@
+{
+ "chapter": "rlogical/3",
+ "title": "Venn Diagrams",
+ "concepts": {
+  "venn.diagram": {
+   "concept": "venn.diagram",
+   "title": "Choosing the right diagram",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "venn.diagram",
+     "id": "venn.diagram.1"
+    }
+   ]
+  },
+  "venn.count": {
+   "concept": "venn.count",
+   "title": "Reading numbers from a Venn diagram",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "venn.count",
+     "id": "venn.count.1"
+    }
+   ]
+  }
+ }
+}

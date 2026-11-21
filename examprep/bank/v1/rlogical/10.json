@@ -1,0 +1,658 @@
+{
+ "chapter": "rlogical/10",
+ "title": "Critical Reasoning",
+ "concepts": {
+  "cr.strengthen": {
+   "concept": "cr.strengthen",
+   "title": "Strengthen the argument",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Our town’s cycle lanes reduced accidents, so the neighbouring town should build them too.<br>Which of these most strengthens the argument?",
+     "o": [
+      "The neighbouring town has similar roads and traffic.",
+      "Bicycles are cheaper than cars.",
+      "Our town also built a new park.",
+      "Some people dislike cycling."
+     ],
+     "a": 0,
+     "steps": [
+      "If the towns are alike, the result is more likely to repeat.",
+      "Answer: <b>The neighbouring town has similar roads and traffic.</b>"
+     ],
+     "id": "cr.strengthen.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Students who eat breakfast score better, so schools should serve breakfast.<br>Which of these most strengthens the argument?",
+     "o": [
+      "The link holds even when family income is taken into account.",
+      "Breakfast foods are cheap.",
+      "Some students skip lunch.",
+      "Many schools have kitchens."
+     ],
+     "a": 0,
+     "steps": [
+      "It rules out income as the hidden cause.",
+      "Answer: <b>The link holds even when family income is taken into account.</b>"
+     ],
+     "id": "cr.strengthen.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "The new medicine lowers blood pressure: patients who took it had lower readings after a month.<br>Which of these most strengthens the argument?",
+     "o": [
+      "A similar group given a dummy pill showed no fall.",
+      "The medicine is expensive.",
+      "Most patients were over 50.",
+      "The trial lasted only a month."
+     ],
+     "a": 0,
+     "steps": [
+      "It shows the fall came from the medicine.",
+      "Answer: <b>A similar group given a dummy pill showed no fall.</b>"
+     ],
+     "id": "cr.strengthen.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Opening the library on Sundays will increase the number of visitors.<br>Which of these most strengthens the argument?",
+     "o": [
+      "A survey shows many people are free only on Sundays and want to use the library.",
+      "The library has new chairs.",
+      "Staff prefer weekdays.",
+      "There is less traffic on Sundays."
+     ],
+     "a": 0,
+     "steps": [
+      "It shows real demand on Sundays.",
+      "Answer: <b>A survey shows many people are free only on Sundays and want to use the library.</b>"
+     ],
+     "id": "cr.strengthen.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Planting trees along the main road will make it cooler in summer.<br>Which of these most strengthens the argument?",
+     "o": [
+      "City streets with trees are 2–3 °C cooler than streets without.",
+      "Trees need water.",
+      "The road is busy.",
+      "Some trees lose their leaves in winter."
+     ],
+     "a": 0,
+     "steps": [
+      "Direct evidence of the cooling effect.",
+      "Answer: <b>City streets with trees are 2–3 °C cooler than streets without.</b>"
+     ],
+     "id": "cr.strengthen.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "The shop’s sales rose because of its new advert.<br>Which of these most strengthens the argument?",
+     "o": [
+      "Sales rose only in the areas where the advert was shown.",
+      "The advert was colourful.",
+      "Other shops did not advertise.",
+      "Prices also fell at the same time."
+     ],
+     "a": 0,
+     "steps": [
+      "Links the rise to the advert’s reach.",
+      "Answer: <b>Sales rose only in the areas where the advert was shown.</b>"
+     ],
+     "id": "cr.strengthen.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Online classes are as effective as classroom teaching.<br>Which of these most strengthens the argument?",
+     "o": [
+      "Students taught online scored the same as classroom students in the same exam.",
+      "Online classes save travel time.",
+      "Some teachers prefer classrooms.",
+      "Internet access is getting cheaper."
+     ],
+     "a": 0,
+     "steps": [
+      "Equal results are direct evidence.",
+      "Answer: <b>Students taught online scored the same as classroom students in the same exam.</b>"
+     ],
+     "id": "cr.strengthen.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Lowering the speed limit near schools will reduce accidents there.<br>Which of these most strengthens the argument?",
+     "o": [
+      "In towns that lowered limits near schools, accidents there fell by half.",
+      "Drivers dislike speed limits.",
+      "Schools start at 8 a.m.",
+      "Most accidents happen on highways."
+     ],
+     "a": 0,
+     "steps": [
+      "Evidence from similar places.",
+      "Answer: <b>In towns that lowered limits near schools, accidents there fell by half.</b>"
+     ],
+     "id": "cr.strengthen.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "The new machine is the reason the factory’s output went up.<br>Which of these most strengthens the argument?",
+     "o": [
+      "Nothing else in the factory changed during that period.",
+      "The machine was expensive.",
+      "Workers were trained last year.",
+      "Output also rose in other factories."
+     ],
+     "a": 0,
+     "steps": [
+      "It rules out other causes.",
+      "Answer: <b>Nothing else in the factory changed during that period.</b>"
+     ],
+     "id": "cr.strengthen.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Reading every day improves vocabulary.<br>Which of these most strengthens the argument?",
+     "o": [
+      "Children who read daily for a year learned more new words than similar children who did not.",
+      "Books are available in libraries.",
+      "Some books are long.",
+      "Vocabulary tests are hard."
+     ],
+     "a": 0,
+     "steps": [
+      "A fair comparison supports the claim.",
+      "Answer: <b>Children who read daily for a year learned more new words than similar children who did not.</b>"
+     ],
+     "id": "cr.strengthen.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "The bridge needs repairs because cracks have appeared.<br>Which of these most strengthens the argument?",
+     "o": [
+      "Engineers say these cracks show the steel inside is weakening.",
+      "The bridge is painted every year.",
+      "Many people use the bridge.",
+      "The bridge is famous."
+     ],
+     "a": 0,
+     "steps": [
+      "Experts link the cracks to a real weakness.",
+      "Answer: <b>Engineers say these cracks show the steel inside is weakening.</b>"
+     ],
+     "id": "cr.strengthen.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Free bus travel for students will raise school attendance.<br>Which of these most strengthens the argument?",
+     "o": [
+      "Most absent students say they cannot afford the bus fare.",
+      "Buses are often late.",
+      "Students like holidays.",
+      "Bus drivers are friendly."
+     ],
+     "a": 0,
+     "steps": [
+      "It shows the cost is the barrier.",
+      "Answer: <b>Most absent students say they cannot afford the bus fare.</b>"
+     ],
+     "id": "cr.strengthen.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Washing hands with soap reduces stomach infections.<br>Which of these most strengthens the argument?",
+     "o": [
+      "Schools that started hand-washing saw infections fall while nearby schools did not.",
+      "Soap comes in many colours.",
+      "Stomach infections are common.",
+      "Some children forget to wash."
+     ],
+     "a": 0,
+     "steps": [
+      "A fair comparison supports the claim.",
+      "Answer: <b>Schools that started hand-washing saw infections fall while nearby schools did not.</b>"
+     ],
+     "id": "cr.strengthen.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "This year’s poor harvest was caused by low rainfall.<br>Which of these most strengthens the argument?",
+     "o": [
+      "Farms with irrigation had a normal harvest.",
+      "Farmers worked hard.",
+      "Seed prices rose.",
+      "The harvest is in autumn."
+     ],
+     "a": 0,
+     "steps": [
+      "Only rain-fed farms suffered.",
+      "Answer: <b>Farms with irrigation had a normal harvest.</b>"
+     ],
+     "id": "cr.strengthen.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "The new traffic signal will reduce waiting time at the crossing.<br>Which of these most strengthens the argument?",
+     "o": [
+      "The same signal cut waiting time by 30% at a similar crossing.",
+      "The signal is new.",
+      "Drivers dislike waiting.",
+      "The crossing is busy."
+     ],
+     "a": 0,
+     "steps": [
+      "Evidence from a similar crossing.",
+      "Answer: <b>The same signal cut waiting time by 30% at a similar crossing.</b>"
+     ],
+     "id": "cr.strengthen.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "The café should stay open later, because many customers ask for evening service.<br>Which of these most strengthens the argument?",
+     "o": [
+      "A survey found over half the regular customers would come after 8 p.m.",
+      "The café has new lights.",
+      "Coffee prices are rising.",
+      "The owner likes evenings."
+     ],
+     "a": 0,
+     "steps": [
+      "Shows real evening demand.",
+      "Answer: <b>A survey found over half the regular customers would come after 8 p.m.</b>"
+     ],
+     "id": "cr.strengthen.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Banning cars from the old market will improve its air quality.<br>Which of these most strengthens the argument?",
+     "o": [
+      "Most of the pollution measured in the market comes from vehicle exhaust.",
+      "The market is old.",
+      "Many tourists visit.",
+      "Shops sell food."
+     ],
+     "a": 0,
+     "steps": [
+      "Removing the main source should help.",
+      "Answer: <b>Most of the pollution measured in the market comes from vehicle exhaust.</b>"
+     ],
+     "id": "cr.strengthen.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Exercise helps people sleep better.<br>Which of these most strengthens the argument?",
+     "o": [
+      "In a trial, people who exercised 30 minutes a day fell asleep faster than a similar group who did not.",
+      "Gyms are open late.",
+      "Sleep is important.",
+      "Some people exercise at night."
+     ],
+     "a": 0,
+     "steps": [
+      "A controlled comparison.",
+      "Answer: <b>In a trial, people who exercised 30 minutes a day fell asleep faster than a similar group who did not.</b>"
+     ],
+     "id": "cr.strengthen.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Lowering the ticket price will bring more visitors to the museum.<br>Which of these most strengthens the argument?",
+     "o": [
+      "People in a survey said price is the main reason they do not visit.",
+      "The museum is large.",
+      "Tickets are sold online.",
+      "The museum opened in 1950."
+     ],
+     "a": 0,
+     "steps": [
+      "Shows price is the barrier.",
+      "Answer: <b>People in a survey said price is the main reason they do not visit.</b>"
+     ],
+     "id": "cr.strengthen.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "The new teaching method improved Class 8’s results.<br>Which of these most strengthens the argument?",
+     "o": [
+      "Classes still taught the old way showed no improvement.",
+      "Class 8 has 40 students.",
+      "The method is popular.",
+      "Exams were in March."
+     ],
+     "a": 0,
+     "steps": [
+      "Rules out a general improvement.",
+      "Answer: <b>Classes still taught the old way showed no improvement.</b>"
+     ],
+     "id": "cr.strengthen.20"
+    }
+   ]
+  },
+  "cr.weaken": {
+   "concept": "cr.weaken",
+   "title": "Weaken the argument",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Since the new mayor took office crime has fallen, so the mayor’s policies work.<br>Which of these most weakens the argument?",
+     "o": [
+      "Crime fell by the same amount in nearby cities with different policies.",
+      "The mayor is popular.",
+      "Crime was high ten years ago.",
+      "The police got new uniforms."
+     ],
+     "a": 0,
+     "steps": [
+      "Something else explains the fall.",
+      "Answer: <b>Crime fell by the same amount in nearby cities with different policies.</b>"
+     ],
+     "id": "cr.weaken.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Students who use the library get better grades, so using the library improves grades.<br>Which of these most weakens the argument?",
+     "o": [
+      "Students with good grades are the ones who use the library most.",
+      "The library is quiet.",
+      "Some students study at home.",
+      "The library opens at 9 a.m."
+     ],
+     "a": 0,
+     "steps": [
+      "The cause may run the other way.",
+      "Answer: <b>Students with good grades are the ones who use the library most.</b>"
+     ],
+     "id": "cr.weaken.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "The diet pill works: people who took it lost weight.<br>Which of these most weakens the argument?",
+     "o": [
+      "Those people also followed a strict exercise plan during the trial.",
+      "The pill is green.",
+      "Some people dislike pills.",
+      "The trial was in summer."
+     ],
+     "a": 0,
+     "steps": [
+      "Exercise may explain the loss.",
+      "Answer: <b>Those people also followed a strict exercise plan during the trial.</b>"
+     ],
+     "id": "cr.weaken.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "The new road will end the town’s traffic jams.<br>Which of these most weakens the argument?",
+     "o": [
+      "Most jams happen in the town centre, which the new road does not pass through.",
+      "The road is wide.",
+      "Many people drive.",
+      "The road cost a lot."
+     ],
+     "a": 0,
+     "steps": [
+      "The road misses the problem.",
+      "Answer: <b>Most jams happen in the town centre, which the new road does not pass through.</b>"
+     ],
+     "id": "cr.weaken.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Our sales fell because we raised our prices.<br>Which of these most weakens the argument?",
+     "o": [
+      "Sales of all brands, including those that did not raise prices, fell by the same amount.",
+      "Our prices are fair.",
+      "Customers like our brand.",
+      "Prices rose in March."
+     ],
+     "a": 0,
+     "steps": [
+      "Something affected everyone.",
+      "Answer: <b>Sales of all brands, including those that did not raise prices, fell by the same amount.</b>"
+     ],
+     "id": "cr.weaken.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "The town should build a stadium because it will bring many visitors.<br>Which of these most weakens the argument?",
+     "o": [
+      "A similar stadium in a nearby town is mostly empty.",
+      "Stadiums are large.",
+      "Sport is popular.",
+      "The town has a park."
+     ],
+     "a": 0,
+     "steps": [
+      "Evidence the visitors may not come.",
+      "Answer: <b>A similar stadium in a nearby town is mostly empty.</b>"
+     ],
+     "id": "cr.weaken.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "This shampoo stops hair loss: 9 out of 10 users said so.<br>Which of these most weakens the argument?",
+     "o": [
+      "The users were chosen and paid by the maker.",
+      "The shampoo smells nice.",
+      "Hair loss is common.",
+      "Some users have long hair."
+     ],
+     "a": 0,
+     "steps": [
+      "The evidence is biased.",
+      "Answer: <b>The users were chosen and paid by the maker.</b>"
+     ],
+     "id": "cr.weaken.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Smartphones make teenagers sleep less.<br>Which of these most weakens the argument?",
+     "o": [
+      "Teenagers’ sleep was falling just as fast before smartphones were common.",
+      "Phones have bright screens.",
+      "Teenagers like phones.",
+      "Sleep is important."
+     ],
+     "a": 0,
+     "steps": [
+      "The trend began before phones.",
+      "Answer: <b>Teenagers’ sleep was falling just as fast before smartphones were common.</b>"
+     ],
+     "id": "cr.weaken.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Our adverts increased sales.<br>Which of these most weakens the argument?",
+     "o": [
+      "Sales rose just as much in cities where the adverts were not shown.",
+      "The adverts were expensive.",
+      "Sales are important.",
+      "The adverts were on TV."
+     ],
+     "a": 0,
+     "steps": [
+      "The rise happened without the adverts.",
+      "Answer: <b>Sales rose just as much in cities where the adverts were not shown.</b>"
+     ],
+     "id": "cr.weaken.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "The fall in accidents shows the new helmet law works.<br>Which of these most weakens the argument?",
+     "o": [
+      "Accidents fell mostly among car drivers, who are not covered by the helmet law.",
+      "Helmets are cheap.",
+      "Many people ride bikes.",
+      "The law began in May."
+     ],
+     "a": 0,
+     "steps": [
+      "The fall is not where the law applies.",
+      "Answer: <b>Accidents fell mostly among car drivers, who are not covered by the helmet law.</b>"
+     ],
+     "id": "cr.weaken.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "The factory is causing the river pollution.<br>Which of these most weakens the argument?",
+     "o": [
+      "The river is just as polluted upstream of the factory.",
+      "The factory is large.",
+      "The river is long.",
+      "Fish live in the river."
+     ],
+     "a": 0,
+     "steps": [
+      "The pollution starts before the factory.",
+      "Answer: <b>The river is just as polluted upstream of the factory.</b>"
+     ],
+     "id": "cr.weaken.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fewer people visit the zoo because ticket prices went up.<br>Which of these most weakens the argument?",
+     "o": [
+      "Visits were already falling at the same rate before the price rise.",
+      "The zoo has lions.",
+      "Tickets are sold at the gate.",
+      "The zoo is old."
+     ],
+     "a": 0,
+     "steps": [
+      "The fall predates the rise.",
+      "Answer: <b>Visits were already falling at the same rate before the price rise.</b>"
+     ],
+     "id": "cr.weaken.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Coffee improves memory: coffee drinkers scored better in memory tests.<br>Which of these most weakens the argument?",
+     "o": [
+      "The coffee drinkers in the study were also much younger than the others.",
+      "Coffee is popular.",
+      "The tests were long.",
+      "Some people dislike coffee."
+     ],
+     "a": 0,
+     "steps": [
+      "Age may explain the difference.",
+      "Answer: <b>The coffee drinkers in the study were also much younger than the others.</b>"
+     ],
+     "id": "cr.weaken.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "The new teaching app is why exam results improved.<br>Which of these most weakens the argument?",
+     "o": [
+      "The exam was made easier that same year.",
+      "The app is free.",
+      "Students like phones.",
+      "Results are important."
+     ],
+     "a": 0,
+     "steps": [
+      "An easier exam explains the rise.",
+      "Answer: <b>The exam was made easier that same year.</b>"
+     ],
+     "id": "cr.weaken.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Lowering fares will fill the trains.<br>Which of these most weakens the argument?",
+     "o": [
+      "Surveys show people avoid the trains because they are slow, not because of the price.",
+      "Trains are long.",
+      "Fares rose last year.",
+      "Many people travel."
+     ],
+     "a": 0,
+     "steps": [
+      "Price is not the barrier.",
+      "Answer: <b>Surveys show people avoid the trains because they are slow, not because of the price.</b>"
+     ],
+     "id": "cr.weaken.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "The festival brought more money to local shops.<br>Which of these most weakens the argument?",
+     "o": [
+      "Shop sales were the same during the festival as in the same week last year.",
+      "The festival was colourful.",
+      "Many people came.",
+      "Shops opened late."
+     ],
+     "a": 0,
+     "steps": [
+      "No extra sales.",
+      "Answer: <b>Shop sales were the same during the festival as in the same week last year.</b>"
+     ],
+     "id": "cr.weaken.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "The new fertiliser raised the crop yield.<br>Which of these most weakens the argument?",
+     "o": [
+      "Rainfall this year was far better than last year.",
+      "The fertiliser is new.",
+      "Crops need care.",
+      "Farmers bought it early."
+     ],
+     "a": 0,
+     "steps": [
+      "Rain may explain the rise.",
+      "Answer: <b>Rainfall this year was far better than last year.</b>"
+     ],
+     "id": "cr.weaken.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Building more roads will cut travel times.<br>Which of these most weakens the argument?",
+     "o": [
+      "In cities that built more roads, more people began driving and travel times stayed the same.",
+      "Roads are expensive.",
+      "Some people walk.",
+      "Roads need repairs."
+     ],
+     "a": 0,
+     "steps": [
+      "Evidence it does not work.",
+      "Answer: <b>In cities that built more roads, more people began driving and travel times stayed the same.</b>"
+     ],
+     "id": "cr.weaken.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Allowing pets at work makes workers happier.<br>Which of these most weakens the argument?",
+     "o": [
+      "Workers in offices with pets reported more stress from noise and allergies.",
+      "Pets are cute.",
+      "Some workers have dogs.",
+      "Offices are busy."
+     ],
+     "a": 0,
+     "steps": [
+      "Evidence against the benefit.",
+      "Answer: <b>Workers in offices with pets reported more stress from noise and allergies.</b>"
+     ],
+     "id": "cr.weaken.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "The hospital must be the best in the region, because it has the most patients.<br>Which of these most weakens the argument?",
+     "o": [
+      "It is the only hospital in the region that accepts free government health cards.",
+      "It has a large car park.",
+      "It opened recently.",
+      "Its doctors are busy."
+     ],
+     "a": 0,
+     "steps": [
+      "Patient numbers have another explanation.",
+      "Answer: <b>It is the only hospital in the region that accepts free government health cards.</b>"
+     ],
+     "id": "cr.weaken.20"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "chapter": "rlogical/9",
+ "title": "Machine Input-Output",
+ "concepts": {
+  "io.asc": {
+   "concept": "io.asc",
+   "title": "Numbers, smallest first",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "io.sort",
+     "opt": {
+      "desc": false
+     },
+     "id": "io.asc.1"
+    }
+   ]
+  },
+  "io.desc": {
+   "concept": "io.desc",
+   "title": "Numbers, largest first",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "io.sort",
+     "opt": {
+      "desc": true
+     },
+     "id": "io.desc.1"
+    }
+   ]
+  },
+  "io.words": {
+   "concept": "io.words",
+   "title": "Words in dictionary order",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "io.sort",
+     "opt": {
+      "words": true
+     },
+     "id": "io.words.1"
+    }
+   ]
+  }
+ }
+}

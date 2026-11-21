@@ -1,0 +1,546 @@
+{
+ "chapter": "rverbal/3",
+ "title": "Number Series",
+ "concepts": {
+  "series.ap_up": {
+   "concept": "series.ap_up",
+   "title": "Adding the same number",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "ap_up"
+     },
+     "id": "series.ap_up.1"
+    }
+   ]
+  },
+  "series.ap_down": {
+   "concept": "series.ap_down",
+   "title": "Taking away the same number",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "ap_down"
+     },
+     "id": "series.ap_down.1"
+    }
+   ]
+  },
+  "series.diff2": {
+   "concept": "series.diff2",
+   "title": "Gaps that grow by a fixed amount",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "diff2"
+     },
+     "id": "series.diff2.1"
+    }
+   ]
+  },
+  "series.diff2_down": {
+   "concept": "series.diff2_down",
+   "title": "Gaps that shrink by a fixed amount",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "diff2_down"
+     },
+     "id": "series.diff2_down.1"
+    }
+   ]
+  },
+  "series.diff3": {
+   "concept": "series.diff3",
+   "title": "Second gaps that grow (three levels)",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "diff3"
+     },
+     "id": "series.diff3.1"
+    }
+   ]
+  },
+  "series.diff_gp": {
+   "concept": "series.diff_gp",
+   "title": "Gaps that multiply",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "diff_gp"
+     },
+     "id": "series.diff_gp.1"
+    }
+   ]
+  },
+  "series.gp_up": {
+   "concept": "series.gp_up",
+   "title": "Multiplying by the same number",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "gp_up"
+     },
+     "id": "series.gp_up.1"
+    }
+   ]
+  },
+  "series.gp_down": {
+   "concept": "series.gp_down",
+   "title": "Dividing by the same number",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "gp_down"
+     },
+     "id": "series.gp_down.1"
+    }
+   ]
+  },
+  "series.gp_half": {
+   "concept": "series.gp_half",
+   "title": "Multiplying by a decimal (× 1.5, × 0.5 …)",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "gp_half"
+     },
+     "id": "series.gp_half.1"
+    }
+   ]
+  },
+  "series.mul_add": {
+   "concept": "series.mul_add",
+   "title": "Multiply, then add",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "mul_add"
+     },
+     "id": "series.mul_add.1"
+    }
+   ]
+  },
+  "series.mul_sub": {
+   "concept": "series.mul_sub",
+   "title": "Multiply, then subtract",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "mul_sub"
+     },
+     "id": "series.mul_sub.1"
+    }
+   ]
+  },
+  "series.mul_inc": {
+   "concept": "series.mul_inc",
+   "title": "Multiply by 1, 2, 3, 4 …",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "mul_inc"
+     },
+     "id": "series.mul_inc.1"
+    }
+   ]
+  },
+  "series.mul_inc_add": {
+   "concept": "series.mul_inc_add",
+   "title": "Multiply and add, both counting up",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "mul_inc_add"
+     },
+     "id": "series.mul_inc_add.1"
+    }
+   ]
+  },
+  "series.mul_inc_sub": {
+   "concept": "series.mul_inc_sub",
+   "title": "Multiply up, subtract up",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "mul_inc_sub"
+     },
+     "id": "series.mul_inc_sub.1"
+    }
+   ]
+  },
+  "series.add_sq": {
+   "concept": "series.add_sq",
+   "title": "Adding squares",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "add_sq"
+     },
+     "id": "series.add_sq.1"
+    }
+   ]
+  },
+  "series.add_cube": {
+   "concept": "series.add_cube",
+   "title": "Adding cubes",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "add_cube"
+     },
+     "id": "series.add_cube.1"
+    }
+   ]
+  },
+  "series.diff_primes": {
+   "concept": "series.diff_primes",
+   "title": "Gaps that are prime numbers",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "diff_primes"
+     },
+     "id": "series.diff_primes.1"
+    }
+   ]
+  },
+  "series.squares": {
+   "concept": "series.squares",
+   "title": "Perfect squares",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "squares"
+     },
+     "id": "series.squares.1"
+    }
+   ]
+  },
+  "series.cubes": {
+   "concept": "series.cubes",
+   "title": "Perfect cubes",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "cubes"
+     },
+     "id": "series.cubes.1"
+    }
+   ]
+  },
+  "series.sq_pm": {
+   "concept": "series.sq_pm",
+   "title": "Squares plus or minus a number",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "sq_pm"
+     },
+     "id": "series.sq_pm.1"
+    }
+   ]
+  },
+  "series.cube_pm": {
+   "concept": "series.cube_pm",
+   "title": "Cubes plus or minus a number",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "cube_pm"
+     },
+     "id": "series.cube_pm.1"
+    }
+   ]
+  },
+  "series.sq_alt": {
+   "concept": "series.sq_alt",
+   "title": "Squares with + 1 and − 1 in turn",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "sq_alt"
+     },
+     "id": "series.sq_alt.1"
+    }
+   ]
+  },
+  "series.n2n": {
+   "concept": "series.n2n",
+   "title": "n × (n + 1)",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "n2n"
+     },
+     "id": "series.n2n.1"
+    }
+   ]
+  },
+  "series.triangular": {
+   "concept": "series.triangular",
+   "title": "Triangular numbers",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "triangular"
+     },
+     "id": "series.triangular.1"
+    }
+   ]
+  },
+  "series.primes": {
+   "concept": "series.primes",
+   "title": "Prime numbers in a row",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "primes"
+     },
+     "id": "series.primes.1"
+    }
+   ]
+  },
+  "series.primes_alt": {
+   "concept": "series.primes_alt",
+   "title": "Every other prime",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "primes_alt"
+     },
+     "id": "series.primes_alt.1"
+    }
+   ]
+  },
+  "series.sq_primes": {
+   "concept": "series.sq_primes",
+   "title": "Squares of primes",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "sq_primes"
+     },
+     "id": "series.sq_primes.1"
+    }
+   ]
+  },
+  "series.alt_ap": {
+   "concept": "series.alt_ap",
+   "title": "Two series taking turns",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "alt_ap"
+     },
+     "id": "series.alt_ap.1"
+    }
+   ]
+  },
+  "series.alt_apgp": {
+   "concept": "series.alt_apgp",
+   "title": "An adding series and a multiplying series taking turns",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "alt_apgp"
+     },
+     "id": "series.alt_apgp.1"
+    }
+   ]
+  },
+  "series.alt_ops": {
+   "concept": "series.alt_ops",
+   "title": "Two operations taking turns",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "alt_ops"
+     },
+     "id": "series.alt_ops.1"
+    }
+   ]
+  },
+  "series.mul_alt": {
+   "concept": "series.mul_alt",
+   "title": "Multiplying by two numbers in turn",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "mul_alt"
+     },
+     "id": "series.mul_alt.1"
+    }
+   ]
+  },
+  "series.div_add": {
+   "concept": "series.div_add",
+   "title": "× 2 + 1 and × 2 − 1 in turn",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "div_add"
+     },
+     "id": "series.div_add.1"
+    }
+   ]
+  },
+  "series.fib2": {
+   "concept": "series.fib2",
+   "title": "Sum of the two terms before",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "fib2"
+     },
+     "id": "series.fib2.1"
+    }
+   ]
+  },
+  "series.fib3": {
+   "concept": "series.fib3",
+   "title": "Sum of the three terms before",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "fib3"
+     },
+     "id": "series.fib3.1"
+    }
+   ]
+  },
+  "series.factorial": {
+   "concept": "series.factorial",
+   "title": "Factorials",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "factorial"
+     },
+     "id": "series.factorial.1"
+    }
+   ]
+  },
+  "series.digit_sum": {
+   "concept": "series.digit_sum",
+   "title": "Adding the sum of the digits",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "digit_sum"
+     },
+     "id": "series.digit_sum.1"
+    }
+   ]
+  },
+  "series.sub_inc": {
+   "concept": "series.sub_inc",
+   "title": "Taking away a growing amount",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "opt": {
+      "rule": "sub_inc"
+     },
+     "id": "series.sub_inc.1"
+    }
+   ]
+  },
+  "series.missing": {
+   "concept": "series.missing",
+   "title": "Missing term in the middle",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.missing",
+     "id": "series.missing.1"
+    }
+   ]
+  },
+  "series.wrong": {
+   "concept": "series.wrong",
+   "title": "Find the wrong term",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.wrong",
+     "id": "series.wrong.1"
+    }
+   ]
+  }
+ }
+}

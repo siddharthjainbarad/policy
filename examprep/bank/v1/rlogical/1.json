@@ -1,0 +1,202 @@
+{
+ "chapter": "rlogical/1",
+ "title": "Syllogism",
+ "concepts": {
+  "syl.all_all": {
+   "concept": "syl.all_all",
+   "title": "All + All",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "syl.basic",
+     "opt": {
+      "types": [
+       "all",
+       "all"
+      ]
+     },
+     "id": "syl.all_all.1"
+    }
+   ]
+  },
+  "syl.all_some": {
+   "concept": "syl.all_some",
+   "title": "All + Some",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "syl.basic",
+     "opt": {
+      "types": [
+       "all",
+       "some"
+      ]
+     },
+     "id": "syl.all_some.1"
+    }
+   ]
+  },
+  "syl.all_no": {
+   "concept": "syl.all_no",
+   "title": "All + No",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "syl.basic",
+     "opt": {
+      "types": [
+       "all",
+       "no"
+      ]
+     },
+     "id": "syl.all_no.1"
+    }
+   ]
+  },
+  "syl.some_all": {
+   "concept": "syl.some_all",
+   "title": "Some + All",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "syl.basic",
+     "opt": {
+      "types": [
+       "some",
+       "all"
+      ]
+     },
+     "id": "syl.some_all.1"
+    }
+   ]
+  },
+  "syl.some_no": {
+   "concept": "syl.some_no",
+   "title": "Some + No",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "syl.basic",
+     "opt": {
+      "types": [
+       "some",
+       "no"
+      ]
+     },
+     "id": "syl.some_no.1"
+    }
+   ]
+  },
+  "syl.no_all": {
+   "concept": "syl.no_all",
+   "title": "No + All",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "syl.basic",
+     "opt": {
+      "types": [
+       "no",
+       "all"
+      ]
+     },
+     "id": "syl.no_all.1"
+    }
+   ]
+  },
+  "syl.no_some": {
+   "concept": "syl.no_some",
+   "title": "No + Some",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "syl.basic",
+     "opt": {
+      "types": [
+       "no",
+       "some"
+      ]
+     },
+     "id": "syl.no_some.1"
+    }
+   ]
+  },
+  "syl.some_some": {
+   "concept": "syl.some_some",
+   "title": "Some + Some",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "syl.basic",
+     "opt": {
+      "types": [
+       "some",
+       "some"
+      ]
+     },
+     "id": "syl.some_some.1"
+    }
+   ]
+  },
+  "syl.three": {
+   "concept": "syl.three",
+   "title": "Three statements",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "syl.basic",
+     "opt": {
+      "types": [
+       "all",
+       "some",
+       "no"
+      ]
+     },
+     "id": "syl.three.1"
+    }
+   ]
+  },
+  "syl.either": {
+   "concept": "syl.either",
+   "title": "Either-or pairs",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "syl.basic",
+     "opt": {
+      "want": 2
+     },
+     "id": "syl.either.1"
+    }
+   ]
+  },
+  "syl.onlyfew": {
+   "concept": "syl.onlyfew",
+   "title": "“Only a few”",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "syl.basic",
+     "opt": {
+      "types": [
+       "few",
+       "all"
+      ]
+     },
+     "id": "syl.onlyfew.1"
+    }
+   ]
+  },
+  "syl.mixed": {
+   "concept": "syl.mixed",
+   "title": "Mixed practice: any pattern",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "syl.basic",
+     "id": "syl.mixed.1"
+    }
+   ]
+  }
+ }
+}

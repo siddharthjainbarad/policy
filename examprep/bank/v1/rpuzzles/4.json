@@ -1,0 +1,28 @@
+{
+ "chapter": "rpuzzles/4",
+ "title": "Circular Seating",
+ "concepts": {
+  "puz.circle": {
+   "concept": "puz.circle",
+   "title": "Facing the centre",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "puz.circle",
+     "id": "puz.circle.1"
+    }
+   ]
+  },
+  "puz.circleout": {
+   "concept": "puz.circleout",
+   "title": "Facing away from the centre",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "puz.circleout",
+     "id": "puz.circleout.1"
+    }
+   ]
+  }
+ }
+}

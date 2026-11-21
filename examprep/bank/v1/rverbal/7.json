@@ -1,0 +1,188 @@
+{
+ "chapter": "rverbal/7",
+ "title": "Coding-Decoding: Letter Codes",
+ "concepts": {
+  "code.shift_f": {
+   "concept": "code.shift_f",
+   "title": "Every letter moves forward",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "shift_f"
+     },
+     "id": "code.shift_f.1"
+    }
+   ]
+  },
+  "code.shift_b": {
+   "concept": "code.shift_b",
+   "title": "Every letter moves back",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "shift_b"
+     },
+     "id": "code.shift_b.1"
+    }
+   ]
+  },
+  "code.opposite": {
+   "concept": "code.opposite",
+   "title": "Opposite letters",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "opposite"
+     },
+     "id": "code.opposite.1"
+    }
+   ]
+  },
+  "code.opposite_rev": {
+   "concept": "code.opposite_rev",
+   "title": "Opposite letters, then reversed",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "opposite_rev"
+     },
+     "id": "code.opposite_rev.1"
+    }
+   ]
+  },
+  "code.reverse": {
+   "concept": "code.reverse",
+   "title": "Written backwards",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "reverse"
+     },
+     "id": "code.reverse.1"
+    }
+   ]
+  },
+  "code.rev_shift": {
+   "concept": "code.rev_shift",
+   "title": "Reversed, then shifted",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "rev_shift"
+     },
+     "id": "code.rev_shift.1"
+    }
+   ]
+  },
+  "code.incr": {
+   "concept": "code.incr",
+   "title": "Moves of +1, +2, +3 …",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "incr"
+     },
+     "id": "code.incr.1"
+    }
+   ]
+  },
+  "code.decr": {
+   "concept": "code.decr",
+   "title": "Moves of −1, −2, −3 …",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "decr"
+     },
+     "id": "code.decr.1"
+    }
+   ]
+  },
+  "code.alt_pm": {
+   "concept": "code.alt_pm",
+   "title": "Moves of +1 and −1 in turn",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "alt_pm"
+     },
+     "id": "code.alt_pm.1"
+    }
+   ]
+  },
+  "code.swap_pairs": {
+   "concept": "code.swap_pairs",
+   "title": "Pairs swapped",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "swap_pairs"
+     },
+     "id": "code.swap_pairs.1"
+    }
+   ]
+  },
+  "code.swap_halves": {
+   "concept": "code.swap_halves",
+   "title": "Halves swapped",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "swap_halves"
+     },
+     "id": "code.swap_halves.1"
+    }
+   ]
+  },
+  "code.shift_len": {
+   "concept": "code.shift_len",
+   "title": "Shift by the word’s length",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "shift_len"
+     },
+     "id": "code.shift_len.1"
+    }
+   ]
+  },
+  "code.vowel_cons": {
+   "concept": "code.vowel_cons",
+   "title": "Vowels one way, consonants the other",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "vowel_cons"
+     },
+     "id": "code.vowel_cons.1"
+    }
+   ]
+  }
+ }
+}

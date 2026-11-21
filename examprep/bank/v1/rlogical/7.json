@@ -1,0 +1,792 @@
+{
+ "chapter": "rlogical/7",
+ "title": "Cause & Effect, Inferences",
+ "concepts": {
+  "stmt.cause": {
+   "concept": "stmt.cause",
+   "title": "Cause and effect",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "A: Heavy rain fell all night.<br>B: The river overflowed its banks.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 0,
+     "steps": [
+      "The rain made the river overflow.",
+      "Answer: <b>A is the cause and B is its effect</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: The school declared a holiday.<br>B: The teachers’ union called a strike.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 1,
+     "steps": [
+      "The strike led to the holiday.",
+      "Answer: <b>B is the cause and A is its effect</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: Onion prices rose sharply.<br>B: Petrol prices rose sharply.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 3,
+     "steps": [
+      "Two separate price rises with separate causes.",
+      "Answer: <b>Both are effects of independent causes</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: Many people in the area fell ill with stomach infections.<br>B: The area’s drinking water was found to be polluted.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 1,
+     "steps": [
+      "Polluted water caused the illness.",
+      "Answer: <b>B is the cause and A is its effect</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: Schools in the city were closed.<br>B: Offices in the city were closed.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 4,
+     "steps": [
+      "Both closures come from one cause, such as a storm warning.",
+      "Answer: <b>Both are effects of a common cause</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: The company cut its prices.<br>B: Sales of the company’s products went up.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 0,
+     "steps": [
+      "Lower prices led to more sales.",
+      "Answer: <b>A is the cause and B is its effect</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: The roads near the stadium were jammed.<br>B: A big match had just ended at the stadium.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 1,
+     "steps": [
+      "The crowd leaving caused the jam.",
+      "Answer: <b>B is the cause and A is its effect</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: Air fares went up.<br>B: The price of aircraft fuel rose.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 1,
+     "steps": [
+      "Higher fuel costs led to higher fares.",
+      "Answer: <b>B is the cause and A is its effect</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: The farmer used better seeds.<br>B: The harvest doubled.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 0,
+     "steps": [
+      "Better seeds gave a bigger harvest.",
+      "Answer: <b>A is the cause and B is its effect</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: Shops near the beach closed early.<br>B: Fishermen were told not to go to sea.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 4,
+     "steps": [
+      "Both follow from one cause, such as a cyclone warning.",
+      "Answer: <b>Both are effects of a common cause</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: Electricity bills rose this month.<br>B: The town library received new books.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 3,
+     "steps": [
+      "Unrelated events with their own causes.",
+      "Answer: <b>Both are effects of independent causes</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: The tax on cigarettes was raised.<br>B: Cigarette sales fell.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 0,
+     "steps": [
+      "The tax made cigarettes dearer, so sales fell.",
+      "Answer: <b>A is the cause and B is its effect</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: The bridge collapsed.<br>B: Trucks far heavier than the limit had used the bridge for years.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 1,
+     "steps": [
+      "The overloading caused the collapse.",
+      "Answer: <b>B is the cause and A is its effect</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: Many birds left the lake.<br>B: The lake dried up.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 1,
+     "steps": [
+      "With no water, the birds left.",
+      "Answer: <b>B is the cause and A is its effect</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: Train services were cancelled.<br>B: Flights were delayed.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 4,
+     "steps": [
+      "Both follow from one cause, such as thick fog.",
+      "Answer: <b>Both are effects of a common cause</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: Sales of umbrellas rose.<br>B: Sales of raincoats rose.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 4,
+     "steps": [
+      "Both follow from the rainy season.",
+      "Answer: <b>Both are effects of a common cause</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: The athlete trained every day for a year.<br>B: The athlete won the national title.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 0,
+     "steps": [
+      "The training led to the win.",
+      "Answer: <b>A is the cause and B is its effect</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: The shop’s ice-cream sales fell.<br>B: The shop’s sales of school bags rose.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 3,
+     "steps": [
+      "Different causes (cold weather, new school year).",
+      "Answer: <b>Both are effects of independent causes</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: The company’s profit fell.<br>B: Two of the company’s factories were shut by floods.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 1,
+     "steps": [
+      "Lost production cut the profit.",
+      "Answer: <b>B is the cause and A is its effect</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: Rainfall was very low this year.<br>B: Pests attacked the crops this year.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 2,
+     "steps": [
+      "Two separate causes, both of a poor harvest.",
+      "Answer: <b>Both are independent causes</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: Many experienced teachers retired this year.<br>B: Fewer people trained as teachers this year.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 2,
+     "steps": [
+      "Two separate causes, both of a teacher shortage.",
+      "Answer: <b>Both are independent causes</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "A: The government raised the interest rate on savings.<br>B: Many people moved money into savings accounts.",
+     "o": [
+      "A is the cause and B is its effect",
+      "B is the cause and A is its effect",
+      "Both are independent causes",
+      "Both are effects of independent causes",
+      "Both are effects of a common cause"
+     ],
+     "a": 0,
+     "steps": [
+      "A better rate drew money into savings.",
+      "Answer: <b>A is the cause and B is its effect</b>."
+     ],
+     "keep": true,
+     "id": "stmt.cause.22"
+    }
+   ]
+  },
+  "stmt.inference": {
+   "concept": "stmt.inference",
+   "title": "Inferences from a passage",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Riverton’s population grew by 30% in the last ten years, mostly because new factories brought jobs. Housing has not kept pace: rents have nearly doubled, and many factory workers now live in villages up to 40 km away and travel in every day. The town council plans 5,000 new homes over the next five years.<br><b>Inference:</b> Rents in Riverton are higher now than ten years ago.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 0,
+     "steps": [
+      "Stated: rents have nearly doubled.",
+      "Answer: <b>Definitely true</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Riverton’s population grew by 30% in the last ten years, mostly because new factories brought jobs. Housing has not kept pace: rents have nearly doubled, and many factory workers now live in villages up to 40 km away and travel in every day. The town council plans 5,000 new homes over the next five years.<br><b>Inference:</b> Some factory workers travel into Riverton every day.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 0,
+     "steps": [
+      "Stated directly.",
+      "Answer: <b>Definitely true</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Riverton’s population grew by 30% in the last ten years, mostly because new factories brought jobs. Housing has not kept pace: rents have nearly doubled, and many factory workers now live in villages up to 40 km away and travel in every day. The town council plans 5,000 new homes over the next five years.<br><b>Inference:</b> Riverton’s population fell in the last ten years.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 4,
+     "steps": [
+      "It grew by 30%.",
+      "Answer: <b>Definitely false</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Riverton’s population grew by 30% in the last ten years, mostly because new factories brought jobs. Housing has not kept pace: rents have nearly doubled, and many factory workers now live in villages up to 40 km away and travel in every day. The town council plans 5,000 new homes over the next five years.<br><b>Inference:</b> Traffic on the roads into Riverton has increased.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 1,
+     "steps": [
+      "Many more people travel in daily, so this is likely but not stated.",
+      "Answer: <b>Probably true</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Riverton’s population grew by 30% in the last ten years, mostly because new factories brought jobs. Housing has not kept pace: rents have nearly doubled, and many factory workers now live in villages up to 40 km away and travel in every day. The town council plans 5,000 new homes over the next five years.<br><b>Inference:</b> All 5,000 new homes will be finished within two years.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 3,
+     "steps": [
+      "The plan spreads them over five years.",
+      "Answer: <b>Probably false</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Riverton’s population grew by 30% in the last ten years, mostly because new factories brought jobs. Housing has not kept pace: rents have nearly doubled, and many factory workers now live in villages up to 40 km away and travel in every day. The town council plans 5,000 new homes over the next five years.<br><b>Inference:</b> The council’s housing plan was approved by the national government.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 2,
+     "steps": [
+      "The passage says nothing about this.",
+      "Answer: <b>Data inadequate</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "A study of 2,000 office workers found that those who took a short walk after lunch said they felt more alert in the afternoon than those who stayed at their desks. The researchers note that the study did not measure how much work was actually done.<br><b>Inference:</b> Some workers in the study walked after lunch.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 0,
+     "steps": [
+      "The study compared walkers with others.",
+      "Answer: <b>Definitely true</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "A study of 2,000 office workers found that those who took a short walk after lunch said they felt more alert in the afternoon than those who stayed at their desks. The researchers note that the study did not measure how much work was actually done.<br><b>Inference:</b> Walking after lunch makes workers finish more work.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 2,
+     "steps": [
+      "The study did not measure output.",
+      "Answer: <b>Data inadequate</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "A study of 2,000 office workers found that those who took a short walk after lunch said they felt more alert in the afternoon than those who stayed at their desks. The researchers note that the study did not measure how much work was actually done.<br><b>Inference:</b> All 2,000 workers stayed at their desks after lunch.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 4,
+     "steps": [
+      "Some walked.",
+      "Answer: <b>Definitely false</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "A study of 2,000 office workers found that those who took a short walk after lunch said they felt more alert in the afternoon than those who stayed at their desks. The researchers note that the study did not measure how much work was actually done.<br><b>Inference:</b> Many workers who stayed at their desks felt less alert in the afternoon.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 1,
+     "steps": [
+      "They felt less alert than the walkers; likely, though “many” is not stated.",
+      "Answer: <b>Probably true</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "A study of 2,000 office workers found that those who took a short walk after lunch said they felt more alert in the afternoon than those who stayed at their desks. The researchers note that the study did not measure how much work was actually done.<br><b>Inference:</b> The researchers think the study proves walking doubles output.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 3,
+     "steps": [
+      "They point out that output was not measured.",
+      "Answer: <b>Probably false</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "The town’s only cinema closed last year after ticket sales had fallen for five years in a row. Most residents now stream films at home. A group of residents has started a film club that shows old films in the school hall once a month.<br><b>Inference:</b> The town has no cinema at present.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 0,
+     "steps": [
+      "Its only cinema closed.",
+      "Answer: <b>Definitely true</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "The town’s only cinema closed last year after ticket sales had fallen for five years in a row. Most residents now stream films at home. A group of residents has started a film club that shows old films in the school hall once a month.<br><b>Inference:</b> Ticket sales at the cinema rose in its final year.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 4,
+     "steps": [
+      "Sales fell five years in a row.",
+      "Answer: <b>Definitely false</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "The town’s only cinema closed last year after ticket sales had fallen for five years in a row. Most residents now stream films at home. A group of residents has started a film club that shows old films in the school hall once a month.<br><b>Inference:</b> The film club shows a film every week.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 4,
+     "steps": [
+      "It shows films once a month.",
+      "Answer: <b>Definitely false</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "The town’s only cinema closed last year after ticket sales had fallen for five years in a row. Most residents now stream films at home. A group of residents has started a film club that shows old films in the school hall once a month.<br><b>Inference:</b> Some residents still enjoy watching films together.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 1,
+     "steps": [
+      "They started a club to do so.",
+      "Answer: <b>Probably true</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "The town’s only cinema closed last year after ticket sales had fallen for five years in a row. Most residents now stream films at home. A group of residents has started a film club that shows old films in the school hall once a month.<br><b>Inference:</b> The film club charges an entry fee.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 2,
+     "steps": [
+      "Not mentioned.",
+      "Answer: <b>Data inadequate</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Last summer the lake supplied 60% of the city’s water. Because rainfall was low, its level fell to the lowest in 20 years, and the city bought water from a neighbouring region. So far this year the rains have been normal.<br><b>Inference:</b> Last summer the city got more than half of its water from the lake.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 0,
+     "steps": [
+      "60% is more than half.",
+      "Answer: <b>Definitely true</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Last summer the lake supplied 60% of the city’s water. Because rainfall was low, its level fell to the lowest in 20 years, and the city bought water from a neighbouring region. So far this year the rains have been normal.<br><b>Inference:</b> Last summer the lake was fuller than at any time in 20 years.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 4,
+     "steps": [
+      "It was at its lowest in 20 years.",
+      "Answer: <b>Definitely false</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Last summer the lake supplied 60% of the city’s water. Because rainfall was low, its level fell to the lowest in 20 years, and the city bought water from a neighbouring region. So far this year the rains have been normal.<br><b>Inference:</b> The city will need to buy water from the neighbouring region this summer.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 3,
+     "steps": [
+      "Rains are normal so far, so less likely.",
+      "Answer: <b>Probably false</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Last summer the lake supplied 60% of the city’s water. Because rainfall was low, its level fell to the lowest in 20 years, and the city bought water from a neighbouring region. So far this year the rains have been normal.<br><b>Inference:</b> Low rainfall lowers the level of the lake.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 0,
+     "steps": [
+      "The passage gives low rainfall as the reason the level fell.",
+      "Answer: <b>Definitely true</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Last summer the lake supplied 60% of the city’s water. Because rainfall was low, its level fell to the lowest in 20 years, and the city bought water from a neighbouring region. So far this year the rains have been normal.<br><b>Inference:</b> The neighbouring region charged the city a high price.",
+     "o": [
+      "Definitely true",
+      "Probably true",
+      "Data inadequate",
+      "Probably false",
+      "Definitely false"
+     ],
+     "a": 2,
+     "steps": [
+      "The price is not mentioned.",
+      "Answer: <b>Data inadequate</b>."
+     ],
+     "keep": true,
+     "id": "stmt.inference.21"
+    }
+   ]
+  }
+ }
+}

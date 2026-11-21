@@ -1,0 +1,116 @@
+{
+ "chapter": "rverbal/16",
+ "title": "Calendar & Clock",
+ "concepts": {
+  "cal.day": {
+   "concept": "cal.day",
+   "title": "Day of the week for a date",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "cal.day",
+     "id": "cal.day.1"
+    }
+   ]
+  },
+  "cal.year": {
+   "concept": "cal.year",
+   "title": "Same date, another year",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "cal.year",
+     "id": "cal.year.1"
+    }
+   ]
+  },
+  "clock.angle": {
+   "concept": "clock.angle",
+   "title": "Angle between the hands",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "clock.angle",
+     "id": "clock.angle.1"
+    }
+   ]
+  },
+  "clock.mirror": {
+   "concept": "clock.mirror",
+   "title": "Mirror and water images of a clock",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "clock.mirror",
+     "id": "clock.mirror.1"
+    }
+   ]
+  },
+  "cal.after": {
+   "concept": "cal.after",
+   "title": "Day after (or before) a number of days",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "cal.after",
+     "id": "cal.after.1"
+    }
+   ]
+  },
+  "cal.leapcount": {
+   "concept": "cal.leapcount",
+   "title": "Counting leap years",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "cal.leapcount",
+     "id": "cal.leapcount.1"
+    }
+   ]
+  },
+  "cal.repeat": {
+   "concept": "cal.repeat",
+   "title": "Repeating calendars",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "cal.repeat",
+     "id": "cal.repeat.1"
+    }
+   ]
+  },
+  "clock.overlap": {
+   "concept": "clock.overlap",
+   "title": "When the hands meet",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "clock.overlap",
+     "id": "clock.overlap.1"
+    }
+   ]
+  },
+  "clock.right": {
+   "concept": "clock.right",
+   "title": "When the hands are at right angles",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "clock.right",
+     "id": "clock.right.1"
+    }
+   ]
+  },
+  "clock.gain": {
+   "concept": "clock.gain",
+   "title": "Clocks that gain or lose",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "clock.gain",
+     "id": "clock.gain.1"
+    }
+   ]
+  }
+ }
+}

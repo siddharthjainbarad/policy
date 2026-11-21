@@ -1,0 +1,143 @@
+{
+ "chapter": "rverbal/8",
+ "title": "Coding-Decoding: Number Codes",
+ "concepts": {
+  "code.num_pos": {
+   "concept": "code.num_pos",
+   "title": "Letters as positions",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "num_pos"
+     },
+     "id": "code.num_pos.1"
+    }
+   ]
+  },
+  "code.num_rev": {
+   "concept": "code.num_rev",
+   "title": "Positions counted from Z",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "num_rev"
+     },
+     "id": "code.num_rev.1"
+    }
+   ]
+  },
+  "code.num_plus": {
+   "concept": "code.num_plus",
+   "title": "Positions plus a number",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "num_plus"
+     },
+     "id": "code.num_plus.1"
+    }
+   ]
+  },
+  "code.num_double": {
+   "concept": "code.num_double",
+   "title": "Twice the position",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "num_double"
+     },
+     "id": "code.num_double.1"
+    }
+   ]
+  },
+  "code.num_sq": {
+   "concept": "code.num_sq",
+   "title": "Square of the position",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "num_sq"
+     },
+     "id": "code.num_sq.1"
+    }
+   ]
+  },
+  "code.sum": {
+   "concept": "code.sum",
+   "title": "Word value: sum of positions",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "sum"
+     },
+     "id": "code.sum.1"
+    }
+   ]
+  },
+  "code.sum_len": {
+   "concept": "code.sum_len",
+   "title": "Sum × number of letters",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "sum_len"
+     },
+     "id": "code.sum_len.1"
+    }
+   ]
+  },
+  "code.sum_rev": {
+   "concept": "code.sum_rev",
+   "title": "Sum of positions from Z",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "sum_rev"
+     },
+     "id": "code.sum_rev.1"
+    }
+   ]
+  },
+  "code.first_last": {
+   "concept": "code.first_last",
+   "title": "First × last letter",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.rule",
+     "opt": {
+      "rule": "first_last"
+     },
+     "id": "code.first_last.1"
+    }
+   ]
+  },
+  "code.subst": {
+   "concept": "code.subst",
+   "title": "Letters swapped for digits",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.subst",
+     "id": "code.subst.1"
+    }
+   ]
+  }
+ }
+}

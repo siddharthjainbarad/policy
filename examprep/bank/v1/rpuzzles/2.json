@@ -1,0 +1,17 @@
+{
+ "chapter": "rpuzzles/2",
+ "title": "Linear Seating",
+ "concepts": {
+  "puz.line": {
+   "concept": "puz.line",
+   "title": "Row facing north",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "puz.line",
+     "id": "puz.line.1"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,536 @@
+{
+ "chapter": "rverbal/2",
+ "title": "Classification (Odd One Out)",
+ "concepts": {
+  "odd.prime": {
+   "concept": "odd.prime",
+   "title": "Odd one out: primes",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "odd.num",
+     "opt": {
+      "props": [
+       "a prime number"
+      ]
+     },
+     "id": "odd.prime.1"
+    }
+   ]
+  },
+  "odd.square": {
+   "concept": "odd.square",
+   "title": "Odd one out: perfect squares",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "odd.num",
+     "opt": {
+      "props": [
+       "a perfect square"
+      ]
+     },
+     "id": "odd.square.1"
+    }
+   ]
+  },
+  "odd.cube": {
+   "concept": "odd.cube",
+   "title": "Odd one out: perfect cubes",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "odd.num",
+     "opt": {
+      "props": [
+       "a perfect cube"
+      ]
+     },
+     "id": "odd.cube.1"
+    }
+   ]
+  },
+  "odd.mult": {
+   "concept": "odd.mult",
+   "title": "Odd one out: multiples",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "odd.num",
+     "opt": {
+      "props": [
+       "a multiple of 3",
+       "a multiple of 4",
+       "a multiple of 7",
+       "a multiple of 9",
+       "a multiple of 11",
+       "a multiple of 13"
+      ]
+     },
+     "id": "odd.mult.1"
+    }
+   ]
+  },
+  "odd.sqpm": {
+   "concept": "odd.sqpm",
+   "title": "Odd one out: next to a square",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "odd.num",
+     "opt": {
+      "props": [
+       "one less than a square",
+       "one more than a square"
+      ]
+     },
+     "id": "odd.sqpm.1"
+    }
+   ]
+  },
+  "odd.digits": {
+   "concept": "odd.digits",
+   "title": "Odd one out: digit sums",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "odd.num",
+     "opt": {
+      "props": [
+       "a number whose digits add up to 10"
+      ]
+     },
+     "id": "odd.digits.1"
+    }
+   ]
+  },
+  "odd.letters": {
+   "concept": "odd.letters",
+   "title": "Odd letter group",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "odd.letters",
+     "id": "odd.letters.1"
+    }
+   ]
+  },
+  "odd.pair": {
+   "concept": "odd.pair",
+   "title": "Odd pair out",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "odd.pair",
+     "id": "odd.pair.1"
+    }
+   ]
+  },
+  "odd.word": {
+   "concept": "odd.word",
+   "title": "Odd word out",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Mango, Apple, Banana, Potato</b>",
+     "o": [
+      "Mango",
+      "Apple",
+      "Banana",
+      "Potato"
+     ],
+     "a": 3,
+     "steps": [
+      "Mango, apple and banana are fruits; a potato is a vegetable.",
+      "Odd one out: <b>Potato</b>."
+     ],
+     "id": "odd.word.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Iron, Copper, Gold, Wood</b>",
+     "o": [
+      "Iron",
+      "Copper",
+      "Gold",
+      "Wood"
+     ],
+     "a": 3,
+     "steps": [
+      "Iron, copper and gold are metals; wood is not.",
+      "Odd one out: <b>Wood</b>."
+     ],
+     "id": "odd.word.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Violin, Guitar, Cello, Flute</b>",
+     "o": [
+      "Violin",
+      "Guitar",
+      "Cello",
+      "Flute"
+     ],
+     "a": 3,
+     "steps": [
+      "The others have strings; a flute is blown.",
+      "Odd one out: <b>Flute</b>."
+     ],
+     "id": "odd.word.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Mercury, Venus, Moon, Mars</b>",
+     "o": [
+      "Mercury",
+      "Venus",
+      "Moon",
+      "Mars"
+     ],
+     "a": 2,
+     "steps": [
+      "The others are planets; the Moon is a satellite.",
+      "Odd one out: <b>Moon</b>."
+     ],
+     "id": "odd.word.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Square, Triangle, Circle, Cube</b>",
+     "o": [
+      "Square",
+      "Triangle",
+      "Circle",
+      "Cube"
+     ],
+     "a": 3,
+     "steps": [
+      "The others are flat shapes; a cube is solid.",
+      "Odd one out: <b>Cube</b>."
+     ],
+     "id": "odd.word.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Eagle, Sparrow, Bat, Parrot</b>",
+     "o": [
+      "Eagle",
+      "Sparrow",
+      "Bat",
+      "Parrot"
+     ],
+     "a": 2,
+     "steps": [
+      "The others are birds; a bat is a mammal.",
+      "Odd one out: <b>Bat</b>."
+     ],
+     "id": "odd.word.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Shark, Whale, Dolphin, Seal</b>",
+     "o": [
+      "Shark",
+      "Whale",
+      "Dolphin",
+      "Seal"
+     ],
+     "a": 0,
+     "steps": [
+      "Whales, dolphins and seals are mammals; a shark is a fish.",
+      "Odd one out: <b>Shark</b>."
+     ],
+     "id": "odd.word.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Paris, London, Tokyo, Asia</b>",
+     "o": [
+      "Paris",
+      "London",
+      "Tokyo",
+      "Asia"
+     ],
+     "a": 3,
+     "steps": [
+      "The others are cities; Asia is a continent.",
+      "Odd one out: <b>Asia</b>."
+     ],
+     "id": "odd.word.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Kilometre, Metre, Litre, Centimetre</b>",
+     "o": [
+      "Kilometre",
+      "Metre",
+      "Litre",
+      "Centimetre"
+     ],
+     "a": 2,
+     "steps": [
+      "The others measure length; a litre measures volume.",
+      "Odd one out: <b>Litre</b>."
+     ],
+     "id": "odd.word.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>January, March, May, June</b>",
+     "o": [
+      "January",
+      "March",
+      "May",
+      "June"
+     ],
+     "a": 3,
+     "steps": [
+      "January, March and May have 31 days; June has 30.",
+      "Odd one out: <b>June</b>."
+     ],
+     "id": "odd.word.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Rose, Lily, Tulip, Oak</b>",
+     "o": [
+      "Rose",
+      "Lily",
+      "Tulip",
+      "Oak"
+     ],
+     "a": 3,
+     "steps": [
+      "The others are flowers; an oak is a tree.",
+      "Odd one out: <b>Oak</b>."
+     ],
+     "id": "odd.word.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Hammer, Screwdriver, Spanner, Spoon</b>",
+     "o": [
+      "Hammer",
+      "Screwdriver",
+      "Spanner",
+      "Spoon"
+     ],
+     "a": 3,
+     "steps": [
+      "The others are tools; a spoon is for eating.",
+      "Odd one out: <b>Spoon</b>."
+     ],
+     "id": "odd.word.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Nile, Amazon, Everest, Danube</b>",
+     "o": [
+      "Nile",
+      "Amazon",
+      "Everest",
+      "Danube"
+     ],
+     "a": 2,
+     "steps": [
+      "The others are rivers; Everest is a mountain.",
+      "Odd one out: <b>Everest</b>."
+     ],
+     "id": "odd.word.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Cricket, Football, Hockey, Chess</b>",
+     "o": [
+      "Cricket",
+      "Football",
+      "Hockey",
+      "Chess"
+     ],
+     "a": 3,
+     "steps": [
+      "The others are field sports; chess is a board game.",
+      "Odd one out: <b>Chess</b>."
+     ],
+     "id": "odd.word.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Copper, Silver, Plastic, Aluminium</b>",
+     "o": [
+      "Copper",
+      "Silver",
+      "Plastic",
+      "Aluminium"
+     ],
+     "a": 2,
+     "steps": [
+      "The others are metals.",
+      "Odd one out: <b>Plastic</b>."
+     ],
+     "id": "odd.word.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Hexagon, Pentagon, Octagon, Sphere</b>",
+     "o": [
+      "Hexagon",
+      "Pentagon",
+      "Octagon",
+      "Sphere"
+     ],
+     "a": 3,
+     "steps": [
+      "The others are flat shapes with straight sides.",
+      "Odd one out: <b>Sphere</b>."
+     ],
+     "id": "odd.word.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Inch, Foot, Yard, Kilogram</b>",
+     "o": [
+      "Inch",
+      "Foot",
+      "Yard",
+      "Kilogram"
+     ],
+     "a": 3,
+     "steps": [
+      "The others are units of length.",
+      "Odd one out: <b>Kilogram</b>."
+     ],
+     "id": "odd.word.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Bus, Train, Car, Ship</b>",
+     "o": [
+      "Bus",
+      "Train",
+      "Car",
+      "Ship"
+     ],
+     "a": 3,
+     "steps": [
+      "The others travel on land.",
+      "Odd one out: <b>Ship</b>."
+     ],
+     "id": "odd.word.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Wheat, Rice, Maize, Cotton</b>",
+     "o": [
+      "Wheat",
+      "Rice",
+      "Maize",
+      "Cotton"
+     ],
+     "a": 3,
+     "steps": [
+      "The others are food grains; cotton is a fibre.",
+      "Odd one out: <b>Cotton</b>."
+     ],
+     "id": "odd.word.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Oxygen, Nitrogen, Hydrogen, Water</b>",
+     "o": [
+      "Oxygen",
+      "Nitrogen",
+      "Hydrogen",
+      "Water"
+     ],
+     "a": 3,
+     "steps": [
+      "The others are elements; water is a compound.",
+      "Odd one out: <b>Water</b>."
+     ],
+     "id": "odd.word.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Doctor, Nurse, Surgeon, Lawyer</b>",
+     "o": [
+      "Doctor",
+      "Nurse",
+      "Surgeon",
+      "Lawyer"
+     ],
+     "a": 3,
+     "steps": [
+      "The others work in medicine.",
+      "Odd one out: <b>Lawyer</b>."
+     ],
+     "id": "odd.word.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Monday, Friday, Sunday, April</b>",
+     "o": [
+      "Monday",
+      "Friday",
+      "Sunday",
+      "April"
+     ],
+     "a": 3,
+     "steps": [
+      "The others are days; April is a month.",
+      "Odd one out: <b>April</b>."
+     ],
+     "id": "odd.word.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Ant, Bee, Butterfly, Spider</b>",
+     "o": [
+      "Ant",
+      "Bee",
+      "Butterfly",
+      "Spider"
+     ],
+     "a": 3,
+     "steps": [
+      "The others are insects (six legs); a spider has eight legs.",
+      "Odd one out: <b>Spider</b>."
+     ],
+     "id": "odd.word.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Red, Blue, Yellow, Pink</b>",
+     "o": [
+      "Red",
+      "Blue",
+      "Yellow",
+      "Pink"
+     ],
+     "a": 3,
+     "steps": [
+      "Red, blue and yellow are the primary colours in painting.",
+      "Odd one out: <b>Pink</b>."
+     ],
+     "id": "odd.word.24"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is the odd one out?<br><b>Lungs, Heart, Kidney, Femur</b>",
+     "o": [
+      "Lungs",
+      "Heart",
+      "Kidney",
+      "Femur"
+     ],
+     "a": 3,
+     "steps": [
+      "The others are organs; the femur is a bone.",
+      "Odd one out: <b>Femur</b>."
+     ],
+     "id": "odd.word.25"
+    }
+   ]
+  }
+ }
+}

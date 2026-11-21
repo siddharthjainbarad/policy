@@ -1,0 +1,17 @@
+{
+ "chapter": "rverbal/15",
+ "title": "Missing Numbers in Figures",
+ "concepts": {
+  "grid.missing": {
+   "concept": "grid.missing",
+   "title": "Find the rule of the rows",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "grid.missing",
+     "id": "grid.missing.1"
+    }
+   ]
+  }
+ }
+}

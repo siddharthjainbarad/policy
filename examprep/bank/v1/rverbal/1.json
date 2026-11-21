@@ -1,0 +1,574 @@
+{
+ "chapter": "rverbal/1",
+ "title": "Analogy",
+ "concepts": {
+  "analogy.sq": {
+   "concept": "analogy.sq",
+   "title": "Squares",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "analogy.num",
+     "opt": {
+      "rules": [
+       "n²",
+       "(n + 1)²",
+       "(n − 1)²"
+      ]
+     },
+     "id": "analogy.sq.1"
+    }
+   ]
+  },
+  "analogy.cube": {
+   "concept": "analogy.cube",
+   "title": "Cubes",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "analogy.num",
+     "opt": {
+      "rules": [
+       "n³"
+      ]
+     },
+     "id": "analogy.cube.1"
+    }
+   ]
+  },
+  "analogy.sqpm": {
+   "concept": "analogy.sqpm",
+   "title": "Square plus or minus a number",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "analogy.num",
+     "opt": {
+      "rules": [
+       "n² + 1",
+       "n² − 1",
+       "n² + 3"
+      ]
+     },
+     "id": "analogy.sqpm.1"
+    }
+   ]
+  },
+  "analogy.cubepm": {
+   "concept": "analogy.cubepm",
+   "title": "Cube plus or minus a number",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "analogy.num",
+     "opt": {
+      "rules": [
+       "n³ + 1",
+       "n³ − 1"
+      ]
+     },
+     "id": "analogy.cubepm.1"
+    }
+   ]
+  },
+  "analogy.prod": {
+   "concept": "analogy.prod",
+   "title": "Products of neighbours",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "analogy.num",
+     "opt": {
+      "rules": [
+       "n × (n + 1)",
+       "n² + 2n",
+       "n² − n"
+      ]
+     },
+     "id": "analogy.prod.1"
+    }
+   ]
+  },
+  "analogy.mixed": {
+   "concept": "analogy.mixed",
+   "title": "Cubes and squares combined",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "analogy.num",
+     "opt": {
+      "rules": [
+       "n³ + n",
+       "n³ − n",
+       "2n²"
+      ]
+     },
+     "id": "analogy.mixed.1"
+    }
+   ]
+  },
+  "analogy.linear": {
+   "concept": "analogy.linear",
+   "title": "Simple multiply and add",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "analogy.num",
+     "opt": {
+      "rules": [
+       "2n + 1",
+       "3n − 1",
+       "n × 4",
+       "n × 6"
+      ]
+     },
+     "id": "analogy.linear.1"
+    }
+   ]
+  },
+  "analogy.pair": {
+   "concept": "analogy.pair",
+   "title": "Choose the matching pair",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "analogy.pair",
+     "id": "analogy.pair.1"
+    }
+   ]
+  },
+  "analogy.letter": {
+   "concept": "analogy.letter",
+   "title": "Letter analogy",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "analogy.letter",
+     "id": "analogy.letter.1"
+    }
+   ]
+  },
+  "analogy.word": {
+   "concept": "analogy.word",
+   "title": "Word analogy",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "<b>Doctor</b> : <b>Hospital</b> :: <b>Teacher</b> : ?",
+     "o": [
+      "School",
+      "Office",
+      "Court",
+      "Farm"
+     ],
+     "a": 0,
+     "steps": [
+      "A doctor works in a hospital; a teacher works in a school.",
+      "So Teacher : <b>School</b>."
+     ],
+     "id": "analogy.word.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Bird</b> : <b>Nest</b> :: <b>Bee</b> : ?",
+     "o": [
+      "Hive",
+      "Den",
+      "Burrow",
+      "Stable"
+     ],
+     "a": 0,
+     "steps": [
+      "A nest is a bird’s home; a hive is a bee’s home.",
+      "So Bee : <b>Hive</b>."
+     ],
+     "id": "analogy.word.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Pen</b> : <b>Write</b> :: <b>Knife</b> : ?",
+     "o": [
+      "Cut",
+      "Cook",
+      "Sharp",
+      "Fork"
+     ],
+     "a": 0,
+     "steps": [
+      "A pen is used to write; a knife is used to cut.",
+      "So Knife : <b>Cut</b>."
+     ],
+     "id": "analogy.word.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Puppy</b> : <b>Dog</b> :: <b>Kitten</b> : ?",
+     "o": [
+      "Cat",
+      "Lion",
+      "Mouse",
+      "Calf"
+     ],
+     "a": 0,
+     "steps": [
+      "A puppy is a young dog; a kitten is a young cat.",
+      "So Kitten : <b>Cat</b>."
+     ],
+     "id": "analogy.word.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Thermometer</b> : <b>Temperature</b> :: <b>Barometer</b> : ?",
+     "o": [
+      "Pressure",
+      "Height",
+      "Speed",
+      "Rainfall"
+     ],
+     "a": 0,
+     "steps": [
+      "Each instrument measures one thing: a barometer measures air pressure.",
+      "So Barometer : <b>Pressure</b>."
+     ],
+     "id": "analogy.word.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Eye</b> : <b>See</b> :: <b>Ear</b> : ?",
+     "o": [
+      "Hear",
+      "Smell",
+      "Sound",
+      "Talk"
+     ],
+     "a": 0,
+     "steps": [
+      "An organ and what it does.",
+      "So Ear : <b>Hear</b>."
+     ],
+     "id": "analogy.word.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Hot</b> : <b>Cold</b> :: <b>Tall</b> : ?",
+     "o": [
+      "Short",
+      "Thin",
+      "Long",
+      "Wide"
+     ],
+     "a": 0,
+     "steps": [
+      "Opposites.",
+      "So Tall : <b>Short</b>."
+     ],
+     "id": "analogy.word.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Author</b> : <b>Book</b> :: <b>Composer</b> : ?",
+     "o": [
+      "Music",
+      "Painting",
+      "Statue",
+      "Novel"
+     ],
+     "a": 0,
+     "steps": [
+      "A maker and what they make.",
+      "So Composer : <b>Music</b>."
+     ],
+     "id": "analogy.word.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Fish</b> : <b>School</b> :: <b>Wolf</b> : ?",
+     "o": [
+      "Pack",
+      "Herd",
+      "Flock",
+      "Swarm"
+     ],
+     "a": 0,
+     "steps": [
+      "A group of fish is a school; a group of wolves is a pack.",
+      "So Wolf : <b>Pack</b>."
+     ],
+     "id": "analogy.word.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Cow</b> : <b>Calf</b> :: <b>Horse</b> : ?",
+     "o": [
+      "Foal",
+      "Cub",
+      "Kid",
+      "Lamb"
+     ],
+     "a": 0,
+     "steps": [
+      "An animal and its young.",
+      "So Horse : <b>Foal</b>."
+     ],
+     "id": "analogy.word.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Glove</b> : <b>Hand</b> :: <b>Sock</b> : ?",
+     "o": [
+      "Foot",
+      "Shoe",
+      "Leg",
+      "Toe"
+     ],
+     "a": 0,
+     "steps": [
+      "What covers which part of the body.",
+      "So Sock : <b>Foot</b>."
+     ],
+     "id": "analogy.word.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Ship</b> : <b>Captain</b> :: <b>Plane</b> : ?",
+     "o": [
+      "Pilot",
+      "Driver",
+      "Sailor",
+      "Rider"
+     ],
+     "a": 0,
+     "steps": [
+      "Who is in charge of each vehicle.",
+      "So Plane : <b>Pilot</b>."
+     ],
+     "id": "analogy.word.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Water</b> : <b>Thirst</b> :: <b>Food</b> : ?",
+     "o": [
+      "Hunger",
+      "Taste",
+      "Cook",
+      "Plate"
+     ],
+     "a": 0,
+     "steps": [
+      "What takes away each need.",
+      "So Food : <b>Hunger</b>."
+     ],
+     "id": "analogy.word.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Brick</b> : <b>Wall</b> :: <b>Page</b> : ?",
+     "o": [
+      "Book",
+      "Pen",
+      "Word",
+      "Ink"
+     ],
+     "a": 0,
+     "steps": [
+      "A part and the whole it builds.",
+      "So Page : <b>Book</b>."
+     ],
+     "id": "analogy.word.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Sculptor</b> : <b>Statue</b> :: <b>Carpenter</b> : ?",
+     "o": [
+      "Furniture",
+      "Bricks",
+      "Clothes",
+      "Shoes"
+     ],
+     "a": 0,
+     "steps": [
+      "A worker and what they make.",
+      "So Carpenter : <b>Furniture</b>."
+     ],
+     "id": "analogy.word.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Lion</b> : <b>Roar</b> :: <b>Elephant</b> : ?",
+     "o": [
+      "Trumpet",
+      "Bark",
+      "Howl",
+      "Neigh"
+     ],
+     "a": 0,
+     "steps": [
+      "An animal and its sound.",
+      "So Elephant : <b>Trumpet</b>."
+     ],
+     "id": "analogy.word.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Kilogram</b> : <b>Mass</b> :: <b>Litre</b> : ?",
+     "o": [
+      "Volume",
+      "Length",
+      "Weight",
+      "Time"
+     ],
+     "a": 0,
+     "steps": [
+      "A unit and what it measures.",
+      "So Litre : <b>Volume</b>."
+     ],
+     "id": "analogy.word.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Ocean</b> : <b>Water</b> :: <b>Desert</b> : ?",
+     "o": [
+      "Sand",
+      "Camel",
+      "Heat",
+      "Cactus"
+     ],
+     "a": 0,
+     "steps": [
+      "What each place is mostly made of.",
+      "So Desert : <b>Sand</b>."
+     ],
+     "id": "analogy.word.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Library</b> : <b>Books</b> :: <b>Gallery</b> : ?",
+     "o": [
+      "Paintings",
+      "Visitors",
+      "Walls",
+      "Tickets"
+     ],
+     "a": 0,
+     "steps": [
+      "A place and what it keeps on show.",
+      "So Gallery : <b>Paintings</b>."
+     ],
+     "id": "analogy.word.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Seed</b> : <b>Tree</b> :: <b>Egg</b> : ?",
+     "o": [
+      "Bird",
+      "Nest",
+      "Shell",
+      "Yolk"
+     ],
+     "a": 0,
+     "steps": [
+      "What each one grows into.",
+      "So Egg : <b>Bird</b>."
+     ],
+     "id": "analogy.word.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Clock</b> : <b>Time</b> :: <b>Ruler</b> : ?",
+     "o": [
+      "Length",
+      "Weight",
+      "Line",
+      "Angle"
+     ],
+     "a": 0,
+     "steps": [
+      "An instrument and what it measures.",
+      "So Ruler : <b>Length</b>."
+     ],
+     "id": "analogy.word.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Petal</b> : <b>Flower</b> :: <b>Feather</b> : ?",
+     "o": [
+      "Bird",
+      "Pillow",
+      "Wing",
+      "Nest"
+     ],
+     "a": 0,
+     "steps": [
+      "A part and the whole it belongs to.",
+      "So Feather : <b>Bird</b>."
+     ],
+     "id": "analogy.word.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Cold</b> : <b>Sweater</b> :: <b>Rain</b> : ?",
+     "o": [
+      "Raincoat",
+      "Shoes",
+      "Hat",
+      "Scarf"
+     ],
+     "a": 0,
+     "steps": [
+      "What protects you from each.",
+      "So Rain : <b>Raincoat</b>."
+     ],
+     "id": "analogy.word.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Painter</b> : <b>Brush</b> :: <b>Writer</b> : ?",
+     "o": [
+      "Pen",
+      "Paper",
+      "Story",
+      "Desk"
+     ],
+     "a": 0,
+     "steps": [
+      "A worker and the tool they hold.",
+      "So Writer : <b>Pen</b>."
+     ],
+     "id": "analogy.word.24"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Joy</b> : <b>Sorrow</b> :: <b>Victory</b> : ?",
+     "o": [
+      "Defeat",
+      "Prize",
+      "Match",
+      "Effort"
+     ],
+     "a": 0,
+     "steps": [
+      "Opposites.",
+      "So Victory : <b>Defeat</b>."
+     ],
+     "id": "analogy.word.25"
+    },
+    {
+     "kind": "fixed",
+     "q": "<b>Grape</b> : <b>Vine</b> :: <b>Apple</b> : ?",
+     "o": [
+      "Tree",
+      "Bush",
+      "Creeper",
+      "Basket"
+     ],
+     "a": 0,
+     "steps": [
+      "A fruit and the plant it grows on.",
+      "So Apple : <b>Tree</b>."
+     ],
+     "id": "analogy.word.26"
+    }
+   ]
+  }
+ }
+}

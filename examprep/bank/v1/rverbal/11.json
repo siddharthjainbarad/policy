@@ -1,0 +1,50 @@
+{
+ "chapter": "rverbal/11",
+ "title": "Direction Sense",
+ "concepts": {
+  "dir.distance": {
+   "concept": "dir.distance",
+   "title": "Distance and direction from the start",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "dir.distance",
+     "id": "dir.distance.1"
+    }
+   ]
+  },
+  "dir.facing": {
+   "concept": "dir.facing",
+   "title": "Which way am I facing?",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "dir.facing",
+     "id": "dir.facing.1"
+    }
+   ]
+  },
+  "dir.shadow": {
+   "concept": "dir.shadow",
+   "title": "Shadows",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "dir.shadow",
+     "id": "dir.shadow.1"
+    }
+   ]
+  },
+  "dir.turns": {
+   "concept": "dir.turns",
+   "title": "Turning by angles",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "dir.turns",
+     "id": "dir.turns.1"
+    }
+   ]
+  }
+ }
+}

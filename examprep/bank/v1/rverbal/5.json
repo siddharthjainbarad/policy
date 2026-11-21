@@ -1,0 +1,83 @@
+{
+ "chapter": "rverbal/5",
+ "title": "Alphabet Test",
+ "concepts": {
+  "alpha.pos": {
+   "concept": "alpha.pos",
+   "title": "Position from left and right",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "alpha.pos",
+     "id": "alpha.pos.1"
+    }
+   ]
+  },
+  "alpha.opp": {
+   "concept": "alpha.opp",
+   "title": "Opposite letters and reversed alphabet",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "alpha.opp",
+     "id": "alpha.opp.1"
+    }
+   ]
+  },
+  "alpha.middle": {
+   "concept": "alpha.middle",
+   "title": "Letter midway between two letters",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "alpha.middle",
+     "id": "alpha.middle.1"
+    }
+   ]
+  },
+  "alpha.pairs": {
+   "concept": "alpha.pairs",
+   "title": "Letter pairs in a word",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "alpha.pairs",
+     "id": "alpha.pairs.1"
+    }
+   ]
+  },
+  "alpha.between": {
+   "concept": "alpha.between",
+   "title": "Letters between two letters",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "alpha.between",
+     "id": "alpha.between.1"
+    }
+   ]
+  },
+  "alpha.wordsort": {
+   "concept": "alpha.wordsort",
+   "title": "Letters of a word in alphabetical order",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "alpha.wordsort",
+     "id": "alpha.wordsort.1"
+    }
+   ]
+  },
+  "alpha.same": {
+   "concept": "alpha.same",
+   "title": "Letters that keep their place",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "alpha.same",
+     "id": "alpha.same.1"
+    }
+   ]
+  }
+ }
+}

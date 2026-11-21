@@ -1,0 +1,48 @@
+{
+ "chapter": "rlogical/2",
+ "title": "Syllogism: Possibility Questions",
+ "concepts": {
+  "syl.poss2": {
+   "concept": "syl.poss2",
+   "title": "Possibility with two statements",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "syl.possible",
+     "opt": {
+      "k": 3
+     },
+     "id": "syl.poss2.1"
+    }
+   ]
+  },
+  "syl.poss3": {
+   "concept": "syl.poss3",
+   "title": "Possibility with three statements",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "syl.possible",
+     "opt": {
+      "k": 4
+     },
+     "id": "syl.poss3.1"
+    }
+   ]
+  },
+  "syl.possfew": {
+   "concept": "syl.possfew",
+   "title": "Possibility with “only a few”",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "syl.possible",
+     "opt": {
+      "few": true
+     },
+     "id": "syl.possfew.1"
+    }
+   ]
+  }
+ }
+}

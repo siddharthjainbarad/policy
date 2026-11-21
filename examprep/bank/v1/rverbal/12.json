@@ -1,0 +1,50 @@
+{
+ "chapter": "rverbal/12",
+ "title": "Order & Ranking",
+ "concepts": {
+  "rank.total": {
+   "concept": "rank.total",
+   "title": "Total from both ends",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "rank.total",
+     "id": "rank.total.1"
+    }
+   ]
+  },
+  "rank.swap": {
+   "concept": "rank.swap",
+   "title": "Swapping places",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "rank.swap",
+     "id": "rank.swap.1"
+    }
+   ]
+  },
+  "rank.between": {
+   "concept": "rank.between",
+   "title": "People between two people",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "rank.between",
+     "id": "rank.between.1"
+    }
+   ]
+  },
+  "rank.minimum": {
+   "concept": "rank.minimum",
+   "title": "Smallest possible queue",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "rank.minimum",
+     "id": "rank.minimum.1"
+    }
+   ]
+  }
+ }
+}

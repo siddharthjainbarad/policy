@@ -1,0 +1,444 @@
+{
+ "chapter": "rlogical/4",
+ "title": "Statement & Conclusions",
+ "concepts": {
+  "stmt.conclusion": {
+   "concept": "stmt.conclusion",
+   "title": "Does the conclusion follow?",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Statement: All students who scored above 90% will get a scholarship. Ria scored 94%.<br>Conclusions: I. Ria will get a scholarship. &nbsp; II. Students below 90% will not get a scholarship.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "I follows directly. II is not stated: the statement does not say only those above 90% get one.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: The city’s only bridge will be closed for repairs next week.<br>Conclusions: I. People will need another way to cross the river next week. &nbsp; II. The bridge is very old.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "With the only bridge closed, another way is needed. Repairs can be needed for many reasons, so II does not follow.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: Fewer people bought umbrellas this year than last year.<br>Conclusions: I. It rained less this year. &nbsp; II. Umbrellas became more expensive.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 3,
+     "steps": [
+      "Both are possible reasons, but neither is certain, and they are not a complementary pair.",
+      "Answer: <b>Neither follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: The museum is open every day except Monday.<br>Conclusions: I. The museum is open on Sunday. &nbsp; II. The museum is closed on Monday.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 4,
+     "steps": [
+      "Both are stated directly.",
+      "Answer: <b>Both follow</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: Mobile phones are not allowed in the exam hall.<br>Conclusions: I. Candidates may bring phones in if they are switched off. &nbsp; II. The exam is held every month.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 3,
+     "steps": [
+      "I contradicts the statement; II has nothing to do with it.",
+      "Answer: <b>Neither follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: Every train from this station to the capital stops at Riverton.<br>Conclusions: I. Some trains from this station stop at Riverton. &nbsp; II. A train that does not stop at Riverton is not a train from this station to the capital.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 4,
+     "steps": [
+      "I follows from “every”. II is the same fact turned round (the contrapositive).",
+      "Answer: <b>Both follow</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: Only members can borrow books from the club library. Arun borrowed two books last week.<br>Conclusions: I. Arun is a member. &nbsp; II. The library has at least two books.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 4,
+     "steps": [
+      "Only members borrow, so Arun is a member; he borrowed two, so there are at least two.",
+      "Answer: <b>Both follow</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: No one who failed the medical test was selected. Karan was selected.<br>Conclusions: I. Karan passed the medical test. &nbsp; II. Everyone who passed the medical test was selected.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "I follows; II goes beyond the statement.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: The shop gives a 20% discount on everything bought on Sundays.<br>Conclusions: I. An item bought on Sunday costs less than its usual price. &nbsp; II. The shop is busiest on Sundays.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "I follows from the discount; II is a guess.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: Either the meeting will be held on Friday or it will be cancelled.<br>Conclusions: I. The meeting will be held on Friday. &nbsp; II. The meeting will be cancelled.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 2,
+     "steps": [
+      "Exactly one of the two will happen, but we cannot say which.",
+      "Answer: <b>Either I or II follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: Some of the athletes in the team are left-handed.<br>Conclusions: I. All the athletes are left-handed. &nbsp; II. Some athletes in the team are not left-handed.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 3,
+     "steps": [
+      "“Some are” does not tell us whether all are or some are not.",
+      "Answer: <b>Neither follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: The company is hiring 200 new staff this year to cope with rising orders.<br>Conclusions: I. The company’s orders are rising. &nbsp; II. The company will close a factory this year.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "I is stated as the reason; II is not supported.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: Water boils at 100 °C at sea level but at a lower temperature high in the mountains.<br>Conclusions: I. The boiling point of water depends on height above sea level. &nbsp; II. Water cannot boil in the mountains.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "I follows; II contradicts the statement.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: All the rooms in the hotel are booked for the festival week.<br>Conclusions: I. A traveller without a booking cannot get a room there during festival week. &nbsp; II. The hotel is the most popular in the city.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "I follows; II is a guess.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: Lena is taller than Omar, and Omar is taller than Sara.<br>Conclusions: I. Lena is taller than Sara. &nbsp; II. Sara is the shortest person in the class.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "I follows from the chain; II goes beyond the three people named.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: The library will stay open until midnight during exam weeks.<br>Conclusions: I. The library is closed during exam weeks. &nbsp; II. Students can use the library at 11 p.m. during exam weeks.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 1,
+     "steps": [
+      "II follows; I contradicts the statement.",
+      "Answer: <b>Only II follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: A health board study says juice without added sugar is healthier than soft drinks.<br>Conclusions: I. Soft drinks contain no sugar. &nbsp; II. According to the study, juice without added sugar is healthier than soft drinks.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 1,
+     "steps": [
+      "II restates the study; I is not supported.",
+      "Answer: <b>Only II follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: Ticket sales closed after all 40,000 seats for the match were sold.<br>Conclusions: I. More than 40,000 tickets were sold. &nbsp; II. At least 40,000 tickets were sold.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 1,
+     "steps": [
+      "Exactly 40,000 were sold, so “at least 40,000” is true and “more than” is not.",
+      "Answer: <b>Only II follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: Neha must either pay the fine by Friday or appear in court on Monday.<br>Conclusions: I. Neha pays the fine by Friday. &nbsp; II. Neha appears in court on Monday.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 2,
+     "steps": [
+      "One of the two must happen; we cannot tell which.",
+      "Answer: <b>Either I or II follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: The patient will either be treated with medicine or will have surgery.<br>Conclusions: I. The patient will be treated with medicine. &nbsp; II. The patient will have surgery.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 2,
+     "steps": [
+      "A complementary pair: one of the two must be true.",
+      "Answer: <b>Either I or II follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: In a survey of 500 people in a town, 300 said they prefer tea to coffee.<br>Conclusions: I. Most of the people surveyed prefer tea. &nbsp; II. Everyone in the town prefers tea.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "300 of 500 is a majority of those surveyed; II goes far beyond the survey.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: All mangoes in this basket are ripe. Some ripe fruits are sweet.<br>Conclusions: I. Some mangoes in this basket are sweet. &nbsp; II. All sweet fruits are ripe.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 3,
+     "steps": [
+      "The ripe fruits that are sweet need not be these mangoes; II is not stated.",
+      "Answer: <b>Neither follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: A bus leaves the depot every 20 minutes from 6 a.m.<br>Conclusions: I. A bus leaves at 6:50 a.m. &nbsp; II. A bus leaves at 7:00 a.m.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 1,
+     "steps": [
+      "Buses leave at 6:00, 6:20, 6:40, 7:00 …; 6:50 is not one of them.",
+      "Answer: <b>Only II follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: No bird in the zoo can fly, because their wings are clipped.<br>Conclusions: I. Some birds in the zoo can fly. &nbsp; II. The birds in the zoo have clipped wings.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 1,
+     "steps": [
+      "II is stated as the reason; I contradicts the statement.",
+      "Answer: <b>Only II follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.conclusion.24"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,480 @@
+{
+ "chapter": "rlogical/8",
+ "title": "Data Sufficiency",
+ "concepts": {
+  "ds.reason": {
+   "concept": "ds.reason",
+   "title": "Which statements are enough?",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "How is P related to Q?<br>I. P is the son of R.<br>II. Q is the daughter of R.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "Together: P and Q are R’s son and daughter, so P is Q’s brother.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is Ravi’s rank from the top in a class of 40?<br>I. Ravi is 12th from the bottom.<br>II. There are 28 students above Ravi.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 2,
+     "steps": [
+      "I: 40 − 12 + 1 = 29th. II: 28 + 1 = 29th. Each alone works.",
+      "Answer: <b>Either statement alone is sufficient</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "On which day did Mira visit the museum?<br>I. She visited the day after Tuesday.<br>II. She visited the day before Thursday.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 2,
+     "steps": [
+      "Each alone gives Wednesday.",
+      "Answer: <b>Either statement alone is sufficient</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "In which direction is the school from the park?<br>I. The school is 2 km north of the station.<br>II. The park is 2 km south of the station.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "Together the school is 4 km north of the park.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the code for “fast” in a code language?<br>I. “run fast now” is “ko mi ta”.<br>II. “go fast” is “mi pe”.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "The shared code is mi.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Is X an even number?<br>I. X is divisible by 4.<br>II. X is a prime number greater than 2.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 2,
+     "steps": [
+      "I: yes. II: such primes are odd, so no. Each alone answers it.",
+      "Answer: <b>Either statement alone is sufficient</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "How many people are in the queue?<br>I. Ali is 7th from the front.<br>II. Ali is 9th from the back.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "Together: 7 + 9 − 1 = 15.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Who is the tallest of A, B and C?<br>I. A is taller than B.<br>II. C is shorter than B.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "Together: A > B > C.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the value of x?<br>I. 2x + 3 = 11.<br>II. x² = 16.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 0,
+     "steps": [
+      "I gives x = 4; II gives 4 or −4.",
+      "Answer: <b>Statement I alone is sufficient</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "On which floor of a 5-floor building does Sam live?<br>I. Sam lives on the floor just above Tom.<br>II. Tom lives on floor 2.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "Together: floor 3.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "In which month is Nora’s birthday?<br>I. It is after March and before June.<br>II. It is in a month with 30 days.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "I: April or May. With II: April.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Is today Friday?<br>I. Yesterday was Thursday.<br>II. Tomorrow is Saturday.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 2,
+     "steps": [
+      "Each alone gives Friday.",
+      "Answer: <b>Either statement alone is sufficient</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "How old is Lena?<br>I. Lena is 4 years older than Omar.<br>II. Omar is half Lena’s age.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "L = O + 4 and O = L ÷ 2, so L = 8.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "How far is the station from the house?<br>I. The bus takes 20 minutes.<br>II. The bus stops 3 times on the way.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 4,
+     "steps": [
+      "No speed is given.",
+      "Answer: <b>Both together are not sufficient</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "How many students passed?<br>I. 60% of the students passed.<br>II. 24 students failed.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "40% = 24, so 60 students in all and 36 passed.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "What day of the week was 1 March that year?<br>I. 1 February that year was a Monday.<br>II. It was not a leap year.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "Need February’s length: 28 days → Monday.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the code for “blue”?<br>I. “blue sky” is “ta mo”.<br>II. “sky high” is “mo ri”.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "sky = mo, so blue = ta.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Is Kofi older than Jana?<br>I. Kofi is older than Ivan.<br>II. Jana is younger than Ivan.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "Together: Kofi > Ivan > Jana.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "How many sisters does Asha have?<br>I. Asha’s mother has three daughters.<br>II. Asha has two brothers.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 0,
+     "steps": [
+      "Three daughters including Asha → two sisters.",
+      "Answer: <b>Statement I alone is sufficient</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the train’s average speed?<br>I. It covers 300 km in 4 hours.<br>II. It is 200 m long.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 0,
+     "steps": [
+      "I gives 75 km/h; II is irrelevant.",
+      "Answer: <b>Statement I alone is sufficient</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Who sits in the middle of a row of five?<br>I. Leo sits second from the left.<br>II. Mira sits immediately right of Leo.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "Mira is third: the middle.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the area of the rectangle?<br>I. Its perimeter is 30 cm.<br>II. Its length is 10 cm.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "Width 5 cm, area 50 cm².",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Is the number divisible by 9?<br>I. Its last digit is 9.<br>II. The sum of its digits is 27.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 1,
+     "steps": [
+      "Digit sum 27 is a multiple of 9; the last digit says nothing.",
+      "Answer: <b>Statement II alone is sufficient</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is Ben’s place from the left in a row of 30?<br>I. Kate is 10th from the left.<br>II. Ben is 21st from the right.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 1,
+     "steps": [
+      "30 − 21 + 1 = 10th.",
+      "Answer: <b>Statement II alone is sufficient</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.24"
+    },
+    {
+     "kind": "fixed",
+     "q": "Is it raining in the city now?<br>I. People are carrying umbrellas.<br>II. The roads are wet.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 4,
+     "steps": [
+      "Neither proves it is raining now.",
+      "Answer: <b>Both together are not sufficient</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.25"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the speed of the boat in still water?<br>I. Downstream it goes 12 km/h.<br>II. Upstream it goes 8 km/h.",
+     "o": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Either statement alone is sufficient",
+      "Both statements together are needed",
+      "Both together are not sufficient"
+     ],
+     "a": 3,
+     "steps": [
+      "(12 + 8) ÷ 2 = 10 km/h.",
+      "Answer: <b>Both statements together are needed</b>."
+     ],
+     "keep": true,
+     "id": "ds.reason.26"
+    }
+   ]
+  }
+ }
+}
