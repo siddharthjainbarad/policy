@@ -1,0 +1,4095 @@
+{
+ "chapter": "egrammar/19",
+ "title": "Common Errors: The Rules Examiners Test",
+ "concepts": {
+  "eg.err.noun": {
+   "concept": "eg.err.noun",
+   "title": "Noun & number errors",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He gave me / (B) many useful advices / (C) about the exam. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Advice</i> is uncountable: no plural. Say “a lot of useful advice” or “many useful pieces of advice”."
+     ],
+     "keep": true,
+     "id": "eg.err.noun.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The scenery / (B) of the hills / (C) are breathtaking. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Scenery</i> is uncountable and takes a singular verb: “is breathtaking”."
+     ],
+     "keep": true,
+     "id": "eg.err.noun.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) All the furnitures / (B) in the office / (C) has been replaced. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Furniture</i> is uncountable: “All the furniture … has been replaced”."
+     ],
+     "keep": true,
+     "id": "eg.err.noun.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) My two sister-in-laws / (B) are coming / (C) to stay with us. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Compound nouns pluralise the main word: <i>sisters-in-law</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.noun.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She bought / (B) two dozens / (C) eggs at the market. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After a number, <i>dozen</i> stays singular: “two dozen eggs”."
+     ],
+     "keep": true,
+     "id": "eg.err.noun.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Omar paid with / (B) a hundred-dollars / (C) note at the shop. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A number + noun used as an adjective stays singular: “a hundred-dollar note”."
+     ],
+     "keep": true,
+     "id": "eg.err.noun.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The cattle / (B) is grazing / (C) in the field. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Cattle</i> is always plural: “are grazing”."
+     ],
+     "keep": true,
+     "id": "eg.err.noun.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Mathematics are / (B) Lina’s favourite / (C) subject at school. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Mathematics</i> is plural in form but singular in meaning: “Mathematics is”."
+     ],
+     "keep": true,
+     "id": "eg.err.noun.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The police / (B) has arrested / (C) the two thieves. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Police</i> always takes a plural verb: “have arrested”."
+     ],
+     "keep": true,
+     "id": "eg.err.noun.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ken has / (B) lost his luggages / (C) at the airport. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Luggage</i> is uncountable: “lost his luggage”."
+     ],
+     "keep": true,
+     "id": "eg.err.noun.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The legs of the table / (B) are made / (C) of solid oak. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "No error: a thing’s possession is shown with <i>of</i>, and the plural subject <i>legs</i> takes <i>are</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.noun.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This is / (B) a five-years / (C) course in law. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Number + noun as an adjective is singular: “a five-year course”."
+     ],
+     "keep": true,
+     "id": "eg.err.noun.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He is one of / (B) my best friend / (C) from school. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>One of</i> is followed by a plural noun: “one of my best friends”."
+     ],
+     "keep": true,
+     "id": "eg.err.noun.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Sara’s and Ana’s / (B) mother / (C) is a doctor. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "They share one mother, so only the last noun takes ’s: “Sara and Ana’s mother”."
+     ],
+     "keep": true,
+     "id": "eg.err.noun.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I met a friend / (B) of my brother’s / (C) at the station. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "No error: the double possessive “a friend of my brother’s” is standard English."
+     ],
+     "keep": true,
+     "id": "eg.err.noun.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Priya has written / (B) many poetries / (C) since college. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Poetry</i> is uncountable; to count, use <i>poems</i>: “many poems”."
+     ],
+     "keep": true,
+     "id": "eg.err.noun.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Each of the students / (B) was given / (C) a set of stationeries. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Stationery</i> (paper, pens) is uncountable: “a set of stationery”."
+     ],
+     "keep": true,
+     "id": "eg.err.noun.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The ____ were found near the river.",
+     "o": [
+      "deers",
+      "deer",
+      "deer’s",
+      "deeres"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Deer</i> has the same form in the singular and plural; <i>were</i> shows it is plural here."
+     ],
+     "id": "eg.err.noun.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Maya has bought new ____ for her flat.",
+     "o": [
+      "furnitures",
+      "furniture",
+      "a furniture",
+      "furniture’s"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Furniture</i> is uncountable: no plural and no <i>a</i>."
+     ],
+     "id": "eg.err.noun.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ten years ____ a long time to wait.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "A period of time taken as one amount is singular: “Ten years is a long time”."
+     ],
+     "id": "eg.err.noun.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural to fill the blank: The panel used three ____ to judge the essays.",
+     "o": [
+      "criterions",
+      "criteria",
+      "criterias",
+      "criterion"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Criterion</i> is Greek; its plural is <i>criteria</i> (like <i>phenomenon – phenomena</i>)."
+     ],
+     "id": "eg.err.noun.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Tom gave me (an important information) about the train.",
+     "o": [
+      "an important informations",
+      "an important piece of information",
+      "important informations",
+      "No improvement"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Information</i> is uncountable; use <i>a piece of</i> to make it countable."
+     ],
+     "keep": true,
+     "id": "eg.err.noun.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: We stayed at (my uncle house) last summer.",
+     "o": [
+      "my uncle’s house",
+      "my uncles house",
+      "the house of uncle",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A person’s possession takes ’s: “my uncle’s house”."
+     ],
+     "keep": true,
+     "id": "eg.err.noun.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "The children’s toys are in the box.",
+      "The childrens’ toys are in the box.",
+      "The childs’ toys are in the box.",
+      "The children toys’ are in the box."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Children</i> is already plural (irregular), so add ’s: <i>children’s</i>."
+     ],
+     "id": "eg.err.noun.24"
+    }
+   ]
+  },
+  "eg.err.pron": {
+   "concept": "eg.err.pron",
+   "title": "Pronoun errors",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This matter is / (B) strictly between / (C) you and I. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Between</i> is a preposition and takes the object case: “you and me”."
+     ],
+     "keep": true,
+     "id": "eg.err.pron.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ana and myself / (B) will attend / (C) the meeting tomorrow. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "A reflexive pronoun cannot be a subject: “Ana and I will attend”."
+     ],
+     "keep": true,
+     "id": "eg.err.pron.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The man whom / (B) you said was / (C) my teacher has come. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Test: you said <i>he</i> was my teacher – a subject, so <i>who</i>, not <i>whom</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.pron.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Whom / (B) do you think / (C) will win the race? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Test: you think <i>he</i> will win – a subject, so “Who do you think will win?”."
+     ],
+     "keep": true,
+     "id": "eg.err.pron.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) One should / (B) keep his / (C) promises. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After <i>one</i>, use <i>one’s</i>: “keep one’s promises”."
+     ],
+     "keep": true,
+     "id": "eg.err.pron.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We enjoyed / (B) very much / (C) at the party. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Enjoy</i> needs an object; with no other object, use a reflexive: “We enjoyed ourselves very much”."
+     ],
+     "keep": true,
+     "id": "eg.err.pron.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The book on the desk / (B) is not yours; / (C) it is her’s. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Possessive pronouns never take an apostrophe: <i>hers</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.pron.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He is the person / (B) which / (C) helped me yesterday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "For people use <i>who</i>: “the person who helped me”."
+     ],
+     "keep": true,
+     "id": "eg.err.pron.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Each of the girls / (B) has brought / (C) her own lunch. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "No error: <i>each</i> is singular, so <i>has</i> and <i>her</i> agree with it."
+     ],
+     "keep": true,
+     "id": "eg.err.pron.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo and / (B) him / (C) went to the market. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Part of the subject, so subject case: “Leo and he went” (he went)."
+     ],
+     "keep": true,
+     "id": "eg.err.pron.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He / (B) availed of / (C) the offer at once. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Avail</i> needs a reflexive: “He availed himself of the offer”."
+     ],
+     "keep": true,
+     "id": "eg.err.pron.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She absented / (B) from the class / (C) without permission. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Absent</i> as a verb needs a reflexive: “She absented herself from the class”."
+     ],
+     "keep": true,
+     "id": "eg.err.pron.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Everyone except / (B) Lina and I / (C) was invited. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Except</i> is a preposition: “except Lina and me”."
+     ],
+     "keep": true,
+     "id": "eg.err.pron.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Sara is the girl / (B) whose / (C) father is a pilot. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "No error: <i>whose</i> is the possessive relative pronoun (her father)."
+     ],
+     "keep": true,
+     "id": "eg.err.pron.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) You, I and he / (B) will share / (C) the work. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Courtesy order puts the first person last: “You, he and I will share the work”."
+     ],
+     "keep": true,
+     "id": "eg.err.pron.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken is taller than ____ am.",
+     "o": [
+      "me",
+      "I",
+      "myself",
+      "mine"
+     ],
+     "a": 1,
+     "steps": [
+      "The verb <i>am</i> follows, so the pronoun is a subject: “than I am”."
+     ],
+     "id": "eg.err.pron.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Let ____ go to the market together.",
+     "o": [
+      "you and I",
+      "you and me",
+      "yourself and me",
+      "you and myself"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Let</i> takes object pronouns: “Let you and me go”."
+     ],
+     "id": "eg.err.pron.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: All ____ glitters is not gold.",
+     "o": [
+      "which",
+      "that",
+      "what",
+      "who"
+     ],
+     "a": 1,
+     "steps": [
+      "After <i>all</i> meaning “everything”, the relative pronoun is <i>that</i>."
+     ],
+     "id": "eg.err.pron.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: To ____ should I address the letter?",
+     "o": [
+      "who",
+      "whom",
+      "whose",
+      "which"
+     ],
+     "a": 1,
+     "steps": [
+      "After a preposition (<i>to</i>), use the object form <i>whom</i>."
+     ],
+     "id": "eg.err.pron.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The dog wagged ____ tail.",
+     "o": [
+      "it’s",
+      "its",
+      "its’",
+      "it"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Its</i> (no apostrophe) is possessive; <i>it’s</i> means “it is”."
+     ],
+     "id": "eg.err.pron.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: These are the people ____ we met in Rome.",
+     "o": [
+      "who",
+      "whom",
+      "which",
+      "whose"
+     ],
+     "a": 1,
+     "steps": [
+      "Test: we met <i>them</i> – an object, so <i>whom</i> (formal English)."
+     ],
+     "id": "eg.err.pron.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The prize was given to (Tom and I).",
+     "o": [
+      "Tom and me",
+      "Tom and myself",
+      "I and Tom",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "After the preposition <i>to</i>, use the object case: “to Tom and me”."
+     ],
+     "keep": true,
+     "id": "eg.err.pron.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Ken hurt (hisself) while cooking.",
+     "o": [
+      "himself",
+      "his self",
+      "him",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The reflexive of <i>he</i> is <i>himself</i>; <i>hisself</i> is not a word."
+     ],
+     "keep": true,
+     "id": "eg.err.pron.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "He and I are good friends.",
+      "Him and me are good friends.",
+      "Me and him are good friends.",
+      "He and me are good friends."
+     ],
+     "a": 0,
+     "steps": [
+      "Both pronouns are subjects, so both take subject case: <i>He and I</i>."
+     ],
+     "id": "eg.err.pron.24"
+    }
+   ]
+  },
+  "eg.err.art": {
+   "concept": "eg.err.art",
+   "title": "Article & determiner errors",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He is / (B) an university / (C) professor in Oslo. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>University</i> starts with a “yoo” sound (a consonant sound): “a university”."
+     ],
+     "keep": true,
+     "id": "eg.err.art.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She waited for / (B) a hour / (C) at the station. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The <i>h</i> in <i>hour</i> is silent; it starts with a vowel sound: “an hour”."
+     ],
+     "keep": true,
+     "id": "eg.err.art.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Nile / (B) is the longest / (C) river in Africa. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Rivers take <i>the</i>: “The Nile”."
+     ],
+     "keep": true,
+     "id": "eg.err.art.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Sun / (B) rises / (C) in the east. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Unique objects take <i>the</i>: “The sun rises in the east”."
+     ],
+     "keep": true,
+     "id": "eg.err.art.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Honesty / (B) is / (C) the best policy. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "No error: an abstract noun in a general sense takes no article; a superlative takes <i>the</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.art.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) There were / (B) less people / (C) at the fair this year. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>People</i> is countable: “fewer people”."
+     ],
+     "keep": true,
+     "id": "eg.err.art.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I have not / (B) got some / (C) money with me. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "In a negative sentence use <i>any</i>: “I have not got any money”."
+     ],
+     "keep": true,
+     "id": "eg.err.art.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He goes / (B) to the bed / (C) at ten every night. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Go to bed</i> (to sleep) takes no article."
+     ],
+     "keep": true,
+     "id": "eg.err.art.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo is / (B) an European / (C) citizen. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>European</i> starts with a “yoo” sound: “a European”."
+     ],
+     "keep": true,
+     "id": "eg.err.art.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The Paris / (B) is famous / (C) for its museums. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Names of cities take no article: “Paris is famous”."
+     ],
+     "keep": true,
+     "id": "eg.err.art.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He travels / (B) to work / (C) by the bus. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Means of transport after <i>by</i> take no article: “by bus”."
+     ],
+     "keep": true,
+     "id": "eg.err.art.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Much / (B) people / (C) attended the concert. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>People</i> is countable plural: “Many people”."
+     ],
+     "keep": true,
+     "id": "eg.err.art.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Either of / (B) the three roads / (C) leads to the market. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Either</i> is for two; for three use <i>any</i>: “Any of the three roads”."
+     ],
+     "keep": true,
+     "id": "eg.err.art.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She plays / (B) the piano / (C) every evening. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "No error: musical instruments take <i>the</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.art.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Lina plays / (B) the tennis / (C) on weekends. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Games and sports take no article: “plays tennis”."
+     ],
+     "keep": true,
+     "id": "eg.err.art.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ students came, so the class was cancelled.",
+     "o": [
+      "A few",
+      "Few",
+      "Little",
+      "A little"
+     ],
+     "a": 1,
+     "steps": [
+      "The class was cancelled, so the meaning is negative (hardly any): <i>Few</i>. <i>Students</i> is countable, so not <i>little</i>."
+     ],
+     "id": "eg.err.art.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There is ____ milk left, so we can all have tea.",
+     "o": [
+      "little",
+      "a little",
+      "few",
+      "a few"
+     ],
+     "a": 1,
+     "steps": [
+      "Positive meaning (some) with an uncountable noun: <i>a little</i>."
+     ],
+     "id": "eg.err.art.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I have ____ friends in this city, so I never feel lonely.",
+     "o": [
+      "few",
+      "a few",
+      "little",
+      "a little"
+     ],
+     "a": 1,
+     "steps": [
+      "Positive meaning (some) with a countable noun: <i>a few</i>."
+     ],
+     "id": "eg.err.art.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She is ____ MBA from a Paris college.",
+     "o": [
+      "a",
+      "an",
+      "the",
+      "some"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>MBA</i> is read “em-bee-ay”, starting with a vowel sound: <i>an</i>."
+     ],
+     "id": "eg.err.art.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ rich should help the poor.",
+     "o": [
+      "A",
+      "The",
+      "An",
+      "Some"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>The</i> + adjective means the whole class: “The rich”."
+     ],
+     "id": "eg.err.art.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: What (a beautiful weather) it is today!",
+     "o": [
+      "beautiful weather",
+      "a beautiful weathers",
+      "the beautiful weathers",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Weather</i> is uncountable, so no <i>a</i>: “What beautiful weather!”."
+     ],
+     "keep": true,
+     "id": "eg.err.art.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Maya has (a lot of works) to finish today.",
+     "o": [
+      "a lot of work",
+      "many work",
+      "a lot of working",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Work</i> (labour) is uncountable: “a lot of work”."
+     ],
+     "keep": true,
+     "id": "eg.err.art.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "The Thames flows through London.",
+      "Thames flows through the London.",
+      "The Thames flows through the London.",
+      "Thames flows through London."
+     ],
+     "a": 0,
+     "steps": [
+      "Rivers take <i>the</i>; cities do not."
+     ],
+     "id": "eg.err.art.23"
+    }
+   ]
+  },
+  "eg.err.adj": {
+   "concept": "eg.err.adj",
+   "title": "Adjective & comparison errors",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ana is / (B) more cleverer / (C) than her brother. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Double comparative: “cleverer” already compares. Drop <i>more</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.adj.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Of the two sisters, / (B) Maya is / (C) the most intelligent. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Two people take the comparative: “the more intelligent”."
+     ],
+     "keep": true,
+     "id": "eg.err.adj.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He is / (B) senior than / (C) me in the office. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Senior</i> takes <i>to</i>: “senior to me”."
+     ],
+     "keep": true,
+     "id": "eg.err.adj.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo is taller / (B) than any boy / (C) in his class. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Leo is in the class, so: “than any other boy”."
+     ],
+     "keep": true,
+     "id": "eg.err.adj.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This is / (B) the most unique / (C) design we have seen. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Unique</i> is absolute and has no degrees."
+     ],
+     "keep": true,
+     "id": "eg.err.adj.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The climate of Spain / (B) is warmer / (C) than England. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Faulty comparison: climate with climate – “than that of England”."
+     ],
+     "keep": true,
+     "id": "eg.err.adj.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I prefer / (B) tea than / (C) coffee. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Prefer</i> takes <i>to</i>: “prefer tea to coffee”."
+     ],
+     "keep": true,
+     "id": "eg.err.adj.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Tom is / (B) elder than / (C) his cousin. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Elder</i> is not used with <i>than</i>: “older than”."
+     ],
+     "keep": true,
+     "id": "eg.err.adj.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She looked / (B) very angrily / (C) when she heard the news. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Look</i> (= seem) is a linking verb: “looked very angry”."
+     ],
+     "keep": true,
+     "id": "eg.err.adj.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He bought / (B) a wooden old / (C) table. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Age comes before material: “an old wooden table”."
+     ],
+     "keep": true,
+     "id": "eg.err.adj.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Gold is / (B) more preferable / (C) to silver for jewellery. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Preferable</i> already means “better”; drop <i>more</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.adj.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The latter / (B) of the three / (C) candidates was chosen. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Latter</i> is for two; for three use “The last”."
+     ],
+     "keep": true,
+     "id": "eg.err.adj.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ken is / (B) the most tallest / (C) player in the team. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Double superlative: “the tallest”."
+     ],
+     "keep": true,
+     "id": "eg.err.adj.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Lina is / (B) as good if not better / (C) than her sister. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Complete both comparisons: “as good as, if not better than”."
+     ],
+     "keep": true,
+     "id": "eg.err.adj.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This box is / (B) heavier than / (C) that one. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "No error: comparative of <i>heavy</i> + <i>than</i>, comparing box with box."
+     ],
+     "keep": true,
+     "id": "eg.err.adj.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The population of Tokyo / (B) is larger than / (C) any other city in Japan. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Population must be compared with population: “than that of any other city”."
+     ],
+     "keep": true,
+     "id": "eg.err.adj.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Sara is ____ of the two sisters.",
+     "o": [
+      "tall",
+      "taller",
+      "the taller",
+      "the tallest"
+     ],
+     "a": 2,
+     "steps": [
+      "Two people: comparative, and <i>of the two</i> needs <i>the</i>."
+     ],
+     "id": "eg.err.adj.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The rose smells ____.",
+     "o": [
+      "sweet",
+      "sweetly",
+      "sweetness",
+      "more sweetly"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Smell</i> is a linking verb here; it takes an adjective."
+     ],
+     "id": "eg.err.adj.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This is the ____ news I have heard all week.",
+     "o": [
+      "worse",
+      "worst",
+      "baddest",
+      "most bad"
+     ],
+     "a": 1,
+     "steps": [
+      "Superlative of <i>bad</i> is <i>worst</i>."
+     ],
+     "id": "eg.err.adj.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Iron is ____ than any other metal.",
+     "o": [
+      "more useful",
+      "most useful",
+      "the more useful",
+      "usefuller"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>than</i> needs a comparative, and long adjectives use <i>more</i>."
+     ],
+     "id": "eg.err.adj.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He is ____ to his brother in rank.",
+     "o": [
+      "junior",
+      "younger",
+      "lower",
+      "smaller"
+     ],
+     "a": 0,
+     "steps": [
+      "Only <i>junior</i> (a Latin comparative) takes <i>to</i>."
+     ],
+     "id": "eg.err.adj.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He is (more stronger than) his brother.",
+     "o": [
+      "stronger than",
+      "more strong than",
+      "strongest than",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "One-syllable adjectives add <i>-er</i>; never add <i>more</i> as well."
+     ],
+     "keep": true,
+     "id": "eg.err.adj.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "Omar is the best player of the two.",
+      "Omar is the better player of the two.",
+      "Omar is better player of the two.",
+      "Omar is the more better player of the two."
+     ],
+     "a": 1,
+     "steps": [
+      "Two players: comparative with <i>the</i>."
+     ],
+     "id": "eg.err.adj.23"
+    }
+   ]
+  },
+  "eg.err.adv": {
+   "concept": "eg.err.adv",
+   "title": "Adverb placement & inversion",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She sings / (B) very good / (C) at concerts. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A verb is described by an adverb: “sings very well”."
+     ],
+     "keep": true,
+     "id": "eg.err.adv.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He is / (B) enough old / (C) to vote. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Enough</i> comes after an adjective: “old enough”."
+     ],
+     "keep": true,
+     "id": "eg.err.adv.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Never I have seen / (B) such a / (C) beautiful sunset. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "A negative adverb at the start needs inversion: “Never have I seen”."
+     ],
+     "keep": true,
+     "id": "eg.err.adv.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Seldom / (B) he visits / (C) his parents. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Inversion after <i>seldom</i>: “Seldom does he visit”."
+     ],
+     "keep": true,
+     "id": "eg.err.adv.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Not only / (B) she sings well / (C) but she also dances. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Inversion after an opening <i>Not only</i>: “Not only does she sing well”."
+     ],
+     "keep": true,
+     "id": "eg.err.adv.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Hardly had / (B) we sat down / (C) when the bell rang. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "No error: <i>Hardly</i> + inversion (had we) + <i>when</i> is correct."
+     ],
+     "keep": true,
+     "id": "eg.err.adv.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The tea is / (B) very hot / (C) to drink. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The result is negative (cannot drink), so use <i>too</i>: “too hot to drink”."
+     ],
+     "keep": true,
+     "id": "eg.err.adv.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Only after / (B) the guests had left / (C) we started cleaning. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Only after …</i> at the start inverts the main clause: “did we start cleaning”."
+     ],
+     "keep": true,
+     "id": "eg.err.adv.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Little / (B) did he know / (C) that he was being watched. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "No error: <i>Little</i> (= not at all) at the start takes inversion."
+     ],
+     "keep": true,
+     "id": "eg.err.adv.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He speaks / (B) English fluent / (C) after a year in London. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The verb <i>speaks</i> needs an adverb: “fluently”."
+     ],
+     "keep": true,
+     "id": "eg.err.adv.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Rarely / (B) we get / (C) such a chance. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Inversion after <i>rarely</i>: “Rarely do we get”."
+     ],
+     "keep": true,
+     "id": "eg.err.adv.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Scarcely / (B) had he arrived / (C) than it began to rain. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Scarcely</i> pairs with <i>when</i>, not <i>than</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.adv.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She came / (B) lately / (C) to the meeting. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Lately</i> means “recently”; “not on time” is <i>late</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.adv.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) So tired / (B) he was / (C) that he fell asleep at once. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>So</i> + adjective at the start takes inversion: “So tired was he”."
+     ],
+     "keep": true,
+     "id": "eg.err.adv.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He works ____ to support his family.",
+     "o": [
+      "hard",
+      "hardly",
+      "hardy",
+      "harder than"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Hard</i> is the adverb meaning “with effort”."
+     ],
+     "id": "eg.err.adv.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I have not seen him ____.",
+     "o": [
+      "late",
+      "lately",
+      "later",
+      "latest"
+     ],
+     "a": 1,
+     "steps": [
+      "With the present perfect, “recently” is <i>lately</i>."
+     ],
+     "id": "eg.err.adv.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken doesn’t like coffee, and ____.",
+     "o": [
+      "neither do I",
+      "neither I do",
+      "so do I",
+      "I neither do"
+     ],
+     "a": 0,
+     "steps": [
+      "Agreeing with a negative: <i>neither</i> + auxiliary + subject."
+     ],
+     "id": "eg.err.adv.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Under no circumstances ____ the door.",
+     "o": [
+      "you should open",
+      "should you open",
+      "you open",
+      "opening"
+     ],
+     "a": 1,
+     "steps": [
+      "A negative phrase at the start needs inversion: “should you open”."
+     ],
+     "id": "eg.err.adv.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The box was ____ heavy for the child to lift.",
+     "o": [
+      "very",
+      "too",
+      "so",
+      "enough"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>too … to</i> shows the child cannot lift it."
+     ],
+     "id": "eg.err.adv.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Only then ____ the truth.",
+     "o": [
+      "I realised",
+      "did I realise",
+      "I did realise",
+      "realised I"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Only then</i> at the start takes inversion with an auxiliary: “did I realise”."
+     ],
+     "id": "eg.err.adv.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He (always is) late for meetings.",
+     "o": [
+      "is always",
+      "always was being",
+      "is being always",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Frequency adverbs come after <i>be</i>: “He is always late”."
+     ],
+     "keep": true,
+     "id": "eg.err.adv.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: So loudly (he shouted) that everyone turned.",
+     "o": [
+      "did he shout",
+      "he did shout",
+      "shouted he",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>So</i> + adverb at the start inverts with <i>did</i>: “did he shout”."
+     ],
+     "keep": true,
+     "id": "eg.err.adv.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He (works hardly), so he deserves his promotion.",
+     "o": [
+      "works hard",
+      "hardly works",
+      "works hardy",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The promotion shows effort: <i>works hard</i>. <i>Hardly works</i> means he does almost no work."
+     ],
+     "keep": true,
+     "id": "eg.err.adv.23"
+    }
+   ]
+  },
+  "eg.err.tense": {
+   "concept": "eg.err.tense",
+   "title": "Verb form & tense errors",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I have seen / (B) him / (C) yesterday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Yesterday</i> is a finished time: simple past “I saw him yesterday”. The verb is the error."
+     ],
+     "keep": true,
+     "id": "eg.err.tense.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She is living / (B) in Rome / (C) since 2015. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "An action continuing from 2015 to now: “She has been living”."
+     ],
+     "keep": true,
+     "id": "eg.err.tense.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I will call you / (B) when I will reach / (C) the hotel. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A <i>when</i> clause about the future takes the present: “when I reach”."
+     ],
+     "keep": true,
+     "id": "eg.err.tense.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The train / (B) already left / (C) when we reached the station. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The earlier past action takes the past perfect: “had already left”."
+     ],
+     "keep": true,
+     "id": "eg.err.tense.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He said / (B) that he is / (C) busy that day. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Past reporting verb: backshift to “he was busy”."
+     ],
+     "keep": true,
+     "id": "eg.err.tense.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I am knowing / (B) the answer / (C) to this question. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Know</i> is stative: “I know the answer”."
+     ],
+     "keep": true,
+     "id": "eg.err.tense.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) It is high time / (B) we leave / (C) for the airport. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>It is high time</i> takes a past form: “we left”."
+     ],
+     "keep": true,
+     "id": "eg.err.tense.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Prices / (B) have rose / (C) sharply this year. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The past participle of <i>rise</i> is <i>risen</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.tense.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The teacher said / (B) that the earth / (C) moves round the sun. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "No error: a universal truth keeps the present tense after a past reporting verb."
+     ],
+     "keep": true,
+     "id": "eg.err.tense.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He did not / (B) went / (C) to the office today. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After <i>did</i>, use the base form: “did not go”."
+     ],
+     "keep": true,
+     "id": "eg.err.tense.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The murderer / (B) was hung / (C) at dawn. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "For executing a person, the past participle is <i>hanged</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.tense.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She / (B) laid / (C) on the bed all afternoon. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "To rest = <i>lie</i>, past <i>lay</i>: “She lay on the bed”. <i>Laid</i> is the past of <i>lay</i> (put)."
+     ],
+     "keep": true,
+     "id": "eg.err.tense.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) If he would have / (B) asked me, / (C) I would have helped him. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "The <i>if</i> clause takes the past perfect: “If he had asked me”."
+     ],
+     "keep": true,
+     "id": "eg.err.tense.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The match / (B) has began / (C) at last. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The past participle of <i>begin</i> is <i>begun</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.tense.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) By the time we arrived, / (B) the film / (C) has started. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "The earlier past action needs the past perfect: “had started”."
+     ],
+     "keep": true,
+     "id": "eg.err.tense.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If I ____ you, I would accept the offer.",
+     "o": [
+      "was",
+      "were",
+      "am",
+      "had been"
+     ],
+     "a": 1,
+     "steps": [
+      "An imaginary present condition takes <i>were</i> for all persons."
+     ],
+     "id": "eg.err.tense.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He ____ here for ten years, and he still enjoys it.",
+     "o": [
+      "works",
+      "is working",
+      "has been working",
+      "was work"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>For ten years</i> up to now: present perfect continuous."
+     ],
+     "id": "eg.err.tense.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: By next June, Sara ____ her degree.",
+     "o": [
+      "will complete",
+      "will have completed",
+      "completes",
+      "has completed"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>By</i> + a future time takes the future perfect."
+     ],
+     "id": "eg.err.tense.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I wish I ____ the answer.",
+     "o": [
+      "know",
+      "knew",
+      "have known",
+      "will know"
+     ],
+     "a": 1,
+     "steps": [
+      "A present wish takes the past form: “I wish I knew”."
+     ],
+     "id": "eg.err.tense.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The sun ____ in the east.",
+     "o": [
+      "rise",
+      "rises",
+      "is rising",
+      "rose"
+     ],
+     "a": 1,
+     "steps": [
+      "A permanent truth takes the simple present."
+     ],
+     "id": "eg.err.tense.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He (has gone) to Paris last month.",
+     "o": [
+      "went",
+      "had gone",
+      "goes",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Last month</i> is a finished time: simple past."
+     ],
+     "keep": true,
+     "id": "eg.err.tense.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: We (were waiting) for an hour when the bus finally arrived.",
+     "o": [
+      "had been waiting",
+      "have waited",
+      "waited",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A continuing action up to a point in the past: past perfect continuous."
+     ],
+     "keep": true,
+     "id": "eg.err.tense.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "I am working here since May.",
+      "I have been working here since May.",
+      "I work here since May.",
+      "I was working here since May."
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Since May</i> continuing to now takes the present perfect continuous."
+     ],
+     "id": "eg.err.tense.23"
+    }
+   ]
+  },
+  "eg.err.sva": {
+   "concept": "eg.err.sva",
+   "title": "Subject–verb agreement",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Each of the boys / (B) have finished / (C) the work. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Each</i> is singular: “has finished”."
+     ],
+     "keep": true,
+     "id": "eg.err.sva.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Neither Ana nor / (B) her friends / (C) was at the party. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "With <i>neither … nor</i>, the verb agrees with the nearer subject (<i>friends</i>): “were”."
+     ],
+     "keep": true,
+     "id": "eg.err.sva.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The captain, / (B) along with his players, / (C) are coming. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Along with</i> does not add to the subject; <i>captain</i> → “is coming”."
+     ],
+     "keep": true,
+     "id": "eg.err.sva.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The number of cars / (B) have increased / (C) in the city. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>The number of</i> is singular: “has increased”."
+     ],
+     "keep": true,
+     "id": "eg.err.sva.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) A number of students / (B) was absent / (C) today. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>A number of</i> means “many”: plural “were absent”."
+     ],
+     "keep": true,
+     "id": "eg.err.sva.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Bread and butter / (B) are / (C) his usual breakfast. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "One dish, one idea: singular “is”."
+     ],
+     "keep": true,
+     "id": "eg.err.sva.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The news / (B) are / (C) not good. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>News</i> is singular: “is”."
+     ],
+     "keep": true,
+     "id": "eg.err.sva.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) One of my friends / (B) live / (C) in Madrid. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The subject is <i>one</i>: “lives”."
+     ],
+     "keep": true,
+     "id": "eg.err.sva.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The poet and singer / (B) were / (C) honoured at the ceremony. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "One article (<i>the</i>) = one person: “was honoured”."
+     ],
+     "keep": true,
+     "id": "eg.err.sva.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) There / (B) is many / (C) books on the shelf. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After <i>there</i>, the verb agrees with <i>books</i>: “are many”."
+     ],
+     "keep": true,
+     "id": "eg.err.sva.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Either the manager or / (B) his assistants / (C) are going to sign. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "No error: the nearer subject <i>assistants</i> is plural, so <i>are</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.sva.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Not only the students / (B) but also the teacher / (C) were invited. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Nearer subject <i>teacher</i> is singular: “was invited”."
+     ],
+     "keep": true,
+     "id": "eg.err.sva.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Every man and woman / (B) have / (C) the right to vote. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Every … and every …</i> takes a singular verb: “has”."
+     ],
+     "keep": true,
+     "id": "eg.err.sva.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The quality of the apples / (B) were / (C) poor. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The subject is <i>quality</i>, not <i>apples</i>: “was poor”."
+     ],
+     "keep": true,
+     "id": "eg.err.sva.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Twenty dollars / (B) are / (C) too much for this shirt. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "An amount of money as one sum is singular: “is”."
+     ],
+     "keep": true,
+     "id": "eg.err.sva.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He is one of those men / (B) who always / (C) speaks the truth. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Who</i> refers to <i>men</i> (plural): “who always speak”."
+     ],
+     "keep": true,
+     "id": "eg.err.sva.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Physics ____ my favourite subject.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "Subjects ending in <i>-ics</i> are singular."
+     ],
+     "id": "eg.err.sva.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Many a student ____ failed the test.",
+     "o": [
+      "have",
+      "has",
+      "are",
+      "were"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Many a</i> + singular noun takes a singular verb."
+     ],
+     "id": "eg.err.sva.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The committee ____ divided in their opinions.",
+     "o": [
+      "is",
+      "are",
+      "was",
+      "has"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Their opinions</i> shows the members act as individuals, so the collective noun takes a plural verb."
+     ],
+     "id": "eg.err.sva.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The furniture in these rooms ____ very old.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject <i>furniture</i> is uncountable and singular."
+     ],
+     "id": "eg.err.sva.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Measles (are spreading) in the town.",
+     "o": [
+      "is spreading",
+      "were spreading",
+      "have spread",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Measles</i> is a disease name, plural in form but singular."
+     ],
+     "keep": true,
+     "id": "eg.err.sva.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Who among you (have finished) the test?",
+     "o": [
+      "has finished",
+      "are finished",
+      "have been finish",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Who</i> asking about one person takes a singular verb: “Who has finished?”"
+     ],
+     "keep": true,
+     "id": "eg.err.sva.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "The jury has given its verdict.",
+      "The jury have given its verdict.",
+      "The jury has given their verdict.",
+      "The jury have given it’s verdict."
+     ],
+     "a": 0,
+     "steps": [
+      "The jury acts as one body: singular verb and singular pronoun <i>its</i>."
+     ],
+     "id": "eg.err.sva.23"
+    }
+   ]
+  },
+  "eg.err.nonfin": {
+   "concept": "eg.err.nonfin",
+   "title": "Non-finite errors: infinitive, gerund, participle",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He made me / (B) to wait / (C) for an hour. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Make</i> (active) + bare infinitive: “made me wait”."
+     ],
+     "keep": true,
+     "id": "eg.err.nonfin.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I look forward / (B) to meet / (C) you soon. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "In <i>look forward to</i>, <i>to</i> is a preposition: “to meeting”."
+     ],
+     "keep": true,
+     "id": "eg.err.nonfin.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She avoided / (B) to answer / (C) my questions. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Avoid</i> takes a gerund: “avoided answering”."
+     ],
+     "keep": true,
+     "id": "eg.err.nonfin.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) You had better / (B) to see / (C) a doctor. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Had better</i> + bare infinitive: “had better see”."
+     ],
+     "keep": true,
+     "id": "eg.err.nonfin.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He is used to / (B) work / (C) late at night. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Be used to</i> (= accustomed to) + <i>-ing</i>: “used to working”."
+     ],
+     "keep": true,
+     "id": "eg.err.nonfin.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Let him / (B) to go / (C) home now. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Let</i> + bare infinitive: “Let him go”."
+     ],
+     "keep": true,
+     "id": "eg.err.nonfin.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She suggested / (B) to go / (C) to the beach. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Suggest</i> takes a gerund: “suggested going”."
+     ],
+     "keep": true,
+     "id": "eg.err.nonfin.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I would rather / (B) stay at home / (C) than go out. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "No error: <i>would rather</i> + bare infinitive … <i>than</i> + bare infinitive."
+     ],
+     "keep": true,
+     "id": "eg.err.nonfin.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Omar denied / (B) to have taken / (C) the money. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Deny</i> takes a gerund: “denied having taken” (or “denied taking”)."
+     ],
+     "keep": true,
+     "id": "eg.err.nonfin.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He objected / (B) to be / (C) treated like a child. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Object to</i> + <i>-ing</i>: “objected to being treated”."
+     ],
+     "keep": true,
+     "id": "eg.err.nonfin.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I want / (B) that you / (C) finish this today. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Want</i> + object + <i>to</i>-infinitive: “I want you to finish”."
+     ],
+     "keep": true,
+     "id": "eg.err.nonfin.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She is / (B) capable to / (C) solve this puzzle. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Capable</i> takes <i>of</i> + gerund: “capable of solving”."
+     ],
+     "keep": true,
+     "id": "eg.err.nonfin.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Having finished / (B) the work, / (C) the light was switched off. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Dangling participle: the light did not finish the work. Correct: “he switched off the light”."
+     ],
+     "keep": true,
+     "id": "eg.err.nonfin.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The doctor advised him / (B) to stop / (C) smoke. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Stop</i> (give up) + gerund: “stop smoking”."
+     ],
+     "keep": true,
+     "id": "eg.err.nonfin.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Do you mind ____ the window?",
+     "o": [
+      "to open",
+      "opening",
+      "open",
+      "opened"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Mind</i> takes a gerund."
+     ],
+     "id": "eg.err.nonfin.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He was made ____ the bill.",
+     "o": [
+      "pay",
+      "to pay",
+      "paying",
+      "paid"
+     ],
+     "a": 1,
+     "steps": [
+      "In the passive, <i>make</i> takes the <i>to</i>-infinitive."
+     ],
+     "id": "eg.err.nonfin.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I heard her ____ a song.",
+     "o": [
+      "to sing",
+      "sing",
+      "sang",
+      "sung"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Hear</i> + object + bare infinitive (active)."
+     ],
+     "id": "eg.err.nonfin.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo went to London with a view to ____ his English.",
+     "o": [
+      "improve",
+      "improving",
+      "improved",
+      "be improving"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>With a view to</i> + gerund."
+     ],
+     "id": "eg.err.nonfin.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It is no use ____ over spilt milk.",
+     "o": [
+      "to cry",
+      "crying",
+      "cry",
+      "cried"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>It is no use</i> + gerund."
+     ],
+     "id": "eg.err.nonfin.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She has decided ____ abroad.",
+     "o": [
+      "studying",
+      "to study",
+      "study",
+      "studied"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Decide</i> takes the <i>to</i>-infinitive."
+     ],
+     "id": "eg.err.nonfin.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (Being a rainy day), we stayed indoors.",
+     "o": [
+      "It being a rainy day",
+      "Been a rainy day",
+      "As being a rainy day",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "We were not a rainy day: the phrase needs its own subject (absolute construction) – “It being a rainy day”."
+     ],
+     "keep": true,
+     "id": "eg.err.nonfin.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He insisted (to pay) the bill.",
+     "o": [
+      "on paying",
+      "for paying",
+      "paying",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Insist on</i> + gerund."
+     ],
+     "keep": true,
+     "id": "eg.err.nonfin.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "Walking home, I was caught in the rain.",
+      "Walking home, the rain caught me.",
+      "Walking home, the rain started.",
+      "Walking home, it began to rain."
+     ],
+     "a": 0,
+     "steps": [
+      "The opening phrase must describe the subject after the comma; only <i>I</i> was walking."
+     ],
+     "id": "eg.err.nonfin.23"
+    }
+   ]
+  },
+  "eg.err.prep": {
+   "concept": "eg.err.prep",
+   "title": "Preposition errors: missing, extra, wrong",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We discussed / (B) about the plan / (C) at length. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Discuss</i> takes a direct object: “discussed the plan”."
+     ],
+     "keep": true,
+     "id": "eg.err.prep.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She is married / (B) with / (C) a doctor. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The fixed preposition is <i>to</i>: “married to a doctor”."
+     ],
+     "keep": true,
+     "id": "eg.err.prep.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He is good / (B) in / (C) mathematics. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Skill takes <i>at</i>: “good at mathematics”."
+     ],
+     "keep": true,
+     "id": "eg.err.prep.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) They reached / (B) at the station / (C) on time. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Reach</i> takes a direct object: “reached the station”."
+     ],
+     "keep": true,
+     "id": "eg.err.prep.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He entered / (B) into the room / (C) quietly. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Enter</i> a place takes no preposition: “entered the room”."
+     ],
+     "keep": true,
+     "id": "eg.err.prep.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She resembles / (B) to her mother / (C) in looks. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Resemble</i> takes a direct object: “resembles her mother”."
+     ],
+     "keep": true,
+     "id": "eg.err.prep.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ken has been ill / (B) since / (C) three days. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A period of time takes <i>for</i>: “for three days”."
+     ],
+     "keep": true,
+     "id": "eg.err.prep.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) All staff must / (B) comply to / (C) the rules. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The fixed preposition is <i>with</i>: “comply with”."
+     ],
+     "keep": true,
+     "id": "eg.err.prep.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I congratulated her / (B) for / (C) her success. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Congratulate</i> takes <i>on</i>: “congratulated her on her success”."
+     ],
+     "keep": true,
+     "id": "eg.err.prep.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He was accused / (B) for / (C) theft. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Accuse</i> takes <i>of</i>: “accused of theft”."
+     ],
+     "keep": true,
+     "id": "eg.err.prep.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She is afraid / (B) of / (C) dogs. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "No error: <i>afraid of</i> is the correct pair."
+     ],
+     "keep": true,
+     "id": "eg.err.prep.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He ordered / (B) for / (C) a pizza. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Order</i> (a thing) takes a direct object: “ordered a pizza”."
+     ],
+     "keep": true,
+     "id": "eg.err.prep.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The thief / (B) jumped / (C) in the river. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Movement from outside to inside takes <i>into</i>: “into the river”."
+     ],
+     "keep": true,
+     "id": "eg.err.prep.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Lina is / (B) senior / (C) to me by two years. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "No error: <i>senior</i> takes <i>to</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.prep.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I will meet you / (B) in Monday / (C) at the café. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Days take <i>on</i>: “on Monday”."
+     ],
+     "keep": true,
+     "id": "eg.err.prep.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She is / (B) angry on / (C) her brother. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Angry with a person: “angry with her brother”."
+     ],
+     "keep": true,
+     "id": "eg.err.prep.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He has been absent ____ school since Monday.",
+     "o": [
+      "from",
+      "of",
+      "in",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "The fixed pair is <i>absent from</i>."
+     ],
+     "id": "eg.err.prep.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She is fond ____ music.",
+     "o": [
+      "of",
+      "with",
+      "for",
+      "about"
+     ],
+     "a": 0,
+     "steps": [
+      "The fixed pair is <i>fond of</i>."
+     ],
+     "id": "eg.err.prep.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The train arrived ____ Paris at noon.",
+     "o": [
+      "at",
+      "in",
+      "to",
+      "on"
+     ],
+     "a": 1,
+     "steps": [
+      "Arrive <i>in</i> a city or country; <i>at</i> a smaller place such as a station."
+     ],
+     "id": "eg.err.prep.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Divide the cake ____ the four children.",
+     "o": [
+      "between",
+      "among",
+      "with",
+      "within"
+     ],
+     "a": 1,
+     "steps": [
+      "Three or more people: <i>among</i>."
+     ],
+     "id": "eg.err.prep.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She has been working here ____ 2019.",
+     "o": [
+      "for",
+      "since",
+      "from",
+      "by"
+     ],
+     "a": 1,
+     "steps": [
+      "A starting point with the present perfect: <i>since</i>."
+     ],
+     "id": "eg.err.prep.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Please explain (me the rule).",
+     "o": [
+      "the rule to me",
+      "to me about the rule",
+      "me about the rule",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Explain</i> takes the thing as object and the person with <i>to</i>: “explain the rule to me”."
+     ],
+     "keep": true,
+     "id": "eg.err.prep.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "He lacks in courage.",
+      "He lacks courage.",
+      "He lacks of courage.",
+      "He is lacking courage of."
+     ],
+     "a": 1,
+     "steps": [
+      "The verb <i>lack</i> takes a direct object."
+     ],
+     "id": "eg.err.prep.23"
+    }
+   ]
+  },
+  "eg.err.conj": {
+   "concept": "eg.err.conj",
+   "title": "Conjunction & correlative errors",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) No sooner had he left / (B) when / (C) it began to rain. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>No sooner</i> pairs with <i>than</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.conj.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Although he is rich, / (B) but / (C) he is unhappy. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Although</i> is never followed by <i>but</i>; drop <i>but</i> (or use <i>yet</i>)."
+     ],
+     "keep": true,
+     "id": "eg.err.conj.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Hardly had I reached / (B) than / (C) the train left. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Hardly</i> pairs with <i>when</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.conj.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Unless you do not work hard, / (B) you will / (C) fail. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Unless</i> already means “if not”: “Unless you work hard”."
+     ],
+     "keep": true,
+     "id": "eg.err.conj.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Work hard / (B) lest you should not / (C) fail. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Lest</i> already means “so that … not”: “lest you should fail”."
+     ],
+     "keep": true,
+     "id": "eg.err.conj.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Both Leo / (B) as well as / (C) Sara were praised. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Both</i> pairs with <i>and</i>: “Both Leo and Sara”."
+     ],
+     "keep": true,
+     "id": "eg.err.conj.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She likes / (B) swimming, running / (C) and to cycle. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Parallelism: all three in the same form – “and cycling”."
+     ],
+     "keep": true,
+     "id": "eg.err.conj.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The reason he failed / (B) is because / (C) he did not study. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>The reason</i> already gives the cause: “is that”."
+     ],
+     "keep": true,
+     "id": "eg.err.conj.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He is as tall / (B) like / (C) his father. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The pair is <i>as … as</i>: “as tall as his father”."
+     ],
+     "keep": true,
+     "id": "eg.err.conj.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Scarcely had we started / (B) when / (C) the car broke down. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "No error: <i>Scarcely</i> + inversion + <i>when</i> is correct."
+     ],
+     "keep": true,
+     "id": "eg.err.conj.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Neither the manager / (B) or his deputy / (C) was available. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Neither</i> pairs with <i>nor</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.conj.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Wait / (B) till / (C) I do not return. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Till</i> already marks the limit; no <i>not</i>: “till I return”."
+     ],
+     "keep": true,
+     "id": "eg.err.conj.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She would rather die / (B) than / (C) to beg for money. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Would rather … than</i> takes bare infinitives on both sides: “than beg”."
+     ],
+     "keep": true,
+     "id": "eg.err.conj.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She is / (B) both clever / (C) as well as hardworking. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Both</i> pairs with <i>and</i>: “both clever and hardworking”."
+     ],
+     "keep": true,
+     "id": "eg.err.conj.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Though he worked hard, ____ he failed.",
+     "o": [
+      "but",
+      "yet",
+      "and",
+      "so"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Though</i> may be followed by <i>yet</i>, never by <i>but</i>."
+     ],
+     "id": "eg.err.conj.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He ran fast lest he ____ miss the bus.",
+     "o": [
+      "should",
+      "would",
+      "will",
+      "may not"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Lest</i> is followed by <i>should</i> + base form."
+     ],
+     "id": "eg.err.conj.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Such was his anger ____ he could not speak.",
+     "o": [
+      "that",
+      "as",
+      "than",
+      "so"
+     ],
+     "a": 0,
+     "steps": [
+      "The pair is <i>such … that</i>."
+     ],
+     "id": "eg.err.conj.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Wait here ____ I return.",
+     "o": [
+      "until",
+      "unless",
+      "lest",
+      "though"
+     ],
+     "a": 0,
+     "steps": [
+      "A time limit is shown by <i>until</i>."
+     ],
+     "id": "eg.err.conj.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He spoke ____ softly that nobody heard him.",
+     "o": [
+      "so",
+      "such",
+      "too",
+      "very"
+     ],
+     "a": 0,
+     "steps": [
+      "Adverb + result clause: <i>so … that</i>."
+     ],
+     "id": "eg.err.conj.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ Omar nor his sister could swim.",
+     "o": [
+      "Either",
+      "Neither",
+      "Both",
+      "Not only"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Nor</i> pairs with <i>neither</i>."
+     ],
+     "id": "eg.err.conj.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He (not only lost his money) but also his watch.",
+     "o": [
+      "lost not only his money",
+      "not only lost money",
+      "lost only not his money",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Not only</i> must stand before <i>his money</i> to match <i>but also his watch</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.conj.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: You can (either come with me or stay) at home.",
+     "o": [
+      "either come with me nor stay",
+      "come either with me or stay",
+      "come with me either or stay",
+      "No improvement"
+     ],
+     "a": 3,
+     "steps": [
+      "No improvement: <i>either</i> stands before <i>come</i>, matching <i>or stay</i> – parallel verbs."
+     ],
+     "keep": true,
+     "id": "eg.err.conj.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She is intelligent, hardworking and honest.",
+      "She is intelligent, works hard and honest.",
+      "She is intelligent, hardworking and has honesty.",
+      "She is intelligence, hardworking and honest."
+     ],
+     "a": 0,
+     "steps": [
+      "Parallelism: three adjectives in a row."
+     ],
+     "id": "eg.err.conj.23"
+    }
+   ]
+  },
+  "eg.err.word": {
+   "concept": "eg.err.word",
+   "title": "Redundancy & confused words",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He will / (B) return back / (C) tomorrow. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Return</i> already means “come back”: drop <i>back</i>."
+     ],
+     "keep": true,
+     "id": "eg.err.word.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) My cousin brother / (B) lives / (C) in Toronto. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Cousin</i> needs no <i>brother</i>: “My cousin lives”."
+     ],
+     "keep": true,
+     "id": "eg.err.word.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Please / (B) repeat again / (C) the last line. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Repeat</i> already means “say again”."
+     ],
+     "keep": true,
+     "id": "eg.err.word.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She has / (B) sufficient enough / (C) money for the trip. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Sufficient</i> and <i>enough</i> mean the same; use one."
+     ],
+     "keep": true,
+     "id": "eg.err.word.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The / (B) stationary / (C) shop sells pens. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Paper and pens are <i>stationery</i>; <i>stationary</i> means “not moving”."
+     ],
+     "keep": true,
+     "id": "eg.err.word.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The / (B) whole entire / (C) class failed. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Whole</i> and <i>entire</i> mean the same; use one."
+     ],
+     "keep": true,
+     "id": "eg.err.word.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Please / (B) advise him / (C) to rest. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "No error: <i>advise</i> is the verb; <i>advice</i> is the noun."
+     ],
+     "keep": true,
+     "id": "eg.err.word.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) It is / (B) a true fact / (C) that water boils at 100 °C at sea level. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A fact is true by definition: “a fact”."
+     ],
+     "keep": true,
+     "id": "eg.err.word.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo gave me / (B) a free gift / (C) on my birthday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A gift is free by definition: “a gift”."
+     ],
+     "keep": true,
+     "id": "eg.err.word.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The new law / (B) will effect / (C) small shopkeepers badly. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "To influence is <i>affect</i> (verb): “will affect”."
+     ],
+     "keep": true,
+     "id": "eg.err.word.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Prices / (B) raise / (C) every winter. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Raise</i> needs an object; going up by itself is <i>rise</i>: “Prices rise”."
+     ],
+     "keep": true,
+     "id": "eg.err.word.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The medicine had no ____ on him.",
+     "o": [
+      "affect",
+      "effect",
+      "affection",
+      "effective"
+     ],
+     "a": 1,
+     "steps": [
+      "After <i>no</i>, a noun is needed: <i>effect</i> (result)."
+     ],
+     "id": "eg.err.word.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The ____ of the school spoke at the event.",
+     "o": [
+      "principle",
+      "principal",
+      "principally",
+      "principled"
+     ],
+     "a": 1,
+     "steps": [
+      "The head of a school is the <i>principal</i>."
+     ],
+     "id": "eg.err.word.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The ____ of gravity explains why apples fall.",
+     "o": [
+      "principal",
+      "principle",
+      "principality",
+      "principled"
+     ],
+     "a": 1,
+     "steps": [
+      "A law or rule is a <i>principle</i>."
+     ],
+     "id": "eg.err.word.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Everyone ____ Tom came to the party.",
+     "o": [
+      "accept",
+      "except",
+      "expect",
+      "excepted"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Except</i> means “leaving out”."
+     ],
+     "id": "eg.err.word.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Please ____ my apology.",
+     "o": [
+      "except",
+      "accept",
+      "expect",
+      "access"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Accept</i> means “receive willingly”."
+     ],
+     "id": "eg.err.word.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Sara ____ the exam easily.",
+     "o": [
+      "past",
+      "passed",
+      "pased",
+      "pass by"
+     ],
+     "a": 1,
+     "steps": [
+      "The past tense of the verb <i>pass</i> is <i>passed</i>."
+     ],
+     "id": "eg.err.word.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Can you ____ me some money until Friday?",
+     "o": [
+      "borrow",
+      "lend",
+      "loan for",
+      "lent"
+     ],
+     "a": 1,
+     "steps": [
+      "Giving for a time is <i>lend</i>; taking is <i>borrow</i>."
+     ],
+     "id": "eg.err.word.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The doctor gave her good ____.",
+     "o": [
+      "advise",
+      "advice",
+      "advices",
+      "adviced"
+     ],
+     "a": 1,
+     "steps": [
+      "The noun is <i>advice</i> (uncountable)."
+     ],
+     "id": "eg.err.word.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Please do not ____ your keys again.",
+     "o": [
+      "loose",
+      "lose",
+      "lost",
+      "loss"
+     ],
+     "a": 1,
+     "steps": [
+      "To misplace is <i>lose</i>; <i>loose</i> means “not tight”."
+     ],
+     "id": "eg.err.word.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The library is a ____ place to study.",
+     "o": [
+      "quite",
+      "quiet",
+      "quit",
+      "quietly"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Quiet</i> (adjective) means “silent”."
+     ],
+     "id": "eg.err.word.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A judge must be ____, favouring neither side.",
+     "o": [
+      "uninterested",
+      "disinterested",
+      "disinteresting",
+      "uninteresting"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Disinterested</i> means impartial; <i>uninterested</i> means not interested."
+     ],
+     "id": "eg.err.word.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The (reason why he left is because) he was tired.",
+     "o": [
+      "reason he left was that",
+      "reason why he left is because of",
+      "reason he left being",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>The reason … is because</i> is redundant; use <i>the reason … was that</i> (past, to match <i>was tired</i>)."
+     ],
+     "keep": true,
+     "id": "eg.err.word.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "The two friends met together at the café.",
+      "The two friends met at the café.",
+      "The two friends met each other together at the café.",
+      "The both friends met at the café."
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Met</i> already implies “together”; <i>the both</i> is wrong."
+     ],
+     "id": "eg.err.word.24"
+    }
+   ]
+  }
+ }
+}

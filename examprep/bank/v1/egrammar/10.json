@@ -1,0 +1,2601 @@
+{
+ "chapter": "egrammar/10",
+ "title": "Tenses: Past",
+ "concepts": {
+  "eg.tense.simplepast": {
+   "concept": "eg.tense.simplepast",
+   "title": "Simple past: finished actions at a stated time",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He (did not went) to school yesterday.",
+     "o": [
+      "did not go",
+      "had not went",
+      "not went",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "After did/did not use the base form (V1)."
+     ],
+     "keep": true,
+     "id": "eg.tense.simplepast.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We ____ the museum last Sunday.",
+     "o": [
+      "visited",
+      "have visited",
+      "visit",
+      "had visit"
+     ],
+     "a": 0,
+     "steps": [
+      "“last Sunday” is a definite past time → simple past."
+     ],
+     "id": "eg.tense.simplepast.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Did you / (B) saw / (C) the match last night? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "did + base form: “Did you see”."
+     ],
+     "keep": true,
+     "id": "eg.tense.simplepast.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Columbus ____ the Caribbean in 1492.",
+     "o": [
+      "reached",
+      "has reached",
+      "reaches",
+      "had been reaching"
+     ],
+     "a": 0,
+     "steps": [
+      "A historical event at a stated date → simple past."
+     ],
+     "id": "eg.tense.simplepast.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the past form of “catch”?",
+     "o": [
+      "caught",
+      "catched",
+      "catcht",
+      "cought"
+     ],
+     "a": 0,
+     "steps": [
+      "“catch” is irregular: catch – caught – caught."
+     ],
+     "id": "eg.tense.simplepast.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the past form of “stop”?",
+     "o": [
+      "stopped",
+      "stoped",
+      "stopt",
+      "stopd"
+     ],
+     "a": 0,
+     "steps": [
+      "One short vowel + one consonant → double the consonant before -ed."
+     ],
+     "id": "eg.tense.simplepast.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the past form of “study”?",
+     "o": [
+      "studied",
+      "studyed",
+      "studdied",
+      "studeid"
+     ],
+     "a": 0,
+     "steps": [
+      "Consonant + y → -ied."
+     ],
+     "id": "eg.tense.simplepast.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Omar / (B) buyed / (C) a new phone last week. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“buy” is irregular: “bought”."
+     ],
+     "keep": true,
+     "id": "eg.tense.simplepast.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: When ____ you ____ from Lagos?",
+     "o": [
+      "did … return",
+      "have … returned",
+      "do … returned",
+      "had … return"
+     ],
+     "a": 0,
+     "steps": [
+      "“When?” asks for a definite past time → did + V1."
+     ],
+     "id": "eg.tense.simplepast.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks: She ____ the door, ____ on the light and sat down.",
+     "o": [
+      "opened … switched",
+      "opens … switched",
+      "has opened … switched",
+      "had opened … switches"
+     ],
+     "a": 0,
+     "steps": [
+      "A series of completed past actions → simple past throughout."
+     ],
+     "id": "eg.tense.simplepast.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I / (B) have met / (C) him at a party in 2019. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“in 2019” is a definite past time → “met”."
+     ],
+     "keep": true,
+     "id": "eg.tense.simplepast.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Mozart ____ more than 600 works.",
+     "o": [
+      "wrote",
+      "has written",
+      "writes",
+      "had been writing"
+     ],
+     "a": 0,
+     "steps": [
+      "The composer’s life is finished → simple past."
+     ],
+     "id": "eg.tense.simplepast.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: She (didn’t knew) the way to the station.",
+     "o": [
+      "didn’t know",
+      "doesn’t knew",
+      "hadn’t knew",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "didn’t + base form."
+     ],
+     "keep": true,
+     "id": "eg.tense.simplepast.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks: The concert ____ at eight and ____ at eleven last night.",
+     "o": [
+      "began … ended",
+      "begun … ended",
+      "has begun … ended",
+      "begins … ended"
+     ],
+     "a": 0,
+     "steps": [
+      "“last night” → simple past; “begun” is the past participle, not the past form."
+     ],
+     "id": "eg.tense.simplepast.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the past form of “lay” (put something down)?",
+     "o": [
+      "laid",
+      "layed",
+      "lied",
+      "lain"
+     ],
+     "a": 0,
+     "steps": [
+      "lay – laid – laid."
+     ],
+     "id": "eg.tense.simplepast.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the past form of “lie” (rest in a flat position)?",
+     "o": [
+      "lay",
+      "laid",
+      "lied",
+      "lain"
+     ],
+     "a": 0,
+     "steps": [
+      "lie – lay – lain; “lied” is only for telling untruths."
+     ],
+     "id": "eg.tense.simplepast.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Last year / (B) the company / (C) has made a big loss. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“Last year” is finished → “made”."
+     ],
+     "keep": true,
+     "id": "eg.tense.simplepast.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ him a minute ago.",
+     "o": [
+      "saw",
+      "have seen",
+      "had seen",
+      "see"
+     ],
+     "a": 0,
+     "steps": [
+      "“ago” → simple past."
+     ],
+     "id": "eg.tense.simplepast.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence:",
+     "o": [
+      "Where did you go yesterday?",
+      "Where did you went yesterday?",
+      "Where you went yesterday?",
+      "Where have you gone yesterday?"
+     ],
+     "a": 0,
+     "steps": [
+      "Past question: did + subject + V1; “yesterday” rules out the present perfect."
+     ],
+     "id": "eg.tense.simplepast.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Lina ____ her leg while she was skiing.",
+     "o": [
+      "broke",
+      "has broken",
+      "breaks",
+      "had been breaking"
+     ],
+     "a": 0,
+     "steps": [
+      "A short completed event during a longer past action → simple past."
+     ],
+     "id": "eg.tense.simplepast.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The thief / (B) run away / (C) when he saw the police. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Past of “run” is “ran”."
+     ],
+     "keep": true,
+     "id": "eg.tense.simplepast.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the tense: “The plane landed safely.”",
+     "o": [
+      "Simple past",
+      "Present perfect",
+      "Past perfect",
+      "Past continuous"
+     ],
+     "a": 0,
+     "steps": [
+      "“landed” = V2."
+     ],
+     "id": "eg.tense.simplepast.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken ____ not ____ the email until this morning.",
+     "o": [
+      "did … read",
+      "has … read",
+      "does … read",
+      "had … reading"
+     ],
+     "a": 0,
+     "steps": [
+      "“this morning” refers to a finished time (it is now later); did not + V1."
+     ],
+     "id": "eg.tense.simplepast.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) My grandmother / (B) teached / (C) English for forty years. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“teach” is irregular: “taught”."
+     ],
+     "keep": true,
+     "id": "eg.tense.simplepast.24"
+    }
+   ]
+  },
+  "eg.tense.pastcont": {
+   "concept": "eg.tense.pastcont",
+   "title": "Past continuous: interrupted actions, when / while",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ a bath when the phone rang.",
+     "o": [
+      "was having",
+      "had",
+      "have had",
+      "am having"
+     ],
+     "a": 0,
+     "steps": [
+      "Long action interrupted by a short one (“rang”) → past continuous."
+     ],
+     "id": "eg.tense.pastcont.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: While Maya ____ dinner, the lights went out.",
+     "o": [
+      "was cooking",
+      "has cooked",
+      "had cooked",
+      "is cooking"
+     ],
+     "a": 0,
+     "steps": [
+      "“While” + the long action in progress → past continuous."
+     ],
+     "id": "eg.tense.pastcont.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) They / (B) was playing / (C) chess when I arrived. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Plural “they” → “were playing”."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastcont.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: At 8 p.m. yesterday we ____ television, so we didn’t hear the doorbell.",
+     "o": [
+      "were watching",
+      "watch",
+      "have watched",
+      "are watching"
+     ],
+     "a": 0,
+     "steps": [
+      "An action in progress at a specific past moment."
+     ],
+     "id": "eg.tense.pastcont.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) When I / (B) was seeing / (C) the accident, I called an ambulance. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“see” (perceive) is stative and the action is short → “saw”."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastcont.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The children ____ while their parents were working in the field.",
+     "o": [
+      "were playing",
+      "was playing",
+      "are playing",
+      "have played"
+     ],
+     "a": 0,
+     "steps": [
+      "Two parallel actions in progress → past continuous; plural subject → were."
+     ],
+     "id": "eg.tense.pastcont.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo ____ when he heard a strange noise.",
+     "o": [
+      "was sleeping",
+      "is sleeping",
+      "has slept",
+      "sleeps"
+     ],
+     "a": 0,
+     "steps": [
+      "Long action interrupted by “heard” → past continuous."
+     ],
+     "id": "eg.tense.pastcont.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: She hurt her hand while she (cut) vegetables.",
+     "o": [
+      "was cutting",
+      "has cut",
+      "is cutting",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“while” introduces the longer action in progress."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastcont.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence:",
+     "o": [
+      "I was walking home when it started to rain.",
+      "I was walking home when it was start to rain.",
+      "I am walking home when it started to rain.",
+      "I was walk home when it started to rain."
+     ],
+     "a": 0,
+     "steps": [
+      "Long action: was + V-ing; interrupting action: simple past."
+     ],
+     "id": "eg.tense.pastcont.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) It was / (B) rained / (C) heavily when we left the house. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "was + V-ing: “was raining”."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastcont.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: What ____ you ____ at ten last night? I phoned but nobody answered.",
+     "o": [
+      "were … doing",
+      "did … do",
+      "have … done",
+      "are … doing"
+     ],
+     "a": 0,
+     "steps": [
+      "Asking about an activity in progress at a past moment."
+     ],
+     "id": "eg.tense.pastcont.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “The sun was shining and the birds were singing,” the tense is …",
+     "o": [
+      "Past continuous",
+      "Simple past",
+      "Past perfect",
+      "Present continuous"
+     ],
+     "a": 0,
+     "steps": [
+      "was/were + V-ing."
+     ],
+     "id": "eg.tense.pastcont.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Sara / (B) were reading / (C) a novel when her friend came in. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Singular “Sara” → “was reading”."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastcont.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: As I ____ through the market, I met an old friend.",
+     "o": [
+      "was walking",
+      "am walking",
+      "have walked",
+      "walk"
+     ],
+     "a": 0,
+     "steps": [
+      "Background action in progress in the past."
+     ],
+     "id": "eg.tense.pastcont.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The phone rang while I (was having) a shower.",
+     "o": [
+      "had",
+      "have had",
+      "am having",
+      "No improvement"
+     ],
+     "a": 3,
+     "steps": [
+      "“while” + past continuous for the longer action – correct."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastcont.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken ____ his car when he noticed the flat tyre.",
+     "o": [
+      "was washing",
+      "washes",
+      "has washed",
+      "is washing"
+     ],
+     "a": 0,
+     "steps": [
+      "In progress when the short action (noticed) happened."
+     ],
+     "id": "eg.tense.pastcont.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Omar / (B) was owning / (C) a small shop when he was young. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“own” is stative → “owned”."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastcont.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The guests ____ when we arrived, so we joined them at the table.",
+     "o": [
+      "were eating",
+      "eat",
+      "have eaten",
+      "are eating"
+     ],
+     "a": 0,
+     "steps": [
+      "The meal was in progress when we arrived."
+     ],
+     "id": "eg.tense.pastcont.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ana fell asleep while she ____ the report.",
+     "o": [
+      "was reading",
+      "is reading",
+      "has read",
+      "reads"
+     ],
+     "a": 0,
+     "steps": [
+      "“while” + the action in progress."
+     ],
+     "id": "eg.tense.pastcont.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I was cooking ____ the doorbell rang.",
+     "o": [
+      "when",
+      "while",
+      "during",
+      "since"
+     ],
+     "a": 0,
+     "steps": [
+      "“when” introduces the short interrupting action."
+     ],
+     "id": "eg.tense.pastcont.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ we were waiting for the bus, it began to snow.",
+     "o": [
+      "While",
+      "During",
+      "Since",
+      "For"
+     ],
+     "a": 0,
+     "steps": [
+      "“While” + clause with the long action; “during” needs a noun."
+     ],
+     "id": "eg.tense.pastcont.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ken was driving / (B) too fast when / (C) the police were stopping him. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "The short interrupting action → simple past: “stopped him”."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastcont.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: When I (was arriving) at the station, the train left.",
+     "o": [
+      "arrived",
+      "have arrived",
+      "am arriving",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Arriving is a short action; two quick events in sequence → simple past."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastcont.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Tom was / (B) reading a newspaper / (C) when the bus came. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Long action (was reading) interrupted by short one (came) – correct."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastcont.24"
+    }
+   ]
+  },
+  "eg.tense.pastperf": {
+   "concept": "eg.tense.pastperf",
+   "title": "Past perfect: the earlier of two past actions",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: When we reached the station, the train ____.",
+     "o": [
+      "had already left",
+      "already left",
+      "has already left",
+      "leaves already"
+     ],
+     "a": 0,
+     "steps": [
+      "The train left before we reached → earlier action → past perfect."
+     ],
+     "id": "eg.tense.pastperf.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) By the time / (B) the police arrived, / (C) the thieves escaped. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“By the time” → the earlier action takes “had escaped”."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastperf.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: No sooner ____ he reached home than it began to rain.",
+     "o": [
+      "had",
+      "has",
+      "did",
+      "was"
+     ],
+     "a": 0,
+     "steps": [
+      "“No sooner” + inverted past perfect: “had he reached”."
+     ],
+     "id": "eg.tense.pastperf.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Hardly had I sat down (than) the phone rang.",
+     "o": [
+      "when",
+      "then",
+      "that",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“Hardly” pairs with “when” (or “before”), not “than”."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastperf.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) No sooner had / (B) the bell rung / (C) when the students rushed out. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“No sooner” pairs with “than”: “than the students rushed out”."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastperf.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She told me that she ____ the film before.",
+     "o": [
+      "had seen",
+      "has seen",
+      "sees",
+      "was seen"
+     ],
+     "a": 0,
+     "steps": [
+      "Reported speech after a past reporting verb: earlier action → past perfect."
+     ],
+     "id": "eg.tense.pastperf.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence:",
+     "o": [
+      "After he had finished his work, he went home.",
+      "After he has finished his work, he went home.",
+      "After he finished his work, he had gone home.",
+      "After he had finished his work, he had gone home."
+     ],
+     "a": 0,
+     "steps": [
+      "The earlier action (finishing) may be past perfect; the later one (went) must be simple past."
+     ],
+     "id": "eg.tense.pastperf.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which statement about “I phoned her after I had read her letter” is true?",
+     "o": [
+      "“had read” is correct, but “read” would also be correct because “after” shows the order",
+      "“had read” is wrong; only “read” is correct",
+      "Only “had read” is correct; “read” is wrong",
+      "It should be “have read”"
+     ],
+     "a": 0,
+     "steps": [
+      "With before/after the sequence is already clear, so the past perfect is optional."
+     ],
+     "id": "eg.tense.pastperf.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I / (B) had visited / (C) my grandmother last Sunday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A single past action at a stated time → simple past: “visited”."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastperf.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The patient ____ before the doctor came.",
+     "o": [
+      "had died",
+      "has died",
+      "dies",
+      "was died"
+     ],
+     "a": 0,
+     "steps": [
+      "The earlier of two past events → past perfect; “die” has no passive (✗ was died)."
+     ],
+     "id": "eg.tense.pastperf.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I didn’t go to the cinema with them because I ____ the film already.",
+     "o": [
+      "had seen",
+      "have seen",
+      "see",
+      "was seeing"
+     ],
+     "a": 0,
+     "steps": [
+      "Seeing the film happened before the past decision → past perfect."
+     ],
+     "id": "eg.tense.pastperf.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Scarcely had the match begun (than) it started to rain.",
+     "o": [
+      "when",
+      "then",
+      "and",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“Scarcely” pairs with “when”."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastperf.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: When I got home, I found that someone ____ into the house.",
+     "o": [
+      "had broken",
+      "has broken",
+      "breaks",
+      "was broken"
+     ],
+     "a": 0,
+     "steps": [
+      "The break-in happened before I found out → past perfect."
+     ],
+     "id": "eg.tense.pastperf.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is correct?",
+     "o": [
+      "The film had started before we reached the cinema.",
+      "The film has started before we reached the cinema.",
+      "The film had started before we had been reaching the cinema.",
+      "The film starts before we reached the cinema."
+     ],
+     "a": 0,
+     "steps": [
+      "Earlier action: had + V3; later action: simple past."
+     ],
+     "id": "eg.tense.pastperf.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He said / (B) that he has finished / (C) the work. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After a past reporting verb, backshift: “that he had finished”."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastperf.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo was nervous because he ____ on a plane before.",
+     "o": [
+      "had never flown",
+      "never flies",
+      "has never flown",
+      "is never flying"
+     ],
+     "a": 0,
+     "steps": [
+      "Experience up to a past point → past perfect."
+     ],
+     "id": "eg.tense.pastperf.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Name the tense of “had gone” in “They had gone home by six.”",
+     "o": [
+      "Past perfect",
+      "Present perfect",
+      "Simple past",
+      "Past continuous"
+     ],
+     "a": 0,
+     "steps": [
+      "had + V3 = past perfect."
+     ],
+     "id": "eg.tense.pastperf.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: By 2010 Lina ____ three novels.",
+     "o": [
+      "had written",
+      "has written",
+      "writes",
+      "was writing"
+     ],
+     "a": 0,
+     "steps": [
+      "“By + past time” → completed before that point → past perfect."
+     ],
+     "id": "eg.tense.pastperf.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Hardly (did I reach) the bus stop when the bus left.",
+     "o": [
+      "had I reached",
+      "I had reached",
+      "I reached",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“Hardly … when” takes the inverted past perfect: “Hardly had I reached”."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastperf.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The match / (B) had started / (C) when we reached the stadium. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Started earlier → had started; reached later → simple past. Correct."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastperf.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: After the guests ____, we cleaned the kitchen.",
+     "o": [
+      "had left",
+      "have left",
+      "leave",
+      "were leaving"
+     ],
+     "a": 0,
+     "steps": [
+      "The earlier action after “after” → past perfect (simple past would also do, but it is not offered)."
+     ],
+     "id": "eg.tense.pastperf.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ana / (B) had wrote / (C) the letter before lunch. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "had + past participle: “had written”."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastperf.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I recognised him at once although I ____ him for years.",
+     "o": [
+      "hadn’t seen",
+      "haven’t seen",
+      "didn’t see",
+      "don’t see"
+     ],
+     "a": 0,
+     "steps": [
+      "A period of not seeing up to a past moment → past perfect."
+     ],
+     "id": "eg.tense.pastperf.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It was the first time Omar ____ snow.",
+     "o": [
+      "had seen",
+      "has seen",
+      "sees",
+      "was seeing"
+     ],
+     "a": 0,
+     "steps": [
+      "“It was the first time …” → past perfect (compare “It is the first time … has seen”)."
+     ],
+     "id": "eg.tense.pastperf.24"
+    }
+   ]
+  },
+  "eg.tense.ppastcont": {
+   "concept": "eg.tense.ppastcont",
+   "title": "Past perfect continuous: duration up to a past point",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We ____ for an hour when the bus finally came.",
+     "o": [
+      "had been waiting",
+      "have been waiting",
+      "are waiting",
+      "waits"
+     ],
+     "a": 0,
+     "steps": [
+      "Duration (for an hour) up to a past point (the bus came)."
+     ],
+     "id": "eg.tense.ppastcont.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She / (B) has been working / (C) there for ten years when she retired. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The point is in the past (“retired”) → “had been working”."
+     ],
+     "keep": true,
+     "id": "eg.tense.ppastcont.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: His clothes were wet because he ____ in the rain.",
+     "o": [
+      "had been walking",
+      "has been walking",
+      "walks",
+      "is walking"
+     ],
+     "a": 0,
+     "steps": [
+      "An earlier activity explains a past situation."
+     ],
+     "id": "eg.tense.ppastcont.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: By the time the doctor arrived, the patient (was bleeding) for an hour.",
+     "o": [
+      "had been bleeding",
+      "has been bleeding",
+      "bleeds",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Duration up to a past point (“by the time … arrived”)."
+     ],
+     "keep": true,
+     "id": "eg.tense.ppastcont.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) They had been / (B) knowing each other / (C) for years before they married. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“know” is stative → “They had known each other”."
+     ],
+     "keep": true,
+     "id": "eg.tense.ppastcont.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: How long ____ you ____ before you got the job?",
+     "o": [
+      "had … been searching",
+      "have … been searching",
+      "are … searching",
+      "do … search"
+     ],
+     "a": 0,
+     "steps": [
+      "Duration up to a past event (“got the job”)."
+     ],
+     "id": "eg.tense.ppastcont.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Name the tense: “It had been raining all night.”",
+     "o": [
+      "Past perfect continuous",
+      "Past perfect",
+      "Past continuous",
+      "Present perfect continuous"
+     ],
+     "a": 0,
+     "steps": [
+      "had been + V-ing."
+     ],
+     "id": "eg.tense.ppastcont.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The ground was wet. It ____.",
+     "o": [
+      "had been raining",
+      "has been raining",
+      "is raining",
+      "rains"
+     ],
+     "a": 0,
+     "steps": [
+      "A past result (wet ground) caused by an earlier activity."
+     ],
+     "id": "eg.tense.ppastcont.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ken / (B) had been study / (C) for hours when the power failed. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "had been + V-ing: “had been studying”."
+     ],
+     "keep": true,
+     "id": "eg.tense.ppastcont.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Maya ____ in Madrid for five years before she moved to Paris.",
+     "o": [
+      "had been living",
+      "has been living",
+      "is living",
+      "lives"
+     ],
+     "a": 0,
+     "steps": [
+      "Duration up to a past event (“moved”)."
+     ],
+     "id": "eg.tense.ppastcont.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence:",
+     "o": [
+      "I had been waiting for two hours when he arrived.",
+      "I have been waiting for two hours when he arrived.",
+      "I was waiting since two hours when he arrived.",
+      "I had been waited for two hours when he arrived."
+     ],
+     "a": 0,
+     "steps": [
+      "had been + V-ing + for + period, up to a past point."
+     ],
+     "id": "eg.tense.ppastcont.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Omar was exhausted because he (has been driving) all night.",
+     "o": [
+      "had been driving",
+      "is driving",
+      "drives",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The past state (“was exhausted”) needs the past version: had been + V-ing."
+     ],
+     "keep": true,
+     "id": "eg.tense.ppastcont.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The children ____ football since noon, so they were hungry.",
+     "o": [
+      "had been playing",
+      "have been playing",
+      "are playing",
+      "play"
+     ],
+     "a": 0,
+     "steps": [
+      "since + point, up to a past moment → past perfect continuous."
+     ],
+     "id": "eg.tense.ppastcont.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) When I met her, / (B) Sara had been teaching / (C) for ten years. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Duration up to a past point – correct."
+     ],
+     "keep": true,
+     "id": "eg.tense.ppastcont.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: By the end of the day Priya ____ forty applications.",
+     "o": [
+      "had checked",
+      "had been checking",
+      "has been checking",
+      "was checking"
+     ],
+     "a": 0,
+     "steps": [
+      "A completed number (“forty”) → past perfect simple."
+     ],
+     "id": "eg.tense.ppastcont.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The workers / (B) were striking / (C) for a month before the deal was signed. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Duration up to a past event → “had been striking”."
+     ],
+     "keep": true,
+     "id": "eg.tense.ppastcont.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Tom’s eyes were red. He ____.",
+     "o": [
+      "had been crying",
+      "has been crying",
+      "cries",
+      "is crying"
+     ],
+     "a": 0,
+     "steps": [
+      "An earlier activity explains a past appearance."
+     ],
+     "id": "eg.tense.ppastcont.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He had been / (B) owning that house / (C) for thirty years when he sold it. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“own” is stative → “He had owned that house”."
+     ],
+     "keep": true,
+     "id": "eg.tense.ppastcont.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ the piano for six years when I entered the competition.",
+     "o": [
+      "had been learning",
+      "have been learning",
+      "learn",
+      "am learning"
+     ],
+     "a": 0,
+     "steps": [
+      "for + period up to a past event."
+     ],
+     "id": "eg.tense.ppastcont.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: We (were waiting) for three hours before the doors finally opened.",
+     "o": [
+      "had been waiting",
+      "have been waiting",
+      "are waiting",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A duration (for three hours) up to a past point."
+     ],
+     "keep": true,
+     "id": "eg.tense.ppastcont.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct past perfect continuous form of “work” with “they”:",
+     "o": [
+      "they had been working",
+      "they have been working",
+      "they had working",
+      "they had been worked"
+     ],
+     "a": 0,
+     "steps": [
+      "had been + V-ing for every subject."
+     ],
+     "id": "eg.tense.ppastcont.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The phone ____ for a long time before anyone answered it.",
+     "o": [
+      "had been ringing",
+      "has been ringing",
+      "rings",
+      "is ringing"
+     ],
+     "a": 0,
+     "steps": [
+      "Activity lasting up to a past moment."
+     ],
+     "id": "eg.tense.ppastcont.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Lina had been / (B) waiting since an hour / (C) when the doctor called her. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“an hour” is a period → “for an hour”."
+     ],
+     "keep": true,
+     "id": "eg.tense.ppastcont.23"
+    }
+   ]
+  },
+  "eg.tense.usedto": {
+   "concept": "eg.tense.usedto",
+   "title": "Used to, would, be used to, get used to",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ play football every evening when I was young.",
+     "o": [
+      "used to",
+      "use to",
+      "am used to",
+      "was used to"
+     ],
+     "a": 0,
+     "steps": [
+      "A past habit no longer true → used to + V1."
+     ],
+     "id": "eg.tense.usedto.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She is used to / (B) work / (C) late at night. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“be used to” + V-ing: “is used to working”."
+     ],
+     "keep": true,
+     "id": "eg.tense.usedto.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: When we were children, we ____ swim in the river every summer.",
+     "o": [
+      "would",
+      "will",
+      "are used to",
+      "use to"
+     ],
+     "a": 0,
+     "steps": [
+      "“would” + V1 describes a repeated past action."
+     ],
+     "id": "eg.tense.usedto.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: There (would be) a cinema here, but it closed years ago.",
+     "o": [
+      "used to be",
+      "was used to be",
+      "would have",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A past state (“be”) needs used to, not would."
+     ],
+     "keep": true,
+     "id": "eg.tense.usedto.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Did you ____ live in Cairo?",
+     "o": [
+      "use to",
+      "used to",
+      "using to",
+      "uses to"
+     ],
+     "a": 0,
+     "steps": [
+      "After did, the base form “use to”."
+     ],
+     "id": "eg.tense.usedto.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I / (B) didn’t used to / (C) like vegetables. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After didn’t use the base form: “didn’t use to”."
+     ],
+     "keep": true,
+     "id": "eg.tense.usedto.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He has lived in Norway for years, so he ____ the cold.",
+     "o": [
+      "is used to",
+      "used to",
+      "use to",
+      "would"
+     ],
+     "a": 0,
+     "steps": [
+      "Accustomed to something now → be used to + noun."
+     ],
+     "id": "eg.tense.usedto.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It took me a few weeks to ____ driving on the left.",
+     "o": [
+      "get used to",
+      "used to",
+      "use to",
+      "be use to"
+     ],
+     "a": 0,
+     "steps": [
+      "“get used to” = become accustomed; followed by V-ing."
+     ],
+     "id": "eg.tense.usedto.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "“I used to smoke” means …",
+     "o": [
+      "I smoked in the past but don’t now",
+      "I am accustomed to smoking",
+      "I still smoke regularly",
+      "I am going to smoke"
+     ],
+     "a": 0,
+     "steps": [
+      "used to + V1 = a past habit that has stopped."
+     ],
+     "id": "eg.tense.usedto.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "“I am used to noise” means …",
+     "o": [
+      "Noise doesn’t bother me because I’m accustomed to it",
+      "I made noise in the past",
+      "I will make noise soon",
+      "I have never heard noise"
+     ],
+     "a": 0,
+     "steps": [
+      "be used to = be accustomed to."
+     ],
+     "id": "eg.tense.usedto.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) My grandfather / (B) would own / (C) a big farm in the hills. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“own” is a state; “would” can’t describe past states → “used to own”."
+     ],
+     "keep": true,
+     "id": "eg.tense.usedto.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence:",
+     "o": [
+      "Leo used to live in Lima.",
+      "Leo was used to live in Lima.",
+      "Leo use to lived in Lima.",
+      "Leo used to lived in Lima."
+     ],
+     "a": 0,
+     "steps": [
+      "used to + base form for a past state."
+     ],
+     "id": "eg.tense.usedto.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Ana is not used to (get) up so early.",
+     "o": [
+      "getting",
+      "got",
+      "gets",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“be used to” is followed by V-ing."
+     ],
+     "keep": true,
+     "id": "eg.tense.usedto.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Omar ____ be very shy, but now he loves speaking in public.",
+     "o": [
+      "used to",
+      "is used to",
+      "was used to",
+      "gets used to"
+     ],
+     "a": 0,
+     "steps": [
+      "A past state that has changed → used to + V1."
+     ],
+     "id": "eg.tense.usedto.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Sara soon / (B) got used to / (C) live in a big city. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“get used to” + V-ing: “living in a big city”."
+     ],
+     "keep": true,
+     "id": "eg.tense.usedto.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We ____ go fishing every weekend; it was our favourite hobby.",
+     "o": [
+      "used to",
+      "are used to",
+      "were used to",
+      "use to"
+     ],
+     "a": 0,
+     "steps": [
+      "A past habit → used to + V1."
+     ],
+     "id": "eg.tense.usedto.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is NOT correct?",
+     "o": [
+      "When I was a child, I would have long hair.",
+      "When I was a child, I used to have long hair.",
+      "When I was a child, I would play in the park.",
+      "When I was a child, I used to play in the park."
+     ],
+     "a": 0,
+     "steps": [
+      "“have long hair” is a state, so “would” is wrong; used to works for states and actions."
+     ],
+     "id": "eg.tense.usedto.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Did you / (B) used to / (C) walk to school? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After did: “use to”."
+     ],
+     "keep": true,
+     "id": "eg.tense.usedto.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I can’t ____ to this new software; it’s too confusing.",
+     "o": [
+      "get used",
+      "used",
+      "use",
+      "be use"
+     ],
+     "a": 0,
+     "steps": [
+      "“get used to” = become accustomed."
+     ],
+     "id": "eg.tense.usedto.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken ____ tea, but now he drinks only coffee.",
+     "o": [
+      "used to drink",
+      "is used to drink",
+      "gets used to drink",
+      "would drinks"
+     ],
+     "a": 0,
+     "steps": [
+      "A past habit that has stopped → used to + V1."
+     ],
+     "id": "eg.tense.usedto.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: She has worked nights for years, so she (used to working) without much sleep.",
+     "o": [
+      "is used to working",
+      "used to work",
+      "use to work",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Accustomed now (after years of night work) → be used to + V-ing."
+     ],
+     "keep": true,
+     "id": "eg.tense.usedto.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) When I lived in Rome, / (B) I would walk / (C) to work every day. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "would + V1 for a repeated past action – correct."
+     ],
+     "keep": true,
+     "id": "eg.tense.usedto.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Tom found the noise strange at first, but he soon ____ it.",
+     "o": [
+      "got used to",
+      "used to",
+      "would",
+      "use to"
+     ],
+     "a": 0,
+     "steps": [
+      "Became accustomed → got used to + noun/pronoun."
+     ],
+     "id": "eg.tense.usedto.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is correct?",
+     "o": [
+      "I usually walk to work.",
+      "I use to walk to work.",
+      "I am used to walk to work.",
+      "I used to walking to work."
+     ],
+     "a": 0,
+     "steps": [
+      "There is no present “use to” for habits; use the simple present with “usually”."
+     ],
+     "id": "eg.tense.usedto.24"
+    }
+   ]
+  },
+  "eg.tense.narrative": {
+   "concept": "eg.tense.narrative",
+   "title": "Past time markers and narrative sequence",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She opened the letter, / (B) reads it quickly / (C) and burst into tears. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Keep the sequence in the simple past: “read it quickly”."
+     ],
+     "keep": true,
+     "id": "eg.tense.narrative.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Two years ____, I met him at a wedding.",
+     "o": [
+      "ago",
+      "since",
+      "for",
+      "from"
+     ],
+     "a": 0,
+     "steps": [
+      "“ago” counts back from now and goes with the simple past."
+     ],
+     "id": "eg.tense.narrative.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She told me she had met him three days ____.",
+     "o": [
+      "before",
+      "ago",
+      "since",
+      "after"
+     ],
+     "a": 0,
+     "steps": [
+      "Counting back from a past point (reported speech) → “before”, not “ago”."
+     ],
+     "id": "eg.tense.narrative.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We were sitting in the garden when suddenly it ____ to rain.",
+     "o": [
+      "began",
+      "was beginning",
+      "has begun",
+      "begins"
+     ],
+     "a": 0,
+     "steps": [
+      "A sudden main event interrupting the background → simple past."
+     ],
+     "id": "eg.tense.narrative.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) When I reached / (B) the hall, the speech / (C) already ended. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "The speech ended earlier → “had already ended”."
+     ],
+     "keep": true,
+     "id": "eg.tense.narrative.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: By then, everyone ____ home.",
+     "o": [
+      "had gone",
+      "has gone",
+      "goes",
+      "is going"
+     ],
+     "a": 0,
+     "steps": [
+      "“By then” marks a past point → past perfect."
+     ],
+     "id": "eg.tense.narrative.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Last night I (have watched) a documentary about whales.",
+     "o": [
+      "watched",
+      "had watched",
+      "was watch",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“Last night” → simple past."
+     ],
+     "keep": true,
+     "id": "eg.tense.narrative.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “The sun was setting, and the fishermen were pulling in their nets,” the past continuous is used to …",
+     "o": [
+      "set the background scene",
+      "show a completed series of actions",
+      "show the earlier of two actions",
+      "show a habit in the present"
+     ],
+     "a": 0,
+     "steps": [
+      "Actions in progress describe the scene of a story."
+     ],
+     "id": "eg.tense.narrative.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She was exhausted that evening. She ____ in the fields since dawn.",
+     "o": [
+      "had been working",
+      "has been working",
+      "works",
+      "is working"
+     ],
+     "a": 0,
+     "steps": [
+      "An earlier activity lasting up to a past point explains the past state."
+     ],
+     "id": "eg.tense.narrative.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The boy / (B) ran into the street / (C) and a car almost hits him. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Keep the narrative in the past: “almost hit him”."
+     ],
+     "keep": true,
+     "id": "eg.tense.narrative.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ him yesterday, but he didn’t recognise me.",
+     "o": [
+      "saw",
+      "have seen",
+      "had seen",
+      "see"
+     ],
+     "a": 0,
+     "steps": [
+      "“yesterday” → simple past."
+     ],
+     "id": "eg.tense.narrative.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We arrived at the hotel, ____ our bags and went straight to the beach.",
+     "o": [
+      "unpacked",
+      "had been unpacking",
+      "have unpacked",
+      "unpack"
+     ],
+     "a": 0,
+     "steps": [
+      "A sequence of main events → simple past."
+     ],
+     "id": "eg.tense.narrative.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence:",
+     "o": [
+      "I finished school in 2010 and then went to university.",
+      "I have finished school in 2010 and then went to university.",
+      "I had finished school in 2010 and then go to university.",
+      "I finish school in 2010 and then went to university."
+     ],
+     "a": 0,
+     "steps": [
+      "Two events in order at a stated time → simple past for both."
+     ],
+     "id": "eg.tense.narrative.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ana arrived at the party at nine. Ken ____ an hour earlier, so they didn’t meet.",
+     "o": [
+      "had left",
+      "has left",
+      "leaves",
+      "is leaving"
+     ],
+     "a": 0,
+     "steps": [
+      "A flashback to an earlier event → past perfect."
+     ],
+     "id": "eg.tense.narrative.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Yesterday / (B) I go / (C) to the market with Lina. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Yesterday” → “went”."
+     ],
+     "keep": true,
+     "id": "eg.tense.narrative.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ the time the firefighters arrived, the house had burnt down.",
+     "o": [
+      "By",
+      "Until",
+      "Since",
+      "For"
+     ],
+     "a": 0,
+     "steps": [
+      "“By the time” + simple past, with the past perfect in the main clause."
+     ],
+     "id": "eg.tense.narrative.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which time expression goes with the simple past, not the present perfect?",
+     "o": [
+      "the day before yesterday",
+      "since Monday",
+      "so far",
+      "yet"
+     ],
+     "a": 0,
+     "steps": [
+      "A definite finished time → simple past."
+     ],
+     "id": "eg.tense.narrative.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He ____ in London in 1998.",
+     "o": [
+      "was born",
+      "has been born",
+      "had born",
+      "is born"
+     ],
+     "a": 0,
+     "steps": [
+      "A dated past event; “be born” is passive."
+     ],
+     "id": "eg.tense.narrative.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) As soon as / (B) the bell rang, / (C) the students rush out. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Past narrative → “rushed out”."
+     ],
+     "keep": true,
+     "id": "eg.tense.narrative.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The concert (has ended) at midnight, and we took a taxi home.",
+     "o": [
+      "ended",
+      "had been ending",
+      "ends",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“at midnight” is a stated past time in a narrative → simple past."
+     ],
+     "keep": true,
+     "id": "eg.tense.narrative.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: When I was young, my family ____ to the seaside every August.",
+     "o": [
+      "went",
+      "has gone",
+      "goes",
+      "had gone"
+     ],
+     "a": 0,
+     "steps": [
+      "A past habit in a finished period → simple past (or used to/would)."
+     ],
+     "id": "eg.tense.narrative.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) After she / (B) had finished dinner, / (C) she watches the news. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Keep the sequence in the past: “she watched the news”."
+     ],
+     "keep": true,
+     "id": "eg.tense.narrative.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I met Leo in 2015. Before that, I ____ him only online.",
+     "o": [
+      "had known",
+      "have known",
+      "know",
+      "was knowing"
+     ],
+     "a": 0,
+     "steps": [
+      "“Before that” points back from a past time → past perfect; “know” is stative."
+     ],
+     "id": "eg.tense.narrative.23"
+    }
+   ]
+  },
+  "eg.tense.pastmix": {
+   "concept": "eg.tense.pastmix",
+   "title": "Choosing the right past tense",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ my homework when my friend called.",
+     "o": [
+      "was doing",
+      "did",
+      "have done",
+      "do"
+     ],
+     "a": 0,
+     "steps": [
+      "Activity in progress, interrupted by the call → past continuous."
+     ],
+     "id": "eg.tense.pastmix.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: When I arrived, the meeting ____.",
+     "o": [
+      "had already started",
+      "already starts",
+      "has already started",
+      "is already starting"
+     ],
+     "a": 0,
+     "steps": [
+      "Earlier of two past actions → past perfect."
+     ],
+     "id": "eg.tense.pastmix.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I / (B) have seen / (C) her at the station yesterday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“yesterday” → simple past: “saw”."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastmix.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He ____ in Berlin for two years before he moved to Vienna.",
+     "o": [
+      "had lived",
+      "has lived",
+      "lives",
+      "is living"
+     ],
+     "a": 0,
+     "steps": [
+      "A period completed before another past event → past perfect."
+     ],
+     "id": "eg.tense.pastmix.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: She (didn’t came) to the meeting.",
+     "o": [
+      "didn’t come",
+      "hadn’t came",
+      "not came",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "didn’t + base form."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastmix.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: While I ____ along the road, I saw an old friend.",
+     "o": [
+      "was walking",
+      "have walked",
+      "walk",
+      "had walked"
+     ],
+     "a": 0,
+     "steps": [
+      "“While” + long action in progress."
+     ],
+     "id": "eg.tense.pastmix.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) They had / (B) been working / (C) for six hours when the alarm rang. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "had been + V-ing + duration up to a past point – correct."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastmix.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We ____ each other since we were children.",
+     "o": [
+      "have known",
+      "knew",
+      "had been knowing",
+      "are knowing"
+     ],
+     "a": 0,
+     "steps": [
+      "A situation lasting till now with “since” → present perfect; “know” is stative."
+     ],
+     "id": "eg.tense.pastmix.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Hardly / (B) had we started / (C) than it began to snow. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“Hardly … when”: “when it began to snow”."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastmix.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ to the dentist twice last month.",
+     "o": [
+      "went",
+      "have been",
+      "had been going",
+      "go"
+     ],
+     "a": 0,
+     "steps": [
+      "“last month” is finished → simple past."
+     ],
+     "id": "eg.tense.pastmix.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence:",
+     "o": [
+      "When I was a child, I used to walk to school.",
+      "When I was a child, I was used to walk to school.",
+      "When I was a child, I use to walk to school.",
+      "When I have been a child, I used to walk to school."
+     ],
+     "a": 0,
+     "steps": [
+      "Past habit → used to + V1; “When I was a child” → simple past."
+     ],
+     "id": "eg.tense.pastmix.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: When we reached the platform, the train (already left).",
+     "o": [
+      "had already left",
+      "has already left",
+      "was already leaving",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The train left before we reached → past perfect."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastmix.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken said that he ____ ill the previous day.",
+     "o": [
+      "had been",
+      "has been",
+      "is",
+      "will be"
+     ],
+     "a": 0,
+     "steps": [
+      "Reported speech with “the previous day” → backshift to the past perfect."
+     ],
+     "id": "eg.tense.pastmix.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The children / (B) were playing / (C) in the park when it starts to rain. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Past context → “when it started to rain”."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastmix.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: How long ____ you ____ before the bus came?",
+     "o": [
+      "had … been waiting",
+      "have … been waiting",
+      "are … waiting",
+      "do … wait"
+     ],
+     "a": 0,
+     "steps": [
+      "Duration up to a past moment → past perfect continuous."
+     ],
+     "id": "eg.tense.pastmix.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the tense of the first verb: “I was reading when the lights went out.”",
+     "o": [
+      "Past continuous",
+      "Simple past",
+      "Past perfect",
+      "Present continuous"
+     ],
+     "a": 0,
+     "steps": [
+      "“was reading” = was + V-ing."
+     ],
+     "id": "eg.tense.pastmix.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Lina ____ the news before I told her.",
+     "o": [
+      "had already heard",
+      "has already heard",
+      "already hears",
+      "is already hearing"
+     ],
+     "a": 0,
+     "steps": [
+      "Hearing came before my telling → past perfect."
+     ],
+     "id": "eg.tense.pastmix.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He / (B) didn’t knew / (C) anyone at the party. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "didn’t + base form: “didn’t know”."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastmix.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: No sooner ____ the shop opened than a crowd rushed in.",
+     "o": [
+      "had",
+      "has",
+      "did",
+      "is"
+     ],
+     "a": 0,
+     "steps": [
+      "“No sooner had … than” with the past participle “opened”."
+     ],
+     "id": "eg.tense.pastmix.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: My father ____ smoke, but he gave up ten years ago.",
+     "o": [
+      "used to",
+      "is used to",
+      "was used to",
+      "would to"
+     ],
+     "a": 0,
+     "steps": [
+      "A past habit that stopped → used to + V1."
+     ],
+     "id": "eg.tense.pastmix.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I / (B) was knowing / (C) the answer, but I kept quiet. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“know” is stative → “I knew”."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastmix.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: By the time we got to the cinema, the film ____ for twenty minutes.",
+     "o": [
+      "had been running",
+      "has been running",
+      "was run",
+      "runs"
+     ],
+     "a": 0,
+     "steps": [
+      "Duration up to a past point → past perfect continuous."
+     ],
+     "id": "eg.tense.pastmix.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Sara (has left) the company in 2021.",
+     "o": [
+      "left",
+      "had been leaving",
+      "leaves",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“in 2021” → simple past."
+     ],
+     "keep": true,
+     "id": "eg.tense.pastmix.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The phone rang while I ____ a shower, so I missed the call.",
+     "o": [
+      "was taking",
+      "have taken",
+      "had taken",
+      "take"
+     ],
+     "a": 0,
+     "steps": [
+      "The shower was in progress when the phone rang."
+     ],
+     "id": "eg.tense.pastmix.24"
+    }
+   ]
+  }
+ }
+}

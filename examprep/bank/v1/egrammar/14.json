@@ -1,0 +1,2629 @@
+{
+ "chapter": "egrammar/14",
+ "title": "Prepositions",
+ "concepts": {
+  "eg.prep.time": {
+   "concept": "eg.prep.time",
+   "title": "Prepositions of time",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The meeting starts ____ 9 o’clock.",
+     "o": [
+      "at",
+      "on",
+      "in",
+      "since"
+     ],
+     "a": 0,
+     "steps": [
+      "Clock times take <i>at</i>."
+     ],
+     "id": "eg.prep.time.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Priya was born ____ 12 May 2001.",
+     "o": [
+      "on",
+      "in",
+      "at",
+      "by"
+     ],
+     "a": 0,
+     "steps": [
+      "Dates and days take <i>on</i>."
+     ],
+     "id": "eg.prep.time.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The shop opens early ____ the morning.",
+     "o": [
+      "in",
+      "on",
+      "at",
+      "since"
+     ],
+     "a": 0,
+     "steps": [
+      "Parts of the day: <i>in the morning / afternoon / evening</i>."
+     ],
+     "id": "eg.prep.time.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Tom has lived in Berlin ____ 2015.",
+     "o": [
+      "since",
+      "for",
+      "from",
+      "by"
+     ],
+     "a": 0,
+     "steps": [
+      "A starting point with the present perfect takes <i>since</i>."
+     ],
+     "id": "eg.prep.time.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She has been waiting ____ two hours.",
+     "o": [
+      "for",
+      "since",
+      "from",
+      "by"
+     ],
+     "a": 0,
+     "steps": [
+      "A length of time takes <i>for</i>."
+     ],
+     "id": "eg.prep.time.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Please submit the form ____ Friday at the latest.",
+     "o": [
+      "by",
+      "until",
+      "since",
+      "during"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>By</i> = not later than (a one-time action with a deadline)."
+     ],
+     "id": "eg.prep.time.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I will wait here ____ you come back.",
+     "o": [
+      "until",
+      "by",
+      "since",
+      "during"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Until</i> = the action continues up to that point."
+     ],
+     "id": "eg.prep.time.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He fell asleep ____ the lecture.",
+     "o": [
+      "during",
+      "for",
+      "since",
+      "within"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>During</i> + a noun naming an event = at some time in the course of it."
+     ],
+     "id": "eg.prep.time.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The results will be announced ____ a week.",
+     "o": [
+      "within",
+      "since",
+      "during",
+      "by"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Within a week</i> = before a week has passed."
+     ],
+     "id": "eg.prep.time.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I have known / (B) Omar since / (C) ten years. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Ten years</i> is a period, so use <i>for</i>: “known Omar for ten years”."
+     ],
+     "keep": true,
+     "id": "eg.prep.time.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We will meet / (B) on next Monday / (C) at the station. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "No preposition before <i>next, last, this, every</i>: “next Monday”."
+     ],
+     "keep": true,
+     "id": "eg.prep.time.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The train leaves / (B) at midnight / (C) on Sunday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>At midnight</i> (a point in time) and <i>on Sunday</i> (a day) are both correct."
+     ],
+     "keep": true,
+     "id": "eg.prep.time.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She has been ill / (B) from last week / (C) and cannot work. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Present perfect + starting point: <i>since last week</i>."
+     ],
+     "keep": true,
+     "id": "eg.prep.time.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Owls hunt (in night).",
+     "o": [
+      "at night",
+      "on night",
+      "at the night",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The fixed phrase is <i>at night</i> (but <i>in the morning</i>)."
+     ],
+     "keep": true,
+     "id": "eg.prep.time.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The office is closed ____ Christmas Day.",
+     "o": [
+      "on",
+      "in",
+      "at",
+      "by"
+     ],
+     "a": 0,
+     "steps": [
+      "A particular day takes <i>on</i>, even a holiday."
+     ],
+     "id": "eg.prep.time.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leaves fall ____ autumn.",
+     "o": [
+      "in",
+      "on",
+      "at",
+      "by"
+     ],
+     "a": 0,
+     "steps": [
+      "Seasons, months and years take <i>in</i>."
+     ],
+     "id": "eg.prep.time.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He will finish the work (until) tomorrow.",
+     "o": [
+      "by",
+      "since",
+      "during",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A deadline for a completed action takes <i>by</i>."
+     ],
+     "keep": true,
+     "id": "eg.prep.time.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) They stayed in Rome / (B) during three weeks / (C) last summer. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A length of time takes <i>for</i>: “for three weeks”."
+     ],
+     "keep": true,
+     "id": "eg.prep.time.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The library is open ____ Monday to Saturday.",
+     "o": [
+      "from",
+      "since",
+      "by",
+      "during"
+     ],
+     "a": 0,
+     "steps": [
+      "A range of time: <i>from … to / until …</i>."
+     ],
+     "id": "eg.prep.time.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "I will see you next week.",
+      "I will see you on next week.",
+      "I will see you in next week.",
+      "I will see you at next week."
+     ],
+     "a": 0,
+     "steps": [
+      "No preposition before <i>next</i>."
+     ],
+     "id": "eg.prep.time.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken was born ____ the morning of 3 March.",
+     "o": [
+      "on",
+      "in",
+      "at",
+      "by"
+     ],
+     "a": 0,
+     "steps": [
+      "A particular morning (of a date) takes <i>on</i>: “on the morning of 3 March”."
+     ],
+     "id": "eg.prep.time.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I’ll be back ____ ten minutes.",
+     "o": [
+      "in",
+      "since",
+      "by",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>In</i> + period = after that period from now."
+     ],
+     "id": "eg.prep.time.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Sara will stay / (B) with us by / (C) the end of June. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The stay continues up to that point: <i>until the end of June</i>."
+     ],
+     "keep": true,
+     "id": "eg.prep.time.23"
+    }
+   ]
+  },
+  "eg.prep.place": {
+   "concept": "eg.prep.place",
+   "title": "Prepositions of place and movement",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She walked ____ the room and sat down.",
+     "o": [
+      "into",
+      "at",
+      "on",
+      "between"
+     ],
+     "a": 0,
+     "steps": [
+      "Movement from outside to inside takes <i>into</i>."
+     ],
+     "id": "eg.prep.place.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Divide the sweets ____ the two children.",
+     "o": [
+      "between",
+      "among",
+      "within",
+      "across"
+     ],
+     "a": 0,
+     "steps": [
+      "Two people or things take <i>between</i>."
+     ],
+     "id": "eg.prep.place.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There was a cottage hidden ____ the trees.",
+     "o": [
+      "among",
+      "between",
+      "besides",
+      "across"
+     ],
+     "a": 0,
+     "steps": [
+      "Surrounded by a group of many things: <i>among</i>."
+     ],
+     "id": "eg.prep.place.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The children swam ____ the river to the other bank.",
+     "o": [
+      "across",
+      "through",
+      "among",
+      "into"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Across</i> = from one side of a surface or line to the other."
+     ],
+     "id": "eg.prep.place.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The train went ____ a long tunnel.",
+     "o": [
+      "through",
+      "across",
+      "among",
+      "onto"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Through</i> = in at one end and out at the other of an enclosed space."
+     ],
+     "id": "eg.prep.place.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ English, she speaks French and German.",
+     "o": [
+      "Besides",
+      "Beside",
+      "Among",
+      "Between"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Besides</i> = in addition to."
+     ],
+     "id": "eg.prep.place.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Come and sit ____ me.",
+     "o": [
+      "beside",
+      "besides",
+      "among",
+      "across"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Beside</i> = next to."
+     ],
+     "id": "eg.prep.place.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Beside being / (B) a good singer, she / (C) is also a fine dancer. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "“In addition to” is <i>besides</i>: “Besides being a good singer”."
+     ],
+     "keep": true,
+     "id": "eg.prep.place.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Sara arrived / (B) to the airport / (C) at noon. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Arrive</i> takes <i>at</i> (a place) or <i>in</i> (a city/country), never <i>to</i>."
+     ],
+     "keep": true,
+     "id": "eg.prep.place.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) There is a clock / (B) in the wall / (C) above the door. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A surface takes <i>on</i>: “on the wall”."
+     ],
+     "keep": true,
+     "id": "eg.prep.place.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The ball rolled / (B) onto the road / (C) and a car stopped. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Onto</i> = movement to a surface – correct."
+     ],
+     "keep": true,
+     "id": "eg.prep.place.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We met ____ the bus stop.",
+     "o": [
+      "at",
+      "in",
+      "on",
+      "into"
+     ],
+     "a": 0,
+     "steps": [
+      "A point or meeting place takes <i>at</i>."
+     ],
+     "id": "eg.prep.place.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Maya lives ____ Paris.",
+     "o": [
+      "in",
+      "at",
+      "on",
+      "into"
+     ],
+     "a": 0,
+     "steps": [
+      "Cities and countries take <i>in</i>."
+     ],
+     "id": "eg.prep.place.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo is sitting ____ the bus, near the window.",
+     "o": [
+      "on",
+      "at",
+      "into",
+      "between"
+     ],
+     "a": 0,
+     "steps": [
+      "Public transport you can walk in: <i>on the bus / train / plane</i>."
+     ],
+     "id": "eg.prep.place.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He distributed / (B) the books between / (C) all the students of the class. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A whole group (all the students) takes <i>among</i>."
+     ],
+     "keep": true,
+     "id": "eg.prep.place.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The car drove slowly (across) the dark tunnel.",
+     "o": [
+      "through",
+      "among",
+      "between",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "An enclosed space like a tunnel takes <i>through</i>."
+     ],
+     "keep": true,
+     "id": "eg.prep.place.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The book is ____ the table.",
+     "o": [
+      "on",
+      "in",
+      "at",
+      "into"
+     ],
+     "a": 0,
+     "steps": [
+      "Resting on a surface: <i>on</i>."
+     ],
+     "id": "eg.prep.place.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She lives at 14 Park Road.",
+      "She lives in 14 Park Road.",
+      "She lives on 14 Park Road.",
+      "She lives into 14 Park Road."
+     ],
+     "a": 0,
+     "steps": [
+      "An exact address (with a house number) takes <i>at</i>."
+     ],
+     "id": "eg.prep.place.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The village lies ____ two hills.",
+     "o": [
+      "between",
+      "among",
+      "across",
+      "besides"
+     ],
+     "a": 0,
+     "steps": [
+      "Two things take <i>between</i>."
+     ],
+     "id": "eg.prep.place.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The children ran / (B) between the crowd / (C) to find their mother. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A crowd is a mass, not two things: “through / among the crowd”."
+     ],
+     "keep": true,
+     "id": "eg.prep.place.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The students are ____ school until 3 p.m.",
+     "o": [
+      "at",
+      "on",
+      "into",
+      "across"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>At school / at work / at home</i> = at the place for its purpose."
+     ],
+     "id": "eg.prep.place.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: There were many famous people (between) the guests.",
+     "o": [
+      "among",
+      "across",
+      "beside",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "One of a large group: <i>among</i>."
+     ],
+     "keep": true,
+     "id": "eg.prep.place.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Omar was standing ____ the door, waiting to come in.",
+     "o": [
+      "at",
+      "into",
+      "among",
+      "across"
+     ],
+     "a": 0,
+     "steps": [
+      "A point of position: <i>at the door</i>."
+     ],
+     "id": "eg.prep.place.23"
+    }
+   ]
+  },
+  "eg.prep.adj": {
+   "concept": "eg.prep.adj",
+   "title": "Fixed prepositions after adjectives",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ana is afraid ____ dogs.",
+     "o": [
+      "of",
+      "from",
+      "with",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "The fixed phrase is <i>afraid of</i>."
+     ],
+     "id": "eg.prep.adj.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken is very good ____ maths.",
+     "o": [
+      "at",
+      "in",
+      "on",
+      "with"
+     ],
+     "a": 0,
+     "steps": [
+      "Skill takes <i>good at / bad at</i>."
+     ],
+     "id": "eg.prep.adj.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Priya is / (B) senior than me / (C) in the company. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Latin comparatives (senior, junior, superior, inferior, prior) take <i>to</i>: “senior to me”."
+     ],
+     "keep": true,
+     "id": "eg.prep.adj.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This cloth / (B) is superior than / (C) that one. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Superior</i> takes <i>to</i>, not <i>than</i>."
+     ],
+     "keep": true,
+     "id": "eg.prep.adj.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He is capable ____ doing the job alone.",
+     "o": [
+      "of",
+      "to",
+      "for",
+      "in"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Capable of</i> + noun / -ing."
+     ],
+     "id": "eg.prep.adj.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Lina is junior ____ her sister by three years.",
+     "o": [
+      "to",
+      "than",
+      "from",
+      "of"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Junior to</i>, like <i>senior to</i>."
+     ],
+     "id": "eg.prep.adj.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The town is famous ____ its old bridge.",
+     "o": [
+      "for",
+      "of",
+      "by",
+      "with"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Famous for</i> the thing that makes it known."
+     ],
+     "id": "eg.prep.adj.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Your phone is similar ____ mine.",
+     "o": [
+      "to",
+      "with",
+      "from",
+      "as"
+     ],
+     "a": 0,
+     "steps": [
+      "The fixed phrase is <i>similar to</i>."
+     ],
+     "id": "eg.prep.adj.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Sara is / (B) very fond about / (C) classical music. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The fixed phrase is <i>fond of</i>."
+     ],
+     "keep": true,
+     "id": "eg.prep.adj.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Tom was absent / (B) in class / (C) yesterday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Absent from</i>: “absent from class”."
+     ],
+     "keep": true,
+     "id": "eg.prep.adj.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Are you aware ____ the new rules?",
+     "o": [
+      "of",
+      "about",
+      "with",
+      "for"
+     ],
+     "a": 0,
+     "steps": [
+      "The fixed phrase is <i>aware of</i>."
+     ],
+     "id": "eg.prep.adj.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The manager is responsible ____ the whole team.",
+     "o": [
+      "for",
+      "of",
+      "on",
+      "with"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Responsible for</i> people or tasks in your care."
+     ],
+     "id": "eg.prep.adj.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She is interested ____ learning Japanese.",
+     "o": [
+      "in",
+      "on",
+      "for",
+      "about"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Interested in</i> + noun / -ing."
+     ],
+     "id": "eg.prep.adj.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He is / (B) accustomed to work / (C) late at night. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Here <i>to</i> is a preposition, so the gerund follows: “accustomed to working”."
+     ],
+     "keep": true,
+     "id": "eg.prep.adj.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The jar is full ____ coins.",
+     "o": [
+      "of",
+      "with",
+      "from",
+      "by"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Full of</i> (but <i>filled with</i>)."
+     ],
+     "id": "eg.prep.adj.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He was found guilty (for) theft.",
+     "o": [
+      "of",
+      "in",
+      "with",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The fixed phrase is <i>guilty of</i>."
+     ],
+     "keep": true,
+     "id": "eg.prep.adj.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Omar is married ____ a doctor.",
+     "o": [
+      "to",
+      "with",
+      "by",
+      "for"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Married to</i> a person (but the verb <i>marry</i> takes no preposition)."
+     ],
+     "id": "eg.prep.adj.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Your answer / (B) is quite different / (C) from mine. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Different from</i> is the standard form – correct."
+     ],
+     "keep": true,
+     "id": "eg.prep.adj.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The students are eligible ____ the scholarship.",
+     "o": [
+      "for",
+      "to",
+      "of",
+      "in"
+     ],
+     "a": 0,
+     "steps": [
+      "The fixed phrase is <i>eligible for</i>."
+     ],
+     "id": "eg.prep.adj.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She felt / (B) ashamed for / (C) her rude behaviour. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The fixed phrase is <i>ashamed of</i>."
+     ],
+     "keep": true,
+     "id": "eg.prep.adj.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We are proud ____ our team.",
+     "o": [
+      "of",
+      "for",
+      "with",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "The fixed phrase is <i>proud of</i>."
+     ],
+     "id": "eg.prep.adj.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I am tired ____ hearing the same excuses.",
+     "o": [
+      "of",
+      "to",
+      "at",
+      "on"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Tired of</i> = fed up with."
+     ],
+     "id": "eg.prep.adj.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "He is addicted to video games.",
+      "He is addicted with video games.",
+      "He is addicted for video games.",
+      "He is addicted of video games."
+     ],
+     "a": 0,
+     "steps": [
+      "The fixed phrase is <i>addicted to</i>."
+     ],
+     "id": "eg.prep.adj.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This plan is preferable ____ the old one.",
+     "o": [
+      "to",
+      "than",
+      "with",
+      "from"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Preferable</i> takes <i>to</i>, never <i>than</i>."
+     ],
+     "id": "eg.prep.adj.24"
+    }
+   ]
+  },
+  "eg.prep.verb": {
+   "concept": "eg.prep.verb",
+   "title": "Fixed prepositions after verbs",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: All staff must comply ____ the safety rules.",
+     "o": [
+      "with",
+      "to",
+      "by",
+      "on"
+     ],
+     "a": 0,
+     "steps": [
+      "The fixed phrase is <i>comply with</i>."
+     ],
+     "id": "eg.prep.verb.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The success of the plan depends ____ teamwork.",
+     "o": [
+      "on",
+      "of",
+      "from",
+      "with"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Depend on / upon</i>."
+     ],
+     "id": "eg.prep.verb.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She insisted ____ paying the bill.",
+     "o": [
+      "on",
+      "to",
+      "for",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Insist on</i> + -ing."
+     ],
+     "id": "eg.prep.verb.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The team consists ____ eleven players.",
+     "o": [
+      "of",
+      "in",
+      "with",
+      "from"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Consist of</i> = be made up of."
+     ],
+     "id": "eg.prep.verb.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Everyone must abide ____ the decision of the judges.",
+     "o": [
+      "by",
+      "with",
+      "to",
+      "on"
+     ],
+     "a": 0,
+     "steps": [
+      "The fixed phrase is <i>abide by</i>."
+     ],
+     "id": "eg.prep.verb.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He was accused ____ stealing the money.",
+     "o": [
+      "of",
+      "with",
+      "for",
+      "about"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Accuse someone of</i> something."
+     ],
+     "id": "eg.prep.verb.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The police charged him ____ fraud.",
+     "o": [
+      "with",
+      "of",
+      "for",
+      "on"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Charge someone with</i> a crime."
+     ],
+     "id": "eg.prep.verb.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He insisted / (B) to go / (C) with us. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Insist on</i> + -ing: “insisted on going”."
+     ],
+     "keep": true,
+     "id": "eg.prep.verb.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The house / (B) consists with / (C) five rooms. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Consist of</i>: “consists of five rooms”."
+     ],
+     "keep": true,
+     "id": "eg.prep.verb.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She was accused / (B) for cheating / (C) in the exam. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Accused of</i>: “accused of cheating”."
+     ],
+     "keep": true,
+     "id": "eg.prep.verb.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I look forward / (B) to meet you / (C) next week. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "In <i>look forward to</i>, <i>to</i> is a preposition: “to meeting you”."
+     ],
+     "keep": true,
+     "id": "eg.prep.verb.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Please refrain / (B) from smoking / (C) in this area. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Refrain from</i> + -ing – correct."
+     ],
+     "keep": true,
+     "id": "eg.prep.verb.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We congratulated Maya ____ her promotion.",
+     "o": [
+      "on",
+      "to",
+      "at",
+      "with"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Congratulate someone on</i> something."
+     ],
+     "id": "eg.prep.verb.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You can rely ____ Tom; he never lets anyone down.",
+     "o": [
+      "on",
+      "at",
+      "to",
+      "in"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Rely on / upon</i>."
+     ],
+     "id": "eg.prep.verb.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He objected (to be) treated like a child.",
+     "o": [
+      "to being",
+      "for being",
+      "on being",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Object to</i> + -ing; here <i>to</i> is a preposition."
+     ],
+     "keep": true,
+     "id": "eg.prep.verb.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Heavy rain prevented us ____ going out.",
+     "o": [
+      "from",
+      "to",
+      "of",
+      "against"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Prevent someone from</i> + -ing."
+     ],
+     "id": "eg.prep.verb.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He apologised / (B) me for / (C) being late. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Apologise to</i> a person <i>for</i> a thing: “apologised to me for”."
+     ],
+     "keep": true,
+     "id": "eg.prep.verb.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Do you believe ____ ghosts?",
+     "o": [
+      "in",
+      "on",
+      "to",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Believe in</i> = believe that something exists."
+     ],
+     "id": "eg.prep.verb.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The new law deprives people (from) their right to protest.",
+     "o": [
+      "of",
+      "with",
+      "off",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Deprive someone of</i> something."
+     ],
+     "keep": true,
+     "id": "eg.prep.verb.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Please listen ____ the instructions carefully.",
+     "o": [
+      "to",
+      "at",
+      "on",
+      "with"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Listen to</i> (but <i>hear</i> with no preposition)."
+     ],
+     "id": "eg.prep.verb.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She succeeded ____ passing the exam.",
+     "o": [
+      "in",
+      "for",
+      "on",
+      "to"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Succeed in</i> + -ing."
+     ],
+     "id": "eg.prep.verb.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The judge / (B) charged him of / (C) murder. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Charge with</i> a crime (<i>accuse of</i>): “charged him with murder”."
+     ],
+     "keep": true,
+     "id": "eg.prep.verb.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It is hard to cope ____ so much pressure.",
+     "o": [
+      "with",
+      "to",
+      "by",
+      "of"
+     ],
+     "a": 0,
+     "steps": [
+      "The fixed phrase is <i>cope with</i>."
+     ],
+     "id": "eg.prep.verb.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken confided ____ his best friend.",
+     "o": [
+      "in",
+      "at",
+      "with",
+      "on"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Confide in</i> someone = trust them with a secret."
+     ],
+     "id": "eg.prep.verb.24"
+    }
+   ]
+  },
+  "eg.prep.noun": {
+   "concept": "eg.prep.noun",
+   "title": "Fixed prepositions after nouns",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She has great respect ____ her teachers.",
+     "o": [
+      "for",
+      "with",
+      "of",
+      "on"
+     ],
+     "a": 0,
+     "steps": [
+      "The noun <i>respect</i> takes <i>for</i>."
+     ],
+     "id": "eg.prep.noun.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He made an apology ____ his rude remarks.",
+     "o": [
+      "for",
+      "of",
+      "on",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>An apology for</i> what you did."
+     ],
+     "id": "eg.prep.noun.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Only managers have access ____ the files.",
+     "o": [
+      "to",
+      "for",
+      "of",
+      "on"
+     ],
+     "a": 0,
+     "steps": [
+      "The noun <i>access</i> takes <i>to</i>."
+     ],
+     "id": "eg.prep.noun.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: What is the reason ____ the delay?",
+     "o": [
+      "for",
+      "of",
+      "on",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Reason for</i> (but <i>cause of</i>)."
+     ],
+     "id": "eg.prep.noun.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There has been an increase ____ prices this year.",
+     "o": [
+      "in",
+      "of",
+      "on",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Increase in</i> the thing that rises; <i>increase of</i> the amount (an increase of 5%)."
+     ],
+     "id": "eg.prep.noun.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Scientists are still looking for a cure ____ the disease.",
+     "o": [
+      "for",
+      "of",
+      "to",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "The noun <i>cure</i> takes <i>for</i>."
+     ],
+     "id": "eg.prep.noun.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) There is / (B) a great demand of / (C) skilled workers. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The noun <i>demand</i> takes <i>for</i>: “a great demand for”."
+     ],
+     "keep": true,
+     "id": "eg.prep.noun.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Smoking has / (B) a bad effect to / (C) your health. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Effect on</i>: “a bad effect on your health”."
+     ],
+     "keep": true,
+     "id": "eg.prep.noun.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The answer / (B) of this question / (C) is simple. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Answer to</i> a question (also <i>key to, solution to, reply to</i>)."
+     ],
+     "keep": true,
+     "id": "eg.prep.noun.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Lack of / (B) sleep can affect / (C) your memory. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "The noun <i>lack</i> takes <i>of</i> – correct."
+     ],
+     "keep": true,
+     "id": "eg.prep.noun.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He has no interest / (B) about politics / (C) at all. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The noun <i>interest</i> takes <i>in</i>."
+     ],
+     "keep": true,
+     "id": "eg.prep.noun.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: We need a solution (of) this problem.",
+     "o": [
+      "to",
+      "at",
+      "with",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The noun <i>solution</i> takes <i>to</i>."
+     ],
+     "keep": true,
+     "id": "eg.prep.noun.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The storm caused serious damage ____ the crops.",
+     "o": [
+      "to",
+      "on",
+      "for",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "The noun <i>damage</i> takes <i>to</i>."
+     ],
+     "id": "eg.prep.noun.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Her attitude ____ her colleagues is friendly.",
+     "o": [
+      "towards",
+      "for",
+      "at",
+      "of"
+     ],
+     "a": 0,
+     "steps": [
+      "The noun <i>attitude</i> takes <i>towards / to</i>."
+     ],
+     "id": "eg.prep.noun.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Thank you for the invitation ____ your wedding.",
+     "o": [
+      "to",
+      "on",
+      "of",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>An invitation to</i> an event."
+     ],
+     "id": "eg.prep.noun.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The government has put a ban ____ plastic bags.",
+     "o": [
+      "on",
+      "to",
+      "for",
+      "of"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>A ban on</i> something (also <i>a tax on</i>)."
+     ],
+     "id": "eg.prep.noun.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: I have no objection (for) your plan.",
+     "o": [
+      "to",
+      "on",
+      "with",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The noun <i>objection</i> takes <i>to</i>."
+     ],
+     "keep": true,
+     "id": "eg.prep.noun.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There is a great need ____ more doctors in rural areas.",
+     "o": [
+      "for",
+      "at",
+      "to",
+      "on"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>A need for</i> something."
+     ],
+     "id": "eg.prep.noun.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She has a good knowledge ____ history.",
+     "o": [
+      "of",
+      "at",
+      "with",
+      "for"
+     ],
+     "a": 0,
+     "steps": [
+      "The noun <i>knowledge</i> takes <i>of</i>."
+     ],
+     "id": "eg.prep.noun.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The cause / (B) for the accident / (C) is still unknown. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Cause of</i> (but <i>reason for</i>): “the cause of the accident”."
+     ],
+     "keep": true,
+     "id": "eg.prep.noun.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There is an exception ____ every rule.",
+     "o": [
+      "to",
+      "of",
+      "for",
+      "in"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>An exception to</i> a rule."
+     ],
+     "id": "eg.prep.noun.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: His reply ____ my letter came quickly.",
+     "o": [
+      "to",
+      "of",
+      "for",
+      "on"
+     ],
+     "a": 0,
+     "steps": [
+      "The noun <i>reply</i> takes <i>to</i>."
+     ],
+     "id": "eg.prep.noun.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She has a lot of sympathy for the victims.",
+      "She has a lot of sympathy on the victims.",
+      "She has a lot of sympathy to the victims.",
+      "She has a lot of sympathy at the victims."
+     ],
+     "a": 0,
+     "steps": [
+      "The noun <i>sympathy</i> takes <i>for</i>."
+     ],
+     "id": "eg.prep.noun.23"
+    }
+   ]
+  },
+  "eg.prep.none": {
+   "concept": "eg.prep.none",
+   "title": "Verbs that take no preposition",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We discussed / (B) about the plan / (C) for two hours. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Discuss</i> takes a direct object: “discussed the plan”."
+     ],
+     "keep": true,
+     "id": "eg.prep.none.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The thief / (B) entered into / (C) the house at night. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Enter</i> a place takes no preposition: “entered the house”."
+     ],
+     "keep": true,
+     "id": "eg.prep.none.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We reached / (B) at the station / (C) just in time. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Reach</i> a place takes no preposition: “reached the station”."
+     ],
+     "keep": true,
+     "id": "eg.prep.none.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The boy / (B) resembles to / (C) his father. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Resemble</i> takes a direct object: “resembles his father”."
+     ],
+     "keep": true,
+     "id": "eg.prep.none.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The army / (B) attacked on / (C) the town at dawn. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The verb <i>attack</i> takes a direct object (the noun is <i>an attack on</i>)."
+     ],
+     "keep": true,
+     "id": "eg.prep.none.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Sara married / (B) with a doctor / (C) last year. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Marry</i> someone – no preposition (but <i>be married to</i>)."
+     ],
+     "keep": true,
+     "id": "eg.prep.none.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The two companies / (B) entered into / (C) an agreement. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Enter into</i> an agreement / a contract / a discussion is correct."
+     ],
+     "keep": true,
+     "id": "eg.prep.none.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Please answer ____ the question.",
+     "o": [
+      "(no preposition)",
+      "to",
+      "for",
+      "on"
+     ],
+     "a": 0,
+     "steps": [
+      "The verb <i>answer</i> takes a direct object (the noun is <i>an answer to</i>)."
+     ],
+     "id": "eg.prep.none.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He (ordered for) a pizza.",
+     "o": [
+      "ordered",
+      "ordered of",
+      "ordered on",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Order</i> something – no preposition."
+     ],
+     "keep": true,
+     "id": "eg.prep.none.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The committee (comprises of) five members.",
+     "o": [
+      "comprises",
+      "comprise of",
+      "is comprising of",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Comprise</i> takes a direct object; only <i>consist</i> takes <i>of</i> (or <i>is comprised of</i>)."
+     ],
+     "keep": true,
+     "id": "eg.prep.none.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo ____ the club last month.",
+     "o": [
+      "joined",
+      "joined to",
+      "joined with",
+      "joined at"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Join</i> a club or group – no preposition."
+     ],
+     "id": "eg.prep.none.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She ____ her mother on the trip.",
+     "o": [
+      "accompanied",
+      "accompanied with",
+      "accompanied to",
+      "accompanied by"
+     ],
+     "a": 0,
+     "steps": [
+      "Active <i>accompany</i> takes a direct object; <i>by</i> belongs only to the passive."
+     ],
+     "id": "eg.prep.none.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He lacks / (B) in confidence / (C) when speaking in public. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The verb <i>lack</i> takes a direct object: “lacks confidence”."
+     ],
+     "keep": true,
+     "id": "eg.prep.none.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The teacher / (B) emphasised on / (C) the need for practice. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Emphasise</i> takes a direct object (the noun is <i>emphasis on</i>)."
+     ],
+     "keep": true,
+     "id": "eg.prep.none.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "We discussed the matter at length.",
+      "We discussed about the matter at length.",
+      "We discussed on the matter at length.",
+      "We discussed over the matter at length."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Discuss</i> takes no preposition."
+     ],
+     "id": "eg.prep.none.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about the budget meeting.",
+     "o": [
+      "We had a long discussion about the budget.",
+      "We had a long discussion the budget.",
+      "We discussed about the budget for long.",
+      "We discussed on the budget for long."
+     ],
+     "a": 0,
+     "steps": [
+      "The noun <i>discussion</i> takes <i>about / on</i>; the verb <i>discuss</i> takes none."
+     ],
+     "id": "eg.prep.none.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The police are (investigating into) the case.",
+     "o": [
+      "investigating",
+      "investigating on",
+      "investigating about",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Investigate</i> takes a direct object (but <i>an investigation into</i>)."
+     ],
+     "keep": true,
+     "id": "eg.prep.none.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: As the car ____ the bridge, it slowed down.",
+     "o": [
+      "approached",
+      "approached to",
+      "approached towards",
+      "approached at"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Approach</i> takes a direct object."
+     ],
+     "id": "eg.prep.none.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Children should / (B) obey to / (C) their parents. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Obey</i> takes a direct object: “obey their parents”."
+     ],
+     "keep": true,
+     "id": "eg.prep.none.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Please (inform to) the manager about the change.",
+     "o": [
+      "inform",
+      "inform about",
+      "inform with",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Inform</i> someone <i>about / of</i> something – no preposition before the person."
+     ],
+     "keep": true,
+     "id": "eg.prep.none.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The climbers ____ the summit at noon.",
+     "o": [
+      "reached",
+      "reached at",
+      "reached to",
+      "arrived"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Reach</i> takes a direct object; <i>arrive</i> would need <i>at</i>."
+     ],
+     "id": "eg.prep.none.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ana requested / (B) for a refund / (C) from the shop. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The verb <i>request</i> takes a direct object (the noun is <i>a request for</i>)."
+     ],
+     "keep": true,
+     "id": "eg.prep.none.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "In which sentence is the preposition after “reach” correct?",
+     "o": [
+      "She reached for the top shelf.",
+      "She reached at the airport.",
+      "She reached to London.",
+      "She reached in Paris."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Reach for</i> = stretch out your hand to take; reaching a place takes no preposition."
+     ],
+     "id": "eg.prep.none.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He (mentioned about) the problem in his speech.",
+     "o": [
+      "mentioned",
+      "mentioned of",
+      "mentioned on",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Mention</i> takes a direct object."
+     ],
+     "keep": true,
+     "id": "eg.prep.none.24"
+    }
+   ]
+  },
+  "eg.prep.pairs": {
+   "concept": "eg.prep.pairs",
+   "title": "Confusing preposition pairs",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The train left exactly ____ time, at 8:00.",
+     "o": [
+      "on",
+      "in",
+      "at",
+      "by"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>On time</i> = at exactly the planned time."
+     ],
+     "id": "eg.prep.pairs.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We reached the theatre just ____ time to see the start of the play.",
+     "o": [
+      "in",
+      "on",
+      "at",
+      "by"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>In time</i> = early enough (to do something)."
+     ],
+     "id": "eg.prep.pairs.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The old man died ____ cancer.",
+     "o": [
+      "of",
+      "by",
+      "with",
+      "for"
+     ],
+     "a": 0,
+     "steps": [
+      "A disease takes <i>die of</i>."
+     ],
+     "id": "eg.prep.pairs.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The soldier died ____ his wounds.",
+     "o": [
+      "from",
+      "by",
+      "with",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "An outside cause such as a wound or injury takes <i>die from</i>."
+     ],
+     "id": "eg.prep.pairs.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Poets often compare life ____ a journey.",
+     "o": [
+      "to",
+      "with",
+      "from",
+      "by"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Compare to</i> = show that one thing is like another (a likeness)."
+     ],
+     "id": "eg.prep.pairs.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The teacher compared my essay ____ Lina’s and found mine was shorter.",
+     "o": [
+      "with",
+      "by",
+      "from",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Compare with</i> = examine two things for similarities and differences."
+     ],
+     "id": "eg.prep.pairs.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I agree ____ you completely.",
+     "o": [
+      "with",
+      "to",
+      "on",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Agree with</i> a person or an opinion."
+     ],
+     "id": "eg.prep.pairs.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The workers agreed ____ the terms offered by the company and returned to work.",
+     "o": [
+      "to",
+      "at",
+      "for",
+      "by"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Agree to</i> a proposal, plan or terms = accept it."
+     ],
+     "id": "eg.prep.pairs.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: After hours of talks, the two sides agreed ____ a date for the next meeting.",
+     "o": [
+      "on",
+      "at",
+      "for",
+      "by"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Agree on</i> = reach a joint decision about something."
+     ],
+     "id": "eg.prep.pairs.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I do not agree / (B) to you / (C) on this point. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A person takes <i>agree with</i>: “agree with you”."
+     ],
+     "keep": true,
+     "id": "eg.prep.pairs.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Please be / (B) on time / (C) for the interview. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>On time</i> = punctual – correct."
+     ],
+     "keep": true,
+     "id": "eg.prep.pairs.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The meeting started / (B) in time, / (C) at exactly ten o’clock. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Exactly at the scheduled time = <i>on time</i>."
+     ],
+     "keep": true,
+     "id": "eg.prep.pairs.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence means “before it was too late”?",
+     "o": [
+      "We got there in time.",
+      "We got there on time.",
+      "We got there at time.",
+      "We got there by time."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>In time</i> = early enough; <i>on time</i> = punctually."
+     ],
+     "id": "eg.prep.pairs.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence means “at exactly the scheduled time”?",
+     "o": [
+      "The flight landed on time.",
+      "The flight landed in time.",
+      "The flight landed at time.",
+      "The flight landed by time."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>On time</i> = according to the timetable."
+     ],
+     "id": "eg.prep.pairs.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She was angry ____ her brother for breaking the vase.",
+     "o": [
+      "with",
+      "on",
+      "to",
+      "for"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Angry with</i> a person."
+     ],
+     "id": "eg.prep.pairs.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He was angry ____ the delay.",
+     "o": [
+      "about",
+      "with",
+      "on",
+      "to"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Angry about / at</i> a thing or situation."
+     ],
+     "id": "eg.prep.pairs.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (In the end of) the film, the hero wins.",
+     "o": [
+      "At the end of",
+      "On the end of",
+      "To the end of",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>At the end of</i> + noun = at the final part; <i>in the end</i> (alone) = finally."
+     ],
+     "keep": true,
+     "id": "eg.prep.pairs.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We waited for hours and, ____, we went home without seeing him.",
+     "o": [
+      "in the end",
+      "at the end",
+      "on the end",
+      "by the end"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>In the end</i> (used alone) = finally, after a long time."
+     ],
+     "id": "eg.prep.pairs.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She differs from her sister in looks.",
+      "She differs with her sister in looks.",
+      "She differs to her sister in looks.",
+      "She differs than her sister in looks."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Differ from</i> = be unlike; <i>differ with</i> = disagree with."
+     ],
+     "id": "eg.prep.pairs.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I agree ____ what you said about the plan.",
+     "o": [
+      "with",
+      "to",
+      "at",
+      "for"
+     ],
+     "a": 0,
+     "steps": [
+      "An opinion or statement takes <i>agree with</i>."
+     ],
+     "id": "eg.prep.pairs.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I met an old friend ____ my way home.",
+     "o": [
+      "on",
+      "in",
+      "at",
+      "by"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>On the way</i> = during the journey."
+     ],
+     "id": "eg.prep.pairs.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Please move – you are ____ the way.",
+     "o": [
+      "in",
+      "on",
+      "at",
+      "by"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>In the way</i> = blocking someone."
+     ],
+     "id": "eg.prep.pairs.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It was hard for her to part ____ her old car.",
+     "o": [
+      "with",
+      "from",
+      "of",
+      "on"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Part with</i> a thing = give it up."
+     ],
+     "id": "eg.prep.pairs.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo was sad to part ____ his friends at the airport.",
+     "o": [
+      "from",
+      "of",
+      "on",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Part from</i> a person = say goodbye and leave."
+     ],
+     "id": "eg.prep.pairs.24"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: That name is familiar ____ me.",
+     "o": [
+      "to",
+      "with",
+      "at",
+      "on"
+     ],
+     "a": 0,
+     "steps": [
+      "Something is <i>familiar to</i> a person."
+     ],
+     "id": "eg.prep.pairs.25"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Are you familiar ____ this software?",
+     "o": [
+      "with",
+      "to",
+      "at",
+      "for"
+     ],
+     "a": 0,
+     "steps": [
+      "A person is <i>familiar with</i> something."
+     ],
+     "id": "eg.prep.pairs.26"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We went to the coast ____ car.",
+     "o": [
+      "by",
+      "in",
+      "on",
+      "with"
+     ],
+     "a": 0,
+     "steps": [
+      "Means of transport without an article: <i>by car / by bus</i> (but <i>in my car</i>)."
+     ],
+     "id": "eg.prep.pairs.27"
+    }
+   ]
+  }
+ }
+}

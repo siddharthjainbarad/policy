@@ -1,0 +1,2524 @@
+{
+ "chapter": "egrammar/3",
+ "title": "Pronouns",
+ "concepts": {
+  "eg.pron.case": {
+   "concept": "eg.pron.case",
+   "title": "Subjective and objective case",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Maya is taller than ____ am.",
+     "o": [
+      "I",
+      "me",
+      "myself",
+      "mine"
+     ],
+     "a": 0,
+     "steps": [
+      "The verb <i>am</i> follows, so the pronoun is its subject: “than I am”. Subjects take the subjective case."
+     ],
+     "id": "eg.pron.case.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo can swim as fast as ____ can.",
+     "o": [
+      "she",
+      "her",
+      "hers",
+      "herself"
+     ],
+     "a": 0,
+     "steps": [
+      "“as she can” – the pronoun is the subject of <i>can</i>, so the subjective form <i>she</i>."
+     ],
+     "id": "eg.pron.case.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Between you and ____, the plan will not work.",
+     "o": [
+      "me",
+      "I",
+      "myself",
+      "mine"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Between</i> is a preposition; both pronouns after it are its objects: “between you and me”."
+     ],
+     "id": "eg.pron.case.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Let him and ____ carry the boxes upstairs.",
+     "o": [
+      "me",
+      "I",
+      "myself",
+      "mine"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Let</i> takes an object: let him, let me – so “let him and me”."
+     ],
+     "id": "eg.pron.case.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The manager asked Tom and I / (B) to check the figures / (C) before noon. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Tom and I</i> is the object of <i>asked</i>; drop “Tom and” to test it: “asked me”. Correct: “asked Tom and me”."
+     ],
+     "keep": true,
+     "id": "eg.pron.case.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Sara and me / (B) went to the market / (C) on Sunday morning. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "The pronoun is part of the subject of <i>went</i>: “Sara and I went”."
+     ],
+     "keep": true,
+     "id": "eg.pron.case.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This book is not mine; / (B) it is her’s, / (C) I think. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Possessive pronouns never take an apostrophe: <i>hers, its, ours, yours, theirs</i>."
+     ],
+     "keep": true,
+     "id": "eg.pron.case.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The teacher gave (we students) a surprise test.",
+     "o": [
+      "us students",
+      "our students",
+      "ourselves students",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The phrase is the (indirect) object of <i>gave</i>, so the objective case: “gave us students a test”."
+     ],
+     "keep": true,
+     "id": "eg.pron.case.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (Us girls) won the relay race.",
+     "o": [
+      "We girls",
+      "Our girls",
+      "Ourselves girls",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The phrase is the subject of <i>won</i>; remove “girls” to test: “We won”."
+     ],
+     "keep": true,
+     "id": "eg.pron.case.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He likes you more than ____ (meaning: more than I like you).",
+     "o": [
+      "I",
+      "me",
+      "mine",
+      "myself"
+     ],
+     "a": 0,
+     "steps": [
+      "The hidden verb is “I like you”, so the pronoun is a subject: “than I”."
+     ],
+     "id": "eg.pron.case.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He likes you more than ____ (meaning: more than he likes me).",
+     "o": [
+      "me",
+      "I",
+      "mine",
+      "myself"
+     ],
+     "a": 0,
+     "steps": [
+      "The hidden clause is “he likes me”, so the pronoun is an object: “than me”.",
+      "After <i>than</i>, the case depends on the verb that is understood."
+     ],
+     "id": "eg.pron.case.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The dog wagged / (B) it’s tail / (C) when Omar came home. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>It’s</i> = it is. The possessive is <i>its</i>, with no apostrophe."
+     ],
+     "keep": true,
+     "id": "eg.pron.case.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The prize was shared between Ana and ____.",
+     "o": [
+      "him",
+      "he",
+      "his",
+      "himself"
+     ],
+     "a": 0,
+     "steps": [
+      "Object of the preposition <i>between</i> → objective case <i>him</i>."
+     ],
+     "id": "eg.pron.case.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Everyone except ____ came to the party.",
+     "o": [
+      "him",
+      "he",
+      "himself",
+      "his"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Except</i> is a preposition, so it takes the objective case."
+     ],
+     "id": "eg.pron.case.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken and ____ are going to the meeting together.",
+     "o": [
+      "I",
+      "me",
+      "myself",
+      "mine"
+     ],
+     "a": 0,
+     "steps": [
+      "Part of the subject of <i>are going</i> → <i>I</i>."
+     ],
+     "id": "eg.pron.case.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Please send / (B) the report to Lina and myself / (C) by Friday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A reflexive pronoun cannot replace a plain object. Correct: “to Lina and me”."
+     ],
+     "keep": true,
+     "id": "eg.pron.case.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "Omar and I were late.",
+      "Omar and me were late.",
+      "Me and Omar were late.",
+      "Myself and Omar were late."
+     ],
+     "a": 0,
+     "steps": [
+      "Subject of <i>were</i> → <i>I</i>; and the other person is named first."
+     ],
+     "id": "eg.pron.case.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Keep this secret between ____.",
+     "o": [
+      "you and me",
+      "you and I",
+      "yourself and me",
+      "you and myself"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Between</i> takes objects: you and <b>me</b>. “Between you and I” is a classic error."
+     ],
+     "id": "eg.pron.case.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: I can run faster than (him can).",
+     "o": [
+      "he can",
+      "his can",
+      "himself can",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The pronoun is the subject of <i>can</i>: “than he can”."
+     ],
+     "keep": true,
+     "id": "eg.pron.case.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: These seats are ours, and those are ____.",
+     "o": [
+      "theirs",
+      "their’s",
+      "theirs’",
+      "them"
+     ],
+     "a": 0,
+     "steps": [
+      "Possessive pronoun <i>theirs</i> – no apostrophe anywhere."
+     ],
+     "id": "eg.pron.case.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Let you and I / (B) finish the work / (C) before we leave. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Let</i> takes the objective case: “Let you and me finish”."
+     ],
+     "keep": true,
+     "id": "eg.pron.case.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the case of the pronoun in italics: The coach praised <i>her</i>.",
+     "o": [
+      "objective",
+      "subjective",
+      "possessive",
+      "reflexive"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Her</i> receives the action of <i>praised</i> – it is the object."
+     ],
+     "id": "eg.pron.case.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The letter was / (B) addressed to / (C) my brother and I. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Object of the preposition <i>to</i>: “my brother and me”."
+     ],
+     "keep": true,
+     "id": "eg.pron.case.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Priya sings / (B) better than / (C) he does. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "“than he does” – <i>he</i> is the subject of <i>does</i>. The sentence is correct."
+     ],
+     "keep": true,
+     "id": "eg.pron.case.24"
+    }
+   ]
+  },
+  "eg.pron.reflex": {
+   "concept": "eg.pron.reflex",
+   "title": "Reflexive and emphatic pronouns",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He availed ____ of the offer.",
+     "o": [
+      "himself",
+      "him",
+      "his",
+      "hisself"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Avail</i> in this sense always takes a reflexive object: avail oneself of something."
+     ],
+     "id": "eg.pron.reflex.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We enjoyed / (B) very much / (C) at the party last night. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Enjoy</i> needs an object; with no other object use a reflexive: “We enjoyed ourselves very much”."
+     ],
+     "keep": true,
+     "id": "eg.pron.reflex.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The children / (B) hurt theirselves / (C) while playing. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Theirselves</i> is not a word. Correct: <i>themselves</i>."
+     ],
+     "keep": true,
+     "id": "eg.pron.reflex.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She prides ____ on her punctuality.",
+     "o": [
+      "herself",
+      "her",
+      "hers",
+      "she"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Pride oneself on</i> – the verb always needs the reflexive."
+     ],
+     "id": "eg.pron.reflex.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Myself and Leo / (B) will present / (C) the report tomorrow. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "A reflexive pronoun cannot be a subject on its own. Correct: “Leo and I will present”."
+     ],
+     "keep": true,
+     "id": "eg.pron.reflex.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: I (feel myself) much better today.",
+     "o": [
+      "feel",
+      "am feeling myself",
+      "felt myself",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Feel</i> + adjective takes no reflexive: “I feel better”."
+     ],
+     "keep": true,
+     "id": "eg.pron.reflex.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the use of the pronoun in italics: The principal <i>herself</i> welcomed the guests.",
+     "o": [
+      "emphatic",
+      "reflexive",
+      "relative",
+      "personal"
+     ],
+     "a": 0,
+     "steps": [
+      "It only adds emphasis; remove it and the sentence is still complete. That makes it emphatic."
+     ],
+     "id": "eg.pron.reflex.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the use of the pronoun in italics: Omar cut <i>himself</i> while shaving.",
+     "o": [
+      "reflexive",
+      "emphatic",
+      "relative",
+      "demonstrative"
+     ],
+     "a": 0,
+     "steps": [
+      "The action passes back to the subject (Omar cut Omar), so it is reflexive; it cannot be removed."
+     ],
+     "id": "eg.pron.reflex.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Lina absented ____ from the meeting without leave.",
+     "o": [
+      "herself",
+      "her",
+      "hers",
+      "she"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Absent oneself from</i> – this verb is always reflexive."
+     ],
+     "id": "eg.pron.reflex.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) They married themselves / (B) in a small ceremony / (C) last spring. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Marry</i> does not take a reflexive: “They married” / “They got married”."
+     ],
+     "keep": true,
+     "id": "eg.pron.reflex.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Maya lives by ____ in a small flat.",
+     "o": [
+      "herself",
+      "her",
+      "hers",
+      "she"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>By oneself</i> = alone. The reflexive is required after <i>by</i> in this idiom."
+     ],
+     "id": "eg.pron.reflex.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ checked every answer before handing in the paper.",
+     "o": [
+      "myself",
+      "me",
+      "mine",
+      "my"
+     ],
+     "a": 0,
+     "steps": [
+      "An emphatic pronoun can stand right after the subject: “I myself checked”."
+     ],
+     "id": "eg.pron.reflex.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) One must not praise / (B) himself / (C) in public. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "In British and exam English, <i>one</i> is followed by <i>oneself</i>, <i>one’s</i>."
+     ],
+     "keep": true,
+     "id": "eg.pron.reflex.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The work was done by (myself and my sister).",
+     "o": [
+      "my sister and me",
+      "my sister and I",
+      "me and my sister",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "After the preposition <i>by</i> use the objective case <i>me</i>, not a reflexive.",
+      "Put the other person first: “my sister and me”."
+     ],
+     "keep": true,
+     "id": "eg.pron.reflex.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The children dressed ____ quickly and ran out.",
+     "o": [
+      "themselves",
+      "theirselves",
+      "them",
+      "their"
+     ],
+     "a": 0,
+     "steps": [
+      "The children dressed the children → reflexive <i>themselves</i>."
+     ],
+     "id": "eg.pron.reflex.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ken acquitted / (B) well / (C) in the interview. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Acquit oneself well</i> (= perform well) needs the reflexive: “Ken acquitted himself well”."
+     ],
+     "keep": true,
+     "id": "eg.pron.reflex.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She concentrated on the task.",
+      "She concentrated herself on the task.",
+      "She concentrated herself the task.",
+      "She herself concentrated herself on the task."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Concentrate</i> is used without a reflexive: concentrate on something."
+     ],
+     "id": "eg.pron.reflex.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You must look after ____, children.",
+     "o": [
+      "yourselves",
+      "yourself",
+      "yourselfs",
+      "themselves"
+     ],
+     "a": 0,
+     "steps": [
+      "Plural <i>you</i> (children) → <i>yourselves</i>."
+     ],
+     "id": "eg.pron.reflex.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The machine switches / (B) itself off / (C) automatically at night. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "The machine switches the machine off → reflexive <i>itself</i> is correct."
+     ],
+     "keep": true,
+     "id": "eg.pron.reflex.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We ____ painted the whole house.",
+     "o": [
+      "ourselves",
+      "ourself",
+      "us",
+      "ours"
+     ],
+     "a": 0,
+     "steps": [
+      "Emphatic plural form is <i>ourselves</i>; <i>ourself</i> is non-standard."
+     ],
+     "id": "eg.pron.reflex.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Priya (prides on) her cooking.",
+     "o": [
+      "prides herself on",
+      "prides her on",
+      "is pride on",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Pride</i> as a verb is always reflexive: pride oneself on."
+     ],
+     "keep": true,
+     "id": "eg.pron.reflex.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about the fall.",
+     "o": [
+      "He hurt himself.",
+      "He hurt hisself.",
+      "He hurt him self.",
+      "He hurt themself."
+     ],
+     "a": 0,
+     "steps": [
+      "The standard form is <i>himself</i>; <i>hisself</i> is incorrect."
+     ],
+     "id": "eg.pron.reflex.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The students / (B) availed of / (C) the free library. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Correct: “availed themselves of the free library”."
+     ],
+     "keep": true,
+     "id": "eg.pron.reflex.23"
+    }
+   ]
+  },
+  "eg.pron.rel": {
+   "concept": "eg.pron.rel",
+   "title": "Relative pronouns: who, whom, whose, which, that",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The woman ____ lives next door is a pilot.",
+     "o": [
+      "who",
+      "whom",
+      "which",
+      "whose"
+     ],
+     "a": 0,
+     "steps": [
+      "The relative pronoun is the subject of <i>lives</i> and refers to a person → <i>who</i>."
+     ],
+     "id": "eg.pron.rel.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The man to ____ I spoke was very helpful.",
+     "o": [
+      "whom",
+      "who",
+      "that",
+      "which"
+     ],
+     "a": 0,
+     "steps": [
+      "After a preposition use <i>whom</i> for people; <i>that</i> can never follow a preposition."
+     ],
+     "id": "eg.pron.rel.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This is the girl ____ bicycle was stolen.",
+     "o": [
+      "whose",
+      "who’s",
+      "whom",
+      "which"
+     ],
+     "a": 0,
+     "steps": [
+      "Possession → <i>whose</i>. <i>Who’s</i> means “who is”."
+     ],
+     "id": "eg.pron.rel.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The train ____ leaves at six is always crowded.",
+     "o": [
+      "which",
+      "who",
+      "whom",
+      "whose"
+     ],
+     "a": 0,
+     "steps": [
+      "Things take <i>which</i> (or <i>that</i>), never <i>who</i>."
+     ],
+     "id": "eg.pron.rel.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) My brother, / (B) that lives in Rome, / (C) is visiting us. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A non-defining clause (between commas) cannot use <i>that</i>: “My brother, who lives in Rome, …”."
+     ],
+     "keep": true,
+     "id": "eg.pron.rel.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The book / (B) what I bought yesterday / (C) is very interesting. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>What</i> cannot follow a noun antecedent. Use <i>that</i> or <i>which</i>."
+     ],
+     "keep": true,
+     "id": "eg.pron.rel.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: All ____ glitters is not gold.",
+     "o": [
+      "that",
+      "what",
+      "who",
+      "whom"
+     ],
+     "a": 0,
+     "steps": [
+      "After <i>all</i> the relative pronoun is <i>that</i>."
+     ],
+     "id": "eg.pron.rel.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He is the only person ____ can help us now.",
+     "o": [
+      "that",
+      "which",
+      "whom",
+      "whose"
+     ],
+     "a": 0,
+     "steps": [
+      "After <i>the only</i>, <i>that</i> is preferred; <i>which</i> is never used for a person, and <i>whom</i> cannot be a subject."
+     ],
+     "id": "eg.pron.rel.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The rider and his horse ____ fell in the race were both unhurt.",
+     "o": [
+      "that",
+      "who",
+      "which",
+      "whom"
+     ],
+     "a": 0,
+     "steps": [
+      "When the antecedent is a person and an animal/thing together, use <i>that</i>."
+     ],
+     "id": "eg.pron.rel.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The house in ____ she was born is now a museum.",
+     "o": [
+      "which",
+      "that",
+      "who",
+      "whom"
+     ],
+     "a": 0,
+     "steps": [
+      "After a preposition: <i>which</i> for things. <i>That</i> cannot follow a preposition."
+     ],
+     "id": "eg.pron.rel.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This is the chair / (B) on that / (C) the cat sleeps. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>That</i> never follows a preposition: “on which the cat sleeps”."
+     ],
+     "keep": true,
+     "id": "eg.pron.rel.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The students / (B) whom passed the test / (C) will get certificates. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The pronoun is the subject of <i>passed</i> → <i>who</i>."
+     ],
+     "keep": true,
+     "id": "eg.pron.rel.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Is this the man ____ you saw at the station?",
+     "o": [
+      "whom",
+      "whose",
+      "which",
+      "what"
+     ],
+     "a": 0,
+     "steps": [
+      "The pronoun is the object of <i>saw</i> and refers to a person → <i>whom</i>."
+     ],
+     "id": "eg.pron.rel.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence uses a non-defining relative clause correctly?",
+     "o": [
+      "Paris, which is the capital of France, is beautiful.",
+      "Paris which is the capital of France, is beautiful.",
+      "Paris, that is the capital of France, is beautiful.",
+      "Paris, what is the capital of France, is beautiful."
+     ],
+     "a": 0,
+     "steps": [
+      "Non-defining clauses take <i>which/who</i> and a comma on both sides."
+     ],
+     "id": "eg.pron.rel.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It is I who ____ responsible for the delay.",
+     "o": [
+      "am",
+      "is",
+      "are",
+      "be"
+     ],
+     "a": 0,
+     "steps": [
+      "The relative pronoun takes the person and number of its antecedent <i>I</i>: “I who am”."
+     ],
+     "id": "eg.pron.rel.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Do you know / (B) the boy who’s father / (C) owns the bakery? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Possession needs <i>whose</i>; <i>who’s</i> = who is."
+     ],
+     "keep": true,
+     "id": "eg.pron.rel.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “The car that I hired broke down”, the relative clause is:",
+     "o": [
+      "defining",
+      "non-defining",
+      "a noun clause",
+      "an adverb clause"
+     ],
+     "a": 0,
+     "steps": [
+      "It tells us which car; without it the meaning is incomplete, and there are no commas."
+     ],
+     "id": "eg.pron.rel.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Sara, ____ you met yesterday, is my cousin.",
+     "o": [
+      "whom",
+      "that",
+      "which",
+      "whose"
+     ],
+     "a": 0,
+     "steps": [
+      "Non-defining clause about a person, object of <i>met</i> → <i>whom</i>. <i>That</i> is not allowed after a comma."
+     ],
+     "id": "eg.pron.rel.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I lost the pen ____ my father had given me.",
+     "o": [
+      "that",
+      "who",
+      "whom",
+      "whose"
+     ],
+     "a": 0,
+     "steps": [
+      "A thing in a defining clause → <i>that</i> (or <i>which</i>)."
+     ],
+     "id": "eg.pron.rel.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The person (to who I gave the keys) has left.",
+     "o": [
+      "to whom I gave the keys",
+      "to which I gave the keys",
+      "to that I gave the keys",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "After a preposition use <i>whom</i> for a person."
+     ],
+     "keep": true,
+     "id": "eg.pron.rel.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She has a dog ____ tail is very long.",
+     "o": [
+      "whose",
+      "which",
+      "who’s",
+      "that"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Whose</i> shows possession for animals and things as well as people."
+     ],
+     "id": "eg.pron.rel.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The scientist / (B) whom we thought was dead / (C) is alive and well. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“we thought” is only an inserted clause; the pronoun is the subject of <i>was</i> → <i>who</i>."
+     ],
+     "keep": true,
+     "id": "eg.pron.rel.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Everything ____ he said was true.",
+     "o": [
+      "that",
+      "what",
+      "who",
+      "whose"
+     ],
+     "a": 0,
+     "steps": [
+      "After <i>everything, nothing, anything, all</i> use <i>that</i>. <i>What</i> already contains its antecedent."
+     ],
+     "id": "eg.pron.rel.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "The keys which I lost were found.",
+      "The keys who I lost were found.",
+      "The keys whom I lost were found.",
+      "The keys what I lost were found."
+     ],
+     "a": 0,
+     "steps": [
+      "Things → <i>which/that</i>."
+     ],
+     "id": "eg.pron.rel.24"
+    }
+   ]
+  },
+  "eg.pron.agree": {
+   "concept": "eg.pron.agree",
+   "title": "Pronoun–antecedent agreement",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Each of the boys must bring ____ own racket.",
+     "o": [
+      "his",
+      "its",
+      "them",
+      "theirs"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Each</i> is singular and the boys are male → <i>his</i>."
+     ],
+     "id": "eg.pron.agree.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: One should keep ____ promises.",
+     "o": [
+      "one’s",
+      "your",
+      "its",
+      "our"
+     ],
+     "a": 0,
+     "steps": [
+      "Once a sentence starts with <i>one</i>, keep to <i>one’s / oneself</i>."
+     ],
+     "id": "eg.pron.agree.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The committee has submitted ____ report.",
+     "o": [
+      "its",
+      "their",
+      "his",
+      "it’s"
+     ],
+     "a": 0,
+     "steps": [
+      "The singular verb <i>has</i> shows the committee acting as one unit, so the pronoun must also be singular: <i>its</i>."
+     ],
+     "id": "eg.pron.agree.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The jury were divided in ____ opinions.",
+     "o": [
+      "their",
+      "its",
+      "his",
+      "it’s"
+     ],
+     "a": 0,
+     "steps": [
+      "The members acted as individuals (plural verb <i>were</i>, “divided”), so <i>their</i>."
+     ],
+     "id": "eg.pron.agree.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) All the players / (B) were told to bring / (C) his own kit. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "The antecedent <i>all the players</i> is plural → <i>their own kit</i>."
+     ],
+     "keep": true,
+     "id": "eg.pron.agree.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) One must do / (B) his duty / (C) to the best of one’s ability. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The sentence mixes <i>one</i> and <i>his</i>; keep to <i>one’s duty</i>."
+     ],
+     "keep": true,
+     "id": "eg.pron.agree.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Either Tom or Leo will lend you ____ bicycle.",
+     "o": [
+      "his",
+      "their",
+      "them",
+      "its"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Either … or</i> refers to only one of the two at a time → singular <i>his</i>."
+     ],
+     "id": "eg.pron.agree.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Neither the manager nor the clerks remembered to lock ____ drawers.",
+     "o": [
+      "their",
+      "his",
+      "its",
+      "her"
+     ],
+     "a": 0,
+     "steps": [
+      "With <i>neither … nor</i>, the pronoun agrees with the nearer antecedent, <i>the clerks</i> (plural)."
+     ],
+     "id": "eg.pron.agree.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Many a soldier lost ____ life in that battle.",
+     "o": [
+      "his",
+      "their",
+      "its",
+      "them"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Many a</i> + singular noun takes a singular verb and pronoun."
+     ],
+     "id": "eg.pron.agree.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The company announced ____ annual results yesterday.",
+     "o": [
+      "its",
+      "it’s",
+      "his",
+      "her"
+     ],
+     "a": 0,
+     "steps": [
+      "A company acting as one body → <i>its</i> (no apostrophe)."
+     ],
+     "id": "eg.pron.agree.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The birds / (B) built its nest / (C) under the roof. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>The birds</i> is plural → “built their nest”."
+     ],
+     "keep": true,
+     "id": "eg.pron.agree.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "In formal written English, improve the bracketed part: Every girl in the class has done (their) best.",
+     "o": [
+      "her",
+      "hers",
+      "its",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Every girl</i> is singular and female → <i>her best</i>."
+     ],
+     "keep": true,
+     "id": "eg.pron.agree.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Sara and Omar have finished ____ project.",
+     "o": [
+      "their",
+      "his",
+      "her",
+      "its"
+     ],
+     "a": 0,
+     "steps": [
+      "Two antecedents joined by <i>and</i> → plural <i>their</i>."
+     ],
+     "id": "eg.pron.agree.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the sentence that is correct in formal written English.",
+     "o": [
+      "Everyone must show his or her ticket.",
+      "Everyone must show their’s ticket.",
+      "Everyone must show its ticket.",
+      "Everyone must show our ticket."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Everyone</i> is singular; formal exams expect <i>his or her</i>."
+     ],
+     "id": "eg.pron.agree.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The dog hurt ____ paw on the fence.",
+     "o": [
+      "its",
+      "it’s",
+      "their",
+      "theirs"
+     ],
+     "a": 0,
+     "steps": [
+      "One dog → singular <i>its</i>; <i>it’s</i> means “it is”."
+     ],
+     "id": "eg.pron.agree.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Each of the girls / (B) have brought / (C) her own lunch. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Each</i> is singular, so verb and pronoun are singular: “has brought her own lunch”."
+     ],
+     "keep": true,
+     "id": "eg.pron.agree.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The flock of sheep followed ____ shepherd.",
+     "o": [
+      "its",
+      "it’s",
+      "his",
+      "her"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Flock</i> acts as one unit here → <i>its</i>."
+     ],
+     "id": "eg.pron.agree.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Neither Omar / (B) nor his brothers / (C) has paid his fees. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "The nearer subject <i>his brothers</i> is plural: “have paid their fees”."
+     ],
+     "keep": true,
+     "id": "eg.pron.agree.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: One cannot always have ____ own way.",
+     "o": [
+      "one’s",
+      "ones",
+      "one",
+      "ones’"
+     ],
+     "a": 0,
+     "steps": [
+      "The possessive of <i>one</i> is <i>one’s</i>."
+     ],
+     "id": "eg.pron.agree.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Everyone in the boys’ hostel must make ____ own bed.",
+     "o": [
+      "his",
+      "its",
+      "them",
+      "theirs"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Everyone</i> is singular; the hostel is for boys → <i>his</i>."
+     ],
+     "id": "eg.pron.agree.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “The cat licked its paws”, the antecedent of <i>its</i> is:",
+     "o": [
+      "cat",
+      "paws",
+      "licked",
+      "the"
+     ],
+     "a": 0,
+     "steps": [
+      "The antecedent is the noun the pronoun stands for: the paws belong to the cat."
+     ],
+     "id": "eg.pron.agree.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The students / (B) were asked to bring / (C) his or her identity cards. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>The students</i> is plural, so <i>their identity cards</i>."
+     ],
+     "keep": true,
+     "id": "eg.pron.agree.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Each of the women gave ____ opinion.",
+     "o": [
+      "her",
+      "its",
+      "them",
+      "hers"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Each</i> is singular and the women are female → <i>her</i>."
+     ],
+     "id": "eg.pron.agree.23"
+    }
+   ]
+  },
+  "eg.pron.order": {
+   "concept": "eg.pron.order",
+   "title": "Order of personal pronouns",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ will go to the meeting.",
+     "o": [
+      "You, he and I",
+      "I, he and you",
+      "He, I and you",
+      "I, you and he"
+     ],
+     "a": 0,
+     "steps": [
+      "Normal order of singular pronouns is 2-3-1: second person, third person, first person."
+     ],
+     "id": "eg.pron.order.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: “We all admit it,” said Omar. “____ are to blame for the broken window.”",
+     "o": [
+      "I, you and he",
+      "You, he and I",
+      "He, you and I",
+      "You, I and he"
+     ],
+     "a": 0,
+     "steps": [
+      "When admitting a fault or guilt, the speaker takes the blame first: 1-2-3."
+     ],
+     "id": "eg.pron.order.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I and Maya / (B) went to the cinema / (C) last weekend. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Courtesy puts <i>I</i> last: “Maya and I went”."
+     ],
+     "keep": true,
+     "id": "eg.pron.order.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) You and I / (B) will share / (C) the prize money. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Second person before first person – correct order and case."
+     ],
+     "keep": true,
+     "id": "eg.pron.order.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The teacher praised ____.",
+     "o": [
+      "you and him",
+      "him and you",
+      "you and he",
+      "he and you"
+     ],
+     "a": 0,
+     "steps": [
+      "Object of <i>praised</i> → objective case; order 2-3: <i>you and him</i>."
+     ],
+     "id": "eg.pron.order.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which order of plural personal pronouns is standard?",
+     "o": [
+      "We, you and they",
+      "They, you and we",
+      "You, they and we",
+      "They, we and you"
+     ],
+     "a": 0,
+     "steps": [
+      "For plural pronouns the order is 1-2-3: we, you, they."
+     ],
+     "id": "eg.pron.order.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He and you / (B) have been chosen / (C) for the team. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Second person comes first: “You and he have been chosen”."
+     ],
+     "keep": true,
+     "id": "eg.pron.order.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Me and Tom / (B) are best friends / (C) at work. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Wrong case and wrong order: “Tom and I are best friends”."
+     ],
+     "keep": true,
+     "id": "eg.pron.order.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (I and my sister) visited our grandmother.",
+     "o": [
+      "My sister and I",
+      "My sister and me",
+      "Me and my sister",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Subject → <i>I</i>; and the first person goes last."
+     ],
+     "keep": true,
+     "id": "eg.pron.order.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The manager invited ____ to lunch.",
+     "o": [
+      "you, him and me",
+      "me, him and you",
+      "you, he and I",
+      "him, me and you"
+     ],
+     "a": 0,
+     "steps": [
+      "Order 2-3-1, in the objective case because the phrase is the object of <i>invited</i>."
+     ],
+     "id": "eg.pron.order.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: “Sorry,” said Lina. “____ have broken the vase.”",
+     "o": [
+      "I, you and she",
+      "You, she and I",
+      "She, you and I",
+      "You, I and she"
+     ],
+     "a": 0,
+     "steps": [
+      "Admitting a mistake → the speaker comes first: 1-2-3."
+     ],
+     "id": "eg.pron.order.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence follows the usual order of personal pronouns?",
+     "o": [
+      "You, she and I will travel together.",
+      "I, she and you will travel together.",
+      "She, I and you will travel together.",
+      "I, you and she will travel together."
+     ],
+     "a": 0,
+     "steps": [
+      "Usual order (no fault admitted) is 2-3-1."
+     ],
+     "id": "eg.pron.order.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I and she / (B) were asked / (C) to lead the project. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Put the first person last: “She and I were asked”."
+     ],
+     "keep": true,
+     "id": "eg.pron.order.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken, Lina and ____ were selected for the final round.",
+     "o": [
+      "I",
+      "me",
+      "myself",
+      "mine"
+     ],
+     "a": 0,
+     "steps": [
+      "Part of the subject → <i>I</i>, placed last."
+     ],
+     "id": "eg.pron.order.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The coach chose / (B) Priya and I / (C) for the relay. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Object of <i>chose</i> → “Priya and me”."
+     ],
+     "keep": true,
+     "id": "eg.pron.order.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "The “231” rule for singular personal pronouns gives the order:",
+     "o": [
+      "second, third, first person",
+      "third, second, first person",
+      "first, second, third person",
+      "second, first, third person"
+     ],
+     "a": 0,
+     "steps": [
+      "2 = you, 3 = he/she, 1 = I: “You, he and I”."
+     ],
+     "id": "eg.pron.order.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (Me and my colleagues) completed the audit.",
+     "o": [
+      "My colleagues and I",
+      "My colleagues and me",
+      "I and my colleagues",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Subject → <i>I</i>, placed after the others."
+     ],
+     "keep": true,
+     "id": "eg.pron.order.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ are invited to the wedding.",
+     "o": [
+      "You and your wife",
+      "Your wife and you",
+      "You and wife",
+      "Your wife and yourself"
+     ],
+     "a": 0,
+     "steps": [
+      "The second person <i>you</i> comes before a third person."
+     ],
+     "id": "eg.pron.order.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) You, I and Omar / (B) should leave / (C) before the rain starts. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Order 2-3-1: “You, Omar and I should leave”."
+     ],
+     "keep": true,
+     "id": "eg.pron.order.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The letter was signed by ____.",
+     "o": [
+      "you, her and me",
+      "me, you and her",
+      "her, me and you",
+      "me, her and you"
+     ],
+     "a": 0,
+     "steps": [
+      "After <i>by</i> → objective case; order 2-3-1."
+     ],
+     "id": "eg.pron.order.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) They, you and we / (B) must work together / (C) to finish on time. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Plural pronouns go 1-2-3: “We, you and they”."
+     ],
+     "keep": true,
+     "id": "eg.pron.order.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence admits guilt in the accepted way?",
+     "o": [
+      "I, you and Ken spoiled the plan.",
+      "You, Ken and I spoiled the plan.",
+      "Ken, you and I spoiled the plan.",
+      "You, I and Ken spoiled the plan."
+     ],
+     "a": 0,
+     "steps": [
+      "Admitting a fault, the speaker takes the blame first."
+     ],
+     "id": "eg.pron.order.22"
+    }
+   ]
+  },
+  "eg.pron.indef": {
+   "concept": "eg.pron.indef",
+   "title": "Indefinite, distributive and reciprocal pronouns",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Following the traditional exam rule, fill in the blank: The two sisters love ____ dearly.",
+     "o": [
+      "each other",
+      "one another",
+      "each another",
+      "one other"
+     ],
+     "a": 0,
+     "steps": [
+      "Traditional rule: <i>each other</i> for two people, <i>one another</i> for more than two."
+     ],
+     "id": "eg.pron.indef.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Following the traditional exam rule, fill in the blank: The five members of the team helped ____.",
+     "o": [
+      "one another",
+      "each other",
+      "one other",
+      "each another"
+     ],
+     "a": 0,
+     "steps": [
+      "More than two people → <i>one another</i> (traditional rule)."
+     ],
+     "id": "eg.pron.indef.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Neither of the two answers ____ correct.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Neither</i> means “not one of the two” → singular verb."
+     ],
+     "id": "eg.pron.indef.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Either of these two roads ____ to the station.",
+     "o": [
+      "leads",
+      "lead",
+      "are leading",
+      "have led"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Either</i> is singular → <i>leads</i>."
+     ],
+     "id": "eg.pron.indef.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ of the three candidates was suitable.",
+     "o": [
+      "None",
+      "Neither",
+      "Either",
+      "Both"
+     ],
+     "a": 0,
+     "steps": [
+      "For more than two use <i>none</i>; <i>neither/either</i> are for two only."
+     ],
+     "id": "eg.pron.indef.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You may take ____ of these two pens.",
+     "o": [
+      "either",
+      "any",
+      "all",
+      "none"
+     ],
+     "a": 0,
+     "steps": [
+      "A choice between two → <i>either</i>."
+     ],
+     "id": "eg.pron.indef.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Neither of my / (B) three brothers / (C) lives nearby. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "For three or more use <i>none</i>: “None of my three brothers lives nearby”."
+     ],
+     "keep": true,
+     "id": "eg.pron.indef.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Each of the players / (B) were given / (C) a new shirt. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Each</i> takes a singular verb: “was given”."
+     ],
+     "keep": true,
+     "id": "eg.pron.indef.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: None of the milk ____ left.",
+     "o": [
+      "was",
+      "were",
+      "are",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>None of</i> + an uncountable noun takes a singular verb."
+     ],
+     "id": "eg.pron.indef.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This is not my umbrella; it must be someone ____.",
+     "o": [
+      "else’s",
+      "elses",
+      "elses’",
+      "else"
+     ],
+     "a": 0,
+     "steps": [
+      "With <i>someone else</i> the possessive ’s goes on <i>else</i>: someone else’s."
+     ],
+     "id": "eg.pron.indef.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Everybody ____ the new rule.",
+     "o": [
+      "knows",
+      "know",
+      "are knowing",
+      "have known"
+     ],
+     "a": 0,
+     "steps": [
+      "Compound indefinite pronouns (everybody, someone, nobody) are singular."
+     ],
+     "id": "eg.pron.indef.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ of the twins has passed the exam; they both failed.",
+     "o": [
+      "Neither",
+      "None",
+      "Either",
+      "Both"
+     ],
+     "a": 0,
+     "steps": [
+      "Two people, negative meaning → <i>neither</i>."
+     ],
+     "id": "eg.pron.indef.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) One of my friend / (B) has moved / (C) to Lisbon. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>One of</i> is followed by a plural noun: “One of my friends”."
+     ],
+     "keep": true,
+     "id": "eg.pron.indef.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Is there ____ who can drive?",
+     "o": [
+      "anyone",
+      "anything",
+      "none",
+      "each one"
+     ],
+     "a": 0,
+     "steps": [
+      "Questions usually take <i>any-</i> words; for a person, <i>anyone</i>."
+     ],
+     "id": "eg.pron.indef.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "Both of them are doctors.",
+      "Both of them is a doctor.",
+      "Both of they are doctors.",
+      "Both of their are doctors."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Both</i> is plural, and after <i>of</i> the objective <i>them</i> is needed."
+     ],
+     "id": "eg.pron.indef.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Somebody / (B) have left / (C) the tap running. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Somebody</i> is singular: “has left”."
+     ],
+     "keep": true,
+     "id": "eg.pron.indef.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I invited ten friends, but ____ came.",
+     "o": [
+      "none",
+      "neither",
+      "no",
+      "either"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>None</i> = not one of many. <i>No</i> needs a noun after it."
+     ],
+     "id": "eg.pron.indef.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo and Omar shook hands with ____.",
+     "o": [
+      "each other",
+      "themselves",
+      "them",
+      "each another"
+     ],
+     "a": 0,
+     "steps": [
+      "A reciprocal action between two people → <i>each other</i>."
+     ],
+     "id": "eg.pron.indef.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ in the class was present on Friday.",
+     "o": [
+      "Everyone",
+      "All",
+      "Both",
+      "Many"
+     ],
+     "a": 0,
+     "steps": [
+      "The verb <i>was</i> is singular; <i>everyone</i> is the only singular option."
+     ],
+     "id": "eg.pron.indef.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Either of the / (B) four routes / (C) will take you there. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "For more than two: “Any of the four routes”."
+     ],
+     "keep": true,
+     "id": "eg.pron.indef.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There is ____ in the room; it is empty.",
+     "o": [
+      "nobody",
+      "anybody",
+      "somebody",
+      "everybody"
+     ],
+     "a": 0,
+     "steps": [
+      "The room is empty → <i>nobody</i>."
+     ],
+     "id": "eg.pron.indef.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The players of both teams congratulated (one another) after the match.",
+     "o": [
+      "each other",
+      "themselves each",
+      "one other",
+      "No improvement"
+     ],
+     "a": 3,
+     "steps": [
+      "Many players (more than two) → <i>one another</i> under the traditional rule; it is correct."
+     ],
+     "keep": true,
+     "id": "eg.pron.indef.22"
+    }
+   ]
+  },
+  "eg.pron.demo": {
+   "concept": "eg.pron.demo",
+   "title": "Demonstrative, interrogative and dummy pronouns",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The climate of Rome is milder than ____ of Oslo.",
+     "o": [
+      "that",
+      "those",
+      "this",
+      "it"
+     ],
+     "a": 0,
+     "steps": [
+      "Compare like with like: climate with the climate (<i>that</i>) of Oslo. Singular noun → <i>that</i>."
+     ],
+     "id": "eg.pron.demo.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The roads of this city are wider than ____ of the old town.",
+     "o": [
+      "those",
+      "that",
+      "these",
+      "them"
+     ],
+     "a": 0,
+     "steps": [
+      "Plural noun <i>roads</i> is replaced by <i>those</i>."
+     ],
+     "id": "eg.pron.demo.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The salary of a pilot / (B) is higher than / (C) a teacher. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "A salary must be compared with a salary: “than that of a teacher”."
+     ],
+     "keep": true,
+     "id": "eg.pron.demo.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ is raining heavily.",
+     "o": [
+      "It",
+      "There",
+      "This",
+      "That"
+     ],
+     "a": 0,
+     "steps": [
+      "Weather verbs take the dummy subject <i>it</i>."
+     ],
+     "id": "eg.pron.demo.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ are many shops near the station.",
+     "o": [
+      "There",
+      "It",
+      "They",
+      "These"
+     ],
+     "a": 0,
+     "steps": [
+      "To say something exists, use <i>there is/are</i>."
+     ],
+     "id": "eg.pron.demo.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) There is / (B) twenty students / (C) in the room. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "After <i>there</i> the verb agrees with the real subject <i>twenty students</i>: “There are”."
+     ],
+     "keep": true,
+     "id": "eg.pron.demo.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ of the two bags is yours?",
+     "o": [
+      "Which",
+      "What",
+      "Who",
+      "Whom"
+     ],
+     "a": 0,
+     "steps": [
+      "A choice from a limited set (two bags) → <i>which</i>."
+     ],
+     "id": "eg.pron.demo.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ did you meet at the party?",
+     "o": [
+      "Whom",
+      "Whose",
+      "Which",
+      "What"
+     ],
+     "a": 0,
+     "steps": [
+      "The pronoun is the object of <i>meet</i> and asks about a person → <i>whom</i>."
+     ],
+     "id": "eg.pron.demo.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ is knocking at the door?",
+     "o": [
+      "Who",
+      "Whom",
+      "Whose",
+      "Which"
+     ],
+     "a": 0,
+     "steps": [
+      "The pronoun is the subject of <i>is knocking</i> → <i>who</i>."
+     ],
+     "id": "eg.pron.demo.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ book is this?",
+     "o": [
+      "Whose",
+      "Who’s",
+      "Whom",
+      "Who"
+     ],
+     "a": 0,
+     "steps": [
+      "Asking about the owner → <i>whose</i>."
+     ],
+     "id": "eg.pron.demo.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Who’s car / (B) is parked / (C) outside the gate? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Who’s</i> = who is. The possessive is <i>whose</i>: “Whose car is parked …?”"
+     ],
+     "keep": true,
+     "id": "eg.pron.demo.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It is difficult ____ this puzzle.",
+     "o": [
+      "to solve",
+      "solve",
+      "solved",
+      "to solving"
+     ],
+     "a": 0,
+     "steps": [
+      "Anticipatory <i>it</i> stands for the real subject that follows: “to solve this puzzle is difficult”."
+     ],
+     "id": "eg.pron.demo.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Tom and Leo are brothers; ____ is a doctor and the latter is a lawyer.",
+     "o": [
+      "the former",
+      "the first",
+      "the formerly",
+      "the one"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>The former</i> (first of two) pairs with <i>the latter</i> (second of two)."
+     ],
+     "id": "eg.pron.demo.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Is no use / (B) arguing with him / (C) now. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "English needs a subject: “It is no use arguing”."
+     ],
+     "keep": true,
+     "id": "eg.pron.demo.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ is ten kilometres from here to the airport.",
+     "o": [
+      "It",
+      "There",
+      "This",
+      "That"
+     ],
+     "a": 0,
+     "steps": [
+      "Distance, time and weather take the dummy subject <i>it</i>."
+     ],
+     "id": "eg.pron.demo.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “It is cold today”, <i>It</i> is a:",
+     "o": [
+      "dummy subject",
+      "demonstrative pronoun",
+      "relative pronoun",
+      "reflexive pronoun"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>It</i> refers to nothing; it only fills the subject position."
+     ],
+     "id": "eg.pron.demo.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: These apples are sweeter than ____ we bought last week.",
+     "o": [
+      "those",
+      "that",
+      "them",
+      "these"
+     ],
+     "a": 0,
+     "steps": [
+      "Plural apples compared with other apples further away in time → <i>those</i>."
+     ],
+     "id": "eg.pron.demo.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ is your name?",
+     "o": [
+      "What",
+      "Which",
+      "Who",
+      "Whom"
+     ],
+     "a": 0,
+     "steps": [
+      "An open question about information (no limited set) → <i>what</i>."
+     ],
+     "id": "eg.pron.demo.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) There / (B) seem to be / (C) a problem with the engine. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The real subject <i>a problem</i> is singular: “There seems to be”."
+     ],
+     "keep": true,
+     "id": "eg.pron.demo.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (Those) who work hard will succeed.",
+     "o": [
+      "Them",
+      "These ones",
+      "That",
+      "No improvement"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Those who</i> = the people who. It is correct."
+     ],
+     "keep": true,
+     "id": "eg.pron.demo.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The population of Tokyo / (B) is larger than / (C) those of Paris. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Population</i> is singular → “that of Paris”."
+     ],
+     "keep": true,
+     "id": "eg.pron.demo.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There ____ a lot of noise outside last night.",
+     "o": [
+      "was",
+      "were",
+      "are",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Noise</i> is uncountable (singular) and the time is past → <i>was</i>."
+     ],
+     "id": "eg.pron.demo.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "It is Ken who called you.",
+      "There is Ken who called you.",
+      "It is Ken whom called you.",
+      "It are Ken who called you."
+     ],
+     "a": 0,
+     "steps": [
+      "A cleft sentence uses <i>it is … who</i>; <i>who</i> is the subject of <i>called</i>."
+     ],
+     "id": "eg.pron.demo.23"
+    }
+   ]
+  }
+ }
+}

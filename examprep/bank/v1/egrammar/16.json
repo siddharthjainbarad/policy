@@ -1,0 +1,2509 @@
+{
+ "chapter": "egrammar/16",
+ "title": "Conditionals, Wishes & Question Tags",
+ "concepts": {
+  "eg.cond.types": {
+   "concept": "eg.cond.types",
+   "title": "Zero, first, second and third conditionals",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If you heat ice, it ____ .",
+     "o": [
+      "melts",
+      "would melt",
+      "melted",
+      "would have melted"
+     ],
+     "a": 0,
+     "steps": [
+      "A general truth is a zero conditional: present + present."
+     ],
+     "id": "eg.cond.types.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If it rains tomorrow, we ____ at home.",
+     "o": [
+      "will stay",
+      "would stay",
+      "stayed",
+      "would have stayed"
+     ],
+     "a": 0,
+     "steps": [
+      "A real future possibility is a first conditional: if + present, <i>will</i> + base verb."
+     ],
+     "id": "eg.cond.types.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) If he will come / (B) tomorrow, I / (C) will give him the book. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "No <i>will</i> in the if-clause of a first conditional: “If he comes tomorrow”."
+     ],
+     "keep": true,
+     "id": "eg.cond.types.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If I ____ a bird, I would fly to you.",
+     "o": [
+      "were",
+      "am",
+      "will be",
+      "had been"
+     ],
+     "a": 0,
+     "steps": [
+      "An imaginary present is a second conditional: if + past (<i>were</i> for all persons in formal English), <i>would</i> + base verb."
+     ],
+     "id": "eg.cond.types.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If she had left earlier, she ____ the train.",
+     "o": [
+      "would have caught",
+      "would catch",
+      "will catch",
+      "caught"
+     ],
+     "a": 0,
+     "steps": [
+      "An unreal past is a third conditional: if + past perfect, <i>would have</i> + past participle."
+     ],
+     "id": "eg.cond.types.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) If I would have known / (B) about the party, / (C) I would have come. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "The if-clause of a third conditional takes the past perfect: “If I had known”."
+     ],
+     "keep": true,
+     "id": "eg.cond.types.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If I had a car, I ____ you to the station.",
+     "o": [
+      "would drive",
+      "will drive",
+      "would have driven",
+      "drive"
+     ],
+     "a": 0,
+     "steps": [
+      "If + past (had) → <i>would</i> + base verb (second conditional)."
+     ],
+     "id": "eg.cond.types.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the type: “If you mix red and white, you get pink.”",
+     "o": [
+      "zero conditional",
+      "first conditional",
+      "second conditional",
+      "third conditional"
+     ],
+     "a": 0,
+     "steps": [
+      "Present + present for something that is always true."
+     ],
+     "id": "eg.cond.types.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the type: “If I won the lottery, I would travel the world.”",
+     "o": [
+      "second conditional",
+      "first conditional",
+      "zero conditional",
+      "third conditional"
+     ],
+     "a": 0,
+     "steps": [
+      "Past simple + would + base verb: an imaginary present or future."
+     ],
+     "id": "eg.cond.types.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the type: “If they had asked me, I would have helped.”",
+     "o": [
+      "third conditional",
+      "second conditional",
+      "first conditional",
+      "zero conditional"
+     ],
+     "a": 0,
+     "steps": [
+      "Past perfect + would have + past participle: an unreal past."
+     ],
+     "id": "eg.cond.types.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: If he (studied) harder last year, he would have passed.",
+     "o": [
+      "had studied",
+      "would study",
+      "has studied",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The result “would have passed” is a third conditional, so the if-clause needs the past perfect."
+     ],
+     "keep": true,
+     "id": "eg.cond.types.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) If she / (B) calls me, I / (C) would tell her the news. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "If + present takes <i>will</i> in the main clause: “I will tell her”."
+     ],
+     "keep": true,
+     "id": "eg.cond.types.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If you ____ water to 100 °C, it boils.",
+     "o": [
+      "heat",
+      "will heat",
+      "would heat",
+      "heated"
+     ],
+     "a": 0,
+     "steps": [
+      "Zero conditional: present in both clauses."
+     ],
+     "id": "eg.cond.types.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: If I (am) you, I would accept the offer.",
+     "o": [
+      "were",
+      "will be",
+      "had been",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Advice with an impossible condition: “If I were you”."
+     ],
+     "keep": true,
+     "id": "eg.cond.types.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: What would you do if you ____ a wallet in the street?",
+     "o": [
+      "found",
+      "find",
+      "will find",
+      "had found"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Would do</i> in the main clause → past simple in the if-clause (second conditional)."
+     ],
+     "id": "eg.cond.types.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) If it had not rained, / (B) we would go / (C) to the beach yesterday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Yesterday” makes it an unreal past result: “we would have gone”."
+     ],
+     "keep": true,
+     "id": "eg.cond.types.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If you don’t hurry, you ____ late.",
+     "o": [
+      "will be",
+      "would be",
+      "would have been",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "First conditional: if + present, <i>will</i> + base verb."
+     ],
+     "id": "eg.cond.types.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about learning Spanish.",
+     "o": [
+      "If I had more time, I would learn Spanish.",
+      "If I would have more time, I would learn Spanish.",
+      "If I have more time, I would learn Spanish.",
+      "If I had more time, I will learn Spanish."
+     ],
+     "a": 0,
+     "steps": [
+      "Second conditional: past simple in the if-clause, <i>would</i> in the main clause."
+     ],
+     "id": "eg.cond.types.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about helping.",
+     "o": [
+      "If you had told me, I would have helped you.",
+      "If you told me, I would have helped you.",
+      "If you would tell me, I would have helped you.",
+      "If you had told me, I will help you."
+     ],
+     "a": 0,
+     "steps": [
+      "Third conditional: had + past participle … would have + past participle."
+     ],
+     "id": "eg.cond.types.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If the plants are not watered, they ____ .",
+     "o": [
+      "die",
+      "would die",
+      "had died",
+      "would have died"
+     ],
+     "a": 0,
+     "steps": [
+      "A general fact: present + present."
+     ],
+     "id": "eg.cond.types.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Tom would buy a house if he ____ enough money.",
+     "o": [
+      "had",
+      "has",
+      "will have",
+      "would have"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Would buy</i> → past simple in the if-clause."
+     ],
+     "id": "eg.cond.types.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I would have helped you / (B) if you / (C) asked me. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Third conditional: “if you had asked me”."
+     ],
+     "keep": true,
+     "id": "eg.cond.types.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which tense goes in the if-clause of a third conditional?",
+     "o": [
+      "past perfect",
+      "simple past",
+      "simple present",
+      "present perfect"
+     ],
+     "a": 0,
+     "steps": [
+      "Third conditional: If + had + past participle."
+     ],
+     "id": "eg.cond.types.23"
+    }
+   ]
+  },
+  "eg.cond.mixed": {
+   "concept": "eg.cond.mixed",
+   "title": "Mixed conditionals",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If I had taken the job, I ____ in London now.",
+     "o": [
+      "would be living",
+      "would have lived",
+      "will live",
+      "lived"
+     ],
+     "a": 0,
+     "steps": [
+      "Past condition (had taken) with a present result (now): <i>would</i> + base verb."
+     ],
+     "id": "eg.cond.mixed.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If she ____ so shy, she would have spoken at the meeting yesterday.",
+     "o": [
+      "were not",
+      "had not",
+      "is not",
+      "will not be"
+     ],
+     "a": 0,
+     "steps": [
+      "Shyness is a permanent (present) state; the result is past. Present condition: if + past simple (<i>were not</i>)."
+     ],
+     "id": "eg.cond.mixed.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the type: “If I had eaten breakfast, I would not be hungry now.”",
+     "o": [
+      "mixed conditional (past condition, present result)",
+      "third conditional",
+      "second conditional",
+      "first conditional"
+     ],
+     "a": 0,
+     "steps": [
+      "Past perfect in the if-clause but <i>would</i> + base verb with “now”."
+     ],
+     "id": "eg.cond.mixed.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the type: “If he were more careful, he would not have crashed the car.”",
+     "o": [
+      "mixed conditional (present condition, past result)",
+      "third conditional",
+      "second conditional",
+      "zero conditional"
+     ],
+     "a": 0,
+     "steps": [
+      "Past simple (were) for a general present state, <i>would have</i> + past participle for a past event."
+     ],
+     "id": "eg.cond.mixed.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) If I had saved money / (B) last year, I / (C) would have been rich now. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“Now” needs a present result: “would be rich now”."
+     ],
+     "keep": true,
+     "id": "eg.cond.mixed.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If you had listened to the doctor, you ____ ill now.",
+     "o": [
+      "would not be",
+      "would not have been",
+      "will not be",
+      "are not"
+     ],
+     "a": 0,
+     "steps": [
+      "Past condition, present result (now): <i>would not be</i>."
+     ],
+     "id": "eg.cond.mixed.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: If Omar (did not miss) the flight yesterday, he would be here now.",
+     "o": [
+      "had not missed",
+      "would not miss",
+      "has not missed",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The missed flight is a past event, so the if-clause takes the past perfect."
+     ],
+     "keep": true,
+     "id": "eg.cond.mixed.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If I spoke French, I ____ the job in Paris last year.",
+     "o": [
+      "would have got",
+      "would get",
+      "will get",
+      "got"
+     ],
+     "a": 0,
+     "steps": [
+      "Present unreal ability (spoke French) with a past result (last year): <i>would have</i> + past participle."
+     ],
+     "id": "eg.cond.mixed.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct mixed conditional.",
+     "o": [
+      "If she had won the prize, she would be famous today.",
+      "If she has won the prize, she would be famous today.",
+      "If she had won the prize, she will be famous today.",
+      "If she would have won the prize, she would be famous today."
+     ],
+     "a": 0,
+     "steps": [
+      "Past perfect for the past condition, <i>would</i> + base verb for the present result."
+     ],
+     "id": "eg.cond.mixed.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If Lina were not afraid of flying, she ____ to Tokyo with us last week.",
+     "o": [
+      "would have come",
+      "would come",
+      "will come",
+      "came"
+     ],
+     "a": 0,
+     "steps": [
+      "A lasting present state with a past result (last week): <i>would have come</i>."
+     ],
+     "id": "eg.cond.mixed.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) If he had studied medicine, / (B) he would have been / (C) a doctor today. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Today” needs a present result: “he would be a doctor today”."
+     ],
+     "keep": true,
+     "id": "eg.cond.mixed.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If the bridge ____ built last year, we would not need this ferry now.",
+     "o": [
+      "had been",
+      "were",
+      "was being",
+      "would be"
+     ],
+     "a": 0,
+     "steps": [
+      "Building was a past event: past perfect passive <i>had been built</i>."
+     ],
+     "id": "eg.cond.mixed.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "In a mixed conditional with a past condition and a present result, the main clause uses:",
+     "o": [
+      "would + base verb",
+      "would have + past participle",
+      "will + base verb",
+      "had + past participle"
+     ],
+     "a": 0,
+     "steps": [
+      "The result is about now, so it uses the second-conditional form."
+     ],
+     "id": "eg.cond.mixed.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If I were you, I ____ that email yesterday.",
+     "o": [
+      "would not have sent",
+      "would not send",
+      "will not send",
+      "did not send"
+     ],
+     "a": 0,
+     "steps": [
+      "“Yesterday” makes the result past: <i>would not have sent</i>."
+     ],
+     "id": "eg.cond.mixed.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: If they had booked a table, they (would not have stood) in this queue now.",
+     "o": [
+      "would not be standing",
+      "will not stand",
+      "would not stood",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“Now” needs a present result; an action in progress now takes <i>would be</i> + -ing."
+     ],
+     "keep": true,
+     "id": "eg.cond.mixed.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) If Sara were taller, / (B) she would be selected / (C) for the team last month. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Last month” is past: “she would have been selected”."
+     ],
+     "keep": true,
+     "id": "eg.cond.mixed.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If you ____ your phone at home this morning, you could call him now.",
+     "o": [
+      "had not left",
+      "did not leave",
+      "would not leave",
+      "have not left"
+     ],
+     "a": 0,
+     "steps": [
+      "Leaving the phone this morning is a past event: past perfect."
+     ],
+     "id": "eg.cond.mixed.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about the phone number.",
+     "o": [
+      "If I knew her number, I would have called her yesterday.",
+      "If I know her number, I would have called her yesterday.",
+      "If I knew her number, I will call her yesterday.",
+      "If I would know her number, I would have called her yesterday."
+     ],
+     "a": 0,
+     "steps": [
+      "I still do not know it (present: knew) and the call was missed in the past (would have called)."
+     ],
+     "id": "eg.cond.mixed.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If Ken had not eaten so much at lunch, he ____ sleepy now.",
+     "o": [
+      "would not feel",
+      "would not have felt",
+      "will not feel",
+      "had not felt"
+     ],
+     "a": 0,
+     "steps": [
+      "Past cause, present result (now)."
+     ],
+     "id": "eg.cond.mixed.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) If I had not / (B) lost my keys, I / (C) will be at home now. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "An unreal result takes <i>would</i>, not <i>will</i>: “I would be at home now”."
+     ],
+     "keep": true,
+     "id": "eg.cond.mixed.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If she ____ a better memory, she would not have forgotten your birthday.",
+     "o": [
+      "had",
+      "has",
+      "will have",
+      "would have"
+     ],
+     "a": 0,
+     "steps": [
+      "A general present state (her memory) in the unreal past form, with a past result."
+     ],
+     "id": "eg.cond.mixed.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "“If I had learned to swim as a child, I would not be afraid of water now.” This means:",
+     "o": [
+      "I did not learn to swim, and I am afraid of water now.",
+      "I learned to swim, and I am not afraid now.",
+      "I will learn to swim and stop being afraid.",
+      "I learned to swim but I am still afraid."
+     ],
+     "a": 0,
+     "steps": [
+      "Unreal conditions mean the opposite is true: I did not learn; so I am afraid."
+     ],
+     "id": "eg.cond.mixed.22"
+    }
+   ]
+  },
+  "eg.cond.invert": {
+   "concept": "eg.cond.invert",
+   "title": "Inverted conditionals (Had I known, Were I, Should you)",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ I known about the strike, I would have taken a taxi.",
+     "o": [
+      "Had",
+      "If",
+      "Did",
+      "Have"
+     ],
+     "a": 0,
+     "steps": [
+      "Third-conditional inversion: <i>Had</i> + subject + past participle = “If I had known”."
+     ],
+     "id": "eg.cond.invert.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ I in your place, I would apologise.",
+     "o": [
+      "Were",
+      "Was",
+      "If",
+      "Am"
+     ],
+     "a": 0,
+     "steps": [
+      "Second-conditional inversion always uses <i>Were</i>: “Were I in your place”."
+     ],
+     "id": "eg.cond.invert.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ you need any help, please call me.",
+     "o": [
+      "Should",
+      "Would",
+      "Shall",
+      "Did"
+     ],
+     "a": 0,
+     "steps": [
+      "First-conditional inversion: <i>Should</i> + subject + base verb = “If you need”."
+     ],
+     "id": "eg.cond.invert.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Had she / (B) took the medicine, / (C) she would have recovered. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After <i>had</i> use the past participle: “Had she taken”."
+     ],
+     "keep": true,
+     "id": "eg.cond.invert.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (If had I known) the truth, I would have told you.",
+     "o": [
+      "Had I known",
+      "If I knew",
+      "Did I know",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Inversion replaces <i>if</i>; you cannot keep both. “Had I known” = “If I had known”."
+     ],
+     "keep": true,
+     "id": "eg.cond.invert.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Rewrite with inversion: “If you should see Leo, give him this note.”",
+     "o": [
+      "Should you see Leo, give him this note.",
+      "Should see you Leo, give him this note.",
+      "If should you see Leo, give him this note.",
+      "Would you see Leo, give him this note."
+     ],
+     "a": 0,
+     "steps": [
+      "Drop <i>if</i> and put <i>should</i> before the subject."
+     ],
+     "id": "eg.cond.invert.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Rewrite with inversion: “If I were rich, I would buy a boat.”",
+     "o": [
+      "Were I rich, I would buy a boat.",
+      "Was I rich, I would buy a boat.",
+      "Had I rich, I would buy a boat.",
+      "If were I rich, I would buy a boat."
+     ],
+     "a": 0,
+     "steps": [
+      "Drop <i>if</i>, put <i>were</i> first."
+     ],
+     "id": "eg.cond.invert.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Rewrite with inversion: “If they had left on time, they would have arrived.”",
+     "o": [
+      "Had they left on time, they would have arrived.",
+      "Did they leave on time, they would have arrived.",
+      "Have they left on time, they would have arrived.",
+      "Had they leave on time, they would have arrived."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Had</i> + subject + past participle (left)."
+     ],
+     "id": "eg.cond.invert.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Were he / (B) to resign, / (C) the company would suffer. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Were</i> + subject + to-infinitive is a correct formal second conditional."
+     ],
+     "keep": true,
+     "id": "eg.cond.invert.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ the government to raise taxes, prices would rise.",
+     "o": [
+      "Were",
+      "Should",
+      "Had",
+      "Did"
+     ],
+     "a": 0,
+     "steps": [
+      "Only <i>Were</i> is followed by a to-infinitive (were … to raise)."
+     ],
+     "id": "eg.cond.invert.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ the driver not braked, the bus would have crashed.",
+     "o": [
+      "Had",
+      "If",
+      "Did",
+      "Would"
+     ],
+     "a": 0,
+     "steps": [
+      "Negative inversion: <i>Had</i> + subject + <i>not</i> + past participle."
+     ],
+     "id": "eg.cond.invert.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (Should you will need) more time, let me know.",
+     "o": [
+      "Should you need",
+      "Should you needed",
+      "If you will need",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Should</i> is followed by the base verb."
+     ],
+     "keep": true,
+     "id": "eg.cond.invert.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) If were I / (B) the captain, I / (C) would change the plan. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Use either <i>If I were</i> or <i>Were I</i> – not both <i>if</i> and inversion."
+     ],
+     "keep": true,
+     "id": "eg.cond.invert.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Had the team played better, they ____ the cup.",
+     "o": [
+      "would have won",
+      "would win",
+      "will win",
+      "won"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Had</i>-inversion is a third conditional: <i>would have</i> + past participle."
+     ],
+     "id": "eg.cond.invert.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Should it rain, the picnic ____ indoors.",
+     "o": [
+      "will be held",
+      "would have been held",
+      "had been held",
+      "was held"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Should</i>-inversion is a first conditional, so the result can take <i>will</i>."
+     ],
+     "id": "eg.cond.invert.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "“Were I to meet the president, I would ask about jobs.” This means:",
+     "o": [
+      "If I met the president, I would ask about jobs.",
+      "When I met the president, I asked about jobs.",
+      "I met the president and asked about jobs.",
+      "If I had met the president, I would have asked about jobs."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Were I to</i> = second conditional (an imagined future)."
+     ],
+     "id": "eg.cond.invert.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which inverted form replaces a third-conditional “if”?",
+     "o": [
+      "Had + subject + past participle",
+      "Were + subject + to-infinitive",
+      "Should + subject + base verb",
+      "Did + subject + base verb"
+     ],
+     "a": 0,
+     "steps": [
+      "Third conditional = if + past perfect → Had + subject + past participle."
+     ],
+     "id": "eg.cond.invert.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Should you / (B) require a receipt, / (C) please ask at the desk. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Should</i> + subject + base verb (require), with an imperative result: correct."
+     ],
+     "keep": true,
+     "id": "eg.cond.invert.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ it not for your help, I would be lost.",
+     "o": [
+      "Were",
+      "Was",
+      "Had",
+      "Should"
+     ],
+     "a": 0,
+     "steps": [
+      "The fixed phrase is <i>Were it not for</i> = “If it were not for”."
+     ],
+     "id": "eg.cond.invert.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ it not been for the rain, we would have finished the match.",
+     "o": [
+      "Had",
+      "Were",
+      "Should",
+      "Did"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Had it not been for</i> = “If it had not been for” (past)."
+     ],
+     "id": "eg.cond.invert.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Had Maya / (B) known the answer, / (C) she would raise her hand. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Had</i>-inversion needs a past result: “she would have raised her hand”."
+     ],
+     "keep": true,
+     "id": "eg.cond.invert.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (Did I know) his address, I would write to him.",
+     "o": [
+      "Were I to know",
+      "Had I knew",
+      "Should I knew",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Did</i> cannot start a conditional. “Were I to know” = “If I knew”."
+     ],
+     "keep": true,
+     "id": "eg.cond.invert.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which is NOT a correct inverted conditional?",
+     "o": [
+      "Did I see him, I would tell him.",
+      "Had I seen him, I would have told him.",
+      "Should I see him, I will tell him.",
+      "Were I to see him, I would tell him."
+     ],
+     "a": 0,
+     "steps": [
+      "Only <i>had, were</i> and <i>should</i> can be inverted in conditionals; <i>did</i> cannot."
+     ],
+     "id": "eg.cond.invert.23"
+    }
+   ]
+  },
+  "eg.cond.unless": {
+   "concept": "eg.cond.unless",
+   "title": "Unless, provided, in case, as long as",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You will fail ____ you work harder.",
+     "o": [
+      "unless",
+      "if",
+      "provided",
+      "in case"
+     ],
+     "a": 0,
+     "steps": [
+      "“You will fail if you do not work harder”: <i>unless</i> = if not."
+     ],
+     "id": "eg.cond.unless.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Unless you / (B) do not apologise, she / (C) will not forgive you. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Unless</i> already contains “not”: “Unless you apologise”."
+     ],
+     "keep": true,
+     "id": "eg.cond.unless.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Take an umbrella ____ it rains.",
+     "o": [
+      "in case",
+      "unless",
+      "provided",
+      "as long as"
+     ],
+     "a": 0,
+     "steps": [
+      "A precaution against a possible event: <i>in case</i>."
+     ],
+     "id": "eg.cond.unless.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Take some money / (B) in case you will / (C) need a taxi. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>In case</i> is followed by the present for the future: “in case you need”."
+     ],
+     "keep": true,
+     "id": "eg.cond.unless.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You can borrow my car ____ you drive carefully.",
+     "o": [
+      "provided",
+      "unless",
+      "in case",
+      "lest"
+     ],
+     "a": 0,
+     "steps": [
+      "A condition you must meet: <i>provided</i> (that) = only if."
+     ],
+     "id": "eg.cond.unless.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I will lend you the book ____ you return it by Friday.",
+     "o": [
+      "as long as",
+      "unless",
+      "in case",
+      "even if"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>As long as</i> = on condition that."
+     ],
+     "id": "eg.cond.unless.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Unless (you will hurry), you will miss the bus.",
+     "o": [
+      "you hurry",
+      "you do not hurry",
+      "you hurried",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Present for the future after <i>unless</i>, and no extra <i>not</i>."
+     ],
+     "keep": true,
+     "id": "eg.cond.unless.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "“Unless you leave now, you will be late” means:",
+     "o": [
+      "If you do not leave now, you will be late.",
+      "If you leave now, you will be late.",
+      "Although you leave now, you will be late.",
+      "Because you leave now, you will be late."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Unless</i> = if … not."
+     ],
+     "id": "eg.cond.unless.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We will play tennis ____ it rains; we will play in the rain too.",
+     "o": [
+      "even if",
+      "unless",
+      "provided",
+      "as long as"
+     ],
+     "a": 0,
+     "steps": [
+      "The game goes ahead whether or not it rains: <i>even if</i>."
+     ],
+     "id": "eg.cond.unless.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "“I will bring a jacket in case it gets cold” means:",
+     "o": [
+      "I will bring it as a precaution, because it might get cold.",
+      "I will bring it only if it gets cold.",
+      "I will not bring it if it gets cold.",
+      "I will bring it when it gets cold."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>In case</i> = to be ready for something that may happen; it is not the same as <i>if</i>."
+     ],
+     "id": "eg.cond.unless.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Provided that / (B) you will pay in advance, / (C) we will reserve a seat. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Provided that</i> takes the present for the future: “you pay”."
+     ],
+     "keep": true,
+     "id": "eg.cond.unless.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ you promise to keep it secret, I will tell you.",
+     "o": [
+      "Provided that",
+      "Unless",
+      "In case",
+      "Lest"
+     ],
+     "a": 0,
+     "steps": [
+      "Telling depends on the promise: <i>provided that</i>."
+     ],
+     "id": "eg.cond.unless.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I will not go / (B) unless you / (C) come with me. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Correct: “I will not go if you do not come with me”."
+     ],
+     "keep": true,
+     "id": "eg.cond.unless.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Write down the address ____ you forget it.",
+     "o": [
+      "in case",
+      "unless",
+      "provided",
+      "as long as"
+     ],
+     "a": 0,
+     "steps": [
+      "Writing it down is a precaution against forgetting: <i>in case</i>."
+     ],
+     "id": "eg.cond.unless.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ you had a map, what would you do?",
+     "o": [
+      "Supposing",
+      "Unless",
+      "In case",
+      "Provided"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Supposing / suppose</i> introduces an imagined condition = “imagine that”."
+     ],
+     "id": "eg.cond.unless.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about staying.",
+     "o": [
+      "You can stay as long as you keep quiet.",
+      "You can stay as long as you will keep quiet.",
+      "You can stay unless you keep quiet.",
+      "You can stay in case you keep quiet."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>As long as</i> (on condition that) + present."
+     ],
+     "id": "eg.cond.unless.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (If you will not) study, you will fail.",
+     "o": [
+      "Unless you",
+      "If you would not",
+      "Unless you do not",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "No <i>will</i> in a condition; “Unless you study” = “If you do not study”."
+     ],
+     "keep": true,
+     "id": "eg.cond.unless.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The shop will stay open ____ there are customers.",
+     "o": [
+      "as long as",
+      "unless",
+      "in case",
+      "lest"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>As long as</i> = for the whole time that / on condition that."
+     ],
+     "id": "eg.cond.unless.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Unless it / (B) stops raining soon, / (C) the match will be cancelled. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Correct: <i>unless</i> + present, <i>will</i> in the result."
+     ],
+     "keep": true,
+     "id": "eg.cond.unless.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word means “only if”?",
+     "o": [
+      "provided",
+      "unless",
+      "in case",
+      "although"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Provided (that)</i> = on condition that / only if."
+     ],
+     "id": "eg.cond.unless.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She will not sign the contract ____ the terms are changed.",
+     "o": [
+      "unless",
+      "provided",
+      "in case",
+      "as long as"
+     ],
+     "a": 0,
+     "steps": [
+      "She signs only if the terms change: “will not sign … unless”."
+     ],
+     "id": "eg.cond.unless.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Lock the door / (B) in case / (C) someone will try to enter. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>In case</i> + present: “in case someone tries to enter”."
+     ],
+     "keep": true,
+     "id": "eg.cond.unless.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I always keep a torch in my car ____ I break down at night.",
+     "o": [
+      "in case",
+      "unless",
+      "provided",
+      "as long as"
+     ],
+     "a": 0,
+     "steps": [
+      "The torch is a precaution against a possible breakdown."
+     ],
+     "id": "eg.cond.unless.23"
+    }
+   ]
+  },
+  "eg.cond.wish": {
+   "concept": "eg.cond.wish",
+   "title": "Wish, if only, it’s time, would rather",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I wish I ____ taller.",
+     "o": [
+      "were",
+      "am",
+      "will be",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "A wish about the present takes the past; with <i>be</i>, formal English uses <i>were</i>."
+     ],
+     "id": "eg.cond.wish.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I wish I ____ the answer now.",
+     "o": [
+      "knew",
+      "know",
+      "will know",
+      "have known"
+     ],
+     "a": 0,
+     "steps": [
+      "Present wish → past simple."
+     ],
+     "id": "eg.cond.wish.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She wishes she ____ to the party last night.",
+     "o": [
+      "had gone",
+      "went",
+      "has gone",
+      "would go"
+     ],
+     "a": 0,
+     "steps": [
+      "A regret about the past → past perfect."
+     ],
+     "id": "eg.cond.wish.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I wish / (B) I have / (C) a bigger house. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Wish about the present → past: “I wish I had”."
+     ],
+     "keep": true,
+     "id": "eg.cond.wish.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) If only / (B) I listened to / (C) my teacher last year. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Last year” is past, so <i>if only</i> takes the past perfect: “I had listened”."
+     ],
+     "keep": true,
+     "id": "eg.cond.wish.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It is time we ____ home.",
+     "o": [
+      "went",
+      "go",
+      "will go",
+      "have gone"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>It is time</i> + subject + past simple (the action is overdue)."
+     ],
+     "id": "eg.cond.wish.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It is high time the government ____ action.",
+     "o": [
+      "took",
+      "takes",
+      "will take",
+      "has taken"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>It is high time</i> + past simple."
+     ],
+     "id": "eg.cond.wish.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) It is high time / (B) you start / (C) thinking about your future. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>It is high time</i> + past: “you started”."
+     ],
+     "keep": true,
+     "id": "eg.cond.wish.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I would rather you ____ here tomorrow.",
+     "o": [
+      "came",
+      "come",
+      "will come",
+      "had come"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Would rather</i> + another subject + past simple for present or future."
+     ],
+     "id": "eg.cond.wish.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I would rather you ____ him yesterday.",
+     "o": [
+      "had not told",
+      "did not tell",
+      "do not tell",
+      "will not tell"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Would rather</i> + another subject about the past → past perfect."
+     ],
+     "id": "eg.cond.wish.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I wish you ____ making that noise.",
+     "o": [
+      "would stop",
+      "stop",
+      "will stop",
+      "are stopping"
+     ],
+     "a": 0,
+     "steps": [
+      "Wishing someone would change an annoying action: <i>wish</i> + <i>would</i> + base verb."
+     ],
+     "id": "eg.cond.wish.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: I wish I (can) speak Japanese.",
+     "o": [
+      "could",
+      "will",
+      "would be able",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Present ability in a wish → <i>could</i>."
+     ],
+     "keep": true,
+     "id": "eg.cond.wish.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "“I wish I had studied harder” expresses regret about:",
+     "o": [
+      "the past",
+      "the present",
+      "the future",
+      "a habit"
+     ],
+     "a": 0,
+     "steps": [
+      "Wish + past perfect = regret about the past."
+     ],
+     "id": "eg.cond.wish.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "“If only I were on holiday!” refers to:",
+     "o": [
+      "the present",
+      "the past",
+      "the future",
+      "a past habit"
+     ],
+     "a": 0,
+     "steps": [
+      "If only + past (were) = an unreal present."
+     ],
+     "id": "eg.cond.wish.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ana wishes / (B) she will have / (C) more free time. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A present wish takes the past: “she had more free time”."
+     ],
+     "keep": true,
+     "id": "eg.cond.wish.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If only it ____ raining!",
+     "o": [
+      "would stop",
+      "stops",
+      "will stop",
+      "has stopped"
+     ],
+     "a": 0,
+     "steps": [
+      "Wanting a situation to change: <i>if only</i> + would."
+     ],
+     "id": "eg.cond.wish.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I would rather ____ at home tonight.",
+     "o": [
+      "stay",
+      "stayed",
+      "to stay",
+      "staying"
+     ],
+     "a": 0,
+     "steps": [
+      "Same subject: <i>would rather</i> + base verb (no <i>to</i>)."
+     ],
+     "id": "eg.cond.wish.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I would rather / (B) you do not / (C) smoke in here. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Would rather</i> + another subject + past: “you did not smoke”."
+     ],
+     "keep": true,
+     "id": "eg.cond.wish.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about the coat.",
+     "o": [
+      "I wish I had bought that coat.",
+      "I wish I have bought that coat.",
+      "I wish I would have bought that coat.",
+      "I wish I buy that coat."
+     ],
+     "a": 0,
+     "steps": [
+      "Regret about the past: <i>wish</i> + past perfect."
+     ],
+     "id": "eg.cond.wish.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It’s about time you ____ a job.",
+     "o": [
+      "got",
+      "get",
+      "will get",
+      "have got"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>It’s about time</i> + subject + past simple."
+     ],
+     "id": "eg.cond.wish.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) If only / (B) he would have told / (C) me the truth earlier. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Past regret: “If only he had told me”."
+     ],
+     "keep": true,
+     "id": "eg.cond.wish.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Don’t you wish you ____ on the beach right now?",
+     "o": [
+      "were",
+      "are",
+      "will be",
+      "had been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Right now” = present wish → <i>were</i>."
+     ],
+     "id": "eg.cond.wish.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: It is time (for us going) home.",
+     "o": [
+      "for us to go",
+      "we are going",
+      "we will go",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>It is time</i> + for + object + to-infinitive (or <i>It is time we went</i>)."
+     ],
+     "keep": true,
+     "id": "eg.cond.wish.23"
+    }
+   ]
+  },
+  "eg.tag.basic": {
+   "concept": "eg.tag.basic",
+   "title": "Question tags: the basic rule",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She is a doctor, ____?",
+     "o": [
+      "isn’t she",
+      "is she",
+      "doesn’t she",
+      "wasn’t she"
+     ],
+     "a": 0,
+     "steps": [
+      "Positive statement with <i>is</i> → negative tag with <i>is</i>: isn’t she?"
+     ],
+     "id": "eg.tag.basic.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: They went to the market, ____?",
+     "o": [
+      "didn’t they",
+      "did they",
+      "weren’t they",
+      "haven’t they"
+     ],
+     "a": 0,
+     "steps": [
+      "No auxiliary in the statement (past simple) → use <i>did</i>; positive → negative."
+     ],
+     "id": "eg.tag.basic.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You have finished the report, ____?",
+     "o": [
+      "haven’t you",
+      "don’t you",
+      "didn’t you",
+      "have you"
+     ],
+     "a": 0,
+     "steps": [
+      "Repeat the auxiliary <i>have</i> in the negative."
+     ],
+     "id": "eg.tag.basic.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He can swim, ____?",
+     "o": [
+      "can’t he",
+      "can he",
+      "doesn’t he",
+      "couldn’t he"
+     ],
+     "a": 0,
+     "steps": [
+      "Repeat the modal <i>can</i>."
+     ],
+     "id": "eg.tag.basic.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo doesn’t eat fish, ____?",
+     "o": [
+      "does he",
+      "doesn’t he",
+      "is he",
+      "did he"
+     ],
+     "a": 0,
+     "steps": [
+      "Negative statement → positive tag with the same auxiliary."
+     ],
+     "id": "eg.tag.basic.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There is a bank near here, ____?",
+     "o": [
+      "isn’t there",
+      "isn’t it",
+      "is there",
+      "doesn’t it"
+     ],
+     "a": 0,
+     "steps": [
+      "With <i>there is</i>, the tag keeps <i>there</i>: isn’t there?"
+     ],
+     "id": "eg.tag.basic.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Maya will help us, ____?",
+     "o": [
+      "won’t she",
+      "will she",
+      "wouldn’t she",
+      "doesn’t she"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Will</i> → <i>won’t</i> in the tag."
+     ],
+     "id": "eg.tag.basic.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) You were at / (B) home yesterday, / (C) didn’t you? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "The auxiliary is <i>were</i>, so the tag is “weren’t you?”."
+     ],
+     "keep": true,
+     "id": "eg.tag.basic.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She plays / (B) the piano well, / (C) isn’t she? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Present simple with no auxiliary → <i>does</i>: “doesn’t she?”."
+     ],
+     "keep": true,
+     "id": "eg.tag.basic.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: They had already left, ____?",
+     "o": [
+      "hadn’t they",
+      "didn’t they",
+      "haven’t they",
+      "had they"
+     ],
+     "a": 0,
+     "steps": [
+      "Past perfect auxiliary <i>had</i> → hadn’t they?"
+     ],
+     "id": "eg.tag.basic.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Omar should see a doctor, ____?",
+     "o": [
+      "shouldn’t he",
+      "should he",
+      "doesn’t he",
+      "won’t he"
+     ],
+     "a": 0,
+     "steps": [
+      "Repeat the modal: shouldn’t he?"
+     ],
+     "id": "eg.tag.basic.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Your sister lives in Rome, ____?",
+     "o": [
+      "doesn’t she",
+      "isn’t she",
+      "don’t she",
+      "does she"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Lives</i> (present simple, third person) → doesn’t she?"
+     ],
+     "id": "eg.tag.basic.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You won’t tell anyone, ____?",
+     "o": [
+      "will you",
+      "won’t you",
+      "do you",
+      "would you"
+     ],
+     "a": 0,
+     "steps": [
+      "Negative statement (won’t) → positive tag (will you?)."
+     ],
+     "id": "eg.tag.basic.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This is your bag, ____?",
+     "o": [
+      "isn’t it",
+      "isn’t this",
+      "is it",
+      "doesn’t it"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>This / that</i> become <i>it</i> in the tag."
+     ],
+     "id": "eg.tag.basic.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Those are your shoes, ____?",
+     "o": [
+      "aren’t they",
+      "aren’t those",
+      "isn’t it",
+      "are they"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>These / those</i> become <i>they</i> in the tag."
+     ],
+     "id": "eg.tag.basic.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He used to live in Paris, ____?",
+     "o": [
+      "didn’t he",
+      "wasn’t he",
+      "hadn’t he",
+      "doesn’t he"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Used to</i> is past simple in form: didn’t he?"
+     ],
+     "id": "eg.tag.basic.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You’d better leave now, ____?",
+     "o": [
+      "hadn’t you",
+      "wouldn’t you",
+      "didn’t you",
+      "don’t you"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>’d better</i> = <i>had better</i> → hadn’t you?"
+     ],
+     "id": "eg.tag.basic.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She’d rather stay here, ____?",
+     "o": [
+      "wouldn’t she",
+      "hadn’t she",
+      "didn’t she",
+      "isn’t she"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>’d rather</i> = <i>would rather</i> → wouldn’t she?"
+     ],
+     "id": "eg.tag.basic.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ken and Lina / (B) are getting married, / (C) isn’t it? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "The subject is “Ken and Lina” (they), auxiliary <i>are</i>: “aren’t they?”."
+     ],
+     "keep": true,
+     "id": "eg.tag.basic.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The children were playing outside, ____?",
+     "o": [
+      "weren’t they",
+      "didn’t they",
+      "wasn’t it",
+      "were they"
+     ],
+     "a": 0,
+     "steps": [
+      "Auxiliary <i>were</i>, subject <i>they</i>."
+     ],
+     "id": "eg.tag.basic.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "A question tag after a positive statement is normally:",
+     "o": [
+      "negative",
+      "positive",
+      "always “isn’t it”",
+      "a different auxiliary from the statement"
+     ],
+     "a": 0,
+     "steps": [
+      "Positive statement → negative tag; negative statement → positive tag, with the same auxiliary."
+     ],
+     "id": "eg.tag.basic.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Sara can’t / (B) drive a car, / (C) can’t she? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Negative statement → positive tag: “can she?”."
+     ],
+     "keep": true,
+     "id": "eg.tag.basic.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It rained a lot last night, ____?",
+     "o": [
+      "didn’t it",
+      "wasn’t it",
+      "hasn’t it",
+      "did it"
+     ],
+     "a": 0,
+     "steps": [
+      "Past simple, no auxiliary → didn’t it?"
+     ],
+     "id": "eg.tag.basic.23"
+    }
+   ]
+  },
+  "eg.tag.special": {
+   "concept": "eg.tag.special",
+   "title": "Question tags: special cases",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I am right, ____?",
+     "o": [
+      "aren’t I",
+      "amn’t I",
+      "am not I",
+      "isn’t I"
+     ],
+     "a": 0,
+     "steps": [
+      "The negative tag for <i>I am</i> is <i>aren’t I?</i> (formal: am I not?)."
+     ],
+     "id": "eg.tag.special.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I’m not late, ____?",
+     "o": [
+      "am I",
+      "aren’t I",
+      "am not I",
+      "do I"
+     ],
+     "a": 0,
+     "steps": [
+      "Negative statement <i>I’m not</i> → positive tag <i>am I?</i>"
+     ],
+     "id": "eg.tag.special.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Let’s go for a walk, ____?",
+     "o": [
+      "shall we",
+      "will we",
+      "don’t we",
+      "won’t you"
+     ],
+     "a": 0,
+     "steps": [
+      "A suggestion with <i>let’s</i> takes <i>shall we?</i>"
+     ],
+     "id": "eg.tag.special.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Open the window, ____?",
+     "o": [
+      "will you",
+      "do you",
+      "shall we",
+      "don’t you"
+     ],
+     "a": 0,
+     "steps": [
+      "A request in the imperative takes <i>will you?</i>"
+     ],
+     "id": "eg.tag.special.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Don’t be late, ____?",
+     "o": [
+      "will you",
+      "won’t you",
+      "do you",
+      "are you"
+     ],
+     "a": 0,
+     "steps": [
+      "A negative imperative takes only <i>will you?</i>"
+     ],
+     "id": "eg.tag.special.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He hardly ever goes out, ____?",
+     "o": [
+      "does he",
+      "doesn’t he",
+      "is he",
+      "isn’t he"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Hardly</i> makes the statement negative, so the tag is positive."
+     ],
+     "id": "eg.tag.special.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Nobody called while I was out, ____?",
+     "o": [
+      "did they",
+      "didn’t they",
+      "did he",
+      "didn’t he"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Nobody</i> is negative → positive tag; <i>nobody/everyone</i> take <i>they</i>."
+     ],
+     "id": "eg.tag.special.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Everyone enjoyed the show, ____?",
+     "o": [
+      "didn’t they",
+      "did they",
+      "didn’t he",
+      "doesn’t everyone"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Everyone</i> → <i>they</i> in the tag; positive statement → negative tag."
+     ],
+     "id": "eg.tag.special.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Nothing is wrong, ____?",
+     "o": [
+      "is it",
+      "isn’t it",
+      "is there",
+      "isn’t there"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Nothing</i> → <i>it</i>, and it is negative → positive tag."
+     ],
+     "id": "eg.tag.special.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Neither of them came, ____?",
+     "o": [
+      "did they",
+      "didn’t they",
+      "did it",
+      "didn’t it"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Neither</i> is negative → positive tag with <i>they</i>."
+     ],
+     "id": "eg.tag.special.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Somebody / (B) has taken my pen, / (C) hasn’t he? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Somebody</i> takes <i>they</i>, and the verb follows it: “haven’t they?”."
+     ],
+     "keep": true,
+     "id": "eg.tag.special.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She never / (B) eats breakfast, / (C) doesn’t she? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Never</i> makes the statement negative → positive tag: “does she?”."
+     ],
+     "keep": true,
+     "id": "eg.tag.special.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I am / (B) your best friend, / (C) amn’t I? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "There is no “amn’t”; the tag is “aren’t I?”."
+     ],
+     "keep": true,
+     "id": "eg.tag.special.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Let’s / (B) start the meeting, / (C) will we? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Let’s</i> → “shall we?”."
+     ],
+     "keep": true,
+     "id": "eg.tag.special.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Few people came to the party, ____?",
+     "o": [
+      "did they",
+      "didn’t they",
+      "came they",
+      "did it"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Few</i> (= hardly any) is negative → positive tag."
+     ],
+     "id": "eg.tag.special.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: No one has seen my keys, ____?",
+     "o": [
+      "have they",
+      "haven’t they",
+      "has he",
+      "hasn’t it"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>No one</i> → negative statement → positive tag with <i>they</i>."
+     ],
+     "id": "eg.tag.special.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He seldom visits his parents, ____?",
+     "o": [
+      "does he",
+      "doesn’t he",
+      "is he",
+      "seldom he"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Seldom</i> is a negative adverb → positive tag."
+     ],
+     "id": "eg.tag.special.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Everything is ready, ____?",
+     "o": [
+      "isn’t it",
+      "is it",
+      "aren’t they",
+      "isn’t everything"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Everything / nothing</i> → <i>it</i> in the tag."
+     ],
+     "id": "eg.tag.special.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Pass me the salt, ____?",
+     "o": [
+      "will you",
+      "shall we",
+      "don’t you",
+      "do you"
+     ],
+     "a": 0,
+     "steps": [
+      "Imperative request → <i>will you?</i>"
+     ],
+     "id": "eg.tag.special.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I think she is right, ____?",
+     "o": [
+      "isn’t she",
+      "don’t I",
+      "do I",
+      "isn’t it"
+     ],
+     "a": 0,
+     "steps": [
+      "With <i>I think / I believe</i>, the tag goes with the second clause (she is right)."
+     ],
+     "id": "eg.tag.special.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Nobody / (B) was hurt in the accident, / (C) wasn’t he? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Nobody</i> → positive tag with <i>they</i>: “were they?”."
+     ],
+     "keep": true,
+     "id": "eg.tag.special.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Scarcely anyone knew the answer, ____?",
+     "o": [
+      "did they",
+      "didn’t they",
+      "did he",
+      "knew they"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Scarcely</i> is negative → positive tag; <i>anyone</i> → they."
+     ],
+     "id": "eg.tag.special.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Everybody knows the rules, ____?",
+     "o": [
+      "don’t they",
+      "doesn’t he",
+      "don’t he",
+      "do they"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Everybody</i> takes a singular verb (knows) but <i>they</i> in the tag, so the auxiliary is <i>don’t</i>."
+     ],
+     "id": "eg.tag.special.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There is hardly any milk left, ____?",
+     "o": [
+      "is there",
+      "isn’t there",
+      "is it",
+      "isn’t it"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Hardly</i> makes it negative; <i>there</i> stays in the tag."
+     ],
+     "id": "eg.tag.special.24"
+    }
+   ]
+  }
+ }
+}

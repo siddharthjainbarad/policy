@@ -1,0 +1,2252 @@
+{
+ "chapter": "egrammar/5",
+ "title": "Adjectives & Degrees of Comparison",
+ "concepts": {
+  "eg.adj.kinds": {
+   "concept": "eg.adj.kinds",
+   "title": "Kinds and position of adjectives",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The soup tastes ____.",
+     "o": [
+      "deliciously",
+      "delicious",
+      "more deliciously",
+      "deliciousness"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Taste</i> here is a linking verb; the word describes the soup, so it must be an adjective."
+     ],
+     "id": "eg.adj.kinds.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Maya felt ____ about missing the meeting.",
+     "o": [
+      "badly",
+      "bad",
+      "worse of",
+      "badness"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Feel</i> is a linking verb: “felt bad” describes Maya’s state."
+     ],
+     "id": "eg.adj.kinds.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The flowers in the garden / (B) smell sweetly / (C) after the rain. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Smell</i> is a linking verb here; use the adjective: “smell sweet”."
+     ],
+     "keep": true,
+     "id": "eg.adj.kinds.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The child was / (B) asleep when / (C) the guests arrived. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Asleep</i> is used predicatively after <i>was</i> – correct."
+     ],
+     "keep": true,
+     "id": "eg.adj.kinds.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The firefighters rescued / (B) an asleep child / (C) from the burning house. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Asleep</i> cannot stand before a noun; say “a sleeping child”."
+     ],
+     "keep": true,
+     "id": "eg.adj.kinds.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Leo seemed (angrily) when he heard the news.",
+     "o": [
+      "angry",
+      "to angrily",
+      "in an angry",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Seem</i> is a linking verb, so it takes an adjective."
+     ],
+     "keep": true,
+     "id": "eg.adj.kinds.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She looked carefully at the map.",
+      "She looked careful at the map.",
+      "She looked at the map careful.",
+      "She careful looked at the map."
+     ],
+     "a": 0,
+     "steps": [
+      "“Looked at” is an action (directing the eyes), so it is modified by an adverb."
+     ],
+     "id": "eg.adj.kinds.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “The old man was alone”, the word “alone” is used:",
+     "o": [
+      "predicatively",
+      "attributively",
+      "as an adverb",
+      "as a noun"
+     ],
+     "a": 0,
+     "steps": [
+      "It follows the linking verb <i>was</i> and describes the subject: predicative use."
+     ],
+     "id": "eg.adj.kinds.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which adjective can be used ONLY before a noun?",
+     "o": [
+      "main",
+      "afraid",
+      "asleep",
+      "alive"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Main</i> is only attributive (the main road); the a- words are only predicative."
+     ],
+     "id": "eg.adj.kinds.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which adjective is normally used ONLY after a verb, never before a noun?",
+     "o": [
+      "afraid",
+      "frightened",
+      "scared",
+      "nervous"
+     ],
+     "a": 0,
+     "steps": [
+      "a- adjectives such as <i>afraid</i> are predicative only; the others can go in both places."
+     ],
+     "id": "eg.adj.kinds.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about the man.",
+     "o": [
+      "He is an afraid man.",
+      "He is a frightened man.",
+      "He is a man afraid.",
+      "He is afraid man."
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Afraid</i> cannot go before a noun; <i>frightened</i> can."
+     ],
+     "id": "eg.adj.kinds.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Is there ____ in today’s paper?",
+     "o": [
+      "anything interesting",
+      "interesting anything",
+      "interesting thing any",
+      "anything interestingly"
+     ],
+     "a": 0,
+     "steps": [
+      "An adjective comes after words ending in -thing: “anything interesting”."
+     ],
+     "id": "eg.adj.kinds.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “Each student received a book”, the word “each” is:",
+     "o": [
+      "a distributive adjective",
+      "a demonstrative adjective",
+      "an interrogative adjective",
+      "a possessive adjective"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Each, every, either, neither</i> pick out members one by one: distributive adjectives."
+     ],
+     "id": "eg.adj.kinds.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “Which bus goes to the station?”, the word “which” is:",
+     "o": [
+      "an interrogative adjective",
+      "a relative pronoun",
+      "a demonstrative adjective",
+      "an adverb"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Which</i> asks a question and qualifies the noun <i>bus</i>."
+     ],
+     "id": "eg.adj.kinds.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “She drank some water”, the word “some” is an adjective of:",
+     "o": [
+      "quantity",
+      "number",
+      "quality",
+      "distribution"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Water</i> is uncountable; <i>some</i> tells how much, so it is an adjective of quantity."
+     ],
+     "id": "eg.adj.kinds.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “Few guests came to the party”, the word “few” is an adjective of:",
+     "o": [
+      "number",
+      "quantity",
+      "quality",
+      "distribution"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Guests</i> are counted; <i>few</i> tells how many, so it is an adjective of number."
+     ],
+     "id": "eg.adj.kinds.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “These shoes are new”, the word “these” is:",
+     "o": [
+      "a demonstrative adjective",
+      "a demonstrative pronoun",
+      "an interrogative adjective",
+      "a possessive adjective"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>These</i> qualifies the noun <i>shoes</i>, so it is an adjective."
+     ],
+     "id": "eg.adj.kinds.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “This is my bag”, the word “this” is:",
+     "o": [
+      "a demonstrative pronoun",
+      "a demonstrative adjective",
+      "an interrogative adjective",
+      "a possessive adjective"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>This</i> stands alone in place of a noun, so it is a pronoun, not an adjective."
+     ],
+     "id": "eg.adj.kinds.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The milk / (B) turned sourly / (C) overnight. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Turn</i> means “become” here; use the adjective “sour”."
+     ],
+     "keep": true,
+     "id": "eg.adj.kinds.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The new manager seems / (B) very capable and / (C) confidently. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "After <i>seems</i> both words describe the manager: “capable and confident”."
+     ],
+     "keep": true,
+     "id": "eg.adj.kinds.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The room is ten metres ____.",
+     "o": [
+      "long",
+      "length",
+      "longly",
+      "lengthy"
+     ],
+     "a": 0,
+     "steps": [
+      "Measurement phrases put the adjective after the noun: “ten metres long”."
+     ],
+     "id": "eg.adj.kinds.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is a proper adjective in “We ate at an Italian restaurant in a busy street”?",
+     "o": [
+      "Italian",
+      "restaurant",
+      "busy",
+      "street"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Italian</i> comes from the proper noun <i>Italy</i> and is capitalised."
+     ],
+     "id": "eg.adj.kinds.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She is a ____ writer.",
+     "o": [
+      "well-known",
+      "known-well",
+      "well-knowing",
+      "wellknown"
+     ],
+     "a": 0,
+     "steps": [
+      "A compound adjective before a noun is hyphenated in its fixed order: “a well-known writer”."
+     ],
+     "id": "eg.adj.kinds.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about the sisters.",
+     "o": [
+      "The two sisters are alike.",
+      "They are alike sisters.",
+      "The alike sisters are here.",
+      "The sisters alike are twins."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Alike</i> is predicative only; it must follow the verb."
+     ],
+     "id": "eg.adj.kinds.24"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Keep the windows ____ during the storm.",
+     "o": [
+      "shut",
+      "shutly",
+      "to shutting",
+      "shutted"
+     ],
+     "a": 0,
+     "steps": [
+      "An adjective can complete the object after <i>keep</i>: “keep the windows shut”."
+     ],
+     "id": "eg.adj.kinds.25"
+    }
+   ]
+  },
+  "eg.adj.order": {
+   "concept": "eg.adj.order",
+   "title": "Order of adjectives",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She bought a ____ table.",
+     "o": [
+      "round old wooden",
+      "old round wooden",
+      "wooden old round",
+      "round wooden old"
+     ],
+     "a": 1,
+     "steps": [
+      "Age (old) – shape (round) – material (wooden)."
+     ],
+     "id": "eg.adj.order.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He wore a ____ jacket.",
+     "o": [
+      "black leather new",
+      "new black leather",
+      "leather new black",
+      "black new leather"
+     ],
+     "a": 1,
+     "steps": [
+      "Age – colour – material."
+     ],
+     "id": "eg.adj.order.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: They live in a ____ house.",
+     "o": [
+      "lovely big old",
+      "big lovely old",
+      "old big lovely",
+      "lovely old big"
+     ],
+     "a": 0,
+     "steps": [
+      "Opinion – size – age."
+     ],
+     "id": "eg.adj.order.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She has ____ cats.",
+     "o": [
+      "two small black",
+      "small two black",
+      "black two small",
+      "two black small"
+     ],
+     "a": 0,
+     "steps": [
+      "Number first, then size, then colour."
+     ],
+     "id": "eg.adj.order.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He drives a ____ car.",
+     "o": [
+      "red fast Japanese",
+      "fast red Japanese",
+      "Japanese fast red",
+      "fast Japanese red"
+     ],
+     "a": 1,
+     "steps": [
+      "Quality/opinion (fast) – colour (red) – origin (Japanese)."
+     ],
+     "id": "eg.adj.order.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Read the ____ chapters before the test.",
+     "o": [
+      "first three",
+      "three first",
+      "firstly three",
+      "three firsts"
+     ],
+     "a": 0,
+     "steps": [
+      "Ordinals come before cardinals: “the first three”."
+     ],
+     "id": "eg.adj.order.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She gave me a ____ box.",
+     "o": [
+      "small square wooden",
+      "square small wooden",
+      "wooden small square",
+      "small wooden square"
+     ],
+     "a": 0,
+     "steps": [
+      "Size – shape – material."
+     ],
+     "id": "eg.adj.order.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He bought a pair of ____ shoes.",
+     "o": [
+      "Italian brown leather",
+      "brown Italian leather",
+      "leather brown Italian",
+      "brown leather Italian"
+     ],
+     "a": 1,
+     "steps": [
+      "Colour – origin – material."
+     ],
+     "id": "eg.adj.order.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Pass me the ____ knife.",
+     "o": [
+      "sharp new kitchen",
+      "kitchen sharp new",
+      "new kitchen sharp",
+      "kitchen new sharp"
+     ],
+     "a": 0,
+     "steps": [
+      "Opinion/quality (sharp) – age (new) – purpose (kitchen) next to the noun."
+     ],
+     "id": "eg.adj.order.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She wore a ____ dress.",
+     "o": [
+      "beautiful long blue silk",
+      "long beautiful silk blue",
+      "blue beautiful long silk",
+      "beautiful blue long silk"
+     ],
+     "a": 0,
+     "steps": [
+      "Opinion – size – colour – material."
+     ],
+     "id": "eg.adj.order.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: They carried ____ bags.",
+     "o": [
+      "two large green sleeping",
+      "large two green sleeping",
+      "two green large sleeping",
+      "two large sleeping green"
+     ],
+     "a": 0,
+     "steps": [
+      "Number – size – colour – purpose (sleeping bags)."
+     ],
+     "id": "eg.adj.order.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ana bought / (B) a wooden lovely old / (C) chair at the market. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Opinion – age – material: “a lovely old wooden chair”."
+     ],
+     "keep": true,
+     "id": "eg.adj.order.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) My grandfather owns / (B) a big old / (C) farmhouse in the hills. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Size before age – correct."
+     ],
+     "keep": true,
+     "id": "eg.adj.order.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He gave her / (B) a silver small round / (C) mirror for her birthday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Size – shape – material: “a small round silver mirror”."
+     ],
+     "keep": true,
+     "id": "eg.adj.order.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Ken lives in (a white small) cottage.",
+     "o": [
+      "a small white",
+      "small a white",
+      "a whitely small",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Size comes before colour."
+     ],
+     "keep": true,
+     "id": "eg.adj.order.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which kind of adjective usually comes LAST, next to the noun?",
+     "o": [
+      "purpose",
+      "colour",
+      "size",
+      "opinion"
+     ],
+     "a": 0,
+     "steps": [
+      "The purpose word (kitchen, sleeping, running) stays right next to the noun."
+     ],
+     "id": "eg.adj.order.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which kind of adjective usually comes FIRST after the determiner?",
+     "o": [
+      "opinion",
+      "size",
+      "age",
+      "origin"
+     ],
+     "a": 0,
+     "steps": [
+      "OSASCOMP starts with Opinion."
+     ],
+     "id": "eg.adj.order.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "In the memory word OSASCOMP, the letter “M” stands for:",
+     "o": [
+      "material",
+      "manner",
+      "measure",
+      "modifier"
+     ],
+     "a": 0,
+     "steps": [
+      "Opinion, Size, Age, Shape, Colour, Origin, Material, Purpose."
+     ],
+     "id": "eg.adj.order.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She has a Chinese beautiful vase.",
+      "She has a beautiful Chinese vase.",
+      "She has a vase beautiful Chinese.",
+      "She has a Chinese vase beautiful."
+     ],
+     "a": 1,
+     "steps": [
+      "Opinion before origin, and both before the noun."
+     ],
+     "id": "eg.adj.order.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The ____ runners received medals.",
+     "o": [
+      "last two",
+      "two last",
+      "lastly two",
+      "two lasts"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Last, next, first</i> come before a number."
+     ],
+     "id": "eg.adj.order.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We had dinner at a ____ restaurant.",
+     "o": [
+      "nice little French",
+      "little nice French",
+      "French nice little",
+      "nice French little"
+     ],
+     "a": 0,
+     "steps": [
+      "Opinion – size – origin."
+     ],
+     "id": "eg.adj.order.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He bought ____ curtains.",
+     "o": [
+      "long green cotton",
+      "green long cotton",
+      "cotton long green",
+      "long cotton green"
+     ],
+     "a": 0,
+     "steps": [
+      "Size – colour – material."
+     ],
+     "id": "eg.adj.order.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Grandma gave her ____ ring.",
+     "o": [
+      "an old gold",
+      "a gold old",
+      "an gold old",
+      "a old gold"
+     ],
+     "a": 0,
+     "steps": [
+      "Age before material, and “an” before the vowel sound of “old”."
+     ],
+     "id": "eg.adj.order.23"
+    }
+   ]
+  },
+  "eg.adj.degrees": {
+   "concept": "eg.adj.degrees",
+   "title": "Degrees of comparison and irregular forms",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This road is ____ than the old one.",
+     "o": [
+      "wider",
+      "more wider",
+      "widest",
+      "more wide"
+     ],
+     "a": 0,
+     "steps": [
+      "One-syllable adjective + than → -er form only."
+     ],
+     "id": "eg.adj.degrees.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Mount Everest is the ____ mountain in the world.",
+     "o": [
+      "highest",
+      "higher",
+      "most high",
+      "most highest"
+     ],
+     "a": 0,
+     "steps": [
+      "One out of all the mountains → superlative <i>highest</i>."
+     ],
+     "id": "eg.adj.degrees.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Sara is / (B) more cleverer / (C) than her brother. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Double comparative: use “cleverer” or “more clever”, not both."
+     ],
+     "keep": true,
+     "id": "eg.adj.degrees.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This is the / (B) most best / (C) film of the year. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Best</i> is already superlative; “most best” is a double superlative."
+     ],
+     "keep": true,
+     "id": "eg.adj.degrees.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Today’s test was ____ than yesterday’s.",
+     "o": [
+      "easier",
+      "more easier",
+      "more easy",
+      "easiest"
+     ],
+     "a": 0,
+     "steps": [
+      "Consonant + y → -ier: easier; never “more easier”."
+     ],
+     "id": "eg.adj.degrees.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Of all the plans, this one is the ____.",
+     "o": [
+      "worst",
+      "baddest",
+      "most bad",
+      "worse"
+     ],
+     "a": 0,
+     "steps": [
+      "Bad – worse – worst; one out of all → superlative."
+     ],
+     "id": "eg.adj.degrees.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Omar has ____ money than Leo.",
+     "o": [
+      "less",
+      "lesser",
+      "littler",
+      "least"
+     ],
+     "a": 0,
+     "steps": [
+      "Little (amount) – less – least; “less … than” for an uncountable noun."
+     ],
+     "id": "eg.adj.degrees.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This chair is ____ comfortable than that one.",
+     "o": [
+      "more",
+      "most",
+      "much",
+      "very"
+     ],
+     "a": 0,
+     "steps": [
+      "A long adjective + than takes <i>more</i>."
+     ],
+     "id": "eg.adj.degrees.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Lina is the ____ student in the class.",
+     "o": [
+      "most intelligent",
+      "intelligentest",
+      "more intelligent",
+      "most intelligentest"
+     ],
+     "a": 0,
+     "steps": [
+      "Long adjective → most + adjective for the superlative."
+     ],
+     "id": "eg.adj.degrees.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the comparative of “bad”?",
+     "o": [
+      "worse",
+      "worst",
+      "badder",
+      "more bad"
+     ],
+     "a": 0,
+     "steps": [
+      "Bad – worse – worst is irregular."
+     ],
+     "id": "eg.adj.degrees.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the superlative of “little” (meaning a small amount)?",
+     "o": [
+      "least",
+      "less",
+      "lesser",
+      "most little"
+     ],
+     "a": 0,
+     "steps": [
+      "Little – less – least."
+     ],
+     "id": "eg.adj.degrees.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which is the correct comparative of “big”?",
+     "o": [
+      "bigger",
+      "biger",
+      "more big",
+      "biggest"
+     ],
+     "a": 0,
+     "steps": [
+      "One vowel + one consonant: double the consonant before -er."
+     ],
+     "id": "eg.adj.degrees.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which is the correct superlative of “happy”?",
+     "o": [
+      "happiest",
+      "happyest",
+      "most happiest",
+      "more happy"
+     ],
+     "a": 0,
+     "steps": [
+      "Consonant + y: change y to i and add -est."
+     ],
+     "id": "eg.adj.degrees.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Maya’s handwriting is / (B) more neater / (C) than mine. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Double comparative: “neater than mine”."
+     ],
+     "keep": true,
+     "id": "eg.adj.degrees.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo is / (B) taller than / (C) his elder brother. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Comparative + than – correct."
+     ],
+     "keep": true,
+     "id": "eg.adj.degrees.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This box is as heavy ____ that one.",
+     "o": [
+      "as",
+      "than",
+      "so",
+      "like"
+     ],
+     "a": 0,
+     "steps": [
+      "Equality is shown by <i>as … as</i>."
+     ],
+     "id": "eg.adj.degrees.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ken is / (B) not so tall / (C) than his father. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Not so/as … as</i>: “not so tall as his father”."
+     ],
+     "keep": true,
+     "id": "eg.adj.degrees.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The more you practise, the ____ you become.",
+     "o": [
+      "better",
+      "best",
+      "good",
+      "more better"
+     ],
+     "a": 0,
+     "steps": [
+      "The + comparative …, the + comparative."
+     ],
+     "id": "eg.adj.degrees.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The (more hard) you work, the more you earn.",
+     "o": [
+      "harder",
+      "hardest",
+      "more harder",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Hard</i> is one syllable: comparative <i>harder</i>."
+     ],
+     "keep": true,
+     "id": "eg.adj.degrees.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "Lina is more taller than Ana.",
+      "Lina is taller than Ana.",
+      "Lina is most tall than Ana.",
+      "Lina is tallest than Ana."
+     ],
+     "a": 1,
+     "steps": [
+      "Comparing two people: plain -er + than, with no extra <i>more</i>."
+     ],
+     "id": "eg.adj.degrees.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Which of the two bags is ____?",
+     "o": [
+      "heavier",
+      "heaviest",
+      "the heaviest",
+      "most heavy"
+     ],
+     "a": 0,
+     "steps": [
+      "Two things → comparative, not superlative."
+     ],
+     "id": "eg.adj.degrees.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Tom is the ____ of the three brothers.",
+     "o": [
+      "tallest",
+      "taller",
+      "more tall",
+      "most taller"
+     ],
+     "a": 0,
+     "steps": [
+      "Three or more → superlative."
+     ],
+     "id": "eg.adj.degrees.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Her new car is / (B) much more faster / (C) than the old one. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Double comparative: “much faster”."
+     ],
+     "keep": true,
+     "id": "eg.adj.degrees.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Gold is ____ valuable than silver.",
+     "o": [
+      "much more",
+      "very more",
+      "more much",
+      "very"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Much</i> strengthens a comparative; <i>very</i> cannot."
+     ],
+     "id": "eg.adj.degrees.24"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which set is correct (positive – comparative – superlative)?",
+     "o": [
+      "good – better – best",
+      "good – gooder – goodest",
+      "good – best – better",
+      "well – weller – wellest"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Good</i> and <i>well</i> are irregular: better, best."
+     ],
+     "id": "eg.adj.degrees.25"
+    }
+   ]
+  },
+  "eg.adj.compare": {
+   "concept": "eg.adj.compare",
+   "title": "Rules of comparison",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo is taller / (B) than any boy / (C) in his class. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Leo is in the class, so exclude him: “than any other boy”."
+     ],
+     "keep": true,
+     "id": "eg.adj.compare.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Gold is more precious / (B) than any other / (C) metal. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Gold is a metal, so “any other metal” is correct."
+     ],
+     "keep": true,
+     "id": "eg.adj.compare.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This car is superior ____ that one.",
+     "o": [
+      "to",
+      "than",
+      "from",
+      "over"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Superior</i> takes <i>to</i>, not <i>than</i>."
+     ],
+     "id": "eg.adj.compare.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Sara is / (B) senior than me / (C) by two years. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Senior</i> takes <i>to</i>: “senior to me”."
+     ],
+     "keep": true,
+     "id": "eg.adj.compare.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I prefer tea ____ coffee.",
+     "o": [
+      "to",
+      "than",
+      "instead",
+      "from"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Prefer</i> one thing <i>to</i> another."
+     ],
+     "id": "eg.adj.compare.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The climate of Rome / (B) is warmer than / (C) Berlin. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Compare climate with climate: “than that of Berlin”."
+     ],
+     "keep": true,
+     "id": "eg.adj.compare.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The streets of this town / (B) are cleaner than / (C) that of the capital. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Streets</i> is plural, so the substitute must be plural: “those of the capital”."
+     ],
+     "keep": true,
+     "id": "eg.adj.compare.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The population of Tokyo is larger than ____ of Paris.",
+     "o": [
+      "that",
+      "those",
+      "it",
+      "this"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>That</i> stands for the singular noun <i>population</i>."
+     ],
+     "id": "eg.adj.compare.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The prices in this market are lower than ____ in the mall.",
+     "o": [
+      "those",
+      "that",
+      "it",
+      "them"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Those</i> stands for the plural noun <i>prices</i>."
+     ],
+     "id": "eg.adj.compare.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Omar is one of / (B) the best player / (C) in the team. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>One of the</i> + superlative + plural noun: “the best players”."
+     ],
+     "keep": true,
+     "id": "eg.adj.compare.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ana is the cleverest ____ all the students.",
+     "o": [
+      "of",
+      "than",
+      "from",
+      "to"
+     ],
+     "a": 0,
+     "steps": [
+      "A superlative takes <i>of</i> (or <i>in</i>), not <i>than</i>."
+     ],
+     "id": "eg.adj.compare.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This cloth is / (B) inferior than / (C) that one. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Inferior</i> takes <i>to</i>: “inferior to that one”."
+     ],
+     "keep": true,
+     "id": "eg.adj.compare.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He is (as tall if not taller than) his brother.",
+     "o": [
+      "as tall as, if not taller than,",
+      "taller if not as tall as",
+      "as tall, if not taller as",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Each comparison needs its own word: “as tall <b>as</b>” and “taller <b>than</b>”."
+     ],
+     "keep": true,
+     "id": "eg.adj.compare.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken prefers walking ____ driving.",
+     "o": [
+      "to",
+      "than",
+      "from",
+      "against"
+     ],
+     "a": 0,
+     "steps": [
+      "Prefer + -ing + <i>to</i> + -ing."
+     ],
+     "id": "eg.adj.compare.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She prefers / (B) to read than / (C) to watch television. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "With infinitives use <i>rather than</i>: “prefers to read rather than watch television”."
+     ],
+     "keep": true,
+     "id": "eg.adj.compare.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "My house is bigger than Leo.",
+      "My house is bigger than Leo’s.",
+      "My house is bigger than of Leo.",
+      "My house is more bigger than Leo’s."
+     ],
+     "a": 1,
+     "steps": [
+      "Compare a house with a house: “Leo’s (house)”."
+     ],
+     "id": "eg.adj.compare.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Lina is junior ____ me in the office.",
+     "o": [
+      "to",
+      "than",
+      "from",
+      "of"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Junior</i> takes <i>to</i>."
+     ],
+     "id": "eg.adj.compare.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) No other city in the region / (B) is as larger / (C) as this one. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>As … as</i> takes the positive degree: “as large as”."
+     ],
+     "keep": true,
+     "id": "eg.adj.compare.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct transformation of “Leo is the tallest boy in the class.”",
+     "o": [
+      "Leo is taller than any other boy in the class.",
+      "Leo is taller than any boy in the class.",
+      "Leo is taller than all boy in the class.",
+      "Leo is more tall than other boys in the class."
+     ],
+     "a": 0,
+     "steps": [
+      "Superlative → comparative + “than any other” + singular noun."
+     ],
+     "id": "eg.adj.compare.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct transformation of “Very few cities are as old as Rome.”",
+     "o": [
+      "Rome is older than most other cities.",
+      "Rome is the oldest city.",
+      "Rome is older than any other city.",
+      "Rome is not so old as other cities."
+     ],
+     "a": 0,
+     "steps": [
+      "“Very few” means some cities may be as old, so not “any other” or “the oldest”."
+     ],
+     "id": "eg.adj.compare.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This is / (B) the more interesting / (C) of all his novels. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Of all” needs the superlative: “the most interesting”."
+     ],
+     "keep": true,
+     "id": "eg.adj.compare.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Maya runs ____ than all the other girls in the team.",
+     "o": [
+      "faster",
+      "fastest",
+      "the fastest",
+      "more fast"
+     ],
+     "a": 0,
+     "steps": [
+      "“Than all the other …” takes the comparative."
+     ],
+     "id": "eg.adj.compare.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Her marks in maths / (B) are higher than / (C) her marks in science. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Marks are compared with marks – correct."
+     ],
+     "keep": true,
+     "id": "eg.adj.compare.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The train was / (B) more superior to / (C) the bus in comfort. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Superior</i> already means “better”; drop <i>more</i>."
+     ],
+     "keep": true,
+     "id": "eg.adj.compare.24"
+    }
+   ]
+  },
+  "eg.adj.absolute": {
+   "concept": "eg.adj.absolute",
+   "title": "Absolute adjectives",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Her painting style / (B) is very unique / (C) among artists. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Unique</i> means one of a kind; it cannot take <i>very</i>."
+     ],
+     "keep": true,
+     "id": "eg.adj.absolute.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This is / (B) the most perfect / (C) answer I have read. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Perfect</i> is absolute; say “the perfect answer” or “an almost perfect answer”."
+     ],
+     "keep": true,
+     "id": "eg.adj.absolute.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The work is ____ complete.",
+     "o": [
+      "almost",
+      "more",
+      "most",
+      "very"
+     ],
+     "a": 0,
+     "steps": [
+      "Absolutes can take <i>almost</i>, not <i>very/more/most</i>."
+     ],
+     "id": "eg.adj.absolute.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Walking is / (B) more preferable / (C) to driving in the city centre. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Preferable</i> already means “better”; drop <i>more</i>."
+     ],
+     "keep": true,
+     "id": "eg.adj.absolute.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The glass was / (B) completely empty / (C) when I returned. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Completely</i> means “totally” and can go with an absolute adjective."
+     ],
+     "keep": true,
+     "id": "eg.adj.absolute.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: This plan is (more ideal) than the earlier one.",
+     "o": [
+      "better",
+      "more ideally",
+      "most ideal",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Ideal</i> is absolute and cannot be compared; use <i>better</i>."
+     ],
+     "keep": true,
+     "id": "eg.adj.absolute.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which adjective is normally NOT used in the comparative or superlative?",
+     "o": [
+      "unique",
+      "strong",
+      "clever",
+      "rich"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Unique</i> (one of a kind) is absolute."
+     ],
+     "id": "eg.adj.absolute.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which of these is an absolute adjective?",
+     "o": [
+      "round",
+      "big",
+      "wise",
+      "heavy"
+     ],
+     "a": 0,
+     "steps": [
+      "A thing is either round or not; the others have degrees."
+     ],
+     "id": "eg.adj.absolute.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The tank is ____ full; add only a little more water.",
+     "o": [
+      "nearly",
+      "fuller",
+      "most",
+      "very much"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Nearly</i> can go with an absolute; <i>very much</i>, <i>most</i>, <i>fuller</i> cannot here."
+     ],
+     "id": "eg.adj.absolute.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The constitution is / (B) the most supreme / (C) law of the land. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Supreme</i> means “highest”; drop <i>most</i>."
+     ],
+     "keep": true,
+     "id": "eg.adj.absolute.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "This is a unique design.",
+      "This is the most unique design.",
+      "This is a very unique design.",
+      "This is the uniquest design."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Unique</i> takes no degree word."
+     ],
+     "id": "eg.adj.absolute.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The task is / (B) almost complete, so / (C) we can leave soon. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Almost</i> with an absolute adjective is correct."
+     ],
+     "keep": true,
+     "id": "eg.adj.absolute.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This is / (B) the most universal / (C) truth of all. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Universal</i> (true everywhere) cannot be compared."
+     ],
+     "keep": true,
+     "id": "eg.adj.absolute.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ken is / (B) the most chief / (C) engineer in the company. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Chief</i> already means “highest in rank”: “the chief engineer”."
+     ],
+     "keep": true,
+     "id": "eg.adj.absolute.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This solution is / (B) far more preferable / (C) to the old one. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Preferable</i> is not compared: “preferable to the old one”."
+     ],
+     "keep": true,
+     "id": "eg.adj.absolute.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which phrase is correct?",
+     "o": [
+      "an almost perfect score",
+      "a very perfect score",
+      "a more perfect score",
+      "a perfecter score"
+     ],
+     "a": 0,
+     "steps": [
+      "Only <i>almost/nearly</i>-type words go with <i>perfect</i>."
+     ],
+     "id": "eg.adj.absolute.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Her performance was ____ perfect; the judges found no fault at all.",
+     "o": [
+      "absolutely",
+      "more",
+      "very",
+      "most"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Absolutely</i> means “completely” and can stress an absolute adjective."
+     ],
+     "id": "eg.adj.absolute.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) His decision / (B) is final and / (C) cannot be changed. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Final</i> used without a degree word – correct."
+     ],
+     "keep": true,
+     "id": "eg.adj.absolute.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Cricket is / (B) my most favourite / (C) sport. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Favourite</i> already means “liked most”; say “my favourite sport”."
+     ],
+     "keep": true,
+     "id": "eg.adj.absolute.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The decision of the jury / (B) was very unanimous / (C) this time. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A decision is either unanimous or not; drop <i>very</i>."
+     ],
+     "keep": true,
+     "id": "eg.adj.absolute.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Climbing that wall / (B) is more impossible / (C) than climbing the tower. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Impossible</i> cannot be compared."
+     ],
+     "keep": true,
+     "id": "eg.adj.absolute.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word can correctly go before “unique”?",
+     "o": [
+      "almost",
+      "very",
+      "more",
+      "rather"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Almost unique</i> is fine; <i>very/more/rather</i> imply degrees."
+     ],
+     "id": "eg.adj.absolute.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The circle she drew was ____ round.",
+     "o": [
+      "perfectly",
+      "very more",
+      "most",
+      "rounder"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Perfectly</i> means “completely” and can describe an absolute like <i>round</i>."
+     ],
+     "id": "eg.adj.absolute.23"
+    }
+   ]
+  },
+  "eg.adj.pairs": {
+   "concept": "eg.adj.pairs",
+   "title": "Confusing pairs: elder/older, later/latter, farther/further, less/fewer/lesser",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken is two years ____ than his cousin.",
+     "o": [
+      "older",
+      "elder",
+      "eldest",
+      "oldest"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Elder</i> is never followed by <i>than</i>; use <i>older than</i>."
+     ],
+     "id": "eg.adj.pairs.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Maya is / (B) elder than / (C) her brother Leo. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Elder</i> cannot take <i>than</i>: “older than”."
+     ],
+     "keep": true,
+     "id": "eg.adj.pairs.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ana is the ____ of the four sisters.",
+     "o": [
+      "eldest",
+      "elder",
+      "older",
+      "old"
+     ],
+     "a": 0,
+     "steps": [
+      "Family members, more than two → <i>eldest</i>."
+     ],
+     "id": "eg.adj.pairs.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Tom and Omar both applied; the ____ got the job because he had more experience.",
+     "o": [
+      "latter",
+      "later",
+      "latest",
+      "lately"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>The latter</i> = the second of two people just named (Omar)."
+     ],
+     "id": "eg.adj.pairs.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This channel always has the ____ news about the election.",
+     "o": [
+      "latest",
+      "last",
+      "latter",
+      "later"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Latest</i> = most recent."
+     ],
+     "id": "eg.adj.pairs.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: December is the ____ month of the year.",
+     "o": [
+      "last",
+      "latest",
+      "latter",
+      "later"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Last</i> = final in a series."
+     ],
+     "id": "eg.adj.pairs.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We will discuss this ____ in the evening.",
+     "o": [
+      "later",
+      "latter",
+      "latest",
+      "last"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Later</i> refers to time."
+     ],
+     "id": "eg.adj.pairs.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: For ____ details, contact the office.",
+     "o": [
+      "further",
+      "farther",
+      "farthest",
+      "furthest"
+     ],
+     "a": 0,
+     "steps": [
+      "Only <i>further</i> means “more, additional”."
+     ],
+     "id": "eg.adj.pairs.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The station is ____ than I thought, so let us take a taxi.",
+     "o": [
+      "farther",
+      "farer",
+      "more far",
+      "farthest"
+     ],
+     "a": 0,
+     "steps": [
+      "Distance compared with <i>than</i> → <i>farther</i> (or further)."
+     ],
+     "id": "eg.adj.pairs.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There were ____ people at the meeting than last year.",
+     "o": [
+      "fewer",
+      "less",
+      "lesser",
+      "little"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>People</i> is a plural countable noun → <i>fewer</i>."
+     ],
+     "id": "eg.adj.pairs.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You should drink ____ coffee.",
+     "o": [
+      "less",
+      "fewer",
+      "lesser",
+      "few"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Coffee</i> is uncountable → <i>less</i>."
+     ],
+     "id": "eg.adj.pairs.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Of two evils, choose the ____.",
+     "o": [
+      "lesser",
+      "less",
+      "least",
+      "fewer"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Lesser</i> = smaller in importance or harm."
+     ],
+     "id": "eg.adj.pairs.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) There are / (B) less mistakes / (C) in this report. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Mistakes</i> is countable plural: “fewer mistakes”."
+     ],
+     "keep": true,
+     "id": "eg.adj.pairs.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He is a / (B) lesser poet than / (C) his father. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Lesser</i> is not followed by <i>than</i>: “a less famous poet than”."
+     ],
+     "keep": true,
+     "id": "eg.adj.pairs.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Of the two proposals, / (B) I prefer the later / (C) one. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The second of two → <i>the latter</i>."
+     ],
+     "keep": true,
+     "id": "eg.adj.pairs.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Where is the ____ post office from here?",
+     "o": [
+      "nearest",
+      "next",
+      "nearer",
+      "nighest"
+     ],
+     "a": 0,
+     "steps": [
+      "Distance → <i>nearest</i>."
+     ],
+     "id": "eg.adj.pairs.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Please wait for the ____ bus; this one is full.",
+     "o": [
+      "next",
+      "nearest",
+      "nearer",
+      "nighest"
+     ],
+     "a": 0,
+     "steps": [
+      "Order → <i>next</i>."
+     ],
+     "id": "eg.adj.pairs.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He has ____ friends, so he often feels lonely.",
+     "o": [
+      "few",
+      "a few",
+      "the few",
+      "fewer"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Few</i> = hardly any; it fits the negative idea of loneliness."
+     ],
+     "id": "eg.adj.pairs.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I have ____ money left, so let us buy some snacks.",
+     "o": [
+      "a little",
+      "little",
+      "few",
+      "a few"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>A little</i> (some) + uncountable <i>money</i>, positive meaning."
+     ],
+     "id": "eg.adj.pairs.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The ____ friends he has are very loyal.",
+     "o": [
+      "few",
+      "little",
+      "less",
+      "a little"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>The few</i> + plural countable noun = all of the small number."
+     ],
+     "id": "eg.adj.pairs.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is correct?",
+     "o": [
+      "She is my elder sister.",
+      "She is elder than me.",
+      "She is the elder of my three sisters.",
+      "She is more elder than me."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Elder</i> before a family noun – correct; never with <i>than</i>; three sisters needs <i>eldest</i>."
+     ],
+     "id": "eg.adj.pairs.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The tickets will cost / (B) less than / (C) ten dollars. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "A sum of money is an amount → <i>less than</i> is correct."
+     ],
+     "keep": true,
+     "id": "eg.adj.pairs.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "In a sentence, “the latter” refers to:",
+     "o": [
+      "the second of two things just mentioned",
+      "the most recent thing",
+      "something at a later time",
+      "the final item in a long list"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Former</i> = the first of two; <i>latter</i> = the second of two."
+     ],
+     "id": "eg.adj.pairs.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She is / (B) the eldest of / (C) the two sisters. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Two people → comparative: “the elder of the two”."
+     ],
+     "keep": true,
+     "id": "eg.adj.pairs.24"
+    }
+   ]
+  }
+ }
+}

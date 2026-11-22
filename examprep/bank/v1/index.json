@@ -1,7 +1,121 @@
 {
  "version": 1,
- "generated": "2026-11-21",
+ "generated": "2026-11-22",
  "chapters": [
+  {
+   "path": "egrammar/1.json",
+   "title": "Parts of Speech & Sentence Structure",
+   "concepts": 8,
+   "questions": 190
+  },
+  {
+   "path": "egrammar/2.json",
+   "title": "Nouns",
+   "concepts": 8,
+   "questions": 186
+  },
+  {
+   "path": "egrammar/3.json",
+   "title": "Pronouns",
+   "concepts": 7,
+   "questions": 161
+  },
+  {
+   "path": "egrammar/4.json",
+   "title": "Articles & Determiners",
+   "concepts": 7,
+   "questions": 163
+  },
+  {
+   "path": "egrammar/5.json",
+   "title": "Adjectives & Degrees of Comparison",
+   "concepts": 6,
+   "questions": 144
+  },
+  {
+   "path": "egrammar/6.json",
+   "title": "Adverbs",
+   "concepts": 6,
+   "questions": 142
+  },
+  {
+   "path": "egrammar/7.json",
+   "title": "Verbs: Kinds & Forms",
+   "concepts": 8,
+   "questions": 194
+  },
+  {
+   "path": "egrammar/8.json",
+   "title": "Non-finites",
+   "concepts": 8,
+   "questions": 186
+  },
+  {
+   "path": "egrammar/9.json",
+   "title": "Tenses: Present",
+   "concepts": 8,
+   "questions": 190
+  },
+  {
+   "path": "egrammar/10.json",
+   "title": "Tenses: Past",
+   "concepts": 7,
+   "questions": 166
+  },
+  {
+   "path": "egrammar/11.json",
+   "title": "Future & Sequence of Tenses",
+   "concepts": 8,
+   "questions": 181
+  },
+  {
+   "path": "egrammar/12.json",
+   "title": "Subject-Verb Agreement",
+   "concepts": 9,
+   "questions": 209
+  },
+  {
+   "path": "egrammar/13.json",
+   "title": "Modals",
+   "concepts": 7,
+   "questions": 160
+  },
+  {
+   "path": "egrammar/14.json",
+   "title": "Prepositions",
+   "concepts": 7,
+   "questions": 168
+  },
+  {
+   "path": "egrammar/15.json",
+   "title": "Conjunctions & Linkers",
+   "concepts": 7,
+   "questions": 163
+  },
+  {
+   "path": "egrammar/16.json",
+   "title": "Conditionals, Wishes & Question Tags",
+   "concepts": 7,
+   "questions": 161
+  },
+  {
+   "path": "egrammar/17.json",
+   "title": "Active & Passive Voice",
+   "concepts": 8,
+   "questions": 186
+  },
+  {
+   "path": "egrammar/18.json",
+   "title": "Direct & Indirect Speech",
+   "concepts": 8,
+   "questions": 184
+  },
+  {
+   "path": "egrammar/19.json",
+   "title": "Common Errors: The Rules Examiners Test",
+   "concepts": 11,
+   "questions": 256
+  },
   {
    "path": "qadvanced/1.json",
    "title": "Algebraic Identities",

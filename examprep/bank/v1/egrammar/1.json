@@ -1,0 +1,2958 @@
+{
+ "chapter": "egrammar/1",
+ "title": "Parts of Speech & Sentence Structure",
+ "concepts": {
+  "eg.pos.eight": {
+   "concept": "eg.pos.eight",
+   "title": "The eight parts of speech",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “beautifully” in this sentence? Lina sings beautifully.",
+     "o": [
+      "Adjective",
+      "Adverb",
+      "Verb",
+      "Noun"
+     ],
+     "a": 1,
+     "steps": [
+      "It tells how she sings – it modifies the verb “sings”."
+     ],
+     "id": "eg.pos.eight.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “honesty” in this sentence? Honesty is the best policy.",
+     "o": [
+      "Noun",
+      "Adjective",
+      "Adverb",
+      "Verb"
+     ],
+     "a": 0,
+     "steps": [
+      "It names a quality – an abstract noun, here the subject."
+     ],
+     "id": "eg.pos.eight.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “They” in this sentence? They reached the station early.",
+     "o": [
+      "Noun",
+      "Pronoun",
+      "Adjective",
+      "Conjunction"
+     ],
+     "a": 1,
+     "steps": [
+      "It stands in place of the names of people."
+     ],
+     "id": "eg.pos.eight.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “under” in this sentence? The cat is hiding under the bed.",
+     "o": [
+      "Adverb",
+      "Preposition",
+      "Conjunction",
+      "Adjective"
+     ],
+     "a": 1,
+     "steps": [
+      "It links its object “the bed” to the verb, showing position."
+     ],
+     "id": "eg.pos.eight.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “but” in this sentence? Omar is poor but honest.",
+     "o": [
+      "Preposition",
+      "Adverb",
+      "Conjunction",
+      "Pronoun"
+     ],
+     "a": 2,
+     "steps": [
+      "It joins the two adjectives “poor” and “honest”."
+     ],
+     "id": "eg.pos.eight.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “Alas” in this sentence? Alas! The old ship sank.",
+     "o": [
+      "Interjection",
+      "Adverb",
+      "Noun",
+      "Conjunction"
+     ],
+     "a": 0,
+     "steps": [
+      "It expresses sudden sorrow and is not grammatically linked to the sentence."
+     ],
+     "id": "eg.pos.eight.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “tall” in this sentence? Ken is a tall boy.",
+     "o": [
+      "Adverb",
+      "Adjective",
+      "Noun",
+      "Verb"
+     ],
+     "a": 1,
+     "steps": [
+      "It describes the noun “boy”."
+     ],
+     "id": "eg.pos.eight.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “wrote” in this sentence? Priya wrote a long letter.",
+     "o": [
+      "Noun",
+      "Verb",
+      "Adjective",
+      "Adverb"
+     ],
+     "a": 1,
+     "steps": [
+      "It shows the action done by the subject Priya."
+     ],
+     "id": "eg.pos.eight.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “very” in this sentence? The tea is very hot.",
+     "o": [
+      "Adjective",
+      "Adverb",
+      "Pronoun",
+      "Preposition"
+     ],
+     "a": 1,
+     "steps": [
+      "It modifies the adjective “hot” (to what extent?), so it is an adverb."
+     ],
+     "id": "eg.pos.eight.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “because” in this sentence? We stayed indoors because it was raining.",
+     "o": [
+      "Preposition",
+      "Adverb",
+      "Conjunction",
+      "Pronoun"
+     ],
+     "a": 2,
+     "steps": [
+      "It joins the clause “it was raining” to the main clause."
+     ],
+     "id": "eg.pos.eight.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “Several” in this sentence? Several students were absent.",
+     "o": [
+      "Adjective",
+      "Pronoun",
+      "Adverb",
+      "Noun"
+     ],
+     "a": 0,
+     "steps": [
+      "It comes before the noun “students” and tells how many – an adjective of number."
+     ],
+     "id": "eg.pos.eight.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “herself” in this sentence? Sara hurt herself.",
+     "o": [
+      "Noun",
+      "Pronoun",
+      "Adverb",
+      "Adjective"
+     ],
+     "a": 1,
+     "steps": [
+      "A reflexive pronoun standing for “Sara”."
+     ],
+     "id": "eg.pos.eight.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “seems” in this sentence? The plan seems sensible.",
+     "o": [
+      "Adjective",
+      "Adverb",
+      "Verb",
+      "Conjunction"
+     ],
+     "a": 2,
+     "steps": [
+      "“Seems” is a linking verb joining the subject to the adjective “sensible”."
+     ],
+     "id": "eg.pos.eight.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “Wow” in this sentence? Wow, what a goal!",
+     "o": [
+      "Adverb",
+      "Interjection",
+      "Pronoun",
+      "Adjective"
+     ],
+     "a": 1,
+     "steps": [
+      "It expresses sudden surprise or delight."
+     ],
+     "id": "eg.pos.eight.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “across” in this sentence? Ana swam across the river.",
+     "o": [
+      "Adverb",
+      "Conjunction",
+      "Preposition",
+      "Verb"
+     ],
+     "a": 2,
+     "steps": [
+      "It has an object (“the river”) and shows the relation of the action to it."
+     ],
+     "id": "eg.pos.eight.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “The” in this sentence? The train is late.",
+     "o": [
+      "Adjective",
+      "Pronoun",
+      "Adverb",
+      "Preposition"
+     ],
+     "a": 0,
+     "steps": [
+      "Articles (a, an, the) are treated as adjectives in traditional grammar: they point out the noun."
+     ],
+     "id": "eg.pos.eight.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “seldom” in this sentence? Tom seldom eats meat.",
+     "o": [
+      "Adjective",
+      "Adverb",
+      "Conjunction",
+      "Noun"
+     ],
+     "a": 1,
+     "steps": [
+      "It tells how often he eats – an adverb of frequency modifying “eats”."
+     ],
+     "id": "eg.pos.eight.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word in this sentence is a pronoun? Everyone enjoyed the long journey.",
+     "o": [
+      "Everyone",
+      "enjoyed",
+      "long",
+      "journey"
+     ],
+     "a": 0,
+     "steps": [
+      "“Everyone” is an indefinite pronoun and the subject of the sentence."
+     ],
+     "id": "eg.pos.eight.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word in this sentence is an adverb? The old man walked slowly to the gate.",
+     "o": [
+      "old",
+      "walked",
+      "slowly",
+      "gate"
+     ],
+     "a": 2,
+     "steps": [
+      "“Slowly” tells how he walked; it modifies the verb."
+     ],
+     "id": "eg.pos.eight.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word in this sentence is a preposition? Maya left the keys on the kitchen table.",
+     "o": [
+      "left",
+      "keys",
+      "on",
+      "kitchen"
+     ],
+     "a": 2,
+     "steps": [
+      "“On” links its object “the kitchen table” to the rest of the sentence."
+     ],
+     "id": "eg.pos.eight.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word in this sentence is a conjunction? Leo will come if he finishes early.",
+     "o": [
+      "will",
+      "if",
+      "he",
+      "early"
+     ],
+     "a": 1,
+     "steps": [
+      "“If” joins the condition clause to the main clause."
+     ],
+     "id": "eg.pos.eight.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "How many parts of speech are there in traditional English grammar?",
+     "o": [
+      "Six",
+      "Seven",
+      "Eight",
+      "Ten"
+     ],
+     "a": 2,
+     "steps": [
+      "Noun, pronoun, adjective, verb, adverb, preposition, conjunction and interjection."
+     ],
+     "level": "easy",
+     "id": "eg.pos.eight.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "A word that joins words, phrases or clauses is called a ____.",
+     "o": [
+      "preposition",
+      "conjunction",
+      "interjection",
+      "adverb"
+     ],
+     "a": 1,
+     "steps": [
+      "Joining is the job of a conjunction (and, but, because, although …)."
+     ],
+     "id": "eg.pos.eight.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "A word used in place of a noun is called a ____.",
+     "o": [
+      "pronoun",
+      "adjective",
+      "adverb",
+      "preposition"
+     ],
+     "a": 0,
+     "steps": [
+      "Pro-noun = “for a noun”: he, she, it, they, who, everyone …"
+     ],
+     "id": "eg.pos.eight.24"
+    }
+   ]
+  },
+  "eg.pos.function": {
+   "concept": "eg.pos.function",
+   "title": "One word, many parts of speech",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “fast” in this sentence? He ran fast to catch the bus.",
+     "o": [
+      "Noun",
+      "Adjective",
+      "Adverb",
+      "Verb"
+     ],
+     "a": 2,
+     "steps": [
+      "It tells how he ran – it modifies the verb “ran”."
+     ],
+     "id": "eg.pos.function.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “fast” in this sentence? Leo kept a fast during the festival.",
+     "o": [
+      "Noun",
+      "Adjective",
+      "Adverb",
+      "Verb"
+     ],
+     "a": 0,
+     "steps": [
+      "After the article “a” and as the object of “kept”, it names a thing – a noun."
+     ],
+     "id": "eg.pos.function.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “fast” in this sentence? Ana drives a fast car.",
+     "o": [
+      "Noun",
+      "Adjective",
+      "Adverb",
+      "Verb"
+     ],
+     "a": 1,
+     "steps": [
+      "It describes the noun “car”."
+     ],
+     "id": "eg.pos.function.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “round” in this sentence? The earth moves round the sun.",
+     "o": [
+      "Noun",
+      "Adjective",
+      "Preposition",
+      "Verb"
+     ],
+     "a": 2,
+     "steps": [
+      "It has an object, “the sun”, and shows the relation of the movement to it."
+     ],
+     "id": "eg.pos.function.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “round” in this sentence? The boxer was knocked out in the third round.",
+     "o": [
+      "Noun",
+      "Adjective",
+      "Preposition",
+      "Adverb"
+     ],
+     "a": 0,
+     "steps": [
+      "Qualified by “the third”, it names a stage of the fight – a noun."
+     ],
+     "id": "eg.pos.function.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “before” in this sentence? I had met her before.",
+     "o": [
+      "Preposition",
+      "Conjunction",
+      "Adverb",
+      "Adjective"
+     ],
+     "a": 2,
+     "steps": [
+      "It has no object and joins no clause; it modifies “had met” (when?)."
+     ],
+     "id": "eg.pos.function.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “before” in this sentence? Finish the report before you leave.",
+     "o": [
+      "Preposition",
+      "Conjunction",
+      "Adverb",
+      "Adjective"
+     ],
+     "a": 1,
+     "steps": [
+      "It introduces the clause “you leave” (subject + verb)."
+     ],
+     "id": "eg.pos.function.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “before” in this sentence? She arrived before noon.",
+     "o": [
+      "Preposition",
+      "Conjunction",
+      "Adverb",
+      "Adjective"
+     ],
+     "a": 0,
+     "steps": [
+      "It is followed by the noun “noon”, its object."
+     ],
+     "id": "eg.pos.function.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “light” in this sentence? Please light the lamp.",
+     "o": [
+      "Noun",
+      "Adjective",
+      "Adverb",
+      "Verb"
+     ],
+     "a": 3,
+     "steps": [
+      "It is the action the speaker asks for: light (verb) + object “the lamp”."
+     ],
+     "id": "eg.pos.function.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “well” in this sentence? She plays the violin well.",
+     "o": [
+      "Noun",
+      "Adjective",
+      "Adverb",
+      "Verb"
+     ],
+     "a": 2,
+     "steps": [
+      "It tells how she plays – an adverb of manner."
+     ],
+     "id": "eg.pos.function.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “well” in this sentence? I hope you are well.",
+     "o": [
+      "Noun",
+      "Adjective",
+      "Adverb",
+      "Verb"
+     ],
+     "a": 1,
+     "steps": [
+      "After the linking verb “are”, “well” means “in good health” and describes “you” – an adjective."
+     ],
+     "id": "eg.pos.function.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “well” in this sentence? They drew water from the well.",
+     "o": [
+      "Noun",
+      "Adjective",
+      "Adverb",
+      "Verb"
+     ],
+     "a": 0,
+     "steps": [
+      "With “the” and as the object of “from”, it names a thing – a noun."
+     ],
+     "id": "eg.pos.function.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “That” in this sentence? That bag is mine.",
+     "o": [
+      "Adjective",
+      "Pronoun",
+      "Conjunction",
+      "Adverb"
+     ],
+     "a": 0,
+     "steps": [
+      "It comes before the noun “bag” and points it out – a demonstrative adjective."
+     ],
+     "id": "eg.pos.function.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “That” in this sentence? That is my bag.",
+     "o": [
+      "Adjective",
+      "Pronoun",
+      "Conjunction",
+      "Adverb"
+     ],
+     "a": 1,
+     "steps": [
+      "It stands alone as the subject in place of a noun – a demonstrative pronoun."
+     ],
+     "id": "eg.pos.function.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “that” in this sentence? She said that she was tired.",
+     "o": [
+      "Adjective",
+      "Pronoun",
+      "Conjunction",
+      "Adverb"
+     ],
+     "a": 2,
+     "steps": [
+      "It introduces the clause “she was tired” – a subordinating conjunction."
+     ],
+     "id": "eg.pos.function.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “since” in this sentence? I have known him since 2010.",
+     "o": [
+      "Preposition",
+      "Conjunction",
+      "Adverb",
+      "Noun"
+     ],
+     "a": 0,
+     "steps": [
+      "It is followed by its object “2010”."
+     ],
+     "id": "eg.pos.function.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “Since” in this sentence? Since you are here, let us begin.",
+     "o": [
+      "Preposition",
+      "Conjunction",
+      "Adverb",
+      "Noun"
+     ],
+     "a": 1,
+     "steps": [
+      "It introduces the clause “you are here” (meaning “because”)."
+     ],
+     "id": "eg.pos.function.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “up” in this sentence? Prices went up last month.",
+     "o": [
+      "Preposition",
+      "Adverb",
+      "Verb",
+      "Noun"
+     ],
+     "a": 1,
+     "steps": [
+      "“Up” has no object here; it completes the verb “went” and tells direction – an adverb."
+     ],
+     "id": "eg.pos.function.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “iron” in this sentence? Please iron my shirt.",
+     "o": [
+      "Noun",
+      "Adjective",
+      "Adverb",
+      "Verb"
+     ],
+     "a": 3,
+     "steps": [
+      "It is the action; “my shirt” is its object."
+     ],
+     "id": "eg.pos.function.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “iron” in this sentence? The gate is made of iron.",
+     "o": [
+      "Noun",
+      "Adjective",
+      "Adverb",
+      "Verb"
+     ],
+     "a": 0,
+     "steps": [
+      "It names a material and is the object of the preposition “of”."
+     ],
+     "id": "eg.pos.function.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "What part of speech is “iron” in this sentence? Omar has an iron will.",
+     "o": [
+      "Noun",
+      "Adjective",
+      "Adverb",
+      "Verb"
+     ],
+     "a": 1,
+     "steps": [
+      "It describes the noun “will” (what kind of will?)."
+     ],
+     "id": "eg.pos.function.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "In which sentence is “after” a conjunction?",
+     "o": [
+      "We met after lunch.",
+      "He came soon after.",
+      "After the guests left, we cleaned up.",
+      "She ran after the bus."
+     ],
+     "a": 2,
+     "steps": [
+      "Only here does “after” introduce a clause (“the guests left”).",
+      "With an object (lunch, the bus) it is a preposition; standing alone (“soon after”) it is an adverb."
+     ],
+     "id": "eg.pos.function.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "In which sentence is “but” a preposition?",
+     "o": [
+      "He is poor but proud.",
+      "Nobody but Sara knew the answer.",
+      "I tried, but I failed.",
+      "She is but a child."
+     ],
+     "a": 1,
+     "steps": [
+      "“But” = “except” and takes the object “Sara”, so it is a preposition.",
+      "In “but a child” it means “only” (adverb); elsewhere it joins words or clauses (conjunction)."
+     ],
+     "id": "eg.pos.function.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "What decides the part of speech of a word in a sentence?",
+     "o": [
+      "Its spelling",
+      "Its function in that sentence",
+      "Its length",
+      "Its first meaning in the dictionary"
+     ],
+     "a": 1,
+     "steps": [
+      "The same word can be a noun, verb or adjective; only the job it does in the sentence settles the class."
+     ],
+     "id": "eg.pos.function.24"
+    }
+   ]
+  },
+  "eg.sent.parts": {
+   "concept": "eg.sent.parts",
+   "title": "Subject, predicate, object and complement",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Identify the complete subject: The old clock on the wall stopped at noon.",
+     "o": [
+      "The old clock on the wall",
+      "clock",
+      "stopped at noon",
+      "the wall"
+     ],
+     "a": 0,
+     "steps": [
+      "The complete subject is the whole noun group the sentence is about, including “on the wall”."
+     ],
+     "id": "eg.sent.parts.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the subject: There are four chairs in the room.",
+     "o": [
+      "There",
+      "four chairs",
+      "the room",
+      "are"
+     ],
+     "a": 1,
+     "steps": [
+      "“There” is an introductory word; the real subject comes after the verb, which agrees with it (are – chairs)."
+     ],
+     "id": "eg.sent.parts.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the subject: Here comes the bus.",
+     "o": [
+      "Here",
+      "comes",
+      "the bus",
+      "Here comes"
+     ],
+     "a": 2,
+     "steps": [
+      "The order is inverted; ask “what comes?” – the bus."
+     ],
+     "id": "eg.sent.parts.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the subject: Down the road ran the frightened horse.",
+     "o": [
+      "Down the road",
+      "the road",
+      "the frightened horse",
+      "ran"
+     ],
+     "a": 2,
+     "steps": [
+      "Inverted order after an adverbial of place; ask “who/what ran?” – the frightened horse."
+     ],
+     "id": "eg.sent.parts.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the predicate: The new manager of the bank has introduced several changes.",
+     "o": [
+      "The new manager",
+      "of the bank has introduced",
+      "has introduced several changes",
+      "several changes"
+     ],
+     "a": 2,
+     "steps": [
+      "The predicate is the verb and everything after it; “of the bank” belongs to the subject."
+     ],
+     "id": "eg.sent.parts.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the subject: What she said surprised everyone.",
+     "o": [
+      "What she said",
+      "she",
+      "everyone",
+      "surprised"
+     ],
+     "a": 0,
+     "steps": [
+      "The whole noun clause “What she said” does the surprising, so it is the subject."
+     ],
+     "id": "eg.sent.parts.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the subject: Swimming every morning keeps Omar fit.",
+     "o": [
+      "Omar",
+      "Swimming every morning",
+      "every morning",
+      "fit"
+     ],
+     "a": 1,
+     "steps": [
+      "The gerund phrase is what keeps Omar fit; Omar is the object."
+     ],
+     "id": "eg.sent.parts.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the subject: Bring me a glass of water.",
+     "o": [
+      "me",
+      "a glass of water",
+      "you (understood)",
+      "Bring"
+     ],
+     "a": 2,
+     "steps": [
+      "In a command the subject “you” is understood."
+     ],
+     "id": "eg.sent.parts.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the direct object: Maya gave the waiter a tip.",
+     "o": [
+      "Maya",
+      "the waiter",
+      "a tip",
+      "gave"
+     ],
+     "a": 2,
+     "steps": [
+      "The thing given is the direct object; the person who receives it is the indirect object."
+     ],
+     "id": "eg.sent.parts.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the indirect object: Maya sent her cousin a parcel.",
+     "o": [
+      "Maya",
+      "her cousin",
+      "a parcel",
+      "sent"
+     ],
+     "a": 1,
+     "steps": [
+      "The indirect object is the person to/for whom the action is done: she sent a parcel to her cousin."
+     ],
+     "id": "eg.sent.parts.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the function of “a doctor” in: Lina became a doctor.",
+     "o": [
+      "Direct object",
+      "Indirect object",
+      "Subject complement",
+      "Object complement"
+     ],
+     "a": 2,
+     "steps": [
+      "“Became” is a linking verb; “a doctor” renames the subject Lina."
+     ],
+     "id": "eg.sent.parts.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the function of “captain” in: The team elected Ken captain.",
+     "o": [
+      "Direct object",
+      "Indirect object",
+      "Subject complement",
+      "Object complement"
+     ],
+     "a": 3,
+     "steps": [
+      "“Captain” renames the object “Ken”; Ken = captain."
+     ],
+     "id": "eg.sent.parts.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the function of “tired” in: The long walk made us tired.",
+     "o": [
+      "Direct object",
+      "Indirect object",
+      "Subject complement",
+      "Object complement"
+     ],
+     "a": 3,
+     "steps": [
+      "“Tired” describes the object “us” after the verb “made”."
+     ],
+     "id": "eg.sent.parts.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the function of “angry” in: The customer looked angry.",
+     "o": [
+      "Direct object",
+      "Indirect object",
+      "Subject complement",
+      "Object complement"
+     ],
+     "a": 2,
+     "steps": [
+      "“Looked” is a linking verb here; “angry” describes the subject."
+     ],
+     "id": "eg.sent.parts.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the function of “the letter” in: Tom posted the letter yesterday.",
+     "o": [
+      "Direct object",
+      "Indirect object",
+      "Subject complement",
+      "Object complement"
+     ],
+     "a": 0,
+     "steps": [
+      "It receives the action of the transitive verb “posted”."
+     ],
+     "id": "eg.sent.parts.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the function of “yesterday” in: Tom posted the letter yesterday.",
+     "o": [
+      "Object",
+      "Complement",
+      "Adverbial",
+      "Subject"
+     ],
+     "a": 2,
+     "steps": [
+      "It tells when the action happened – an adverbial of time."
+     ],
+     "id": "eg.sent.parts.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence has no object?",
+     "o": [
+      "The baby is sleeping.",
+      "She opened the window.",
+      "He sent me an email.",
+      "They painted the wall white."
+     ],
+     "a": 0,
+     "steps": [
+      "“Sleep” is intransitive; nothing receives the action."
+     ],
+     "id": "eg.sent.parts.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence contains a subject complement?",
+     "o": [
+      "Ana is a pilot.",
+      "Ana flew a plane.",
+      "Ana gave me a ride.",
+      "They called Ana a hero."
+     ],
+     "a": 0,
+     "steps": [
+      "“Is” links the subject to “a pilot”, which renames her."
+     ],
+     "id": "eg.sent.parts.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence contains an object complement?",
+     "o": [
+      "Ana is a hero.",
+      "Ana met a hero.",
+      "Ana became a hero.",
+      "They called Ana a hero."
+     ],
+     "a": 3,
+     "steps": [
+      "“A hero” renames the object “Ana”."
+     ],
+     "id": "eg.sent.parts.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the object: Everyone admired what Priya had painted.",
+     "o": [
+      "Everyone",
+      "admired",
+      "what Priya had painted",
+      "Priya"
+     ],
+     "a": 2,
+     "steps": [
+      "The noun clause receives the action of “admired”."
+     ],
+     "id": "eg.sent.parts.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The quality of the apples / (B) were not / (C) up to the mark. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The subject is “quality” (singular); “of the apples” only describes it.",
+      "Correct: The quality of the apples was not up to the mark."
+     ],
+     "keep": true,
+     "id": "eg.sent.parts.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The list of candidates / (B) have been / (C) put on the notice board. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The head of the subject is “list”, so the verb is singular: has been put."
+     ],
+     "keep": true,
+     "id": "eg.sent.parts.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The keys to the cupboard / (B) are kept / (C) in the top drawer. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "The head of the subject is “keys” (plural), so “are kept” is right. No error."
+     ],
+     "keep": true,
+     "id": "eg.sent.parts.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the subject: To err is human.",
+     "o": [
+      "To err",
+      "err",
+      "is",
+      "human"
+     ],
+     "a": 0,
+     "steps": [
+      "The infinitive “To err” is what the sentence describes; “human” is the complement."
+     ],
+     "id": "eg.sent.parts.24"
+    }
+   ]
+  },
+  "eg.sent.phrase": {
+   "concept": "eg.sent.phrase",
+   "title": "Phrase and clause",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "What is “in the middle of the night”?",
+     "o": [
+      "Phrase",
+      "Independent clause",
+      "Dependent clause",
+      "Complete sentence"
+     ],
+     "a": 0,
+     "steps": [
+      "It has no subject and no finite verb."
+     ],
+     "id": "eg.sent.phrase.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is “when the bell rang”?",
+     "o": [
+      "Phrase",
+      "Independent clause",
+      "Dependent clause",
+      "Complete sentence"
+     ],
+     "a": 2,
+     "steps": [
+      "It has a subject (the bell) and a verb (rang) but begins with “when”, so it cannot stand alone."
+     ],
+     "id": "eg.sent.phrase.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which of these is an independent clause?",
+     "o": [
+      "The bell rang",
+      "when the bell rang",
+      "after the bell",
+      "ringing the bell"
+     ],
+     "a": 0,
+     "steps": [
+      "Subject + finite verb with no subordinating word – it can stand alone."
+     ],
+     "id": "eg.sent.phrase.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which of these is a phrase?",
+     "o": [
+      "because she was ill",
+      "that he won",
+      "having finished the work",
+      "if it rains"
+     ],
+     "a": 2,
+     "steps": [
+      "“Having finished” is a participle, not a finite verb, and there is no subject."
+     ],
+     "id": "eg.sent.phrase.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which of these is a clause?",
+     "o": [
+      "on the top shelf",
+      "to catch the train",
+      "although he tried hard",
+      "full of water"
+     ],
+     "a": 2,
+     "steps": [
+      "It has a subject (he) and a finite verb (tried)."
+     ],
+     "id": "eg.sent.phrase.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the bracketed part: (What he said) was true.",
+     "o": [
+      "Noun clause",
+      "Adjective clause",
+      "Adverb clause",
+      "Phrase"
+     ],
+     "a": 0,
+     "steps": [
+      "The clause is the subject of “was”, so it does the work of a noun."
+     ],
+     "id": "eg.sent.phrase.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the bracketed part: The man (who lives next door) is a pilot.",
+     "o": [
+      "Noun clause",
+      "Adjective clause",
+      "Adverb clause",
+      "Phrase"
+     ],
+     "a": 1,
+     "steps": [
+      "It describes the noun “man”."
+     ],
+     "id": "eg.sent.phrase.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the bracketed part: We left (because it was getting dark).",
+     "o": [
+      "Noun clause",
+      "Adjective clause",
+      "Adverb clause",
+      "Phrase"
+     ],
+     "a": 2,
+     "steps": [
+      "It gives the reason for “left” – an adverb clause of reason."
+     ],
+     "id": "eg.sent.phrase.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the bracketed part: I know (that she is honest).",
+     "o": [
+      "Noun clause",
+      "Adjective clause",
+      "Adverb clause",
+      "Phrase"
+     ],
+     "a": 0,
+     "steps": [
+      "It is the object of “know”."
+     ],
+     "id": "eg.sent.phrase.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the bracketed part: This is the house (where I was born).",
+     "o": [
+      "Noun clause",
+      "Adjective clause",
+      "Adverb clause",
+      "Phrase"
+     ],
+     "a": 1,
+     "steps": [
+      "It describes the noun “house” just before it."
+     ],
+     "id": "eg.sent.phrase.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the bracketed part: I don’t know (where he lives).",
+     "o": [
+      "Noun clause",
+      "Adjective clause",
+      "Adverb clause",
+      "Phrase"
+     ],
+     "a": 0,
+     "steps": [
+      "It is the object of “know” (know what?)."
+     ],
+     "id": "eg.sent.phrase.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the bracketed part: Sit (where you like).",
+     "o": [
+      "Noun clause",
+      "Adjective clause",
+      "Adverb clause",
+      "Phrase"
+     ],
+     "a": 2,
+     "steps": [
+      "It modifies the verb “sit” and tells the place – an adverb clause of place."
+     ],
+     "id": "eg.sent.phrase.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the bracketed part: Tell me (when you will come).",
+     "o": [
+      "Noun clause",
+      "Adjective clause",
+      "Adverb clause",
+      "Phrase"
+     ],
+     "a": 0,
+     "steps": [
+      "It is the direct object of “tell” (tell me what?)."
+     ],
+     "id": "eg.sent.phrase.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the bracketed part: Call me (when you reach the hotel).",
+     "o": [
+      "Noun clause",
+      "Adjective clause",
+      "Adverb clause",
+      "Phrase"
+     ],
+     "a": 2,
+     "steps": [
+      "It tells the time of calling – an adverb clause of time."
+     ],
+     "id": "eg.sent.phrase.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the bracketed part: The reason (why he left) is still unclear.",
+     "o": [
+      "Noun clause",
+      "Adjective clause",
+      "Adverb clause",
+      "Phrase"
+     ],
+     "a": 1,
+     "steps": [
+      "It describes the noun “reason”."
+     ],
+     "id": "eg.sent.phrase.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the bracketed part: (Whoever comes first) will get the prize.",
+     "o": [
+      "Noun clause",
+      "Adjective clause",
+      "Adverb clause",
+      "Phrase"
+     ],
+     "a": 0,
+     "steps": [
+      "It is the subject of “will get”."
+     ],
+     "id": "eg.sent.phrase.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the bracketed part: He is stronger (than I am).",
+     "o": [
+      "Noun clause",
+      "Adjective clause",
+      "Adverb clause",
+      "Phrase"
+     ],
+     "a": 2,
+     "steps": [
+      "It completes a comparison – an adverb clause of comparison."
+     ],
+     "id": "eg.sent.phrase.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the bracketed part: I still remember the day (when we first met).",
+     "o": [
+      "Noun clause",
+      "Adjective clause",
+      "Adverb clause",
+      "Phrase"
+     ],
+     "a": 1,
+     "steps": [
+      "It describes the noun “day”."
+     ],
+     "id": "eg.sent.phrase.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the bracketed part: (To win the cup) was his dream.",
+     "o": [
+      "Noun phrase",
+      "Adjective phrase",
+      "Adverb phrase",
+      "Clause"
+     ],
+     "a": 0,
+     "steps": [
+      "The infinitive phrase is the subject of “was”, so it works as a noun."
+     ],
+     "id": "eg.sent.phrase.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the bracketed part: She sat (on the old bench).",
+     "o": [
+      "Noun phrase",
+      "Adjective phrase",
+      "Adverb phrase",
+      "Clause"
+     ],
+     "a": 2,
+     "steps": [
+      "It tells where she sat – it modifies the verb."
+     ],
+     "id": "eg.sent.phrase.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the bracketed part: The girl (with long hair) is my cousin.",
+     "o": [
+      "Noun phrase",
+      "Adjective phrase",
+      "Adverb phrase",
+      "Clause"
+     ],
+     "a": 1,
+     "steps": [
+      "It describes the noun “girl” (which girl?)."
+     ],
+     "id": "eg.sent.phrase.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Replace the bracketed phrase with an equivalent clause: He was absent (owing to illness).",
+     "o": [
+      "because he was ill",
+      "due to his illness",
+      "on account of illness",
+      "for illness"
+     ],
+     "a": 0,
+     "steps": [
+      "Only “because he was ill” has a subject and finite verb; the others are still phrases."
+     ],
+     "id": "eg.sent.phrase.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "A group of words with its own subject and finite verb is a ____.",
+     "o": [
+      "phrase",
+      "clause",
+      "idiom",
+      "compound word"
+     ],
+     "a": 1,
+     "steps": [
+      "That is the definition of a clause; a phrase has no subject–verb pair."
+     ],
+     "id": "eg.sent.phrase.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which statement about a dependent clause is true?",
+     "o": [
+      "It cannot stand alone as a sentence.",
+      "It always comes first.",
+      "It has no verb.",
+      "It has no subject."
+     ],
+     "a": 0,
+     "steps": [
+      "It has a subject and verb but depends on a main clause for complete sense."
+     ],
+     "id": "eg.sent.phrase.24"
+    }
+   ]
+  },
+  "eg.sent.types": {
+   "concept": "eg.sent.types",
+   "title": "Simple, compound, complex and compound-complex sentences",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence type: She sang and danced at the party.",
+     "o": [
+      "Simple",
+      "Compound",
+      "Complex",
+      "Compound-complex"
+     ],
+     "a": 0,
+     "steps": [
+      "One subject with a compound predicate (sang and danced) – still one clause."
+     ],
+     "keep": true,
+     "id": "eg.sent.types.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence type: She sang, and her sister played the piano.",
+     "o": [
+      "Simple",
+      "Compound",
+      "Complex",
+      "Compound-complex"
+     ],
+     "a": 1,
+     "steps": [
+      "Two independent clauses joined by “and”."
+     ],
+     "keep": true,
+     "id": "eg.sent.types.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence type: Although she was tired, she finished the report.",
+     "o": [
+      "Simple",
+      "Compound",
+      "Complex",
+      "Compound-complex"
+     ],
+     "a": 2,
+     "steps": [
+      "“Although she was tired” is dependent; the rest is the main clause."
+     ],
+     "keep": true,
+     "id": "eg.sent.types.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence type: Leo stayed home because he was ill, but Ana went to the concert.",
+     "o": [
+      "Simple",
+      "Compound",
+      "Complex",
+      "Compound-complex"
+     ],
+     "a": 3,
+     "steps": [
+      "Two independent clauses (Leo stayed home / Ana went …) and one dependent clause (because he was ill)."
+     ],
+     "keep": true,
+     "id": "eg.sent.types.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence type: Maya and her friends visited the museum.",
+     "o": [
+      "Simple",
+      "Compound",
+      "Complex",
+      "Compound-complex"
+     ],
+     "a": 0,
+     "steps": [
+      "A compound subject but only one clause."
+     ],
+     "keep": true,
+     "id": "eg.sent.types.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence type: Ken wanted to go, but it was too late.",
+     "o": [
+      "Simple",
+      "Compound",
+      "Complex",
+      "Compound-complex"
+     ],
+     "a": 1,
+     "steps": [
+      "Two independent clauses joined by “but”."
+     ],
+     "keep": true,
+     "id": "eg.sent.types.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence type: The book that you lent me is very interesting.",
+     "o": [
+      "Simple",
+      "Compound",
+      "Complex",
+      "Compound-complex"
+     ],
+     "a": 2,
+     "steps": [
+      "“that you lent me” is an adjective clause inside the main clause."
+     ],
+     "keep": true,
+     "id": "eg.sent.types.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence type: Hurry up, or you will miss the train.",
+     "o": [
+      "Simple",
+      "Compound",
+      "Complex",
+      "Compound-complex"
+     ],
+     "a": 1,
+     "steps": [
+      "Two independent clauses (an imperative and a statement) joined by “or”."
+     ],
+     "keep": true,
+     "id": "eg.sent.types.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence type: Having finished his work, Tom went home.",
+     "o": [
+      "Simple",
+      "Compound",
+      "Complex",
+      "Compound-complex"
+     ],
+     "a": 0,
+     "steps": [
+      "“Having finished his work” is a participle phrase, not a clause."
+     ],
+     "keep": true,
+     "id": "eg.sent.types.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence type: I know that he is honest, and I trust him.",
+     "o": [
+      "Simple",
+      "Compound",
+      "Complex",
+      "Compound-complex"
+     ],
+     "a": 3,
+     "steps": [
+      "Two independent clauses (I know … / I trust him) plus the noun clause “that he is honest”."
+     ],
+     "keep": true,
+     "id": "eg.sent.types.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence type: Neither Omar nor Lina attended the meeting.",
+     "o": [
+      "Simple",
+      "Compound",
+      "Complex",
+      "Compound-complex"
+     ],
+     "a": 0,
+     "steps": [
+      "“Neither Omar nor Lina” is a compound subject of one verb."
+     ],
+     "keep": true,
+     "id": "eg.sent.types.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence type: She smiled; he looked away.",
+     "o": [
+      "Simple",
+      "Compound",
+      "Complex",
+      "Compound-complex"
+     ],
+     "a": 1,
+     "steps": [
+      "Two independent clauses joined by a semicolon."
+     ],
+     "keep": true,
+     "id": "eg.sent.types.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence type: Tell me what you want.",
+     "o": [
+      "Simple",
+      "Compound",
+      "Complex",
+      "Compound-complex"
+     ],
+     "a": 2,
+     "steps": [
+      "“what you want” is a noun clause (object of “tell”)."
+     ],
+     "keep": true,
+     "id": "eg.sent.types.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence type: The sun rose, the birds sang, and the town woke up.",
+     "o": [
+      "Simple",
+      "Compound",
+      "Complex",
+      "Compound-complex"
+     ],
+     "a": 1,
+     "steps": [
+      "Three independent clauses, coordinated with commas and “and”."
+     ],
+     "keep": true,
+     "id": "eg.sent.types.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence type: The man who called you is waiting outside, but he cannot stay long.",
+     "o": [
+      "Simple",
+      "Compound",
+      "Complex",
+      "Compound-complex"
+     ],
+     "a": 3,
+     "steps": [
+      "Two independent clauses joined by “but”, plus the adjective clause “who called you”."
+     ],
+     "keep": true,
+     "id": "eg.sent.types.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Transform into a simple sentence: As he was ill, he could not attend the meeting.",
+     "o": [
+      "Being ill, he could not attend the meeting.",
+      "He was ill, so he could not attend the meeting.",
+      "He could not attend the meeting because he was ill.",
+      "He was ill and he could not attend the meeting."
+     ],
+     "a": 0,
+     "steps": [
+      "A participle phrase (“Being ill”) replaces the clause, leaving one finite verb.",
+      "Options with “so/and” are compound; the “because” option is complex."
+     ],
+     "id": "eg.sent.types.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Transform into a compound sentence: Though he is rich, he is unhappy.",
+     "o": [
+      "In spite of his riches, he is unhappy.",
+      "He is rich, but he is unhappy.",
+      "Although he is rich, he is unhappy.",
+      "Despite being rich, he is unhappy."
+     ],
+     "a": 1,
+     "steps": [
+      "Two independent clauses joined by the coordinating conjunction “but”."
+     ],
+     "id": "eg.sent.types.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Transform into a complex sentence: In spite of her illness, she came to work.",
+     "o": [
+      "Though she was ill, she came to work.",
+      "She was ill, but she came to work.",
+      "She was ill; still, she came to work.",
+      "Despite being ill, she came to work."
+     ],
+     "a": 0,
+     "steps": [
+      "“Though she was ill” is a dependent clause of concession attached to the main clause."
+     ],
+     "id": "eg.sent.types.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which is a complex sentence?",
+     "o": [
+      "He was tired, so he slept.",
+      "He slept because he was tired.",
+      "Tired, he slept.",
+      "He was tired and slept."
+     ],
+     "a": 1,
+     "steps": [
+      "“because he was tired” is a dependent clause; the others are compound or simple."
+     ],
+     "id": "eg.sent.types.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which is a compound sentence?",
+     "o": [
+      "Sara passed because she studied hard.",
+      "Having studied hard, Sara passed.",
+      "Sara, who studied hard, passed.",
+      "Sara studied hard, so she passed."
+     ],
+     "a": 3,
+     "steps": [
+      "Two independent clauses joined by “so”."
+     ],
+     "id": "eg.sent.types.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word can join two independent clauses to make a compound sentence?",
+     "o": [
+      "because",
+      "although",
+      "yet",
+      "when"
+     ],
+     "a": 2,
+     "steps": [
+      "“Yet” is a coordinating conjunction (FANBOYS); the others are subordinating and make complex sentences."
+     ],
+     "id": "eg.sent.types.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Transform into a simple sentence: He confessed that he was guilty.",
+     "o": [
+      "He confessed his guilt.",
+      "He was guilty, and he confessed it.",
+      "He confessed because he was guilty.",
+      "He confessed that he had been guilty."
+     ],
+     "a": 0,
+     "steps": [
+      "The noun clause becomes the noun phrase “his guilt”; one finite verb remains."
+     ],
+     "id": "eg.sent.types.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Combine into a complex sentence: The boy won the race. He is my cousin.",
+     "o": [
+      "The boy who won the race is my cousin.",
+      "The boy won the race and he is my cousin.",
+      "The boy, my cousin, won the race.",
+      "The boy is my cousin, and he won the race."
+     ],
+     "a": 0,
+     "steps": [
+      "The second idea becomes an adjective clause (“who won the race”).",
+      "The “and” options are compound; “my cousin” in apposition makes a simple sentence."
+     ],
+     "id": "eg.sent.types.23"
+    }
+   ]
+  },
+  "eg.sent.kinds": {
+   "concept": "eg.sent.kinds",
+   "title": "Kinds of sentences by purpose",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Identify the kind of sentence: What a beautiful sunset it is!",
+     "o": [
+      "Declarative",
+      "Interrogative",
+      "Imperative",
+      "Exclamatory"
+     ],
+     "a": 3,
+     "steps": [
+      "“What a … it is!” expresses strong feeling."
+     ],
+     "keep": true,
+     "id": "eg.sent.kinds.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the kind of sentence: Please close the window.",
+     "o": [
+      "Declarative",
+      "Interrogative",
+      "Imperative",
+      "Exclamatory"
+     ],
+     "a": 2,
+     "steps": [
+      "It makes a request; the subject “you” is understood."
+     ],
+     "keep": true,
+     "id": "eg.sent.kinds.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the kind of sentence: Where did you keep the keys?",
+     "o": [
+      "Declarative",
+      "Interrogative",
+      "Imperative",
+      "Exclamatory"
+     ],
+     "a": 1,
+     "steps": [
+      "A direct question with a wh-word and a question mark."
+     ],
+     "keep": true,
+     "id": "eg.sent.kinds.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the kind of sentence: The train leaves at six.",
+     "o": [
+      "Declarative",
+      "Interrogative",
+      "Imperative",
+      "Exclamatory"
+     ],
+     "a": 0,
+     "steps": [
+      "It simply states a fact."
+     ],
+     "keep": true,
+     "id": "eg.sent.kinds.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the kind of sentence: I wonder whether she will come.",
+     "o": [
+      "Declarative",
+      "Interrogative",
+      "Imperative",
+      "Exclamatory"
+     ],
+     "a": 0,
+     "steps": [
+      "It contains an indirect question but the sentence itself states something and ends with a full stop."
+     ],
+     "keep": true,
+     "id": "eg.sent.kinds.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the kind of sentence: Let us start the meeting.",
+     "o": [
+      "Declarative",
+      "Interrogative",
+      "Imperative",
+      "Exclamatory"
+     ],
+     "a": 2,
+     "steps": [
+      "“Let us …” makes a suggestion – an imperative."
+     ],
+     "keep": true,
+     "id": "eg.sent.kinds.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the kind of sentence: Do not touch the wires.",
+     "o": [
+      "Declarative",
+      "Interrogative",
+      "Imperative",
+      "Exclamatory"
+     ],
+     "a": 2,
+     "steps": [
+      "A negative command."
+     ],
+     "keep": true,
+     "id": "eg.sent.kinds.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the kind of sentence: How tall the tower is!",
+     "o": [
+      "Declarative",
+      "Interrogative",
+      "Imperative",
+      "Exclamatory"
+     ],
+     "a": 3,
+     "steps": [
+      "“How + adjective + subject + verb” with an exclamation mark."
+     ],
+     "keep": true,
+     "id": "eg.sent.kinds.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the kind of sentence: Have you finished your work?",
+     "o": [
+      "Declarative",
+      "Interrogative",
+      "Imperative",
+      "Exclamatory"
+     ],
+     "a": 1,
+     "steps": [
+      "The auxiliary comes before the subject and it asks a question."
+     ],
+     "keep": true,
+     "id": "eg.sent.kinds.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the kind of sentence: Never tell a lie.",
+     "o": [
+      "Declarative",
+      "Interrogative",
+      "Imperative",
+      "Exclamatory"
+     ],
+     "a": 2,
+     "steps": [
+      "Advice/command with “you” understood."
+     ],
+     "keep": true,
+     "id": "eg.sent.kinds.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correctly punctuated sentence.",
+     "o": [
+      "Can you tell me where the bank is?",
+      "Can you tell me where the bank is.",
+      "Tell me where is the bank?",
+      "Tell me where the bank is?"
+     ],
+     "a": 0,
+     "steps": [
+      "The whole sentence is a question (Can you …?), so it ends with “?”; the embedded part keeps statement order."
+     ],
+     "id": "eg.sent.kinds.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correctly punctuated reported question.",
+     "o": [
+      "She asked me where I lived.",
+      "She asked me where I lived?",
+      "She asked me where did I live?",
+      "She asked me, where I lived?"
+     ],
+     "a": 0,
+     "steps": [
+      "A reported question is a statement: statement word order and a full stop."
+     ],
+     "id": "eg.sent.kinds.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change to an exclamatory sentence: It is a very good idea.",
+     "o": [
+      "What a good idea it is!",
+      "How a good idea it is!",
+      "What a good idea is it!",
+      "How good idea it is!"
+     ],
+     "a": 0,
+     "steps": [
+      "“What a + adjective + singular noun + subject + verb”."
+     ],
+     "id": "eg.sent.kinds.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change to an exclamatory sentence: The rose smells very sweet.",
+     "o": [
+      "What sweet the rose smells!",
+      "How sweet the rose smells!",
+      "How sweet does the rose smell!",
+      "How sweetly the rose smells!"
+     ],
+     "a": 1,
+     "steps": [
+      "“How + adjective + subject + verb”; “smells” is a linking verb, so the adjective “sweet” stays."
+     ],
+     "id": "eg.sent.kinds.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change to an interrogative sentence without changing the meaning: Everyone loves a good story.",
+     "o": [
+      "Does everyone love a good story?",
+      "Who loves a good story?",
+      "Who does not love a good story?",
+      "Does anyone love a good story?"
+     ],
+     "a": 2,
+     "steps": [
+      "A rhetorical negative question keeps the positive meaning: everyone loves it."
+     ],
+     "id": "eg.sent.kinds.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change to an assertive sentence: Who does not know Shakespeare?",
+     "o": [
+      "Everyone knows Shakespeare.",
+      "Nobody knows Shakespeare.",
+      "Somebody does not know Shakespeare.",
+      "Who knows Shakespeare."
+     ],
+     "a": 0,
+     "steps": [
+      "The rhetorical negative question means the positive statement."
+     ],
+     "id": "eg.sent.kinds.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change to an imperative sentence: You should work hard.",
+     "o": [
+      "Work hard.",
+      "You work hard.",
+      "Do you work hard?",
+      "How hard you work!"
+     ],
+     "a": 0,
+     "steps": [
+      "An imperative drops the subject “you” and gives the advice directly."
+     ],
+     "id": "eg.sent.kinds.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change to an assertive sentence: What a foolish decision it was!",
+     "o": [
+      "It was a very foolish decision.",
+      "It was not a foolish decision.",
+      "Was it a foolish decision?",
+      "Make a foolish decision."
+     ],
+     "a": 0,
+     "steps": [
+      "“What a …!” becomes a statement with “very”."
+     ],
+     "id": "eg.sent.kinds.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is exclamatory?",
+     "o": [
+      "How did he escape?",
+      "How brave he was!",
+      "He was brave.",
+      "Be brave."
+     ],
+     "a": 1,
+     "steps": [
+      "“How + adjective + subject + verb” expressing strong feeling."
+     ],
+     "id": "eg.sent.kinds.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) What a / (B) clever girl / (C) is she! / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "An exclamation keeps statement order: What a clever girl she is!"
+     ],
+     "keep": true,
+     "id": "eg.sent.kinds.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Could you tell me / (B) where is / (C) the post office? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "An embedded question takes statement order: where the post office is."
+     ],
+     "keep": true,
+     "id": "eg.sent.kinds.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which is an imperative sentence?",
+     "o": [
+      "You will come tomorrow.",
+      "Kindly reply by Monday.",
+      "Will you reply by Monday?",
+      "He replied on Monday."
+     ],
+     "a": 1,
+     "steps": [
+      "A polite request with “you” understood."
+     ],
+     "id": "eg.sent.kinds.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "A declarative sentence normally ends with ____.",
+     "o": [
+      "a full stop",
+      "a question mark",
+      "an exclamation mark",
+      "a colon"
+     ],
+     "a": 0,
+     "steps": [
+      "Statements end with a full stop."
+     ],
+     "id": "eg.sent.kinds.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "The subject of an imperative sentence is usually ____.",
+     "o": [
+      "you (understood)",
+      "I",
+      "it",
+      "there"
+     ],
+     "a": 0,
+     "steps": [
+      "Commands are addressed to the listener, so “you” is understood."
+     ],
+     "id": "eg.sent.kinds.24"
+    }
+   ]
+  },
+  "eg.sent.fragment": {
+   "concept": "eg.sent.fragment",
+   "title": "Fragments, run-ons and comma splices",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Which is a complete sentence?",
+     "o": [
+      "Because the bus was late.",
+      "Running for the bus.",
+      "The bus was late.",
+      "Which was late again."
+     ],
+     "a": 2,
+     "steps": [
+      "Subject + finite verb + complete thought; the others are a dependent clause, a phrase and a relative clause."
+     ],
+     "id": "eg.sent.fragment.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which is a sentence fragment?",
+     "o": [
+      "Leo smiled.",
+      "Although Leo smiled.",
+      "Leo smiled at me.",
+      "Smile, Leo."
+     ],
+     "a": 1,
+     "steps": [
+      "“Although” makes the clause dependent; it needs a main clause."
+     ],
+     "id": "eg.sent.fragment.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which is a comma splice?",
+     "o": [
+      "It was cold, so we lit a fire.",
+      "It was cold, we lit a fire.",
+      "It was cold; we lit a fire.",
+      "Because it was cold, we lit a fire."
+     ],
+     "a": 1,
+     "steps": [
+      "Two independent clauses joined only by a comma."
+     ],
+     "id": "eg.sent.fragment.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which is a run-on (fused) sentence?",
+     "o": [
+      "The phone rang nobody answered it.",
+      "The phone rang, but nobody answered it.",
+      "The phone rang; nobody answered it.",
+      "When the phone rang, nobody answered it."
+     ],
+     "a": 0,
+     "steps": [
+      "Two independent clauses run together with no punctuation or conjunction."
+     ],
+     "id": "eg.sent.fragment.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Correct the comma splice: Maya was hungry, she ate an apple.",
+     "o": [
+      "Maya was hungry, therefore she ate an apple.",
+      "Maya was hungry, so she ate an apple.",
+      "Maya was hungry she ate an apple.",
+      "Maya, was hungry, she ate an apple."
+     ],
+     "a": 1,
+     "steps": [
+      "A comma + coordinating conjunction (so) correctly joins two independent clauses.",
+      "“Therefore” is an adverb; with only a comma it is still a splice."
+     ],
+     "id": "eg.sent.fragment.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correctly punctuated sentence.",
+     "o": [
+      "It was late, however, the shop was still open.",
+      "It was late; however, the shop was still open.",
+      "It was late however the shop was still open.",
+      "It was late, however; the shop was still open."
+     ],
+     "a": 1,
+     "steps": [
+      "“However” joining two clauses needs a semicolon before it and a comma after it."
+     ],
+     "id": "eg.sent.fragment.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the best way to fix: “The guests arrived early. Which surprised the host.”",
+     "o": [
+      "The guests arrived early, which surprised the host.",
+      "The guests arrived early which, surprised the host.",
+      "The guests arrived early. Which was surprising the host.",
+      "The guests arrived early; which surprised the host."
+     ],
+     "a": 0,
+     "steps": [
+      "The “which” clause is a fragment; attach it to the main clause with a comma.",
+      "A semicolon must be followed by an independent clause, which “which surprised the host” is not."
+     ],
+     "id": "eg.sent.fragment.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Read: “I missed the train. Because my alarm did not ring.” Which is true?",
+     "o": [
+      "Both are complete sentences.",
+      "Only the first is a complete sentence.",
+      "Only the second is a complete sentence.",
+      "Neither is a complete sentence."
+     ],
+     "a": 1,
+     "steps": [
+      "“Because my alarm did not ring” is a dependent clause standing alone – a fragment."
+     ],
+     "id": "eg.sent.fragment.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Is “Go.” a complete sentence?",
+     "o": [
+      "Yes – it is an imperative with the subject “you” understood.",
+      "No – it has no subject.",
+      "No – it has no object.",
+      "No – it is a phrase."
+     ],
+     "a": 0,
+     "steps": [
+      "Commands have an understood subject, so a single verb can be a full sentence."
+     ],
+     "id": "eg.sent.fragment.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which is NOT a fragment?",
+     "o": [
+      "After the match was over.",
+      "The players in their new kit.",
+      "Stop.",
+      "To win the cup."
+     ],
+     "a": 2,
+     "steps": [
+      "An imperative with “you” understood is complete; the others lack a main clause or a finite verb."
+     ],
+     "id": "eg.sent.fragment.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word, added at the start, turns “The shop closed early.” into a fragment?",
+     "o": [
+      "Yesterday",
+      "Suddenly",
+      "Because",
+      "Unfortunately"
+     ],
+     "a": 2,
+     "steps": [
+      "“Because” makes the clause dependent; the adverbs leave it independent."
+     ],
+     "id": "eg.sent.fragment.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fix the run-on: Ken loves music he plays the guitar every day.",
+     "o": [
+      "Ken loves music, he plays the guitar every day.",
+      "Ken loves music; he plays the guitar every day.",
+      "Ken loves music he, plays the guitar every day.",
+      "Ken loves music and, he plays the guitar every day."
+     ],
+     "a": 1,
+     "steps": [
+      "A semicolon can join two closely related independent clauses.",
+      "A comma alone would create a comma splice."
+     ],
+     "id": "eg.sent.fragment.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which is a fragment?",
+     "o": [
+      "The report, which Sara wrote in one night.",
+      "Sara wrote the report in one night.",
+      "The report was written in one night.",
+      "Write the report tonight."
+     ],
+     "a": 0,
+     "steps": [
+      "The subject “The report” never gets a main verb; “wrote” belongs to the which-clause."
+     ],
+     "id": "eg.sent.fragment.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is missing in the fragment “The new teacher from Canada.”?",
+     "o": [
+      "A finite verb (a predicate)",
+      "A subject",
+      "An object",
+      "An article"
+     ],
+     "a": 0,
+     "steps": [
+      "It is only a noun phrase; add a verb: The new teacher from Canada arrived today."
+     ],
+     "id": "eg.sent.fragment.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is wrong with: “Although the road was wet, but he drove fast.”?",
+     "o": [
+      "Both “although” and “but” are used; only one is needed.",
+      "It is a run-on sentence.",
+      "A comma is missing after “but”.",
+      "Nothing is wrong."
+     ],
+     "a": 0,
+     "steps": [
+      "Use “Although the road was wet, he drove fast” or “The road was wet, but he drove fast.”"
+     ],
+     "id": "eg.sent.fragment.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Although it was raining, / (B) but the match / (C) continued as planned. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Although” already links the clauses; drop “but”."
+     ],
+     "keep": true,
+     "id": "eg.sent.fragment.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She was tired, she went to bed early.",
+      "She was tired, and she went to bed early.",
+      "She was tired she went to bed early.",
+      "She was tired, and, she went to bed early."
+     ],
+     "a": 1,
+     "steps": [
+      "Comma + coordinating conjunction joins the two independent clauses; the others are a splice, a run-on and wrong punctuation."
+     ],
+     "id": "eg.sent.fragment.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Joining two independent clauses with only a comma is called a ____.",
+     "o": [
+      "comma splice",
+      "fragment",
+      "compound subject",
+      "parenthesis"
+     ],
+     "a": 0,
+     "steps": [
+      "That is the definition of a comma splice."
+     ],
+     "id": "eg.sent.fragment.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which of these can correctly join two independent clauses on its own?",
+     "o": [
+      "A comma",
+      "A semicolon",
+      "The word “then” after a comma",
+      "The word “also” after a comma"
+     ],
+     "a": 1,
+     "steps": [
+      "A semicolon can link two independent clauses; a comma, even with an adverb like then/also, cannot."
+     ],
+     "id": "eg.sent.fragment.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which of the following is a complete sentence?",
+     "o": [
+      "Walking along the beach at sunset.",
+      "Walking along the beach at sunset is relaxing.",
+      "While walking along the beach at sunset.",
+      "The beach where we walk at sunset."
+     ],
+     "a": 1,
+     "steps": [
+      "The gerund phrase is the subject and “is” is the finite verb."
+     ],
+     "id": "eg.sent.fragment.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fix: “Tom was late for work. Because the train was cancelled.”",
+     "o": [
+      "Tom was late for work because the train was cancelled.",
+      "Tom was late for work. Because, the train was cancelled.",
+      "Tom was late for work, the train was cancelled.",
+      "Tom was late for work; because the train was cancelled."
+     ],
+     "a": 0,
+     "steps": [
+      "Attach the dependent clause to its main clause."
+     ],
+     "id": "eg.sent.fragment.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is correct?",
+     "o": [
+      "The lights went out, we lit candles.",
+      "The lights went out we lit candles.",
+      "When the lights went out, we lit candles.",
+      "The lights went out, then we lit candles."
+     ],
+     "a": 2,
+     "steps": [
+      "Making one clause dependent removes the splice; “then” is an adverb and cannot join clauses after a comma."
+     ],
+     "id": "eg.sent.fragment.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence has a comma splice?",
+     "o": [
+      "I called him, but he did not answer.",
+      "I called him; he did not answer.",
+      "I called him, he did not answer.",
+      "Although I called him, he did not answer."
+     ],
+     "a": 2,
+     "steps": [
+      "Two independent clauses with only a comma between them."
+     ],
+     "id": "eg.sent.fragment.23"
+    }
+   ]
+  },
+  "eg.sent.order": {
+   "concept": "eg.sent.order",
+   "title": "Word order and sentence patterns",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence pattern: The baby slept.",
+     "o": [
+      "SV",
+      "SVO",
+      "SVC",
+      "SVOO"
+     ],
+     "a": 0,
+     "steps": [
+      "Only a subject and an intransitive verb."
+     ],
+     "keep": true,
+     "id": "eg.sent.order.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence pattern: Maya reads novels.",
+     "o": [
+      "SV",
+      "SVO",
+      "SVC",
+      "SVOC"
+     ],
+     "a": 1,
+     "steps": [
+      "“novels” receives the action of “reads”."
+     ],
+     "keep": true,
+     "id": "eg.sent.order.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence pattern: The soup tastes salty.",
+     "o": [
+      "SVO",
+      "SVC",
+      "SVA",
+      "SVOC"
+     ],
+     "a": 1,
+     "steps": [
+      "“Tastes” is a linking verb; “salty” describes the subject."
+     ],
+     "keep": true,
+     "id": "eg.sent.order.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence pattern: Omar gave his sister a watch.",
+     "o": [
+      "SVO",
+      "SVOO",
+      "SVOC",
+      "SVOA"
+     ],
+     "a": 1,
+     "steps": [
+      "Indirect object (his sister) + direct object (a watch)."
+     ],
+     "keep": true,
+     "id": "eg.sent.order.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence pattern: They named the puppy Max.",
+     "o": [
+      "SVOO",
+      "SVOC",
+      "SVC",
+      "SVOA"
+     ],
+     "a": 1,
+     "steps": [
+      "“Max” renames the object “the puppy” (puppy = Max)."
+     ],
+     "keep": true,
+     "id": "eg.sent.order.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence pattern: Lina put the vase on the shelf.",
+     "o": [
+      "SVO",
+      "SVOA",
+      "SVOC",
+      "SVA"
+     ],
+     "a": 1,
+     "steps": [
+      "“Put” needs both an object and a place adverbial."
+     ],
+     "keep": true,
+     "id": "eg.sent.order.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence pattern: The keys are in the drawer.",
+     "o": [
+      "SVC",
+      "SVA",
+      "SVO",
+      "SV"
+     ],
+     "a": 1,
+     "steps": [
+      "After “be”, the place phrase is an obligatory adverbial."
+     ],
+     "keep": true,
+     "id": "eg.sent.order.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the sentence pattern: The committee considered the proposal unrealistic.",
+     "o": [
+      "SVO",
+      "SVOO",
+      "SVOC",
+      "SVC"
+     ],
+     "a": 2,
+     "steps": [
+      "“Unrealistic” describes the object “the proposal”."
+     ],
+     "keep": true,
+     "id": "eg.sent.order.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct word order.",
+     "o": [
+      "She speaks very well English.",
+      "She speaks English very well.",
+      "She very well speaks English.",
+      "Very well she speaks English."
+     ],
+     "a": 1,
+     "steps": [
+      "An adverb does not come between a verb and its object."
+     ],
+     "id": "eg.sent.order.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct position of “always”.",
+     "o": [
+      "He is always late for meetings.",
+      "He always is late for meetings.",
+      "Always he is late for meetings.",
+      "He is late always for meetings."
+     ],
+     "a": 0,
+     "steps": [
+      "Frequency adverbs follow the verb “be”."
+     ],
+     "id": "eg.sent.order.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct position of “often”.",
+     "o": [
+      "Tom often visits his grandparents.",
+      "Tom visits often his grandparents.",
+      "Tom visits his often grandparents.",
+      "Often visits Tom his grandparents."
+     ],
+     "a": 0,
+     "steps": [
+      "Frequency adverbs go before a main verb."
+     ],
+     "id": "eg.sent.order.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I do not know / (B) where does she live / (C) now. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "An embedded question takes statement order: where she lives."
+     ],
+     "keep": true,
+     "id": "eg.sent.order.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Can you tell me / (B) what time / (C) does the train leave? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Embedded question: what time the train leaves."
+     ],
+     "keep": true,
+     "id": "eg.sent.order.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ken likes / (B) very much / (C) chocolate cake. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Very much” cannot stand between the verb and its object: Ken likes chocolate cake very much."
+     ],
+     "keep": true,
+     "id": "eg.sent.order.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: She (has never been) to Rome.",
+     "o": [
+      "never has been",
+      "has been never",
+      "been has never",
+      "No improvement"
+     ],
+     "a": 3,
+     "steps": [
+      "“Never” goes after the first auxiliary and before the main verb: has never been."
+     ],
+     "keep": true,
+     "id": "eg.sent.order.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: We (went yesterday to the market).",
+     "o": [
+      "went to the market yesterday",
+      "yesterday went to the market",
+      "to the market went yesterday",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Normal order is verb + place + time."
+     ],
+     "keep": true,
+     "id": "eg.sent.order.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She bought yesterday a new phone.",
+      "She bought a new phone yesterday.",
+      "She a new phone bought yesterday.",
+      "Bought she a new phone yesterday."
+     ],
+     "a": 1,
+     "steps": [
+      "S + V + O, with the time adverb at the end."
+     ],
+     "id": "eg.sent.order.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Rearrange to form a correct sentence: (P) the report (Q) carefully (R) read (S) Ana",
+     "o": [
+      "SRPQ",
+      "SQPR",
+      "PRSQ",
+      "RSQP"
+     ],
+     "a": 0,
+     "steps": [
+      "Ana read the report carefully – S + V + O + adverb of manner."
+     ],
+     "keep": true,
+     "id": "eg.sent.order.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence follows the SVOC pattern?",
+     "o": [
+      "They made Ken their leader.",
+      "They gave Ken a gift.",
+      "Ken became their leader.",
+      "Ken led them."
+     ],
+     "a": 0,
+     "steps": [
+      "“Their leader” renames the object “Ken”."
+     ],
+     "id": "eg.sent.order.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence follows the SVOO pattern?",
+     "o": [
+      "She sent her manager the report.",
+      "She sent the report quickly.",
+      "She became a manager.",
+      "She considered the report useful."
+     ],
+     "a": 0,
+     "steps": [
+      "Indirect object (her manager) + direct object (the report)."
+     ],
+     "id": "eg.sent.order.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence follows the SVC pattern?",
+     "o": [
+      "The milk turned sour.",
+      "The milk spilled on the floor.",
+      "Sara drank the milk.",
+      "Sara gave the cat some milk."
+     ],
+     "a": 0,
+     "steps": [
+      "“Turned” is a linking verb here; “sour” describes the subject."
+     ],
+     "id": "eg.sent.order.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correctly ordered sentence.",
+     "o": [
+      "Something interesting happened today.",
+      "Interesting something happened today.",
+      "Something happened interesting today.",
+      "Today interesting something happened."
+     ],
+     "a": 0,
+     "steps": [
+      "Adjectives follow -thing/-body/-one words."
+     ],
+     "id": "eg.sent.order.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence with an embedded question.",
+     "o": [
+      "Nobody knows why did he resign.",
+      "Nobody knows why he resigned.",
+      "Nobody knows why he did resign?",
+      "Nobody knows why resigned he."
+     ],
+     "a": 1,
+     "steps": [
+      "Embedded question: statement order, no “did”, full stop."
+     ],
+     "id": "eg.sent.order.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The room is not ____ for ten people.",
+     "o": [
+      "big enough",
+      "enough big",
+      "enough bigger",
+      "big as enough"
+     ],
+     "a": 0,
+     "steps": [
+      "“Enough” follows an adjective: big enough."
+     ],
+     "id": "eg.sent.order.24"
+    }
+   ]
+  }
+ }
+}
