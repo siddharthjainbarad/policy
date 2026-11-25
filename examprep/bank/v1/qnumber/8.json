@@ -1,0 +1,182 @@
+{
+ "chapter": "qnumber/8",
+ "title": "Powers, Roots & Surds",
+ "concepts": {
+  "pow.laws": {
+   "concept": "pow.laws",
+   "title": "Combining powers of the same base",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       2,
+       20
+      ],
+      "b": [
+       2,
+       20
+      ],
+      "c": [
+       1,
+       15
+      ]
+     },
+     "q": "If 2^x = 2^{a} × 2^{b} ÷ 2^{c}, what is x?",
+     "answer": "a+b-c",
+     "wrong": [
+      "a*b/c",
+      "a+b+c",
+      "a-b+c"
+     ],
+     "steps": [
+      "x = {a} + {b} − {c} = {answer}."
+     ],
+     "where": "a+b-c>0",
+     "id": "pow.laws.1"
+    }
+   ]
+  },
+  "pow.solve": {
+   "concept": "pow.solve",
+   "title": "Solving for an unknown power",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "base": {
+       "list": [
+        2,
+        3,
+        5
+       ]
+      },
+      "e": [
+       2,
+       9
+      ],
+      "k": [
+       1,
+       4
+      ]
+     },
+     "q": "If {base}^(x + {k}) = {v}, what is x?",
+     "answer": "e-k",
+     "wrong": [
+      "e+k",
+      "e",
+      "e-k+1"
+     ],
+     "steps": [
+      "{v} = {base}^{e}.",
+      "x + {k} = {e} → x = {answer}."
+     ],
+     "calc": {
+      "v": "base^e"
+     },
+     "where": "e>k && v<=20000",
+     "id": "pow.solve.1"
+    }
+   ]
+  },
+  "pow.power": {
+   "concept": "pow.power",
+   "title": "Power of a power",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       2,
+       9
+      ],
+      "m": [
+       2,
+       9
+      ],
+      "n": [
+       2,
+       9
+      ]
+     },
+     "q": "({a}^{m})^{n} = {a}^? ",
+     "answer": "m*n",
+     "wrong": [
+      "m+n",
+      "m^n",
+      "m*n+1"
+     ],
+     "steps": [
+      "Multiply the powers: {m} × {n} = {answer}."
+     ],
+     "id": "pow.power.1"
+    }
+   ]
+  },
+  "root.decimal": {
+   "concept": "root.decimal",
+   "title": "Square roots of decimals",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "k": [
+       2,
+       99
+      ]
+     },
+     "q": "√{k*k/10000} = ?",
+     "answer": "k/100",
+     "wrong": [
+      "k/10",
+      "k/1000",
+      "k*k/100"
+     ],
+     "steps": [
+      "{k}² = {k*k}, and four decimal places → two in the root.",
+      "Answer {answer}."
+     ],
+     "where": "k%10!=0",
+     "fmt": "2dp",
+     "id": "root.decimal.1"
+    }
+   ]
+  },
+  "surd.simplify": {
+   "concept": "surd.simplify",
+   "title": "Simplifying a surd",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       2,
+       12
+      ],
+      "b": {
+       "list": [
+        2,
+        3,
+        5,
+        6,
+        7
+       ]
+      }
+     },
+     "q": "√{a*a*b} = ?√{b}",
+     "answer": "a",
+     "wrong": [
+      "a*a",
+      "a+1",
+      "a*b"
+     ],
+     "steps": [
+      "{a*a*b} = {a}² × {b}.",
+      "√ = {answer}√{b}."
+     ],
+     "id": "surd.simplify.1"
+    }
+   ]
+  }
+ }
+}

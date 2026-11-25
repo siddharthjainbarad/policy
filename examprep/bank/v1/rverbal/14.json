@@ -1,0 +1,28 @@
+{
+ "chapter": "rverbal/14",
+ "title": "Inequalities",
+ "concepts": {
+  "ineq.direct": {
+   "concept": "ineq.direct",
+   "title": "Direct inequalities",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "ineq.direct",
+     "id": "ineq.direct.1"
+    }
+   ]
+  },
+  "ineq.coded": {
+   "concept": "ineq.coded",
+   "title": "Coded inequalities",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "ineq.coded",
+     "id": "ineq.coded.1"
+    }
+   ]
+  }
+ }
+}

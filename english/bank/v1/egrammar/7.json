@@ -1,0 +1,3043 @@
+{
+ "chapter": "egrammar/7",
+ "title": "Verbs: Kinds & Forms",
+ "concepts": {
+  "eg.verb.trans": {
+   "concept": "eg.verb.trans",
+   "title": "Transitive, intransitive & linking verbs",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The flowers in the garden smell ____.",
+     "o": [
+      "sweet",
+      "sweetly",
+      "sweetness",
+      "sweeten"
+     ],
+     "a": 0,
+     "steps": [
+      "Smell here describes the flowers, so it is a linking verb.",
+      "A linking verb takes an adjective complement: smell sweet."
+     ],
+     "id": "eg.verb.trans.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: After the long walk, Maya felt ____.",
+     "o": [
+      "tired",
+      "tiredly",
+      "tire",
+      "tiredness"
+     ],
+     "a": 0,
+     "steps": [
+      "Feel (a condition) is a linking verb; the adjective tired describes Maya."
+     ],
+     "id": "eg.verb.trans.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The soup tastes / (B) very deliciously / (C) to all the guests. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Taste (has a flavour) is a linking verb and takes an adjective: tastes delicious."
+     ],
+     "keep": true,
+     "id": "eg.verb.trans.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We enjoyed very much / (B) at the party / (C) last night. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Enjoy is transitive and needs an object; with no other object use the reflexive: We enjoyed ourselves very much."
+     ],
+     "keep": true,
+     "id": "eg.verb.trans.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the kind of verb in: The baby slept peacefully.",
+     "o": [
+      "Transitive",
+      "Intransitive",
+      "Linking",
+      "Auxiliary"
+     ],
+     "a": 1,
+     "steps": [
+      "Slept has no object; peacefully is an adverb, not an object."
+     ],
+     "id": "eg.verb.trans.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the kind of verb in: Omar seems nervous today.",
+     "o": [
+      "Transitive",
+      "Intransitive",
+      "Linking",
+      "Auxiliary"
+     ],
+     "a": 2,
+     "steps": [
+      "Seems joins Omar to the adjective nervous that describes him."
+     ],
+     "id": "eg.verb.trans.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the kind of verb in: Sara opened the window.",
+     "o": [
+      "Transitive",
+      "Intransitive",
+      "Linking",
+      "Auxiliary"
+     ],
+     "a": 0,
+     "steps": [
+      "Opened has a direct object – the window."
+     ],
+     "id": "eg.verb.trans.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence can be changed into the passive voice?",
+     "o": [
+      "The train arrived late.",
+      "The children laughed loudly.",
+      "Leo repaired the old clock.",
+      "The guests seemed happy."
+     ],
+     "a": 2,
+     "steps": [
+      "Only a transitive verb with an object has a passive: The old clock was repaired by Leo."
+     ],
+     "id": "eg.verb.trans.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She looked angry when she heard the news.",
+      "She looked angrily when she heard the news.",
+      "She looked anger when she heard the news.",
+      "She looked angrier when heard the news."
+     ],
+     "a": 0,
+     "steps": [
+      "Looked = seemed (linking), so the adjective angry is needed."
+     ],
+     "id": "eg.verb.trans.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken looked ____ at the stranger who had pushed him.",
+     "o": [
+      "angrily",
+      "angry",
+      "anger",
+      "angriness"
+     ],
+     "a": 0,
+     "steps": [
+      "Look at = direct one’s eyes – an action, so an adverb describes how he looked."
+     ],
+     "id": "eg.verb.trans.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The milk / (B) has turned / (C) sourly overnight. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Turn = become, a linking verb: the milk has turned sour."
+     ],
+     "keep": true,
+     "id": "eg.verb.trans.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is incorrect?",
+     "o": [
+      "She resembles her grandmother.",
+      "Her grandmother is resembled by her.",
+      "The house belongs to Omar.",
+      "The plan sounds good."
+     ],
+     "a": 1,
+     "steps": [
+      "Resemble is a verb of state that is never used in the passive."
+     ],
+     "id": "eg.verb.trans.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The old man / (B) was died / (C) last winter. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Die is intransitive and has no passive: The old man died last winter."
+     ],
+     "keep": true,
+     "id": "eg.verb.trans.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The accident / (B) was happened / (C) near the market. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Happen is intransitive: The accident happened near the market."
+     ],
+     "keep": true,
+     "id": "eg.verb.trans.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The guests ____ at the dinner.",
+     "o": [
+      "enjoyed themselves",
+      "enjoyed",
+      "enjoyed with",
+      "were enjoyed"
+     ],
+     "a": 0,
+     "steps": [
+      "Enjoy is transitive and must have an object; the reflexive themselves supplies it."
+     ],
+     "id": "eg.verb.trans.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "In which sentence is “grow” a linking verb?",
+     "o": [
+      "Ana grows tomatoes in her garden.",
+      "The children grew restless during the speech.",
+      "Trees grow slowly in cold places.",
+      "The town has grown rapidly."
+     ],
+     "a": 1,
+     "steps": [
+      "Grew = became, followed by the adjective restless describing the children."
+     ],
+     "id": "eg.verb.trans.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "In which sentence is “taste” a transitive verb?",
+     "o": [
+      "The curry tastes spicy.",
+      "The chef tasted the sauce before serving it.",
+      "This fruit tastes sour.",
+      "The cake tasted wonderful."
+     ],
+     "a": 1,
+     "steps": [
+      "Tasted has an object (the sauce): the chef performed the action of tasting."
+     ],
+     "id": "eg.verb.trans.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The plan (sounds well) to everyone in the office.",
+     "o": [
+      "sounds good",
+      "sound good",
+      "sounds goodly",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Sound is a linking verb; it takes the adjective good, and the singular subject keeps sounds."
+     ],
+     "keep": true,
+     "id": "eg.verb.trans.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Priya (remained silently) throughout the meeting.",
+     "o": [
+      "remained silent",
+      "remained in silently",
+      "was remained silent",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Remain is a linking verb; the adjective silent describes Priya."
+     ],
+     "keep": true,
+     "id": "eg.verb.trans.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “The leaves turned yellow”, the word “yellow” is:",
+     "o": [
+      "the object",
+      "the subject complement",
+      "an adverb",
+      "a verb"
+     ],
+     "a": 1,
+     "steps": [
+      "Turned = became, a linking verb; yellow describes the subject, so it is a complement, not an object."
+     ],
+     "id": "eg.verb.trans.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “Lina sent her brother a parcel”, the direct object is:",
+     "o": [
+      "Lina",
+      "her brother",
+      "a parcel",
+      "sent"
+     ],
+     "a": 2,
+     "steps": [
+      "The thing sent is the direct object; her brother (the receiver) is the indirect object."
+     ],
+     "id": "eg.verb.trans.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Tom felt / (B) very badly / (C) about missing the train. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Feel (an emotion) is linking and takes an adjective: felt very bad."
+     ],
+     "keep": true,
+     "id": "eg.verb.trans.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The proposal seems ____ to the board.",
+     "o": [
+      "reasonable",
+      "reasonably",
+      "reason",
+      "reasoning"
+     ],
+     "a": 0,
+     "steps": [
+      "Seem is a linking verb and takes an adjective."
+     ],
+     "id": "eg.verb.trans.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The meeting / (B) will be lasted / (C) for two hours. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Last (continue) is intransitive and has no passive: will last."
+     ],
+     "keep": true,
+     "id": "eg.verb.trans.24"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The new manager / (B) appears confident / (C) about the project. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Appear (seem) is linking and confident is an adjective, so the sentence is correct."
+     ],
+     "keep": true,
+     "id": "eg.verb.trans.25"
+    }
+   ]
+  },
+  "eg.verb.irreg": {
+   "concept": "eg.verb.irreg",
+   "title": "Principal parts & irregular verbs",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: By the time we arrived, the film had already ____.",
+     "o": [
+      "begun",
+      "began",
+      "begin",
+      "beginned"
+     ],
+     "a": 0,
+     "steps": [
+      "After had use the past participle; begin – began – begun."
+     ],
+     "id": "eg.verb.irreg.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The children / (B) had drank / (C) all the juice. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "drink – drank – drunk; the past perfect needs V3: had drunk."
+     ],
+     "keep": true,
+     "id": "eg.verb.irreg.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The news / (B) was spreaded / (C) quickly across the town. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Spread is an A–A–A verb: was spread."
+     ],
+     "keep": true,
+     "id": "eg.verb.irreg.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo has / (B) went to the bank / (C) to deposit a cheque. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "go – went – gone; after has use V3: has gone."
+     ],
+     "keep": true,
+     "id": "eg.verb.irreg.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The water pipe ____ last night and flooded the kitchen.",
+     "o": [
+      "burst",
+      "bursted",
+      "bursts",
+      "bursting"
+     ],
+     "a": 0,
+     "steps": [
+      "Burst is an A–A–A verb; the simple past is burst."
+     ],
+     "id": "eg.verb.irreg.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She has ____ in this lake every summer since childhood.",
+     "o": [
+      "swum",
+      "swam",
+      "swim",
+      "swimmed"
+     ],
+     "a": 0,
+     "steps": [
+      "swim – swam – swum; has needs V3."
+     ],
+     "id": "eg.verb.irreg.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The bell had ____ before the students reached class.",
+     "o": [
+      "rung",
+      "rang",
+      "ringed",
+      "ring"
+     ],
+     "a": 0,
+     "steps": [
+      "ring (a bell) – rang – rung; ringed means “encircled”."
+     ],
+     "id": "eg.verb.irreg.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The thief ____ the purse and ran away.",
+     "o": [
+      "stole",
+      "stolen",
+      "stealed",
+      "had stole"
+     ],
+     "a": 0,
+     "steps": [
+      "No helper, so the simple past: steal – stole – stolen."
+     ],
+     "id": "eg.verb.irreg.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct principal parts of ?forbid?.",
+     "o": [
+      "forbid – forbade – forbidden",
+      "forbid – forbidded – forbidden",
+      "forbid – forbade – forbade",
+      "forbid – forbid – forbid"
+     ],
+     "a": 0,
+     "steps": [
+      "Forbid is an A–B–C verb: forbid – forbade – forbidden."
+     ],
+     "id": "eg.verb.irreg.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct principal parts of ?seek?.",
+     "o": [
+      "seek – seeked – seeked",
+      "seek – sought – sought",
+      "seek – sought – soughten",
+      "seek – saught – saught"
+     ],
+     "a": 1,
+     "steps": [
+      "Seek is an A–B–B verb: seek – sought – sought."
+     ],
+     "id": "eg.verb.irreg.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) My woollen shirt / (B) has shrunk / (C) after the first wash. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "shrink – shrank – shrunk; has shrunk is correct, so there is no error."
+     ],
+     "keep": true,
+     "id": "eg.verb.irreg.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The lake (had froze) by the end of December.",
+     "o": [
+      "had frozen",
+      "had freezed",
+      "was froze",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "freeze – froze – frozen; had needs V3."
+     ],
+     "keep": true,
+     "id": "eg.verb.irreg.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He ____ the ball over the wall and broke a window.",
+     "o": [
+      "threw",
+      "throwed",
+      "thrown",
+      "had throw"
+     ],
+     "a": 0,
+     "steps": [
+      "Simple past of throw is threw; thrown is V3 and needs a helper."
+     ],
+     "id": "eg.verb.irreg.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Sara has / (B) wrote three letters / (C) to the manager. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "write – wrote – written; has written."
+     ],
+     "keep": true,
+     "id": "eg.verb.irreg.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The ship ____ within minutes of hitting the rock.",
+     "o": [
+      "sank",
+      "sunk",
+      "sinked",
+      "has sank"
+     ],
+     "a": 0,
+     "steps": [
+      "No helper, so the simple past sank; sunk is the past participle."
+     ],
+     "id": "eg.verb.irreg.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The witness has ____ to tell the truth.",
+     "o": [
+      "sworn",
+      "swore",
+      "sweared",
+      "swear"
+     ],
+     "a": 0,
+     "steps": [
+      "swear – swore – sworn; has needs V3."
+     ],
+     "id": "eg.verb.irreg.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I seen / (B) that film / (C) last week. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Seen is V3 and needs have; with last week use the simple past: I saw."
+     ],
+     "keep": true,
+     "id": "eg.verb.irreg.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Last year the trip ____ more than we had expected.",
+     "o": [
+      "cost",
+      "costed",
+      "costs",
+      "has costed"
+     ],
+     "a": 0,
+     "steps": [
+      "cost – cost – cost (A–A–A); costed is only used for “estimated the cost of”."
+     ],
+     "id": "eg.verb.irreg.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The dog / (B) had bit the postman / (C) before anyone could stop it. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "bite – bit – bitten; had bitten."
+     ],
+     "keep": true,
+     "id": "eg.verb.irreg.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: By noon the workers had ____ a deep trench.",
+     "o": [
+      "dug",
+      "digged",
+      "dig",
+      "dugged"
+     ],
+     "a": 0,
+     "steps": [
+      "dig – dug – dug."
+     ],
+     "id": "eg.verb.irreg.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which verb has all three principal parts the same?",
+     "o": [
+      "put",
+      "write",
+      "bring",
+      "fly"
+     ],
+     "a": 0,
+     "steps": [
+      "put – put – put; the others change: wrote/written, brought, flew/flown."
+     ],
+     "id": "eg.verb.irreg.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which is correct for “tear” (simple past – past participle)?",
+     "o": [
+      "tore – torn",
+      "teared – torn",
+      "tore – tore",
+      "torn – tore"
+     ],
+     "a": 0,
+     "steps": [
+      "tear – tore – torn."
+     ],
+     "id": "eg.verb.irreg.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The tree (was struck) by lightning during the storm.",
+     "o": [
+      "was striked",
+      "was strucken",
+      "has struck",
+      "No improvement"
+     ],
+     "a": 3,
+     "steps": [
+      "strike – struck – struck; the passive “was struck” is correct."
+     ],
+     "keep": true,
+     "id": "eg.verb.irreg.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The guests / (B) had already ate / (C) when we arrived. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "eat – ate – eaten; had eaten."
+     ],
+     "keep": true,
+     "id": "eg.verb.irreg.24"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The old bridge was ____ in 1890.",
+     "o": [
+      "built",
+      "builded",
+      "build",
+      "building"
+     ],
+     "a": 0,
+     "steps": [
+      "build – built – built; passive was built."
+     ],
+     "id": "eg.verb.irreg.25"
+    }
+   ]
+  },
+  "eg.verb.pairs": {
+   "concept": "eg.verb.pairs",
+   "title": "Confusing pairs: lie/lay, rise/raise, sit/set, hang, bear",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Grandfather usually ____ down for an hour after lunch.",
+     "o": [
+      "lies",
+      "lays",
+      "lie",
+      "laid"
+     ],
+     "a": 0,
+     "steps": [
+      "Lie (rest) is intransitive; present tense with a singular subject: lies."
+     ],
+     "id": "eg.verb.pairs.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Yesterday he ____ on the sofa all afternoon.",
+     "o": [
+      "lay",
+      "laid",
+      "lied",
+      "lain"
+     ],
+     "a": 0,
+     "steps": [
+      "The past of lie (rest) is lay; laid is the past of lay (put)."
+     ],
+     "id": "eg.verb.pairs.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Please ____ the books on the table.",
+     "o": [
+      "lay",
+      "lie",
+      "lain",
+      "lying"
+     ],
+     "a": 0,
+     "steps": [
+      "There is an object (the books), so the transitive verb lay."
+     ],
+     "id": "eg.verb.pairs.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The hen has ____ six eggs this week.",
+     "o": [
+      "laid",
+      "lain",
+      "lay",
+      "layed"
+     ],
+     "a": 0,
+     "steps": [
+      "lay (eggs) – laid – laid."
+     ],
+     "id": "eg.verb.pairs.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The documents / (B) had laid on the desk / (C) for weeks. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The documents rested there (no object), so lie: had lain on the desk."
+     ],
+     "keep": true,
+     "id": "eg.verb.pairs.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The witness ____ to the court and was charged.",
+     "o": [
+      "lied",
+      "lay",
+      "laid",
+      "lain"
+     ],
+     "a": 0,
+     "steps": [
+      "lie (tell an untruth) – lied – lied."
+     ],
+     "id": "eg.verb.pairs.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Prices have ____ steadily since January.",
+     "o": [
+      "risen",
+      "raised",
+      "rose",
+      "arisen"
+     ],
+     "a": 0,
+     "steps": [
+      "Prices go up by themselves – intransitive rise; has/have + risen."
+     ],
+     "id": "eg.verb.pairs.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The government has ____ the tax on fuel.",
+     "o": [
+      "raised",
+      "risen",
+      "rose",
+      "arisen"
+     ],
+     "a": 0,
+     "steps": [
+      "There is an object (the tax), so raise."
+     ],
+     "id": "eg.verb.pairs.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The sun / (B) raises in the east / (C) every morning. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "No object, so the intransitive rise: The sun rises in the east."
+     ],
+     "keep": true,
+     "id": "eg.verb.pairs.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Please ____ down; the doctor will see you soon.",
+     "o": [
+      "sit",
+      "set",
+      "sat",
+      "seat"
+     ],
+     "a": 0,
+     "steps": [
+      "Sit (take a seat) is intransitive; seat needs an object (seat yourself)."
+     ],
+     "id": "eg.verb.pairs.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She ____ the vase carefully on the shelf.",
+     "o": [
+      "set",
+      "sat",
+      "sit",
+      "sitted"
+     ],
+     "a": 0,
+     "steps": [
+      "Set = put; it takes an object (the vase)."
+     ],
+     "id": "eg.verb.pairs.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The murderer was ____ at dawn.",
+     "o": [
+      "hanged",
+      "hung",
+      "hang",
+      "hunged"
+     ],
+     "a": 0,
+     "steps": [
+      "For execution the past participle is hanged."
+     ],
+     "id": "eg.verb.pairs.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The portrait was ____ above the fireplace.",
+     "o": [
+      "hung",
+      "hanged",
+      "hang",
+      "hunging"
+     ],
+     "a": 0,
+     "steps": [
+      "For objects: hang – hung – hung."
+     ],
+     "id": "eg.verb.pairs.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ana was borne / (B) in a small town / (C) near the coast. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Birth in the passive uses born: Ana was born."
+     ],
+     "keep": true,
+     "id": "eg.verb.pairs.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She has ____ the pain bravely.",
+     "o": [
+      "borne",
+      "born",
+      "beared",
+      "bear"
+     ],
+     "a": 0,
+     "steps": [
+      "Bear = endure; past participle borne."
+     ],
+     "id": "eg.verb.pairs.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The workers ____ the old tree to widen the road.",
+     "o": [
+      "felled",
+      "fell",
+      "fallen",
+      "falled"
+     ],
+     "a": 0,
+     "steps": [
+      "Fell (cut down) is regular: felled. Fell is the past of fall (drop), which takes no object."
+     ],
+     "id": "eg.verb.pairs.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The college was ____ in 1885 by a group of teachers.",
+     "o": [
+      "founded",
+      "found",
+      "finded",
+      "foundered"
+     ],
+     "a": 0,
+     "steps": [
+      "Found (establish) – founded – founded; found is the past of find."
+     ],
+     "id": "eg.verb.pairs.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) A dispute / (B) has arised / (C) between the two partners. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "arise – arose – arisen: has arisen."
+     ],
+     "keep": true,
+     "id": "eg.verb.pairs.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: After the heavy rains, the river ____ over its banks.",
+     "o": [
+      "flowed",
+      "flown",
+      "flew",
+      "flowen"
+     ],
+     "a": 0,
+     "steps": [
+      "Flow is regular: flowed. Flew/flown belong to fly."
+     ],
+     "id": "eg.verb.pairs.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He (laid down) on the grass and fell asleep.",
+     "o": [
+      "lay down",
+      "lied down",
+      "layed down",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "He rested – intransitive lie, whose past is lay."
+     ],
+     "keep": true,
+     "id": "eg.verb.pairs.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The soldier was (wounded) in the battle.",
+     "o": [
+      "wound",
+      "wounding",
+      "wounden",
+      "No improvement"
+     ],
+     "a": 3,
+     "steps": [
+      "wound (injure) – wounded – wounded; was wounded is correct."
+     ],
+     "keep": true,
+     "id": "eg.verb.pairs.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo has / (B) lain the new carpet / (C) in the hall. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "There is an object (the carpet), so lay: has laid the carpet."
+     ],
+     "keep": true,
+     "id": "eg.verb.pairs.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "The curtain rose at seven.",
+      "The curtain raised at seven.",
+      "The curtain was rose at seven.",
+      "The curtain has rose at seven."
+     ],
+     "a": 0,
+     "steps": [
+      "The curtain goes up by itself: intransitive rise, past rose."
+     ],
+     "id": "eg.verb.pairs.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about who pays for the damage.",
+     "o": [
+      "The cost of the damage will be born by the company.",
+      "The cost of the damage will be borne by the company.",
+      "The cost of the damage will be bore by the company.",
+      "The cost of the damage will be beared by the company."
+     ],
+     "a": 1,
+     "steps": [
+      "Bear = carry/pay for; past participle borne. Born is only for birth."
+     ],
+     "id": "eg.verb.pairs.24"
+    }
+   ]
+  },
+  "eg.verb.aux": {
+   "concept": "eg.verb.aux",
+   "title": "Auxiliaries: do, be, have",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Does your brother / (B) knows the way / (C) to the station? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Does already shows the -s; after does use the base form: know."
+     ],
+     "keep": true,
+     "id": "eg.verb.aux.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She did not / (B) went to the office / (C) yesterday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After did/did not use the base form: did not go."
+     ],
+     "keep": true,
+     "id": "eg.verb.aux.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ Omar and Lina live near the market?",
+     "o": [
+      "Do",
+      "Does",
+      "Is",
+      "Are"
+     ],
+     "a": 0,
+     "steps": [
+      "Plural subject (Omar and Lina) with a main verb: Do."
+     ],
+     "id": "eg.verb.aux.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The parcel ____ delivered yesterday afternoon.",
+     "o": [
+      "was",
+      "did",
+      "had",
+      "has"
+     ],
+     "a": 0,
+     "steps": [
+      "Be + V3 forms the passive: was delivered."
+     ],
+     "id": "eg.verb.aux.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: They ____ finished the project before the deadline.",
+     "o": [
+      "had",
+      "did",
+      "were",
+      "was"
+     ],
+     "a": 0,
+     "steps": [
+      "Have + V3 forms the perfect: had finished."
+     ],
+     "id": "eg.verb.aux.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ken has / (B) been worked here / (C) for ten years. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Active duration needs has been working (or has worked); been worked would be passive."
+     ],
+     "keep": true,
+     "id": "eg.verb.aux.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Maya sings better than her sister ____.",
+     "o": [
+      "does",
+      "do",
+      "is",
+      "has"
+     ],
+     "a": 0,
+     "steps": [
+      "Do replaces the main verb sings; singular sister takes does."
+     ],
+     "id": "eg.verb.aux.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Tom likes tea, and so ____ his wife.",
+     "o": [
+      "does",
+      "is",
+      "has",
+      "do"
+     ],
+     "a": 0,
+     "steps": [
+      "So + auxiliary + subject repeats likes: so does his wife."
+     ],
+     "id": "eg.verb.aux.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I have never seen a whale, and neither ____ Leo.",
+     "o": [
+      "has",
+      "does",
+      "is",
+      "have"
+     ],
+     "a": 0,
+     "steps": [
+      "The first clause uses have (present perfect), so repeat it: neither has Leo."
+     ],
+     "id": "eg.verb.aux.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Why (you did not call) me yesterday?",
+     "o": [
+      "did you not call",
+      "you not called",
+      "did you not called",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A question puts the auxiliary before the subject and keeps the main verb in the base form."
+     ],
+     "keep": true,
+     "id": "eg.verb.aux.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The children / (B) are play / (C) in the garden now. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Continuous needs be + -ing: are playing."
+     ],
+     "keep": true,
+     "id": "eg.verb.aux.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "Do you can swim?",
+      "Can you swim?",
+      "Does you can swim?",
+      "Can you to swim?"
+     ],
+     "a": 1,
+     "steps": [
+      "A modal forms its own question; do is never added to a modal, and no to follows can."
+     ],
+     "id": "eg.verb.aux.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “I do understand your problem”, the word “do” is used for:",
+     "o": [
+      "emphasis",
+      "a question",
+      "a negative",
+      "the passive"
+     ],
+     "a": 0,
+     "steps": [
+      "Do in a positive statement adds emphasis."
+     ],
+     "id": "eg.verb.aux.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The new bridge ____ being built by a foreign company.",
+     "o": [
+      "is",
+      "has",
+      "does",
+      "have"
+     ],
+     "a": 0,
+     "steps": [
+      "Present continuous passive: is being built."
+     ],
+     "id": "eg.verb.aux.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She doesn’t / (B) has any money / (C) left in her account. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After doesn’t use the base form: doesn’t have."
+     ],
+     "keep": true,
+     "id": "eg.verb.aux.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: How long ____ you been waiting for the bus?",
+     "o": [
+      "have",
+      "did",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "Been + -ing is the perfect continuous, formed with have: have you been waiting."
+     ],
+     "id": "eg.verb.aux.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Did the manager / (B) approved the leave / (C) that Sara requested? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After did use the base form: approve."
+     ],
+     "keep": true,
+     "id": "eg.verb.aux.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The letters ____ to be posted today; the boss has ordered it.",
+     "o": [
+      "are",
+      "do",
+      "have been",
+      "did"
+     ],
+     "a": 0,
+     "steps": [
+      "Be + to-infinitive expresses an order or arrangement: are to be posted."
+     ],
+     "id": "eg.verb.aux.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He (does not believes) in luck.",
+     "o": [
+      "do not believe",
+      "does not believe",
+      "is not believe",
+      "No improvement"
+     ],
+     "a": 1,
+     "steps": [
+      "Singular he takes does; the main verb stays in the base form."
+     ],
+     "keep": true,
+     "id": "eg.verb.aux.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "In which sentence is “have” a main verb, not an auxiliary?",
+     "o": [
+      "They have left already.",
+      "She has a large house.",
+      "We have been told the truth.",
+      "He has written a book."
+     ],
+     "a": 1,
+     "steps": [
+      "In “She has a large house”, has means owns and is the only verb; in the others it helps another verb."
+     ],
+     "id": "eg.verb.aux.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The thief / (B) was caught / (C) by the police last night. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Was + V3 (caught) is a correct passive."
+     ],
+     "keep": true,
+     "id": "eg.verb.aux.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Not only ____ he lose his wallet, but he also missed the train.",
+     "o": [
+      "did",
+      "does",
+      "had",
+      "was"
+     ],
+     "a": 0,
+     "steps": [
+      "Not only at the start inverts the auxiliary; past tense with base form lose needs did."
+     ],
+     "id": "eg.verb.aux.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He ____ not seem to understand the question.",
+     "o": [
+      "did",
+      "was",
+      "had",
+      "is"
+     ],
+     "a": 0,
+     "steps": [
+      "Seem is a main verb; its negative needs do: did not seem."
+     ],
+     "id": "eg.verb.aux.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) What / (B) did she said / (C) to you? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After did use the base form: What did she say?"
+     ],
+     "keep": true,
+     "id": "eg.verb.aux.24"
+    }
+   ]
+  },
+  "eg.verb.stative": {
+   "concept": "eg.verb.stative",
+   "title": "Stative verbs: no continuous form",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I am knowing / (B) the answer / (C) to this question. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Know is a state verb and is not used in the continuous: I know."
+     ],
+     "keep": true,
+     "id": "eg.verb.stative.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This box / (B) is containing / (C) old letters. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Contain is stative: This box contains old letters."
+     ],
+     "keep": true,
+     "id": "eg.verb.stative.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo ____ a large house near the lake.",
+     "o": [
+      "owns",
+      "is owning",
+      "has been owning",
+      "is having owned"
+     ],
+     "a": 0,
+     "steps": [
+      "Own (possession) is stative, so the simple present."
+     ],
+     "id": "eg.verb.stative.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We ____ dinner right now; can I call you back?",
+     "o": [
+      "are having",
+      "have",
+      "had",
+      "have had"
+     ],
+     "a": 0,
+     "steps": [
+      "Have = eat is an action, so the continuous is fine for “right now”."
+     ],
+     "id": "eg.verb.stative.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ you are right about the plan.",
+     "o": [
+      "think",
+      "am thinking",
+      "am thought",
+      "thinking"
+     ],
+     "a": 0,
+     "steps": [
+      "Think = have an opinion is stative: I think."
+     ],
+     "id": "eg.verb.stative.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Quiet, please – I ____ about the problem.",
+     "o": [
+      "am thinking",
+      "think",
+      "thinks",
+      "have thought of"
+     ],
+     "a": 0,
+     "steps": [
+      "Think about = consider, an action in progress now."
+     ],
+     "id": "eg.verb.stative.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: This bag (is belonging) to my cousin.",
+     "o": [
+      "belongs",
+      "belong",
+      "has belonging",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Belong is stative; singular subject: belongs."
+     ],
+     "keep": true,
+     "id": "eg.verb.stative.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: She (is resembling) her father in many ways.",
+     "o": [
+      "resembles",
+      "resemble",
+      "has been resembling",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Resemble is a state verb: resembles."
+     ],
+     "keep": true,
+     "id": "eg.verb.stative.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Look! The chef ____ the soup to check the salt.",
+     "o": [
+      "is tasting",
+      "tastes",
+      "is tasted",
+      "taste"
+     ],
+     "a": 0,
+     "steps": [
+      "Taste = test the flavour is an action happening now (Look!)."
+     ],
+     "id": "eg.verb.stative.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This soup ____ too salty.",
+     "o": [
+      "tastes",
+      "is tasting",
+      "are tasting",
+      "taste"
+     ],
+     "a": 0,
+     "steps": [
+      "Taste = have a flavour is a state."
+     ],
+     "id": "eg.verb.stative.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I am seeing / (B) a doctor / (C) tomorrow about my back. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "See = meet (an arrangement) is an action, so the continuous is correct."
+     ],
+     "keep": true,
+     "id": "eg.verb.stative.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ken is / (B) not understanding / (C) the lesson at all. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Understand is stative: Ken does not understand the lesson."
+     ],
+     "keep": true,
+     "id": "eg.verb.stative.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This parcel ____ five kilograms.",
+     "o": [
+      "weighs",
+      "is weighing",
+      "are weighing",
+      "weigh"
+     ],
+     "a": 0,
+     "steps": [
+      "Weigh = have a weight is a state."
+     ],
+     "id": "eg.verb.stative.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Look, the shopkeeper ____ the parcel on the scale.",
+     "o": [
+      "is weighing",
+      "weighs",
+      "weigh",
+      "has weighed of"
+     ],
+     "a": 0,
+     "steps": [
+      "Weigh = measure the weight of is an action happening now."
+     ],
+     "id": "eg.verb.stative.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The book (is costing) twenty dollars.",
+     "o": [
+      "costs",
+      "cost",
+      "has been costing",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Cost is stative: The book costs twenty dollars."
+     ],
+     "keep": true,
+     "id": "eg.verb.stative.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) These shoes / (B) are not fitting me / (C) any more. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Fit (be the right size) is stative: These shoes do not fit me."
+     ],
+     "keep": true,
+     "id": "eg.verb.stative.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is correct?",
+     "o": [
+      "I am wanting a cup of tea.",
+      "I want a cup of tea.",
+      "I wanting a cup of tea.",
+      "I am want a cup of tea."
+     ],
+     "a": 1,
+     "steps": [
+      "Want is a state verb: simple present."
+     ],
+     "id": "eg.verb.stative.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "In which sentence is the continuous form correct?",
+     "o": [
+      "She is having two brothers.",
+      "She is having a bath.",
+      "She is knowing the truth.",
+      "She is owning a shop."
+     ],
+     "a": 1,
+     "steps": [
+      "Have a bath is an action; have (own), know and own are states."
+     ],
+     "id": "eg.verb.stative.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence uses a sense verb correctly in the continuous form?",
+     "o": [
+      "The milk is smelling sour.",
+      "Lina is smelling the roses in the garden.",
+      "This room is smelling of paint.",
+      "The food is smelling delicious."
+     ],
+     "a": 1,
+     "steps": [
+      "Smelling the roses is a deliberate action; the others describe a smell (a state)."
+     ],
+     "id": "eg.verb.stative.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The team (is consisting of) eleven players.",
+     "o": [
+      "consists of",
+      "consist",
+      "is consisted of",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Consist is stative and intransitive: consists of."
+     ],
+     "keep": true,
+     "id": "eg.verb.stative.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I have been / (B) knowing Omar / (C) since school. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Know is stative, so not perfect continuous: I have known Omar since school."
+     ],
+     "keep": true,
+     "id": "eg.verb.stative.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Why ____ at me like that right now?",
+     "o": [
+      "are you looking",
+      "do you looking",
+      "you look",
+      "are you look"
+     ],
+     "a": 0,
+     "steps": [
+      "Look at = direct the eyes is an action in progress: are you looking."
+     ],
+     "id": "eg.verb.stative.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It ____ that the train is late again.",
+     "o": [
+      "seems",
+      "is seeming",
+      "seem",
+      "has seeming"
+     ],
+     "a": 0,
+     "steps": [
+      "Seem is a state verb."
+     ],
+     "id": "eg.verb.stative.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This decision ____ a lot to the workers.",
+     "o": [
+      "matters",
+      "is mattering",
+      "matter",
+      "are mattering"
+     ],
+     "a": 0,
+     "steps": [
+      "Matter (be important) is stative; singular subject."
+     ],
+     "id": "eg.verb.stative.24"
+    }
+   ]
+  },
+  "eg.verb.causative": {
+   "concept": "eg.verb.causative",
+   "title": "Causative verbs: have, get, make, let",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I had my watch ____ at the shop near the station.",
+     "o": [
+      "repaired",
+      "repair",
+      "to repair",
+      "repairing"
+     ],
+     "a": 0,
+     "steps": [
+      "Have + thing + V3: someone repaired the watch for me."
+     ],
+     "id": "eg.verb.causative.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The manager made the staff ____ late on Friday.",
+     "o": [
+      "stay",
+      "to stay",
+      "stayed",
+      "staying"
+     ],
+     "a": 0,
+     "steps": [
+      "Make + person + bare infinitive."
+     ],
+     "id": "eg.verb.causative.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Please let me ____ the report before you send it.",
+     "o": [
+      "read",
+      "to read",
+      "reading",
+      "reads"
+     ],
+     "a": 0,
+     "steps": [
+      "Let + person + bare infinitive."
+     ],
+     "id": "eg.verb.causative.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She got her brother ____ her with the move.",
+     "o": [
+      "to help",
+      "help",
+      "helped",
+      "helps"
+     ],
+     "a": 0,
+     "steps": [
+      "Get + person + to-infinitive."
+     ],
+     "id": "eg.verb.causative.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The teacher / (B) made us / (C) to rewrite the essay. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Active make takes the bare infinitive: made us rewrite."
+     ],
+     "keep": true,
+     "id": "eg.verb.causative.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The students / (B) were made / (C) write the test again. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Passive make takes the to-infinitive: were made to write."
+     ],
+     "keep": true,
+     "id": "eg.verb.causative.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Mr Lee / (B) had his house / (C) paint last summer. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Have + thing + V3: had his house painted."
+     ],
+     "keep": true,
+     "id": "eg.verb.causative.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ana is going to have her teeth ____ tomorrow.",
+     "o": [
+      "checked",
+      "check",
+      "to check",
+      "checking"
+     ],
+     "a": 0,
+     "steps": [
+      "Have + thing + V3: the dentist will check them."
+     ],
+     "id": "eg.verb.causative.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I will have my assistant ____ you the documents.",
+     "o": [
+      "send",
+      "to send",
+      "sent",
+      "sending"
+     ],
+     "a": 0,
+     "steps": [
+      "Have + person + bare infinitive."
+     ],
+     "id": "eg.verb.causative.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Her parents did not (let her to go) to the concert.",
+     "o": [
+      "let her go",
+      "let her going",
+      "let she go",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Let + object pronoun + bare infinitive."
+     ],
+     "keep": true,
+     "id": "eg.verb.causative.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The guard (allowed us enter) the hall.",
+     "o": [
+      "allowed us to enter",
+      "allowed us entering",
+      "allowed to us enter",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Allow + person + to-infinitive."
+     ],
+     "keep": true,
+     "id": "eg.verb.causative.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive of: They let him leave early.",
+     "o": [
+      "He was let leave early.",
+      "He was allowed to leave early.",
+      "He was let to leave early.",
+      "He was allowed leave early."
+     ],
+     "a": 1,
+     "steps": [
+      "Let is not used in the passive; be allowed to replaces it."
+     ],
+     "id": "eg.verb.causative.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive of: The officer made the driver show his licence.",
+     "o": [
+      "The driver was made show his licence.",
+      "The driver was made to show his licence.",
+      "The driver made to show his licence.",
+      "The driver was made showing his licence."
+     ],
+     "a": 1,
+     "steps": [
+      "In the passive, make is followed by the to-infinitive."
+     ],
+     "id": "eg.verb.causative.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "What does “Omar had his car washed” mean?",
+     "o": [
+      "Omar washed his car himself.",
+      "Someone washed Omar’s car for him.",
+      "Omar refused to wash his car.",
+      "Omar’s car was never washed."
+     ],
+     "a": 1,
+     "steps": [
+      "Have + thing + V3 means someone else did the job for Omar."
+     ],
+     "id": "eg.verb.causative.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Tom got / (B) the plumber fix / (C) the leaking tap. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Get + person + to-infinitive: got the plumber to fix."
+     ],
+     "keep": true,
+     "id": "eg.verb.causative.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Sara had her bag ____ on the crowded train.",
+     "o": [
+      "stolen",
+      "stole",
+      "steal",
+      "to steal"
+     ],
+     "a": 0,
+     "steps": [
+      "Have + thing + V3 also describes something bad that happened to you."
+     ],
+     "id": "eg.verb.causative.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Heavy rain caused the river ____ its banks.",
+     "o": [
+      "to overflow",
+      "overflow",
+      "overflowed",
+      "overflowing"
+     ],
+     "a": 0,
+     "steps": [
+      "Cause + object + to-infinitive."
+     ],
+     "id": "eg.verb.causative.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The coach / (B) forced the players / (C) run ten laps. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Force + object + to-infinitive: to run ten laps."
+     ],
+     "keep": true,
+     "id": "eg.verb.causative.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We need to get the roof ____ before winter.",
+     "o": [
+      "fixed",
+      "fix",
+      "to fix",
+      "fixes"
+     ],
+     "a": 0,
+     "steps": [
+      "Get + thing + V3: arrange for it to be fixed."
+     ],
+     "id": "eg.verb.causative.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The sad film (made me cry) at the end.",
+     "o": [
+      "made me to cry",
+      "made me crying",
+      "made me cried",
+      "No improvement"
+     ],
+     "a": 3,
+     "steps": [
+      "Make + person + bare infinitive is correct."
+     ],
+     "keep": true,
+     "id": "eg.verb.causative.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Don’t let / (B) the children / (C) to play near the road. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Let + person + bare infinitive: let the children play."
+     ],
+     "keep": true,
+     "id": "eg.verb.causative.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The bank had the customer ____ three forms.",
+     "o": [
+      "sign",
+      "to sign",
+      "signed",
+      "signing"
+     ],
+     "a": 0,
+     "steps": [
+      "Have + person + bare infinitive."
+     ],
+     "id": "eg.verb.causative.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She had the tailor shortened her dress.",
+      "She had the tailor shorten her dress.",
+      "She had the tailor to shorten her dress.",
+      "She had the tailor shortens her dress."
+     ],
+     "a": 1,
+     "steps": [
+      "Have + person + bare infinitive: had the tailor shorten."
+     ],
+     "id": "eg.verb.causative.23"
+    }
+   ]
+  },
+  "eg.verb.phrasal": {
+   "concept": "eg.verb.phrasal",
+   "title": "Phrasal verbs",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The match was ____ because of the heavy rain.",
+     "o": [
+      "called off",
+      "called on",
+      "called up",
+      "called in"
+     ],
+     "a": 0,
+     "steps": [
+      "Call off = cancel."
+     ],
+     "id": "eg.verb.phrasal.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I cannot ____ his rude behaviour any longer.",
+     "o": [
+      "put up with",
+      "put up",
+      "put off",
+      "put out"
+     ],
+     "a": 0,
+     "steps": [
+      "Put up with = tolerate."
+     ],
+     "id": "eg.verb.phrasal.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The police are ____ the cause of the fire.",
+     "o": [
+      "looking into",
+      "looking after",
+      "looking up to",
+      "looking forward to"
+     ],
+     "a": 0,
+     "steps": [
+      "Look into = investigate."
+     ],
+     "id": "eg.verb.phrasal.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The meeting has been ____ until next Monday.",
+     "o": [
+      "put off",
+      "put out",
+      "put up",
+      "put on"
+     ],
+     "a": 0,
+     "steps": [
+      "Put off = postpone."
+     ],
+     "id": "eg.verb.phrasal.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Firefighters took two hours to ____ the fire.",
+     "o": [
+      "put out",
+      "put off",
+      "put up",
+      "put by"
+     ],
+     "a": 0,
+     "steps": [
+      "Put out = extinguish."
+     ],
+     "id": "eg.verb.phrasal.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Lina ____ her mother; they have the same smile.",
+     "o": [
+      "takes after",
+      "takes off",
+      "takes up",
+      "takes in"
+     ],
+     "a": 0,
+     "steps": [
+      "Take after = resemble a parent."
+     ],
+     "id": "eg.verb.phrasal.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: War ____ between the two countries in 1914.",
+     "o": [
+      "broke out",
+      "broke down",
+      "broke up",
+      "broke in"
+     ],
+     "a": 0,
+     "steps": [
+      "Break out = start suddenly (wars, fires, diseases)."
+     ],
+     "id": "eg.verb.phrasal.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Our car ____ on the highway, so we were late.",
+     "o": [
+      "broke down",
+      "broke out",
+      "broke off",
+      "broke in"
+     ],
+     "a": 0,
+     "steps": [
+      "Break down = stop working."
+     ],
+     "id": "eg.verb.phrasal.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We have ____ milk; please buy some.",
+     "o": [
+      "run out of",
+      "run into",
+      "run over",
+      "run after"
+     ],
+     "a": 0,
+     "steps": [
+      "Run out of = have none left."
+     ],
+     "id": "eg.verb.phrasal.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It took Ken weeks to ____ the flu.",
+     "o": [
+      "get over",
+      "get on",
+      "get off",
+      "get by"
+     ],
+     "a": 0,
+     "steps": [
+      "Get over = recover from."
+     ],
+     "id": "eg.verb.phrasal.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ an old photo while cleaning the cupboard.",
+     "o": [
+      "came across",
+      "came about",
+      "came up",
+      "came round"
+     ],
+     "a": 0,
+     "steps": [
+      "Come across = find by chance."
+     ],
+     "id": "eg.verb.phrasal.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The company plans to ____ a new branch in Lisbon.",
+     "o": [
+      "set up",
+      "set off",
+      "set in",
+      "set aside"
+     ],
+     "a": 0,
+     "steps": [
+      "Set up = establish."
+     ],
+     "id": "eg.verb.phrasal.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Only ten people ____ for the lecture.",
+     "o": [
+      "turned up",
+      "turned down",
+      "turned off",
+      "turned over"
+     ],
+     "a": 0,
+     "steps": [
+      "Turn up = arrive, appear."
+     ],
+     "id": "eg.verb.phrasal.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She ____ the job offer because the salary was low.",
+     "o": [
+      "turned down",
+      "turned up",
+      "turned in",
+      "turned out"
+     ],
+     "a": 0,
+     "steps": [
+      "Turn down = reject."
+     ],
+     "id": "eg.verb.phrasal.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The government wants to ____ outdated laws.",
+     "o": [
+      "do away with",
+      "do up",
+      "do in",
+      "do over"
+     ],
+     "a": 0,
+     "steps": [
+      "Do away with = abolish."
+     ],
+     "id": "eg.verb.phrasal.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo worked extra hours to ____ the time he had lost.",
+     "o": [
+      "make up for",
+      "make out",
+      "make off with",
+      "make up to"
+     ],
+     "a": 0,
+     "steps": [
+      "Make up for = compensate for."
+     ],
+     "id": "eg.verb.phrasal.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Never ____ the poor; they deserve respect like anyone else.",
+     "o": [
+      "look down on",
+      "look up to",
+      "look in on",
+      "look out for"
+     ],
+     "a": 0,
+     "steps": [
+      "Look down on = despise, the opposite of respecting them."
+     ],
+     "id": "eg.verb.phrasal.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The meeting is important, / (B) so please do not / (C) put off it again. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "With a pronoun object, a separable phrasal verb splits: put it off."
+     ],
+     "keep": true,
+     "id": "eg.verb.phrasal.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I am tired of his excuses / (B) and cannot / (C) put up them any longer. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "The three-word verb is put up with: put up with them."
+     ],
+     "keep": true,
+     "id": "eg.verb.phrasal.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "“The plan fell through” means the plan:",
+     "o": [
+      "failed",
+      "succeeded",
+      "was postponed",
+      "was copied"
+     ],
+     "a": 0,
+     "steps": [
+      "Fall through = fail to happen."
+     ],
+     "id": "eg.verb.phrasal.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "“Her grandfather passed away last year” means he:",
+     "o": [
+      "died",
+      "retired",
+      "moved away",
+      "fell ill"
+     ],
+     "a": 0,
+     "steps": [
+      "Pass away = die (polite)."
+     ],
+     "id": "eg.verb.phrasal.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "“The two friends fell out over money” means they:",
+     "o": [
+      "quarrelled",
+      "borrowed",
+      "lost it",
+      "agreed"
+     ],
+     "a": 0,
+     "steps": [
+      "Fall out = quarrel."
+     ],
+     "id": "eg.verb.phrasal.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The soldiers ____ the orders without question.",
+     "o": [
+      "carried out",
+      "carried away",
+      "carried off",
+      "carried over"
+     ],
+     "a": 0,
+     "steps": [
+      "Carry out = perform or execute."
+     ],
+     "id": "eg.verb.phrasal.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Can you ____ what the sign says from here?",
+     "o": [
+      "make out",
+      "make up",
+      "make over",
+      "make off"
+     ],
+     "a": 0,
+     "steps": [
+      "Make out = see or understand with difficulty."
+     ],
+     "id": "eg.verb.phrasal.24"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Maya’s parents died when she was young, so her aunt ____ her.",
+     "o": [
+      "brought up",
+      "brought about",
+      "brought out",
+      "brought in"
+     ],
+     "a": 0,
+     "steps": [
+      "Bring up = raise a child."
+     ],
+     "id": "eg.verb.phrasal.25"
+    }
+   ]
+  },
+  "eg.verb.misuse": {
+   "concept": "eg.verb.misuse",
+   "title": "Verbs commonly misused",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The committee / (B) discussed about / (C) the new budget. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Discuss is transitive: discussed the new budget."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He will / (B) return back / (C) from Paris on Monday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Return already means come back: he will return from Paris."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We have ordered / (B) for three new computers / (C) for the office. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Order (verb) takes a direct object: ordered three new computers."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The speaker / (B) emphasised on / (C) the need for discipline. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Emphasise is transitive: emphasised the need."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Please (reply my email) as soon as possible.",
+     "o": [
+      "reply to my email",
+      "reply on my email",
+      "replied my email",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Reply takes to before what is answered."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Can you (explain me) how this machine works?",
+     "o": [
+      "explain to me",
+      "explain for me",
+      "explaining me",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Explain takes to before the person: explain (something) to me."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The building / (B) comprises of / (C) twenty flats. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Comprise takes a direct object: comprises twenty flats (or consists of)."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The team / (B) comprises / (C) five engineers and two designers. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Comprise is used correctly without of."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The police / (B) are investigating into / (C) the robbery. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Investigate is transitive: are investigating the robbery."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The child / (B) resembles with / (C) his grandfather. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Resemble is transitive: resembles his grandfather."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: We (reached at the station) just in time.",
+     "o": [
+      "reached the station",
+      "reached to the station",
+      "reached on the station",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Reach takes a direct object; arrive at would need at."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She / (B) entered into the room / (C) without knocking. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Enter a place takes a direct object: entered the room."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The doctor suggested that he ____ more water.",
+     "o": [
+      "drink",
+      "to drink",
+      "drinking to",
+      "must to drink"
+     ],
+     "a": 0,
+     "steps": [
+      "Suggest that + subject + (should) base form."
+     ],
+     "id": "eg.verb.misuse.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The manager / (B) suggested me to take / (C) a short break. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Suggest is not followed by object + to-infinitive: suggested that I take / suggested taking."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Sara could not (cope up with) the pressure.",
+     "o": [
+      "cope with",
+      "cope up",
+      "coping up with",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The verb is cope with, without up."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Please do not / (B) repeat the same mistake / (C) again in the test. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Repeat already means do again; drop again."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The soldiers / (B) attacked on / (C) the enemy camp at dawn. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Attack (verb) is transitive: attacked the enemy camp."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Tom described / (B) about his journey / (C) in great detail. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Describe is transitive: described his journey."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Last year he (married with) a doctor from Oslo.",
+     "o": [
+      "married",
+      "married to",
+      "was married with",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Marry takes a direct object: he married a doctor."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I prefer / (B) walking than / (C) taking the bus. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Prefer is followed by to, not than: prefer walking to taking the bus."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The guide ____ the tourists to the museum.",
+     "o": [
+      "accompanied",
+      "accompanied with",
+      "accompanied to",
+      "was accompanied with"
+     ],
+     "a": 0,
+     "steps": [
+      "Accompany is transitive: accompanied the tourists."
+     ],
+     "id": "eg.verb.misuse.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "The chairman stressed on the importance of safety.",
+      "The chairman stressed the importance of safety.",
+      "The chairman stressed about the importance of safety.",
+      "The chairman laid stress the importance of safety."
+     ],
+     "a": 1,
+     "steps": [
+      "The verb stress is transitive; the noun phrase needs on: laid stress on."
+     ],
+     "id": "eg.verb.misuse.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about the students? request.",
+     "o": [
+      "The students requested for a holiday.",
+      "The students requested a holiday.",
+      "The students requested about a holiday.",
+      "The students were requested for a holiday."
+     ],
+     "a": 1,
+     "steps": [
+      "Request (verb) takes a direct object; the noun takes for: a request for a holiday."
+     ],
+     "id": "eg.verb.misuse.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The shop has (ordered for) new stock.",
+     "o": [
+      "ordered",
+      "placed order",
+      "ordered about",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Order (verb) is transitive: has ordered new stock."
+     ],
+     "keep": true,
+     "id": "eg.verb.misuse.24"
+    }
+   ]
+  }
+ }
+}

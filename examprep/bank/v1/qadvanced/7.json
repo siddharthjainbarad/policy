@@ -1,0 +1,447 @@
+{
+ "chapter": "qadvanced/7",
+ "title": "Mensuration: Solids",
+ "concepts": {
+  "m3.cube": {
+   "concept": "m3.cube",
+   "title": "Cube and cuboid",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       2,
+       25
+      ]
+     },
+     "q": "What is the volume of a cube with edge {a} cm?",
+     "answer": "a^3",
+     "wrong": [
+      "6*a*a",
+      "a*a",
+      "3*a"
+     ],
+     "steps": [
+      "{a}³ = {answer} cm³."
+     ],
+     "unit": " cm³",
+     "id": "m3.cube.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "l": [
+       3,
+       30
+      ],
+      "b": [
+       3,
+       30
+      ],
+      "h": [
+       3,
+       30
+      ]
+     },
+     "q": "What is the total surface area of a {l} × {b} × {h} cm box?",
+     "answer": "2*(l*b+b*h+h*l)",
+     "wrong": [
+      "l*b*h",
+      "l*b+b*h+h*l"
+     ],
+     "steps": [
+      "2({l*b} + {b*h} + {h*l}) = {answer} cm²."
+     ],
+     "unit": " cm²",
+     "id": "m3.cube.2"
+    }
+   ]
+  },
+  "m3.cyl": {
+   "concept": "m3.cyl",
+   "title": "Cylinder",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "r": [
+       7,
+       35,
+       7
+      ],
+      "h": [
+       2,
+       30
+      ]
+     },
+     "q": "What is the volume of a cylinder of radius {r} cm and height {h} cm? (π = 22/7)",
+     "answer": "22/7*r*r*h",
+     "wrong": [
+      "2*22/7*r*h",
+      "22/7*r*h"
+     ],
+     "steps": [
+      "22/7 × {r}² × {h} = {answer} cm³."
+     ],
+     "unit": " cm³",
+     "id": "m3.cyl.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "r": [
+       7,
+       35,
+       7
+      ],
+      "h": [
+       2,
+       30
+      ]
+     },
+     "q": "What is the curved surface area of a cylinder of radius {r} cm and height {h} cm? (π = 22/7)",
+     "answer": "2*22/7*r*h",
+     "wrong": [
+      "22/7*r*r*h",
+      "2*22/7*r*(r+h)"
+     ],
+     "steps": [
+      "2 × 22/7 × {r} × {h} = {answer} cm²."
+     ],
+     "unit": " cm²",
+     "id": "m3.cyl.2"
+    }
+   ]
+  },
+  "m3.cone": {
+   "concept": "m3.cone",
+   "title": "Cone",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "r": [
+       7,
+       28,
+       7
+      ],
+      "h": [
+       3,
+       30,
+       3
+      ]
+     },
+     "q": "What is the volume of a cone of radius {r} cm and height {h} cm? (π = 22/7)",
+     "answer": "22/7*r*r*h/3",
+     "wrong": [
+      "22/7*r*r*h",
+      "22/7*r*h"
+     ],
+     "steps": [
+      "⅓ × 22/7 × {r}² × {h} = {answer} cm³."
+     ],
+     "unit": " cm³",
+     "id": "m3.cone.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "k": [
+       1,
+       10
+      ]
+     },
+     "q": "A cone has radius {k*3} cm and height {k*4} cm. What is its slant height?",
+     "answer": "k*5",
+     "wrong": [
+      "k*7",
+      "k*6"
+     ],
+     "steps": [
+      "√({k*3}² + {k*4}²) = {answer} cm."
+     ],
+     "unit": " cm",
+     "id": "m3.cone.2"
+    }
+   ]
+  },
+  "m3.sphere": {
+   "concept": "m3.sphere",
+   "title": "Sphere and hemisphere",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "r": [
+       7,
+       42,
+       7
+      ]
+     },
+     "q": "What is the surface area of a sphere of radius {r} cm? (π = 22/7)",
+     "answer": "4*22/7*r*r",
+     "wrong": [
+      "22/7*r*r",
+      "4/3*22/7*r*r"
+     ],
+     "steps": [
+      "4 × 22/7 × {r}² = {answer} cm²."
+     ],
+     "unit": " cm²",
+     "id": "m3.sphere.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "r": {
+       "list": [
+        21,
+        42
+       ]
+      }
+     },
+     "q": "What is the volume of a sphere of radius {r} cm? (π = 22/7)",
+     "answer": "4/3*22/7*r^3",
+     "wrong": [
+      "4*22/7*r*r",
+      "22/7*r^3"
+     ],
+     "steps": [
+      "4/3 × 22/7 × {r}³ = {answer} cm³."
+     ],
+     "unit": " cm³",
+     "id": "m3.sphere.2"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "r": [
+       7,
+       42,
+       7
+      ]
+     },
+     "q": "What is the total surface area of a solid hemisphere of radius {r} cm? (π = 22/7)",
+     "answer": "3*22/7*r*r",
+     "wrong": [
+      "2*22/7*r*r",
+      "4*22/7*r*r"
+     ],
+     "steps": [
+      "3 × 22/7 × {r}² = {answer} cm²."
+     ],
+     "unit": " cm²",
+     "id": "m3.sphere.3"
+    }
+   ]
+  },
+  "m3.recast": {
+   "concept": "m3.recast",
+   "title": "Melting and recasting",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "r": [
+       1,
+       4
+      ],
+      "k": [
+       2,
+       6
+      ]
+     },
+     "q": "A metal sphere of radius {R} cm is melted into small spheres of radius {r} cm. How many small spheres are made?",
+     "answer": "(R/r)^3",
+     "wrong": [
+      "(R/r)^2",
+      "R/r",
+      "(R/r)^3/2"
+     ],
+     "steps": [
+      "Ratio of volumes = ({R}/{r})³ = {answer}."
+     ],
+     "calc": {
+      "R": "r*k"
+     },
+     "id": "m3.recast.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "b": [
+       1,
+       5
+      ],
+      "k": [
+       2,
+       6
+      ]
+     },
+     "q": "A cube of edge {a} cm is cut into cubes of edge {b} cm. How many small cubes are there?",
+     "answer": "(a/b)^3",
+     "wrong": [
+      "(a/b)^2",
+      "a/b*6"
+     ],
+     "steps": [
+      "({a}/{b})³ = {answer}."
+     ],
+     "calc": {
+      "a": "b*k"
+     },
+     "id": "m3.recast.2"
+    }
+   ]
+  },
+  "m3.water": {
+   "concept": "m3.water",
+   "title": "Water level rising",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       4,
+       20
+      ],
+      "l": [
+       10,
+       60,
+       5
+      ],
+      "b": [
+       10,
+       60,
+       5
+      ]
+     },
+     "q": "A cube of edge {a} cm is dropped into a rectangular tank {l} cm × {b} cm with water. By how much does the water rise?",
+     "answer": "a^3/(l*b)",
+     "wrong": [
+      "a^2/(l*b)",
+      "a^3/l"
+     ],
+     "steps": [
+      "Rise = {a}³ ÷ ({l} × {b}) = {answer} cm."
+     ],
+     "where": "int(a^3/(l*b)*100)",
+     "fmt": "2dp",
+     "unit": " cm",
+     "id": "m3.water.1"
+    }
+   ]
+  },
+  "m3.diag": {
+   "concept": "m3.diag",
+   "title": "Diagonal of a cuboid",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "k": [
+       1,
+       6
+      ]
+     },
+     "q": "What is the length of the longest rod that fits in a {k*2} × {k*3} × {k*6} cm box?",
+     "answer": "k*7",
+     "wrong": [
+      "k*11",
+      "k*9",
+      "k*6"
+     ],
+     "steps": [
+      "√({k*2}² + {k*3}² + {k*6}²) = {answer} cm."
+     ],
+     "unit": " cm",
+     "id": "m3.diag.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "k": [
+       1,
+       6
+      ]
+     },
+     "q": "What is the length of the longest rod that fits in a {k*1} × {k*4} × {k*8} cm box?",
+     "answer": "k*9",
+     "wrong": [
+      "k*13",
+      "k*11",
+      "k*8"
+     ],
+     "steps": [
+      "√({k*1}² + {k*4}² + {k*8}²) = {answer} cm."
+     ],
+     "unit": " cm",
+     "id": "m3.diag.2"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "k": [
+       1,
+       6
+      ]
+     },
+     "q": "What is the length of the longest rod that fits in a {k*2} × {k*6} × {k*9} cm box?",
+     "answer": "k*11",
+     "wrong": [
+      "k*17",
+      "k*13",
+      "k*10"
+     ],
+     "steps": [
+      "√({k*2}² + {k*6}² + {k*9}²) = {answer} cm."
+     ],
+     "unit": " cm",
+     "id": "m3.diag.3"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "k": [
+       1,
+       6
+      ]
+     },
+     "q": "What is the length of the longest rod that fits in a {k*4} × {k*4} × {k*7} cm box?",
+     "answer": "k*9",
+     "wrong": [
+      "k*15",
+      "k*11",
+      "k*8"
+     ],
+     "steps": [
+      "√({k*4}² + {k*4}² + {k*7}²) = {answer} cm."
+     ],
+     "unit": " cm",
+     "id": "m3.diag.4"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "k": [
+       1,
+       6
+      ]
+     },
+     "q": "What is the length of the longest rod that fits in a {k*6} × {k*6} × {k*7} cm box?",
+     "answer": "k*11",
+     "wrong": [
+      "k*19",
+      "k*13",
+      "k*10"
+     ],
+     "steps": [
+      "√({k*6}² + {k*6}² + {k*7}²) = {answer} cm."
+     ],
+     "unit": " cm",
+     "id": "m3.diag.5"
+    }
+   ]
+  }
+ }
+}

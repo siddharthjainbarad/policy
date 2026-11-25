@@ -1,0 +1,249 @@
+{
+ "chapter": "qarith/4",
+ "title": "Simple Interest",
+ "concepts": {
+  "si.interest": {
+   "concept": "si.interest",
+   "title": "Interest and amount",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "P": [
+       500,
+       20000,
+       500
+      ],
+      "R": [
+       2,
+       15
+      ],
+      "t": [
+       2,
+       8
+      ]
+     },
+     "q": "What is the simple interest on {P} at {R}% a year for {t} years?",
+     "answer": "P*R*t/100",
+     "wrong": [
+      "P*R/100",
+      "P*(1+R*t/100)",
+      "P*R*t/10"
+     ],
+     "steps": [
+      "{P} × {R} × {t} ÷ 100 = {answer}."
+     ],
+     "where": "int(P*R*t/100)",
+     "id": "si.interest.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "P": [
+       500,
+       20000,
+       500
+      ],
+      "R": [
+       2,
+       15
+      ],
+      "t": [
+       2,
+       8
+      ]
+     },
+     "q": "What amount does {P} become at {R}% simple interest a year after {t} years?",
+     "answer": "P+P*R*t/100",
+     "wrong": [
+      "P*R*t/100",
+      "P+P*R/100"
+     ],
+     "steps": [
+      "SI = {P*R*t/100}.",
+      "Amount = {P} + {P*R*t/100} = {answer}."
+     ],
+     "where": "int(P*R*t/100)",
+     "id": "si.interest.2"
+    }
+   ]
+  },
+  "si.principal": {
+   "concept": "si.principal",
+   "title": "Finding the principal",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "P": [
+       500,
+       20000,
+       500
+      ],
+      "R": [
+       2,
+       15
+      ],
+      "t": [
+       2,
+       8
+      ]
+     },
+     "q": "What sum gives {I} as simple interest in {t} years at {R}% a year?",
+     "answer": "I*100/(R*t)",
+     "wrong": [
+      "I*R*t/100",
+      "I*100/R"
+     ],
+     "steps": [
+      "P = {I} × 100 ÷ ({R} × {t}) = {answer}."
+     ],
+     "calc": {
+      "I": "P*R*t/100"
+     },
+     "where": "int(I)",
+     "id": "si.principal.1"
+    }
+   ]
+  },
+  "si.rate": {
+   "concept": "si.rate",
+   "title": "Finding the rate",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "P": [
+       500,
+       20000,
+       500
+      ],
+      "R": [
+       2,
+       15
+      ],
+      "t": [
+       2,
+       8
+      ]
+     },
+     "q": "{P} earns {I} simple interest in {t} years. What is the rate per year?",
+     "answer": "I*100/(P*t)",
+     "wrong": [
+      "I*100/P",
+      "I/(P*t)*10"
+     ],
+     "steps": [
+      "R = {I} × 100 ÷ ({P} × {t}) = {answer}%."
+     ],
+     "calc": {
+      "I": "P*R*t/100"
+     },
+     "where": "int(I)",
+     "fmt": "1dp",
+     "unit": "%",
+     "id": "si.rate.1"
+    }
+   ]
+  },
+  "si.time": {
+   "concept": "si.time",
+   "title": "Finding the time",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "P": [
+       500,
+       20000,
+       500
+      ],
+      "R": [
+       2,
+       15
+      ],
+      "t": [
+       2,
+       12
+      ]
+     },
+     "q": "In how many years will {P} earn {I} at {R}% simple interest?",
+     "answer": "I*100/(P*R)",
+     "wrong": [
+      "I*100/P",
+      "I/P"
+     ],
+     "steps": [
+      "T = {I} × 100 ÷ ({P} × {R}) = {answer} years."
+     ],
+     "calc": {
+      "I": "P*R*t/100"
+     },
+     "where": "int(I)",
+     "unit": " years",
+     "id": "si.time.1"
+    }
+   ]
+  },
+  "si.multiple": {
+   "concept": "si.multiple",
+   "title": "Money that doubles (or triples)",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "t": {
+       "list": [
+        4,
+        5,
+        8,
+        10,
+        20,
+        25
+       ]
+      }
+     },
+     "q": "At what rate of simple interest will a sum double itself in {t} years?",
+     "answer": "100/t",
+     "wrong": [
+      "200/t",
+      "100/(2*t)",
+      "t*2"
+     ],
+     "steps": [
+      "Doubling means SI = P, so R × {t} = 100.",
+      "R = {answer}%."
+     ],
+     "fmt": "1dp",
+     "unit": "%",
+     "id": "si.multiple.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "t": [
+       4,
+       12
+      ],
+      "n": [
+       3,
+       5
+      ]
+     },
+     "q": "A sum doubles in {t} years at simple interest. In how many years will it become {n} times itself?",
+     "answer": "t*(n-1)",
+     "wrong": [
+      "t*n",
+      "t*n/2"
+     ],
+     "steps": [
+      "Doubling: interest = 1 × P in {t} years.",
+      "{n} times needs interest = {n-1} × P → {t} × {n-1} = {answer} years."
+     ],
+     "unit": " years",
+     "id": "si.multiple.2"
+    }
+   ]
+  }
+ }
+}

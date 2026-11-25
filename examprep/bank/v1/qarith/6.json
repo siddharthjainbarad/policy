@@ -1,0 +1,429 @@
+{
+ "chapter": "qarith/6",
+ "title": "Ratio & Proportion",
+ "concepts": {
+  "ratio.divide": {
+   "concept": "ratio.divide",
+   "title": "Dividing an amount in a ratio",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       9
+      ],
+      "b": [
+       1,
+       9
+      ],
+      "k": [
+       10,
+       500,
+       10
+      ]
+     },
+     "q": "{S} is divided between A and B in the ratio {a} : {b}. What is B’s share?",
+     "answer": "S*b/(a+b)",
+     "wrong": [
+      "S*a/(a+b)",
+      "S/b",
+      "S*b/a"
+     ],
+     "steps": [
+      "Total parts = {a+b}.",
+      "B gets {S} × {b} ÷ {a+b} = {answer}."
+     ],
+     "calc": {
+      "S": "k*(a+b)"
+     },
+     "where": "a!=b && gcd(a,b)==1",
+     "id": "ratio.divide.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       1,
+       7
+      ],
+      "c": [
+       1,
+       7
+      ],
+      "k": [
+       10,
+       300,
+       10
+      ]
+     },
+     "q": "{S} is divided among A, B and C in the ratio {a} : {b} : {c}. What is C’s share?",
+     "answer": "S*c/(a+b+c)",
+     "wrong": [
+      "S*a/(a+b+c)",
+      "S/c"
+     ],
+     "steps": [
+      "Total parts = {a+b+c}.",
+      "C gets {S} × {c} ÷ {a+b+c} = {answer}."
+     ],
+     "calc": {
+      "S": "k*(a+b+c)"
+     },
+     "where": "a!=c",
+     "id": "ratio.divide.2"
+    }
+   ]
+  },
+  "ratio.compound": {
+   "concept": "ratio.compound",
+   "title": "Combining ratios",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       9
+      ],
+      "b": [
+       1,
+       9
+      ],
+      "c": [
+       1,
+       9
+      ],
+      "d": [
+       1,
+       9
+      ]
+     },
+     "q": "If A : B = {a} : {b} and B : C = {c} : {d}, what is A : C? (Give A for C = {b*d/gcd(a*c,b*d)}.)",
+     "answer": "a*c/gcd(a*c,b*d)",
+     "wrong": [
+      "a",
+      "c",
+      "a+c"
+     ],
+     "steps": [
+      "A : C = {a} × {c} : {b} × {d} = {a*c} : {b*d}.",
+      "In lowest terms the A part is {answer} (with C = {b*d/gcd(a*c,b*d)})."
+     ],
+     "where": "a!=b && c!=d && gcd(a,b)==1 && gcd(c,d)==1",
+     "id": "ratio.compound.1"
+    }
+   ]
+  },
+  "ratio.mean": {
+   "concept": "ratio.mean",
+   "title": "Mean proportional",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "x": [
+       1,
+       12
+      ],
+      "m": [
+       1,
+       9
+      ],
+      "n": [
+       1,
+       9
+      ]
+     },
+     "q": "What is the mean proportional between {a} and {b}?",
+     "answer": "sqrt(a*b)",
+     "wrong": [
+      "(a+b)/2",
+      "a*b",
+      "sqrt(a+b)"
+     ],
+     "steps": [
+      "√({a} × {b}) = √{a*b} = {answer}."
+     ],
+     "calc": {
+      "a": "x*m*m",
+      "b": "x*n*n"
+     },
+     "where": "m!=n",
+     "id": "ratio.mean.1"
+    }
+   ]
+  },
+  "ratio.third": {
+   "concept": "ratio.third",
+   "title": "Third and fourth proportional",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       2,
+       20
+      ],
+      "k": [
+       2,
+       6
+      ]
+     },
+     "q": "Find the third proportional to {a} and {b}.",
+     "answer": "b*b/a",
+     "wrong": [
+      "a*b",
+      "b*b",
+      "b/a"
+     ],
+     "steps": [
+      "{b}² ÷ {a} = {answer}."
+     ],
+     "calc": {
+      "b": "a*k"
+     },
+     "id": "ratio.third.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       2,
+       20
+      ],
+      "b": [
+       2,
+       40
+      ],
+      "c": [
+       2,
+       40
+      ]
+     },
+     "q": "Find the fourth proportional to {a}, {b} and {c}.",
+     "answer": "b*c/a",
+     "wrong": [
+      "a*c/b",
+      "a*b/c"
+     ],
+     "steps": [
+      "{b} × {c} ÷ {a} = {answer}."
+     ],
+     "where": "int(b*c/a)",
+     "id": "ratio.third.2"
+    }
+   ]
+  },
+  "ratio.change": {
+   "concept": "ratio.change",
+   "title": "Ratio after adding or taking away",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       6
+      ],
+      "b": [
+       2,
+       9
+      ],
+      "k": [
+       2,
+       12
+      ],
+      "x": [
+       2,
+       20
+      ]
+     },
+     "q": "Two numbers are in the ratio {a} : {b}. If {x} is added to each, the ratio becomes {c} : {d}. What is the smaller number?",
+     "answer": "min(a,b)*k",
+     "wrong": [
+      "max(a,b)*k",
+      "min(a,b)*k+x",
+      "k"
+     ],
+     "steps": [
+      "Let them be {a}k and {b}k: ({a}k + {x}) ÷ ({b}k + {x}) = {c}/{d}.",
+      "Solving, k = {k}, so the smaller number is {answer}."
+     ],
+     "calc": {
+      "c": "(a*k+x)/gcd(a*k+x,b*k+x)",
+      "d": "(b*k+x)/gcd(a*k+x,b*k+x)"
+     },
+     "where": "a<b && gcd(a,b)==1 && c<10 && d<15",
+     "id": "ratio.change.1"
+    }
+   ]
+  },
+  "ratio.coins": {
+   "concept": "ratio.coins",
+   "title": "Coins in a ratio",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       5
+      ],
+      "b": [
+       1,
+       6
+      ],
+      "c": [
+       1,
+       8
+      ],
+      "k": [
+       4,
+       40,
+       4
+      ]
+     },
+     "q": "A bag has coins worth 1, 0.50 and 0.25 in the ratio {a} : {b} : {c}. Their total value is {V}. How many 0.25 coins are there?",
+     "answer": "c*k",
+     "wrong": [
+      "a*k",
+      "b*k",
+      "c*k*4"
+     ],
+     "steps": [
+      "One set = {a} × 1 + {b} × 0.5 + {c} × 0.25 = {a+b/2+c/4}.",
+      "Sets = {V} ÷ {a+b/2+c/4} = {k}, so 0.25 coins = {c} × {k} = {answer}."
+     ],
+     "calc": {
+      "V": "k*(a+b/2+c/4)"
+     },
+     "where": "int(V)",
+     "id": "ratio.coins.1"
+    }
+   ]
+  },
+  "ratio.income": {
+   "concept": "ratio.income",
+   "title": "Income and expenses in ratios",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       2,
+       6
+      ],
+      "b": [
+       3,
+       8
+      ],
+      "c": [
+       1,
+       5
+      ],
+      "d": [
+       2,
+       7
+      ],
+      "m": [
+       100,
+       900,
+       100
+      ]
+     },
+     "q": "The incomes of A and B are in the ratio {a} : {b} and their expenses in the ratio {c} : {d}. Each saves {S}. What is A’s income?",
+     "answer": "a*k",
+     "wrong": [
+      "b*k",
+      "S+c*m+1"
+     ],
+     "steps": [
+      "{a}k − {c}m = {S} and {b}k − {d}m = {S}.",
+      "Solving gives k = {k}, so A’s income is {answer}."
+     ],
+     "calc": {
+      "k": "m*(d-c)/(b-a)",
+      "S": "a*m*(d-c)/(b-a)-c*m"
+     },
+     "where": "a<b && c<d && a*d>b*c && int(k) && S>0",
+     "id": "ratio.income.1"
+    }
+   ]
+  },
+  "ratio.proportion": {
+   "concept": "ratio.proportion",
+   "title": "Direct and inverse proportion",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       2,
+       12
+      ],
+      "b": [
+       2,
+       20
+      ],
+      "p": [
+       2,
+       9
+      ]
+     },
+     "q": "{a} kg of apples cost {c}. What do {b} kg cost?",
+     "answer": "c*b/a",
+     "wrong": [
+      "c*a/b",
+      "c+b-a"
+     ],
+     "steps": [
+      "Cost per kg = {c} ÷ {a}.",
+      "{b} kg: {c} × {b} ÷ {a} = {answer}."
+     ],
+     "calc": {
+      "c": "a*p"
+     },
+     "where": "a!=b",
+     "id": "ratio.proportion.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       10,
+       60,
+       5
+      ],
+      "d": [
+       6,
+       40
+      ],
+      "m": [
+       10,
+       80,
+       5
+      ]
+     },
+     "q": "A food supply lasts {n} people for {d} days. How long does it last {m} people?",
+     "answer": "n*d/m",
+     "wrong": [
+      "m*d/n",
+      "d+n-m"
+     ],
+     "steps": [
+      "People × days is fixed: {n} × {d} = {n*d}.",
+      "{n*d} ÷ {m} = {answer} days."
+     ],
+     "where": "m!=n && int(n*d/m)",
+     "unit": " days",
+     "id": "ratio.proportion.2"
+    }
+   ]
+  }
+ }
+}

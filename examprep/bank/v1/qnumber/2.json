@@ -1,0 +1,206 @@
+{
+ "chapter": "qnumber/2",
+ "title": "Simplification & BODMAS",
+ "concepts": {
+  "simp.bodmas": {
+   "concept": "simp.bodmas",
+   "title": "Order of operations",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       5,
+       99
+      ],
+      "b": [
+       2,
+       20
+      ],
+      "c": [
+       2,
+       20
+      ],
+      "e": [
+       2,
+       12
+      ],
+      "k": [
+       2,
+       15
+      ]
+     },
+     "q": "{a} + {b} × {c} − {d} ÷ {e} = ?",
+     "answer": "a+b*c-d/e",
+     "wrong": [
+      "(a+b)*c-d/e",
+      "a+b*c-d",
+      "((a+b)*c-d)/e"
+     ],
+     "steps": [
+      "× and ÷ first: {b} × {c} = {b*c}, {d} ÷ {e} = {d/e}.",
+      "{a} + {b*c} − {d/e} = {answer}."
+     ],
+     "calc": {
+      "d": "e*k"
+     },
+     "id": "simp.bodmas.1"
+    }
+   ]
+  },
+  "simp.of": {
+   "concept": "simp.of",
+   "title": "“Of” with fractions",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       5
+      ],
+      "b": [
+       2,
+       8
+      ],
+      "c": [
+       1,
+       5
+      ],
+      "d": [
+       2,
+       8
+      ],
+      "N": [
+       20,
+       2000,
+       20
+      ]
+     },
+     "q": "{a}/{b} of {c}/{d} of {N} = ?",
+     "answer": "a/b*c/d*N",
+     "wrong": [
+      "a/b*N",
+      "c/d*N",
+      "a*c*N/(b+d)"
+     ],
+     "steps": [
+      "{a}/{b} × {c}/{d} × {N} = {answer}."
+     ],
+     "where": "a<b && c<d && gcd(a,b)==1 && gcd(c,d)==1 && int(a/b*c/d*N)",
+     "id": "simp.of.1"
+    }
+   ]
+  },
+  "simp.decimal": {
+   "concept": "simp.decimal",
+   "title": "Decimals",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       11,
+       99
+      ],
+      "b": [
+       11,
+       99
+      ]
+     },
+     "q": "{a/10} × {b/10} = ?",
+     "answer": "a*b/100",
+     "wrong": [
+      "a*b/10",
+      "a*b/1000"
+     ],
+     "steps": [
+      "{a} × {b} = {a*b}; two decimal places → {answer}."
+     ],
+     "fmt": "2dp",
+     "id": "simp.decimal.1"
+    }
+   ]
+  },
+  "simp.percent": {
+   "concept": "simp.percent",
+   "title": "Percentages inside a sum",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "p": [
+       5,
+       75,
+       5
+      ],
+      "x": [
+       20,
+       900,
+       20
+      ],
+      "q": [
+       5,
+       75,
+       5
+      ],
+      "y": [
+       20,
+       900,
+       20
+      ]
+     },
+     "q": "{p}% of {x} + {q}% of {y} = ?",
+     "answer": "p*x/100+q*y/100",
+     "wrong": [
+      "(p+q)*(x+y)/100",
+      "p*x/100"
+     ],
+     "steps": [
+      "{p}% of {x} = {p*x/100}; {q}% of {y} = {q*y/100}.",
+      "Sum = {answer}."
+     ],
+     "where": "int(p*x/100) && int(q*y/100)",
+     "id": "simp.percent.1"
+    }
+   ]
+  },
+  "simp.missing": {
+   "concept": "simp.missing",
+   "title": "Find the missing number",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       2,
+       25
+      ],
+      "x": [
+       2,
+       50
+      ],
+      "b": [
+       3,
+       99
+      ]
+     },
+     "q": "{a} × ? + {b} = {c}. What is the missing number?",
+     "answer": "(c-b)/a",
+     "wrong": [
+      "(c+b)/a",
+      "c/a",
+      "(c-b)*a"
+     ],
+     "steps": [
+      "? = ({c} − {b}) ÷ {a} = {answer}."
+     ],
+     "calc": {
+      "c": "a*x+b"
+     },
+     "id": "simp.missing.1"
+    }
+   ]
+  }
+ }
+}

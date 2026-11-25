@@ -1,0 +1,373 @@
+{
+ "chapter": "qarith/2",
+ "title": "Profit & Loss",
+ "concepts": {
+  "pl.percent": {
+   "concept": "pl.percent",
+   "title": "Profit or loss percentage",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "c": [
+       50,
+       900,
+       50
+      ],
+      "r": [
+       5,
+       50,
+       5
+      ]
+     },
+     "q": "An item bought for {c} is sold for {s}. What is the profit percentage?",
+     "answer": "(s-c)/c*100",
+     "wrong": [
+      "(s-c)/s*100",
+      "s-c"
+     ],
+     "steps": [
+      "Profit = {s-c}.",
+      "{s-c} ÷ {c} × 100 = {answer}%."
+     ],
+     "calc": {
+      "s": "c*(100+r)/100"
+     },
+     "where": "int(s)",
+     "fmt": "1dp",
+     "unit": "%",
+     "id": "pl.percent.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "c": [
+       50,
+       900,
+       50
+      ],
+      "r": [
+       5,
+       40,
+       5
+      ]
+     },
+     "q": "An item bought for {c} is sold for {s}. What is the loss percentage?",
+     "answer": "(c-s)/c*100",
+     "wrong": [
+      "(c-s)/s*100",
+      "c-s"
+     ],
+     "steps": [
+      "Loss = {c-s}.",
+      "{c-s} ÷ {c} × 100 = {answer}%."
+     ],
+     "calc": {
+      "s": "c*(100-r)/100"
+     },
+     "where": "int(s)",
+     "fmt": "1dp",
+     "unit": "%",
+     "id": "pl.percent.2"
+    }
+   ]
+  },
+  "pl.sp": {
+   "concept": "pl.sp",
+   "title": "Selling price from cost and profit %",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "c": [
+       40,
+       2000,
+       20
+      ],
+      "r": [
+       5,
+       50,
+       5
+      ]
+     },
+     "q": "An article costs {c}. At what price should it be sold to make a {r}% profit?",
+     "answer": "c*(100+r)/100",
+     "wrong": [
+      "c*(100-r)/100",
+      "c+r",
+      "c*100/(100-r)"
+     ],
+     "steps": [
+      "{c} × {100+r} ÷ 100 = {answer}."
+     ],
+     "where": "int(c*(100+r)/100)",
+     "id": "pl.sp.1"
+    }
+   ]
+  },
+  "pl.cp": {
+   "concept": "pl.cp",
+   "title": "Cost price from selling price",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "c": [
+       40,
+       2000,
+       20
+      ],
+      "r": [
+       5,
+       50,
+       5
+      ]
+     },
+     "q": "By selling an article for {s}, a shopkeeper gains {r}%. What did it cost?",
+     "answer": "s*100/(100+r)",
+     "wrong": [
+      "s*(100-r)/100",
+      "s-r"
+     ],
+     "steps": [
+      "CP = {s} × 100 ÷ {100+r} = {answer}."
+     ],
+     "calc": {
+      "s": "c*(100+r)/100"
+     },
+     "where": "int(s)",
+     "id": "pl.cp.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "c": [
+       40,
+       2000,
+       20
+      ],
+      "r": [
+       5,
+       40,
+       5
+      ]
+     },
+     "q": "By selling an article for {s}, a shopkeeper loses {r}%. What did it cost?",
+     "answer": "s*100/(100-r)",
+     "wrong": [
+      "s*(100+r)/100",
+      "s+r"
+     ],
+     "steps": [
+      "CP = {s} × 100 ÷ {100-r} = {answer}."
+     ],
+     "calc": {
+      "s": "c*(100-r)/100"
+     },
+     "where": "int(s)",
+     "id": "pl.cp.2"
+    }
+   ]
+  },
+  "pl.twosame": {
+   "concept": "pl.twosame",
+   "title": "Two items at the same selling price, one gain and one loss",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "x": [
+       5,
+       40,
+       5
+      ]
+     },
+     "q": "Two phones are sold for the same price, one at a {x}% profit and the other at a {x}% loss. What is the overall loss percentage?",
+     "answer": "x*x/100",
+     "wrong": [
+      "0",
+      "x/10",
+      "2*x"
+     ],
+     "steps": [
+      "Overall loss = {x}² ÷ 100 = {answer}%."
+     ],
+     "fmt": "2dp",
+     "unit": "%",
+     "id": "pl.twosame.1"
+    }
+   ]
+  },
+  "pl.count": {
+   "concept": "pl.count",
+   "title": "Cost of some items = selling price of others",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "b": [
+       5,
+       40,
+       1
+      ],
+      "a": [
+       6,
+       50,
+       1
+      ]
+     },
+     "q": "The cost price of {a} pens equals the selling price of {b} pens. What is the profit percentage?",
+     "answer": "(a-b)/b*100",
+     "wrong": [
+      "(a-b)/a*100",
+      "a-b"
+     ],
+     "steps": [
+      "Profit % = ({a} − {b}) ÷ {b} × 100 = {answer}%."
+     ],
+     "where": "a>b && int((a-b)/b*1000)",
+     "fmt": "2dp",
+     "unit": "%",
+     "id": "pl.count.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       5,
+       40,
+       1
+      ],
+      "b": [
+       3,
+       39,
+       1
+      ]
+     },
+     "q": "The selling price of {a} pens equals the cost price of {b} pens. What is the loss percentage?",
+     "answer": "(a-b)/a*100",
+     "wrong": [
+      "(a-b)/b*100",
+      "a-b"
+     ],
+     "steps": [
+      "Loss % = ({a} − {b}) ÷ {a} × 100 = {answer}%."
+     ],
+     "where": "a>b && int((a-b)/a*1000)",
+     "fmt": "2dp",
+     "unit": "%",
+     "id": "pl.count.2"
+    }
+   ]
+  },
+  "pl.weight": {
+   "concept": "pl.weight",
+   "title": "Dishonest dealer: false weights",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "w": {
+       "list": [
+        800,
+        900,
+        950,
+        960,
+        750,
+        875,
+        500,
+        625
+       ]
+      }
+     },
+     "q": "A shopkeeper sells at cost price but uses a weight of {w} g instead of 1 kg. What is his gain percentage?",
+     "answer": "(1000-w)/w*100",
+     "wrong": [
+      "(1000-w)/10",
+      "(1000-w)/1000*100"
+     ],
+     "steps": [
+      "He gains {1000-w} g on every {w} g.",
+      "{1000-w} ÷ {w} × 100 = {answer}%."
+     ],
+     "where": "int((1000-w)/w*100*100)",
+     "fmt": "2dp",
+     "unit": "%",
+     "id": "pl.weight.1"
+    }
+   ]
+  },
+  "pl.markup": {
+   "concept": "pl.markup",
+   "title": "Mark up, then sell",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "m": [
+       20,
+       60,
+       5
+      ],
+      "d": [
+       5,
+       20,
+       5
+      ]
+     },
+     "q": "A shopkeeper marks an item {m}% above cost and then gives a {d}% discount. What is the profit percentage?",
+     "answer": "m-d-m*d/100",
+     "wrong": [
+      "m-d",
+      "m-d+m*d/100"
+     ],
+     "steps": [
+      "Net = {m} − {d} − {m} × {d} ÷ 100 = {answer}%."
+     ],
+     "where": "m-d-m*d/100>0 && int(m*d/10)",
+     "fmt": "1dp",
+     "unit": "%",
+     "id": "pl.markup.1"
+    }
+   ]
+  },
+  "pl.target": {
+   "concept": "pl.target",
+   "title": "Marked price needed for a profit after discount",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "c": [
+       100,
+       2000,
+       50
+      ],
+      "r": [
+       5,
+       40,
+       5
+      ],
+      "d": [
+       5,
+       25,
+       5
+      ]
+     },
+     "q": "An item costs {c}. At what price must it be marked so that after a {d}% discount there is still a {r}% profit?",
+     "answer": "c*(100+r)/(100-d)",
+     "wrong": [
+      "c*(100+r+d)/100",
+      "c*(100+r)/100"
+     ],
+     "steps": [
+      "SP needed = {c} × {100+r}/100 = {c*(100+r)/100}.",
+      "That is {100-d}% of MP → MP = {answer}."
+     ],
+     "where": "int(c*(100+r)/(100-d))",
+     "id": "pl.target.1"
+    }
+   ]
+  }
+ }
+}

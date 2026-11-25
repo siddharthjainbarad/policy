@@ -1,0 +1,2563 @@
+{
+ "chapter": "egrammar/4",
+ "title": "Articles & Determiners",
+ "concepts": {
+  "eg.art.aan": {
+   "concept": "eg.art.aan",
+   "title": "A or an: go by the sound",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks with <i>a</i> or <i>an</i>: He is ____ honest man with ____ useful job.",
+     "o": [
+      "a, a",
+      "a, an",
+      "an, a",
+      "an, an"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Honest</i> begins with a vowel sound (silent h) → <i>an</i>; <i>useful</i> begins with a “yoo” sound → <i>a</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks with <i>a</i> or <i>an</i>: ____ university student and ____ MBA graduate applied for the post.",
+     "o": [
+      "a, a",
+      "a, an",
+      "an, a",
+      "an, an"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>University</i> starts with “yoo” (consonant sound) → <i>a</i>; <i>MBA</i> is read “em-bee-ay” → <i>an</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks with <i>a</i> or <i>an</i>: She waited for ____ hour at ____ hotel near the station.",
+     "o": [
+      "a, a",
+      "a, an",
+      "an, a",
+      "an, an"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Hour</i> has a silent h → <i>an</i>; in <i>hotel</i> the h is pronounced → <i>a</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He is / (B) a honest / (C) and hard-working officer. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The h in <i>honest</i> is silent, so the word starts with a vowel sound: <i>an honest</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She joined / (B) an university / (C) in Madrid. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>University</i> starts with the consonant sound “y” → <i>a university</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We saw / (B) an one-eyed / (C) cat in the garden. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>One</i> is pronounced “wun” – a consonant sound → <i>a one-eyed cat</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He bought / (B) an umbrella / (C) and a raincoat. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Umbrella</i> starts with a vowel sound → <i>an</i>; <i>raincoat</i> → <i>a</i>. No error."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks with <i>a</i> or <i>an</i>: It was ____ unusual day: ____ European guest arrived without notice.",
+     "o": [
+      "a, a",
+      "a, an",
+      "an, a",
+      "an, an"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Unusual</i> starts with “un” (vowel sound) → <i>an</i>; <i>European</i> starts with “yoo” → <i>a</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks with <i>a</i> or <i>an</i>: ____ X-ray and ____ blood test were ordered.",
+     "o": [
+      "a, a",
+      "a, an",
+      "an, a",
+      "an, an"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>X</i> is read “eks” – a vowel sound → <i>an</i>; <i>blood</i> → <i>a</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks with <i>a</i> or <i>an</i>: She is ____ heir to ____ huge fortune.",
+     "o": [
+      "a, a",
+      "a, an",
+      "an, a",
+      "an, an"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Heir</i> has a silent h (“air”) → <i>an</i>; <i>huge</i> has a sounded h → <i>a</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks with <i>a</i> or <i>an</i>: He made ____ U-turn and took ____ L-shaped road.",
+     "o": [
+      "a, a",
+      "a, an",
+      "an, a",
+      "an, an"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>U</i> is read “yoo” → <i>a</i>; <i>L</i> is read “el” → <i>an</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks with <i>a</i> or <i>an</i>: He has ____ MA and ____ BSc.",
+     "o": [
+      "a, a",
+      "a, an",
+      "an, a",
+      "an, an"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>MA</i> = “em-ay” (vowel sound) → <i>an</i>; <i>BSc</i> = “bee-es-see” → <i>a</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks with <i>a</i> or <i>an</i>: Ana is ____ only child; she lives in ____ one-room flat.",
+     "o": [
+      "a, a",
+      "a, an",
+      "an, a",
+      "an, an"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Only</i> starts with a vowel sound → <i>an</i>; <i>one</i> starts with “w” → <i>a</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks with <i>a</i> or <i>an</i>: It was ____ honour to meet ____ hero of the war.",
+     "o": [
+      "a, a",
+      "a, an",
+      "an, a",
+      "an, an"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Honour</i> – silent h → <i>an</i>; <i>hero</i> – sounded h → <i>a</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks with <i>a</i> or <i>an</i>: ____ 8-year-old boy and ____ 10-year-old girl won the prizes.",
+     "o": [
+      "a, a",
+      "a, an",
+      "an, a",
+      "an, an"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>8</i> is read “eight” (vowel sound) → <i>an</i>; <i>10</i> is “ten” → <i>a</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which phrase about the summit is correct?",
+     "o": [
+      "a NATO summit",
+      "an NATO summit",
+      "a NATO summits",
+      "an NATO summits"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>NATO</i> is read as a word, “nay-toh”, which starts with a consonant sound → <i>a</i>."
+     ],
+     "id": "eg.art.aan.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which phrase about the emergency is correct?",
+     "o": [
+      "an SOS message",
+      "a SOS message",
+      "an SOS messages",
+      "a SOS messages"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>SOS</i> is spelt out: “es-oh-es” starts with a vowel sound → <i>an</i>."
+     ],
+     "id": "eg.art.aan.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks with <i>a</i> or <i>an</i>: He joined ____ unit of ____ army.",
+     "o": [
+      "a, a",
+      "a, an",
+      "an, a",
+      "an, an"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Unit</i> starts with “yoo” → <i>a</i>; <i>army</i> starts with a vowel sound → <i>an</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo is / (B) a European / (C) and an university lecturer. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>A European</i> is right (“yoo”), but <i>university</i> also starts with “yoo” → <i>a university lecturer</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "The choice between <i>a</i> and <i>an</i> depends on:",
+     "o": [
+      "the first sound of the next word",
+      "the first letter of the next word",
+      "whether the noun is plural",
+      "whether the noun is a proper noun"
+     ],
+     "a": 0,
+     "steps": [
+      "It is the sound, not the spelling: <i>an hour</i>, <i>a university</i>."
+     ],
+     "id": "eg.art.aan.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks with <i>a</i> or <i>an</i>: I saw ____ ewe and ____ owl in the field.",
+     "o": [
+      "a, a",
+      "a, an",
+      "an, a",
+      "an, an"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Ewe</i> is pronounced “yoo” → <i>a</i>; <i>owl</i> → <i>an</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) It took / (B) half a hour / (C) to reach the station. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Silent h in <i>hour</i> → <i>half an hour</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks with <i>a</i> or <i>an</i>: ____ union leader gave ____ uninterrupted speech.",
+     "o": [
+      "a, a",
+      "a, an",
+      "an, a",
+      "an, an"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Union</i> → “yoo” → <i>a</i>; <i>uninterrupted</i> starts with “un” → <i>an</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.aan.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which phrase about the cable is correct?",
+     "o": [
+      "a USB cable",
+      "an USB cable",
+      "a USB cables",
+      "an USB cables"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>USB</i> is read “yoo-es-bee” – a consonant sound → <i>a</i>."
+     ],
+     "id": "eg.art.aan.24"
+    }
+   ]
+  },
+  "eg.art.the": {
+   "concept": "eg.art.the",
+   "title": "Uses of the",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I saw a dog in the park. ____ dog was chasing a ball.",
+     "o": [
+      "The",
+      "A",
+      "An",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "First mention takes <i>a</i>; the same thing mentioned again takes <i>the</i>."
+     ],
+     "id": "eg.art.the.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ rich should help ____ poor.",
+     "o": [
+      "The, the",
+      "A, a",
+      "(no article), the",
+      "The, a"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>The</i> + adjective names a whole class of people: the rich, the poor."
+     ],
+     "id": "eg.art.the.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Omar plays / (B) piano / (C) every evening. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "In British and exam English, musical instruments take <i>the</i>: “plays the piano”."
+     ],
+     "keep": true,
+     "id": "eg.art.the.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ more you practise, ____ better you become.",
+     "o": [
+      "The, the",
+      "A, the",
+      "The, a",
+      "(no article), (no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "The double comparative pattern is “the + comparative …, the + comparative …”."
+     ],
+     "id": "eg.art.the.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He was / (B) first person / (C) to arrive at the office. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Ordinal numbers (first, second, last) take <i>the</i>: “the first person”."
+     ],
+     "keep": true,
+     "id": "eg.art.the.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The blind / (B) needs / (C) our support. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>The blind</i> = blind people (plural) → “need our support”."
+     ],
+     "keep": true,
+     "id": "eg.art.the.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Tea is sold by ____ kilo.",
+     "o": [
+      "the",
+      "a",
+      "an",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "Units of sale and measurement after <i>by</i> take <i>the</i>: by the kilo, by the dozen."
+     ],
+     "id": "eg.art.the.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Please pass me / (B) salt that is / (C) on the table. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A particular, identified thing (the salt on the table) needs <i>the</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.the.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This is ____ same bag that I lost.",
+     "o": [
+      "the",
+      "a",
+      "an",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Same</i> is always preceded by <i>the</i>."
+     ],
+     "id": "eg.art.the.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He is ____ only son of his parents.",
+     "o": [
+      "the",
+      "an",
+      "a",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Only</i> (meaning “single, sole”) makes the noun unique → <i>the</i>."
+     ],
+     "id": "eg.art.the.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Sara lives in ____ north of the country.",
+     "o": [
+      "the",
+      "a",
+      "an",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "Directions used as nouns take <i>the</i>: the north, the east."
+     ],
+     "id": "eg.art.the.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "The honesty of the clerk impressed everyone.",
+      "Honesty of the clerk impressed everyone.",
+      "An honesty of the clerk impressed everyone.",
+      "The honesty of clerk impressed everyone."
+     ],
+     "a": 0,
+     "steps": [
+      "An abstract noun takes <i>the</i> when it is made particular (of the clerk)."
+     ],
+     "id": "eg.art.the.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The water / (B) in this well / (C) is not fit to drink. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Specific water (in this well) → <i>the</i>. No error."
+     ],
+     "keep": true,
+     "id": "eg.art.the.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ book you lent me was very useful.",
+     "o": [
+      "The",
+      "A",
+      "An",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "The clause “you lent me” identifies the book → <i>the</i>."
+     ],
+     "id": "eg.art.the.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Have you read ____ letter that came this morning?",
+     "o": [
+      "the",
+      "a",
+      "an",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "A particular letter, identified by the clause → <i>the</i>."
+     ],
+     "id": "eg.art.the.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo took a taxi / (B) to the airport, but / (C) a taxi was very slow. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "The taxi is already mentioned → “the taxi was very slow”."
+     ],
+     "keep": true,
+     "id": "eg.art.the.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ injured were taken to hospital.",
+     "o": [
+      "The",
+      "An",
+      "A",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>The injured</i> = injured people."
+     ],
+     "id": "eg.art.the.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “The lion is a wild animal”, <i>the</i> refers to:",
+     "o": [
+      "the whole species",
+      "one particular lion",
+      "the first lion mentioned",
+      "a lion in a zoo"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>The</i> + singular noun can stand for a whole class of animals or things."
+     ],
+     "id": "eg.art.the.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She stood at ____ top of the hill.",
+     "o": [
+      "the",
+      "a",
+      "an",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "There is only one top of that hill → <i>the</i>."
+     ],
+     "id": "eg.art.the.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The higher you climb, / (B) colder / (C) it gets. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Both halves need <i>the</i>: “the higher …, the colder …”."
+     ],
+     "keep": true,
+     "id": "eg.art.the.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Please close ____ door behind you.",
+     "o": [
+      "the",
+      "a",
+      "an",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "Both speakers know which door is meant → <i>the</i>."
+     ],
+     "id": "eg.art.the.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Maya bought a dress and / (B) a pair of shoes; / (C) dress was red. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "The dress has been mentioned → “the dress was red”."
+     ],
+     "keep": true,
+     "id": "eg.art.the.22"
+    }
+   ]
+  },
+  "eg.art.omit": {
+   "concept": "eg.art.omit",
+   "title": "Where no article is used",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We had ____ breakfast at seven.",
+     "o": [
+      "(no article)",
+      "a",
+      "the",
+      "an"
+     ],
+     "a": 0,
+     "steps": [
+      "Names of meals take no article in general use."
+     ],
+     "id": "eg.art.omit.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) They play / (B) the football / (C) every Sunday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Games and sports take no article: “play football”."
+     ],
+     "keep": true,
+     "id": "eg.art.omit.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She speaks / (B) the French / (C) fluently. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Languages take no article: “speaks French” (but “the French language”)."
+     ],
+     "keep": true,
+     "id": "eg.art.omit.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks: Tom went to ____ hospital to visit his friend, who had been taken to ____ hospital with a broken leg.",
+     "o": [
+      "the, (no article)",
+      "(no article), the",
+      "the, the",
+      "(no article), (no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "Tom only visits the building → <i>the hospital</i>.",
+      "The friend goes as a patient (its main purpose) → <i>to hospital</i> (British usage)."
+     ],
+     "id": "eg.art.omit.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ana was ill, so she went to ____ bed early.",
+     "o": [
+      "(no article)",
+      "the",
+      "a",
+      "an"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Go to bed</i> (to sleep) is used without an article."
+     ],
+     "id": "eg.art.omit.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The honesty / (B) is / (C) the best policy. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "An abstract noun used in a general sense takes no article: “Honesty is the best policy”."
+     ],
+     "keep": true,
+     "id": "eg.art.omit.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ gold is a precious metal.",
+     "o": [
+      "(no article)",
+      "The",
+      "A",
+      "An"
+     ],
+     "a": 0,
+     "steps": [
+      "Material/uncountable nouns in a general sense take no article: “Gold is …”."
+     ],
+     "id": "eg.art.omit.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We travelled / (B) to Vienna by the train / (C) last week. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>By</i> + means of transport takes no article: by train, by bus, by air."
+     ],
+     "keep": true,
+     "id": "eg.art.omit.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ dinner that we had last night was delicious.",
+     "o": [
+      "The",
+      "A",
+      "An",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "A meal made particular by a clause (“that we had last night”) takes <i>the</i>."
+     ],
+     "id": "eg.art.omit.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She had ____ light lunch before the interview.",
+     "o": [
+      "a",
+      "the",
+      "an",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "A meal with a describing adjective takes <i>a</i>: a light lunch, a heavy breakfast."
+     ],
+     "id": "eg.art.omit.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Omar is learning ____ Japanese.",
+     "o": [
+      "(no article)",
+      "the",
+      "a",
+      "an"
+     ],
+     "a": 0,
+     "steps": [
+      "Names of languages take no article."
+     ],
+     "id": "eg.art.omit.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) After the class, / (B) the students went / (C) to the home. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Go home</i>, <i>at home</i> – no article and no preposition <i>to</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.omit.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I usually go for a walk at ____ night.",
+     "o": [
+      "(no article)",
+      "the",
+      "a",
+      "an"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>At night</i> is a fixed phrase with no article."
+     ],
+     "id": "eg.art.omit.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The shop is closed on ____ Sundays.",
+     "o": [
+      "(no article)",
+      "the",
+      "a",
+      "an"
+     ],
+     "a": 0,
+     "steps": [
+      "Days of the week in a general sense take no article."
+     ],
+     "id": "eg.art.omit.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The life / (B) is full of / (C) surprises. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Life</i> in a general sense takes no article: “Life is full of surprises”."
+     ],
+     "keep": true,
+     "id": "eg.art.omit.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She plays chess very well.",
+      "She plays the chess very well.",
+      "She plays a chess very well.",
+      "She plays an chess very well."
+     ],
+     "a": 0,
+     "steps": [
+      "Games take no article."
+     ],
+     "id": "eg.art.omit.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks: ____ French are proud of their food, and many of them speak ____ English too.",
+     "o": [
+      "The, (no article)",
+      "(no article), the",
+      "The, the",
+      "(no article), (no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>The French</i> = the French people (the + nationality adjective).",
+      "A language takes no article: <i>speak English</i>."
+     ],
+     "id": "eg.art.omit.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Water boils at 100 °C, but ____ water in this jug is still cold.",
+     "o": [
+      "the",
+      "a",
+      "an",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "Particular water (in this jug) → <i>the</i>; water in general had no article."
+     ],
+     "id": "eg.art.omit.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo went to / (B) the bed / (C) at ten o’clock. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Go to bed</i> (to sleep) takes no article."
+     ],
+     "keep": true,
+     "id": "eg.art.omit.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He was sent to ____ prison for five years.",
+     "o": [
+      "(no article)",
+      "the",
+      "a",
+      "an"
+     ],
+     "a": 0,
+     "steps": [
+      "Prison used for its main purpose (as a prisoner) → no article."
+     ],
+     "id": "eg.art.omit.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The workers went to ____ prison to repair the roof.",
+     "o": [
+      "the",
+      "(no article)",
+      "a",
+      "an"
+     ],
+     "a": 0,
+     "steps": [
+      "They visit the building, not as prisoners → <i>the prison</i>."
+     ],
+     "id": "eg.art.omit.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “She plays ___ tennis and ___ piano”, which blank needs NO article?",
+     "o": [
+      "the tennis blank only",
+      "the piano blank only",
+      "both blanks",
+      "neither blank"
+     ],
+     "a": 0,
+     "steps": [
+      "Games take no article; musical instruments take <i>the</i>: “plays tennis and the piano”."
+     ],
+     "id": "eg.art.omit.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: My brother is studying (the medicine) at university.",
+     "o": [
+      "medicine",
+      "a medicine",
+      "an medicine",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Subjects of study take no article."
+     ],
+     "keep": true,
+     "id": "eg.art.omit.23"
+    }
+   ]
+  },
+  "eg.art.names": {
+   "concept": "eg.art.names",
+   "title": "The with unique things, superlatives and place names",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ sun rises in ____ east.",
+     "o": [
+      "The, the",
+      "A, the",
+      "The, an",
+      "(no article), the"
+     ],
+     "a": 0,
+     "steps": [
+      "Unique things (the sun) and directions (the east) take <i>the</i>."
+     ],
+     "id": "eg.art.names.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Everest is ____ highest mountain in the world.",
+     "o": [
+      "the",
+      "a",
+      "an",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "Superlatives take <i>the</i>: the highest."
+     ],
+     "id": "eg.art.names.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The Mount Everest / (B) is in / (C) the Himalayas. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Single mountains take no article: “Mount Everest”. Ranges take <i>the</i>: the Himalayas."
+     ],
+     "keep": true,
+     "id": "eg.art.names.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The Nile / (B) flows into / (C) Mediterranean Sea. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Seas take <i>the</i>: “the Mediterranean Sea”."
+     ],
+     "keep": true,
+     "id": "eg.art.names.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: They sailed across ____ Atlantic Ocean.",
+     "o": [
+      "the",
+      "a",
+      "an",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "Oceans take <i>the</i>."
+     ],
+     "id": "eg.art.names.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We had a picnic by ____ Lake Geneva.",
+     "o": [
+      "(no article)",
+      "the",
+      "a",
+      "an"
+     ],
+     "a": 0,
+     "steps": [
+      "Lake + name takes no article: Lake Geneva, Lake Victoria."
+     ],
+     "id": "eg.art.names.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Alps / (B) are a mountain range / (C) in Europe. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Mountain ranges take <i>the</i>: “The Alps are …”."
+     ],
+     "keep": true,
+     "id": "eg.art.names.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She was born in ____ Netherlands.",
+     "o": [
+      "the",
+      "a",
+      "an",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "Plural country names take <i>the</i>: the Netherlands, the Philippines."
+     ],
+     "id": "eg.art.names.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He has travelled across ____ Sahara.",
+     "o": [
+      "the",
+      "a",
+      "an",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "Deserts take <i>the</i>."
+     ],
+     "id": "eg.art.names.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The Paris / (B) is the capital / (C) of France. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Names of cities take no article: “Paris is …”."
+     ],
+     "keep": true,
+     "id": "eg.art.names.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Of all the runners, Lina was ____ fastest.",
+     "o": [
+      "the",
+      "a",
+      "an",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "Superlative → <i>the fastest</i>."
+     ],
+     "id": "eg.art.names.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: They spent a week on ____ Sicily.",
+     "o": [
+      "(no article)",
+      "the",
+      "a",
+      "an"
+     ],
+     "a": 0,
+     "steps": [
+      "A single island takes no article; groups of islands take <i>the</i> (the Canaries)."
+     ],
+     "id": "eg.art.names.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The Thames flows / (B) through London and / (C) the Oxford. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Cities take no article: “and Oxford”. Rivers take <i>the</i> (the Thames)."
+     ],
+     "keep": true,
+     "id": "eg.art.names.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ moon goes round ____ earth.",
+     "o": [
+      "The, the",
+      "A, the",
+      "The, an",
+      "(no article), (no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "Unique things in nature take <i>the</i>: the moon, the earth."
+     ],
+     "id": "eg.art.names.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She has visited ____ United Kingdom twice.",
+     "o": [
+      "the",
+      "a",
+      "an",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "Country names with Kingdom, Republic, States or Union take <i>the</i>."
+     ],
+     "id": "eg.art.names.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which phrase with <i>the</i> is correct?",
+     "o": [
+      "the Pacific",
+      "the Lake Victoria",
+      "the Mount Kilimanjaro",
+      "the Africa"
+     ],
+     "a": 0,
+     "steps": [
+      "Oceans take <i>the</i>; lakes, single mountains and continents do not."
+     ],
+     "id": "eg.art.names.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which name of the lake is correct?",
+     "o": [
+      "Lake Superior",
+      "the Lake Superior",
+      "a Lake Superior",
+      "an Lake Superior"
+     ],
+     "a": 0,
+     "steps": [
+      "Lake + name takes no article."
+     ],
+     "id": "eg.art.names.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This is / (B) most beautiful garden / (C) in the city. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A superlative needs <i>the</i>: “the most beautiful garden”."
+     ],
+     "keep": true,
+     "id": "eg.art.names.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: They crossed ____ Suez Canal.",
+     "o": [
+      "the",
+      "a",
+      "an",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "Canals take <i>the</i>."
+     ],
+     "id": "eg.art.names.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Mars is / (B) the fourth planet from / (C) the Sun. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Planet names take no article; ordinals and the unique Sun take <i>the</i>. No error."
+     ],
+     "keep": true,
+     "id": "eg.art.names.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ Canary Islands are popular with tourists.",
+     "o": [
+      "The",
+      "A",
+      "An",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "Groups of islands take <i>the</i>."
+     ],
+     "id": "eg.art.names.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He climbed ____ Mount Kilimanjaro last year.",
+     "o": [
+      "(no article)",
+      "the",
+      "a",
+      "an"
+     ],
+     "a": 0,
+     "steps": [
+      "Mount + name takes no article."
+     ],
+     "id": "eg.art.names.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: She is (most intelligent) girl in the class.",
+     "o": [
+      "the most intelligent",
+      "a most intelligent",
+      "more intelligent",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A superlative comparing one with the whole class takes <i>the</i>."
+     ],
+     "keep": true,
+     "id": "eg.art.names.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "The Danube flows through Vienna.",
+      "Danube flows through the Vienna.",
+      "The Danube flows through the Vienna.",
+      "Danube flows through Vienna."
+     ],
+     "a": 0,
+     "steps": [
+      "Rivers take <i>the</i>; cities take no article."
+     ],
+     "id": "eg.art.names.24"
+    }
+   ]
+  },
+  "eg.det.few": {
+   "concept": "eg.det.few",
+   "title": "Few, a few, the few; little, a little, the little",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There is ____ hope of his recovery; the doctors are worried.",
+     "o": [
+      "little",
+      "a little",
+      "the little",
+      "few"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Hope</i> is uncountable and the meaning is negative (hardly any) → <i>little</i>."
+     ],
+     "id": "eg.det.few.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I have ____ friends in this town, so I am never lonely.",
+     "o": [
+      "a few",
+      "few",
+      "little",
+      "a little"
+     ],
+     "a": 0,
+     "steps": [
+      "Countable noun, positive meaning (some) → <i>a few</i>."
+     ],
+     "id": "eg.det.few.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ books that he had were all old.",
+     "o": [
+      "The few",
+      "A few",
+      "Few",
+      "Little"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>The few</i> = all of the small number (all the books he had)."
+     ],
+     "id": "eg.det.few.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Add ____ sugar to the tea, please.",
+     "o": [
+      "a little",
+      "a few",
+      "few",
+      "many"
+     ],
+     "a": 0,
+     "steps": [
+      "Uncountable noun, positive meaning (some) → <i>a little</i>."
+     ],
+     "id": "eg.det.few.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He gave me / (B) a few advice / (C) before the exam. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Advice</i> is uncountable → “a little advice” or “some advice”."
+     ],
+     "keep": true,
+     "id": "eg.det.few.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ people can live without water.",
+     "o": [
+      "Few",
+      "A few",
+      "The few",
+      "Little"
+     ],
+     "a": 0,
+     "steps": [
+      "The sense is “hardly any people” (negative) → <i>few</i>."
+     ],
+     "id": "eg.det.few.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He spent ____ money he had on books.",
+     "o": [
+      "the little",
+      "a little",
+      "little",
+      "the few"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>The little</i> + uncountable = all of the small amount."
+     ],
+     "id": "eg.det.few.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Don’t worry; we still have ____ time before the train leaves.",
+     "o": [
+      "a little",
+      "little",
+      "few",
+      "a few"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Time</i> is uncountable and the sense is positive (“still have”) → <i>a little</i>."
+     ],
+     "id": "eg.det.few.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) There were / (B) a little chairs / (C) left in the hall. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Chairs</i> is a plural countable noun → <i>a few chairs</i>."
+     ],
+     "keep": true,
+     "id": "eg.det.few.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: She knows (a little) English, so she can manage on her holiday.",
+     "o": [
+      "little",
+      "a few",
+      "few",
+      "No improvement"
+     ],
+     "a": 3,
+     "steps": [
+      "Positive meaning (she can manage) with an uncountable noun → <i>a little</i> is right."
+     ],
+     "keep": true,
+     "id": "eg.det.few.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He has (a few) chances of winning; he is sure to lose.",
+     "o": [
+      "few",
+      "a little",
+      "little",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“Sure to lose” shows a negative sense → <i>few chances</i> (hardly any)."
+     ],
+     "keep": true,
+     "id": "eg.det.few.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Very ____ students passed, so the test was repeated.",
+     "o": [
+      "few",
+      "little",
+      "a few",
+      "a little"
+     ],
+     "a": 0,
+     "steps": [
+      "Negative sense (the test was repeated) + countable → <i>very few</i>."
+     ],
+     "id": "eg.det.few.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Quite ____ people came to the show; the hall was nearly full.",
+     "o": [
+      "a few",
+      "few",
+      "little",
+      "a little"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Quite a few</i> = a fairly large number."
+     ],
+     "id": "eg.det.few.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The few / (B) friends he has / (C) are very loyal. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>The few friends he has</i> = all his friends, who are not many. Correct."
+     ],
+     "keep": true,
+     "id": "eg.det.few.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence has a negative sense (hardly any)?",
+     "o": [
+      "Few guests stayed for dinner.",
+      "A few guests stayed for dinner.",
+      "Quite a few guests stayed for dinner.",
+      "The few guests who came stayed for dinner."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Few</i> without <i>a</i> stresses how small the number is – almost none."
+     ],
+     "id": "eg.det.few.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There is ____ milk in the fridge; we can make one cup of tea.",
+     "o": [
+      "a little",
+      "little",
+      "a few",
+      "few"
+     ],
+     "a": 0,
+     "steps": [
+      "Uncountable, positive (enough for one cup) → <i>a little</i>."
+     ],
+     "id": "eg.det.few.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The ____ information we got was useful.",
+     "o": [
+      "little",
+      "few",
+      "many",
+      "fewer"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Information</i> is uncountable → <i>the little information</i>."
+     ],
+     "id": "eg.det.few.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Only a little / (B) of the guests / (C) had arrived by seven. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Guests</i> is countable → “Only a few of the guests”."
+     ],
+     "keep": true,
+     "id": "eg.det.few.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He is a man of ____ words; he rarely speaks.",
+     "o": [
+      "few",
+      "a few",
+      "little",
+      "a little"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>A man of few words</i> = someone who says very little (negative sense, countable)."
+     ],
+     "id": "eg.det.few.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "I have a little money but few friends.",
+      "I have a few money but little friends.",
+      "I have little money but a little friends.",
+      "I have few money but a few friends."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Little</i> with uncountables (money), <i>few</i> with countables (friends)."
+     ],
+     "id": "eg.det.few.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She sold ____ paintings she had left and moved abroad.",
+     "o": [
+      "the few",
+      "the little",
+      "a little",
+      "little"
+     ],
+     "a": 0,
+     "steps": [
+      "All of a small number of countable things → <i>the few</i>."
+     ],
+     "id": "eg.det.few.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Few of / (B) the water / (C) was wasted. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Water</i> is uncountable → “Little of the water was wasted”."
+     ],
+     "keep": true,
+     "id": "eg.det.few.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ knowledge is a dangerous thing.",
+     "o": [
+      "A little",
+      "Little",
+      "A few",
+      "Few"
+     ],
+     "a": 0,
+     "steps": [
+      "The proverb: “A little knowledge is a dangerous thing” – some (but not enough) knowledge."
+     ],
+     "id": "eg.det.few.23"
+    }
+   ]
+  },
+  "eg.det.quant": {
+   "concept": "eg.det.quant",
+   "title": "Some/any, much/many, each/every, either/neither",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Would you like ____ coffee?",
+     "o": [
+      "some",
+      "any",
+      "many",
+      "few"
+     ],
+     "a": 0,
+     "steps": [
+      "Offers use <i>some</i> even though they are questions."
+     ],
+     "id": "eg.det.quant.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I don’t have ____ money left.",
+     "o": [
+      "any",
+      "some",
+      "many",
+      "few"
+     ],
+     "a": 0,
+     "steps": [
+      "Negative sentences take <i>any</i>."
+     ],
+     "id": "eg.det.quant.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: How ____ eggs do we need?",
+     "o": [
+      "many",
+      "much",
+      "little",
+      "less"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Eggs</i> is countable plural → <i>how many</i>."
+     ],
+     "id": "eg.det.quant.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There isn’t ____ furniture in the room.",
+     "o": [
+      "much",
+      "many",
+      "few",
+      "a few"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Furniture</i> is uncountable → <i>much</i>."
+     ],
+     "id": "eg.det.quant.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She hardly / (B) has some / (C) friends here. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Hardly</i> is negative in meaning, so use <i>any</i>: “hardly has any friends”."
+     ],
+     "keep": true,
+     "id": "eg.det.quant.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Every of / (B) the students / (C) got a prize. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Every</i> cannot be followed by <i>of</i>. Use “Every one of” or “Each of”."
+     ],
+     "keep": true,
+     "id": "eg.det.quant.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She wore a ring on ____ hand.",
+     "o": [
+      "each",
+      "every",
+      "all",
+      "both"
+     ],
+     "a": 0,
+     "steps": [
+      "For two things (two hands) use <i>each</i>; <i>every</i> needs three or more, and <i>all/both</i> need a plural noun."
+     ],
+     "id": "eg.det.quant.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Almost ____ house in the street has a garden.",
+     "o": [
+      "every",
+      "each",
+      "all",
+      "both"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Almost</i> and <i>nearly</i> go with <i>every</i>, not <i>each</i>."
+     ],
+     "id": "eg.det.quant.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Neither answer ____ correct.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Neither</i> + singular noun takes a singular verb."
+     ],
+     "id": "eg.det.quant.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Either / (B) side of the road / (C) are lined with trees. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Either side</i> is singular → “is lined with trees”."
+     ],
+     "keep": true,
+     "id": "eg.det.quant.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You can sit on ____ side; both are free.",
+     "o": [
+      "either",
+      "neither",
+      "both",
+      "every"
+     ],
+     "a": 0,
+     "steps": [
+      "One of two, it does not matter which → <i>either</i> + singular noun."
+     ],
+     "id": "eg.det.quant.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ boys came: Tom and Leo.",
+     "o": [
+      "Both",
+      "Each",
+      "Every",
+      "Either"
+     ],
+     "a": 0,
+     "steps": [
+      "Two together + plural noun <i>boys</i> → <i>both</i>."
+     ],
+     "id": "eg.det.quant.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) There are / (B) too much / (C) cars on this road. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Cars</i> is countable plural → “too many cars”."
+     ],
+     "keep": true,
+     "id": "eg.det.quant.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He has (much) friends in the city.",
+     "o": [
+      "many",
+      "a much",
+      "little",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Countable plural <i>friends</i> → <i>many</i>."
+     ],
+     "keep": true,
+     "id": "eg.det.quant.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He didn’t eat ____ of the cakes; he was not hungry.",
+     "o": [
+      "any",
+      "some",
+      "much",
+      "every"
+     ],
+     "a": 0,
+     "steps": [
+      "Negative sentence → <i>any</i>."
+     ],
+     "id": "eg.det.quant.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Can I have ____ water, please?",
+     "o": [
+      "some",
+      "any",
+      "many",
+      "few"
+     ],
+     "a": 0,
+     "steps": [
+      "Requests (when we expect “yes”) use <i>some</i>."
+     ],
+     "id": "eg.det.quant.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "Each of the two players received a medal.",
+      "Every of the two players received a medal.",
+      "Every one of the two players received a medal.",
+      "Each of the two players receive a medal."
+     ],
+     "a": 0,
+     "steps": [
+      "For two, use <i>each</i>; <i>each of</i> takes a singular verb."
+     ],
+     "id": "eg.det.quant.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You may take ____ book you like from this shelf.",
+     "o": [
+      "any",
+      "some",
+      "much",
+      "few"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Any</i> in a positive sentence means “no matter which”."
+     ],
+     "id": "eg.det.quant.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Neither of the / (B) two plans / (C) were accepted. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Neither of</i> takes a singular verb in formal English: “was accepted”."
+     ],
+     "keep": true,
+     "id": "eg.det.quant.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There wasn’t ____ traffic this morning.",
+     "o": [
+      "much",
+      "many",
+      "few",
+      "a few"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Traffic</i> is uncountable → <i>much</i>."
+     ],
+     "id": "eg.det.quant.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She visits her parents ____ three weeks.",
+     "o": [
+      "every",
+      "each",
+      "all",
+      "some"
+     ],
+     "a": 0,
+     "steps": [
+      "Regular intervals are expressed with <i>every</i> + number: every three weeks."
+     ],
+     "id": "eg.det.quant.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Not much / (B) people / (C) attended the meeting. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>People</i> is plural countable → “Not many people”."
+     ],
+     "keep": true,
+     "id": "eg.det.quant.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I have ____ information about the course; I know nothing.",
+     "o": [
+      "no",
+      "any",
+      "some",
+      "many"
+     ],
+     "a": 0,
+     "steps": [
+      "“I know nothing” → <i>no information</i>. <i>Any</i> needs a negative verb."
+     ],
+     "id": "eg.det.quant.23"
+    }
+   ]
+  },
+  "eg.det.less": {
+   "concept": "eg.det.less",
+   "title": "Less/fewer, number/amount; all, both, half",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There are ____ cars on the road today.",
+     "o": [
+      "fewer",
+      "less",
+      "little",
+      "much"
+     ],
+     "a": 0,
+     "steps": [
+      "Plural countable noun → <i>fewer</i>."
+     ],
+     "id": "eg.det.less.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I drink ____ coffee than I used to.",
+     "o": [
+      "less",
+      "fewer",
+      "few",
+      "many"
+     ],
+     "a": 0,
+     "steps": [
+      "Uncountable noun → <i>less</i>."
+     ],
+     "id": "eg.det.less.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This checkout is for / (B) customers with / (C) ten items or fewer. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Items</i> are countable, so <i>fewer</i> is correct."
+     ],
+     "keep": true,
+     "id": "eg.det.less.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Less / (B) students / (C) applied this year. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Countable plural → “Fewer students”."
+     ],
+     "keep": true,
+     "id": "eg.det.less.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A large ____ of people gathered outside.",
+     "o": [
+      "number",
+      "amount",
+      "deal",
+      "quantity"
+     ],
+     "a": 0,
+     "steps": [
+      "Countable (people) → <i>number</i>; <i>amount, deal, quantity</i> go with uncountables."
+     ],
+     "id": "eg.det.less.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A large ____ of money was stolen.",
+     "o": [
+      "amount",
+      "number",
+      "many",
+      "few"
+     ],
+     "a": 0,
+     "steps": [
+      "Uncountable (money) → <i>amount</i>."
+     ],
+     "id": "eg.det.less.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ number of students in this school is increasing.",
+     "o": [
+      "The",
+      "A",
+      "An",
+      "(no article)"
+     ],
+     "a": 0,
+     "steps": [
+      "The singular verb <i>is</i> shows “the number” (one figure); <i>a number of</i> = many, with a plural verb."
+     ],
+     "id": "eg.det.less.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A number of students ____ absent today.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>A number of</i> = several → plural verb."
+     ],
+     "id": "eg.det.less.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The number of / (B) accidents / (C) have fallen this year. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>The number</i> is the subject (singular) → “has fallen”."
+     ],
+     "keep": true,
+     "id": "eg.det.less.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ students in the class passed.",
+     "o": [
+      "All the",
+      "The all",
+      "All of",
+      "The both"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>All</i> comes before <i>the</i>: all the students. “All of” would need <i>the</i> too."
+     ],
+     "id": "eg.det.less.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The both / (B) brothers / (C) are engineers. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Both</i> comes before <i>the</i>, never after it: “Both (the) brothers”."
+     ],
+     "keep": true,
+     "id": "eg.det.less.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: They have ____ gone home.",
+     "o": [
+      "all",
+      "both of",
+      "the all",
+      "all of"
+     ],
+     "a": 0,
+     "steps": [
+      "With a pronoun subject, <i>all</i> goes after the first auxiliary: “They have all gone”."
+     ],
+     "id": "eg.det.less.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She is both / (B) clever as well as / (C) hard-working. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Both</i> pairs with <i>and</i>: “both clever and hard-working”."
+     ],
+     "keep": true,
+     "id": "eg.det.less.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We waited for ____.",
+     "o": [
+      "half an hour",
+      "a half an hour",
+      "half a hours",
+      "an half hour"
+     ],
+     "a": 0,
+     "steps": [
+      "The pattern is <i>half a/an</i> + singular noun: half an hour."
+     ],
+     "id": "eg.det.less.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ of them were invited.",
+     "o": [
+      "Both",
+      "The both",
+      "Both the",
+      "Both of the"
+     ],
+     "a": 0,
+     "steps": [
+      "Before an object pronoun use <i>both of</i>: both of them."
+     ],
+     "id": "eg.det.less.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The amount / (B) of visitors / (C) has doubled since May. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Visitors</i> is countable → “The number of visitors”."
+     ],
+     "keep": true,
+     "id": "eg.det.less.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The house cost (fewer than) two hundred thousand euros.",
+     "o": [
+      "less than",
+      "lesser than",
+      "few than",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Sums of money, time and distance are treated as one amount → <i>less than</i>."
+     ],
+     "keep": true,
+     "id": "eg.det.less.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We live ____ than five miles from the coast.",
+     "o": [
+      "less",
+      "fewer",
+      "lesser",
+      "few"
+     ],
+     "a": 0,
+     "steps": [
+      "A distance is an amount → <i>less than five miles</i>."
+     ],
+     "id": "eg.det.less.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (All of you) must sign the register.",
+     "o": [
+      "All you",
+      "You all of",
+      "The all of you",
+      "No improvement"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>All of</i> + object pronoun is correct."
+     ],
+     "keep": true,
+     "id": "eg.det.less.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "My parents both work in a bank.",
+      "My parents work both in a bank.",
+      "Both my parents works in a bank.",
+      "The both my parents work in a bank."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Both</i> goes before the main verb (after the subject) and the verb is plural."
+     ],
+     "id": "eg.det.less.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He ate ____ the pizza and saved the rest.",
+     "o": [
+      "half",
+      "the half",
+      "a half of",
+      "halves"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Half</i> goes before <i>the</i>: half the pizza (or half of the pizza)."
+     ],
+     "id": "eg.det.less.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) There is / (B) fewer water / (C) in the tank today. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Water</i> is uncountable → “less water”."
+     ],
+     "keep": true,
+     "id": "eg.det.less.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There were ____ complaints this month than last month.",
+     "o": [
+      "fewer",
+      "less",
+      "little",
+      "much"
+     ],
+     "a": 0,
+     "steps": [
+      "Plural countable noun → <i>fewer</i>."
+     ],
+     "id": "eg.det.less.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Half of the / (B) students / (C) was absent. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "With <i>half of</i> the verb agrees with the noun: plural students → “were absent”."
+     ],
+     "keep": true,
+     "id": "eg.det.less.24"
+    }
+   ]
+  }
+ }
+}

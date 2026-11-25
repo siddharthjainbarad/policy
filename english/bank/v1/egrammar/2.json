@@ -1,0 +1,2881 @@
+{
+ "chapter": "egrammar/2",
+ "title": "Nouns",
+ "concepts": {
+  "eg.noun.kinds": {
+   "concept": "eg.noun.kinds",
+   "title": "Kinds of nouns",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "What kind of noun is “team” in this sentence? The team won the final.",
+     "o": [
+      "Proper",
+      "Collective",
+      "Abstract",
+      "Material"
+     ],
+     "a": 1,
+     "steps": [
+      "It names a group of players taken as one unit."
+     ],
+     "id": "eg.noun.kinds.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "What kind of noun is “kindness” in this sentence? Her kindness touched everyone.",
+     "o": [
+      "Proper",
+      "Collective",
+      "Abstract",
+      "Material"
+     ],
+     "a": 2,
+     "steps": [
+      "A quality that cannot be seen or touched."
+     ],
+     "id": "eg.noun.kinds.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "What kind of noun is “Paris” in this sentence? Leo has never been to Paris.",
+     "o": [
+      "Proper",
+      "Collective",
+      "Abstract",
+      "Material"
+     ],
+     "a": 0,
+     "steps": [
+      "The name of one particular city, written with a capital."
+     ],
+     "id": "eg.noun.kinds.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "What kind of noun is “Gold” in this sentence? Gold is a precious metal.",
+     "o": [
+      "Proper",
+      "Collective",
+      "Abstract",
+      "Material"
+     ],
+     "a": 3,
+     "steps": [
+      "The name of a substance."
+     ],
+     "id": "eg.noun.kinds.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "What kind of noun is “childhood” in this sentence? Ana spent her childhood in Lisbon.",
+     "o": [
+      "Proper",
+      "Collective",
+      "Abstract",
+      "Material"
+     ],
+     "a": 2,
+     "steps": [
+      "A state or period of life – an abstract noun formed from “child”."
+     ],
+     "id": "eg.noun.kinds.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "What kind of noun is “flock” in this sentence? A flock of birds flew over the lake.",
+     "o": [
+      "Proper",
+      "Collective",
+      "Abstract",
+      "Material"
+     ],
+     "a": 1,
+     "steps": [
+      "It names a group of birds as one unit."
+     ],
+     "id": "eg.noun.kinds.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "What kind of noun is “cotton” in this sentence? This shirt is made of cotton.",
+     "o": [
+      "Proper",
+      "Collective",
+      "Abstract",
+      "Material"
+     ],
+     "a": 3,
+     "steps": [
+      "Cotton is a material from which things are made."
+     ],
+     "id": "eg.noun.kinds.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which of these is an abstract noun?",
+     "o": [
+      "river",
+      "bravery",
+      "teacher",
+      "crowd"
+     ],
+     "a": 1,
+     "steps": [
+      "Bravery is a quality; the others can be seen."
+     ],
+     "id": "eg.noun.kinds.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which of these is a collective noun?",
+     "o": [
+      "army",
+      "soldier",
+      "courage",
+      "Rome"
+     ],
+     "a": 0,
+     "steps": [
+      "An army is a body of soldiers taken as one unit."
+     ],
+     "id": "eg.noun.kinds.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which of these is a proper noun?",
+     "o": [
+      "city",
+      "Tokyo",
+      "freedom",
+      "class"
+     ],
+     "a": 1,
+     "steps": [
+      "Tokyo names one particular city."
+     ],
+     "id": "eg.noun.kinds.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which of these is a concrete noun?",
+     "o": [
+      "anger",
+      "table",
+      "peace",
+      "truth"
+     ],
+     "a": 1,
+     "steps": [
+      "A table can be seen and touched; the others are abstract."
+     ],
+     "id": "eg.noun.kinds.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the abstract noun formed from “brave”.",
+     "o": [
+      "bravery",
+      "bravely",
+      "braved",
+      "bravest"
+     ],
+     "a": 0,
+     "steps": [
+      "“Bravery” names the quality; “bravely” is an adverb and the others are verb/adjective forms."
+     ],
+     "id": "eg.noun.kinds.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the abstract noun formed from “wise”.",
+     "o": [
+      "wisely",
+      "wiser",
+      "wisdom",
+      "wisest"
+     ],
+     "a": 2,
+     "steps": [
+      "wise → wisdom."
+     ],
+     "id": "eg.noun.kinds.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the abstract noun formed from “free”.",
+     "o": [
+      "freely",
+      "freedom",
+      "freer",
+      "freest"
+     ],
+     "a": 1,
+     "steps": [
+      "free → freedom."
+     ],
+     "id": "eg.noun.kinds.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the abstract noun formed from “die”.",
+     "o": [
+      "dead",
+      "deadly",
+      "death",
+      "died"
+     ],
+     "a": 2,
+     "steps": [
+      "die → death; “dead” is an adjective."
+     ],
+     "id": "eg.noun.kinds.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the abstract noun formed from “high”.",
+     "o": [
+      "height",
+      "highly",
+      "higher",
+      "heighten"
+     ],
+     "a": 0,
+     "steps": [
+      "high → height; “heighten” is a verb."
+     ],
+     "id": "eg.noun.kinds.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the abstract noun formed from “child”.",
+     "o": [
+      "childish",
+      "childhood",
+      "childlike",
+      "children"
+     ],
+     "a": 1,
+     "steps": [
+      "child → childhood; childish/childlike are adjectives, children is the plural."
+     ],
+     "id": "eg.noun.kinds.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the abstract noun formed from “poor”.",
+     "o": [
+      "poorly",
+      "poorer",
+      "poverty",
+      "poorest"
+     ],
+     "a": 2,
+     "steps": [
+      "poor → poverty."
+     ],
+     "id": "eg.noun.kinds.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the abstract noun formed from “choose”.",
+     "o": [
+      "chosen",
+      "choice",
+      "chose",
+      "choosy"
+     ],
+     "a": 1,
+     "steps": [
+      "choose → choice."
+     ],
+     "id": "eg.noun.kinds.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "What kind of noun is “Newton” in: Ken is the Newton of his class.",
+     "o": [
+      "Proper noun",
+      "Common noun",
+      "Abstract noun",
+      "Collective noun"
+     ],
+     "a": 1,
+     "steps": [
+      "A proper name used to mean “a great scientist” stands for a type, so it works as a common noun."
+     ],
+     "id": "eg.noun.kinds.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word in this sentence should begin with a capital letter? Last summer we sailed on the nile with my uncle.",
+     "o": [
+      "summer",
+      "sailed",
+      "nile",
+      "uncle"
+     ],
+     "a": 2,
+     "steps": [
+      "“Nile” is the name of one particular river – a proper noun, so it needs a capital."
+     ],
+     "id": "eg.noun.kinds.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "A noun that names a group taken as one unit is called a ____ noun.",
+     "o": [
+      "collective",
+      "material",
+      "proper",
+      "abstract"
+     ],
+     "a": 0,
+     "steps": [
+      "That is the definition of a collective noun."
+     ],
+     "id": "eg.noun.kinds.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which group contains only abstract nouns?",
+     "o": [
+      "honesty, wisdom, freedom",
+      "honesty, river, freedom",
+      "silver, wisdom, team",
+      "gold, cotton, wood"
+     ],
+     "a": 0,
+     "steps": [
+      "All three name qualities or states; river, silver, team, gold, cotton and wood are concrete."
+     ],
+     "id": "eg.noun.kinds.23"
+    }
+   ]
+  },
+  "eg.noun.count": {
+   "concept": "eg.noun.count",
+   "title": "Countable and uncountable nouns",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She gave me some useful ____.",
+     "o": [
+      "advice",
+      "advices",
+      "an advice",
+      "advise"
+     ],
+     "a": 0,
+     "steps": [
+      "“Advice” is uncountable: no -s, no “an”. “Advise” is the verb."
+     ],
+     "id": "eg.noun.count.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He gave me / (B) many valuable informations / (C) about the course. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Information” is uncountable: much valuable information."
+     ],
+     "keep": true,
+     "id": "eg.noun.count.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We bought / (B) new furnitures / (C) for the office. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Furniture” has no plural: new furniture."
+     ],
+     "keep": true,
+     "id": "eg.noun.count.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The porter carried / (B) all our luggages / (C) to the platform. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Luggage” is uncountable: all our luggage."
+     ],
+     "keep": true,
+     "id": "eg.noun.count.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The laboratory has bought new ____.",
+     "o": [
+      "equipment",
+      "equipments",
+      "an equipment",
+      "equipment’s"
+     ],
+     "a": 0,
+     "steps": [
+      "“Equipment” is uncountable."
+     ],
+     "id": "eg.noun.count.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He gave me (an advice).",
+     "o": [
+      "a piece of advice",
+      "advices",
+      "some advices",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Count an uncountable noun with “a piece of”."
+     ],
+     "keep": true,
+     "id": "eg.noun.count.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: How ____ money do you need?",
+     "o": [
+      "much",
+      "many",
+      "few",
+      "a few"
+     ],
+     "a": 0,
+     "steps": [
+      "“Money” is uncountable, so “much”."
+     ],
+     "id": "eg.noun.count.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There are too ____ cars on the road.",
+     "o": [
+      "much",
+      "many",
+      "little",
+      "less"
+     ],
+     "a": 1,
+     "steps": [
+      "“Cars” is a plural countable noun, so “many”."
+     ],
+     "id": "eg.noun.count.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I have ____ time left, so let us hurry.",
+     "o": [
+      "few",
+      "many",
+      "little",
+      "a few"
+     ],
+     "a": 2,
+     "steps": [
+      "“Time” here is uncountable; “little” = not much, which explains the hurry."
+     ],
+     "id": "eg.noun.count.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There were ____ people at the meeting than we expected.",
+     "o": [
+      "fewer",
+      "less",
+      "little",
+      "much"
+     ],
+     "a": 0,
+     "steps": [
+      "“People” is plural countable → fewer."
+     ],
+     "id": "eg.noun.count.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) There were less / (B) students in class / (C) today than yesterday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "With a plural countable noun use “fewer”: fewer students."
+     ],
+     "keep": true,
+     "id": "eg.noun.count.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We admired / (B) the beautiful sceneries / (C) of the valley. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Scenery” is uncountable: the beautiful scenery."
+     ],
+     "keep": true,
+     "id": "eg.noun.count.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ana bought two ____ of bread.",
+     "o": [
+      "loaves",
+      "breads",
+      "bread",
+      "loafs"
+     ],
+     "a": 0,
+     "steps": [
+      "“Bread” is counted in loaves; loaf → loaves."
+     ],
+     "id": "eg.noun.count.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo has / (B) a lot of homeworks / (C) to finish tonight. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Homework” is uncountable: a lot of homework."
+     ],
+     "keep": true,
+     "id": "eg.noun.count.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The thieves / (B) stole all her jewelleries / (C) from the safe. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Jewellery” is uncountable: all her jewellery."
+     ],
+     "keep": true,
+     "id": "eg.noun.count.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She has / (B) a good knowledge / (C) of French. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "“A good knowledge of …” is an accepted idiom. No error."
+     ],
+     "keep": true,
+     "id": "eg.noun.count.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Would you like ____ tea?",
+     "o": [
+      "some",
+      "many",
+      "a few",
+      "few"
+     ],
+     "a": 0,
+     "steps": [
+      "“Tea” is uncountable here; “some” goes with uncountables."
+     ],
+     "id": "eg.noun.count.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which noun is uncountable?",
+     "o": [
+      "chair",
+      "suggestion",
+      "machinery",
+      "machine"
+     ],
+     "a": 2,
+     "steps": [
+      "“Machinery” is a mass noun; the others have plurals."
+     ],
+     "id": "eg.noun.count.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which noun is countable?",
+     "o": [
+      "luggage",
+      "suitcase",
+      "baggage",
+      "equipment"
+     ],
+     "a": 1,
+     "steps": [
+      "You can say “two suitcases”; the others are uncountable."
+     ],
+     "id": "eg.noun.count.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: We need (two furnitures) for the guest room.",
+     "o": [
+      "two pieces of furniture",
+      "two furniture",
+      "two furnitures pieces",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Uncountable nouns are counted with a unit word: two pieces of furniture."
+     ],
+     "keep": true,
+     "id": "eg.noun.count.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "He gave me a good news.",
+      "He gave me good news.",
+      "He gave me a goods news.",
+      "He gave me some good newses."
+     ],
+     "a": 1,
+     "steps": [
+      "“News” is uncountable: no “a”, no plural."
+     ],
+     "id": "eg.noun.count.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: There was (a heavy traffic) on the highway.",
+     "o": [
+      "heavy traffic",
+      "heavy traffics",
+      "a heavy traffics",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“Traffic” is uncountable, so it takes no “a”."
+     ],
+     "keep": true,
+     "id": "eg.noun.count.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The police found ____ evidence against him.",
+     "o": [
+      "no",
+      "an",
+      "many",
+      "a few"
+     ],
+     "a": 0,
+     "steps": [
+      "“Evidence” is uncountable: no “an”, “many” or “a few”."
+     ],
+     "id": "eg.noun.count.23"
+    }
+   ]
+  },
+  "eg.noun.plural": {
+   "concept": "eg.noun.plural",
+   "title": "Irregular and foreign plurals",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “criterion”.",
+     "o": [
+      "criteria",
+      "criterias",
+      "criterium",
+      "criterii"
+     ],
+     "a": 0,
+     "steps": [
+      "Greek -on → -a."
+     ],
+     "id": "eg.noun.plural.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “phenomenon”.",
+     "o": [
+      "phenomenas",
+      "phenomena",
+      "phenomenae",
+      "phenomenii"
+     ],
+     "a": 1,
+     "steps": [
+      "Greek -on → -a."
+     ],
+     "id": "eg.noun.plural.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “alumnus”.",
+     "o": [
+      "alumnuses",
+      "alumnae",
+      "alumni",
+      "alumnis"
+     ],
+     "a": 2,
+     "steps": [
+      "Latin -us → -i; “alumnae” is the plural of the feminine “alumna”."
+     ],
+     "id": "eg.noun.plural.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “alumna”.",
+     "o": [
+      "alumnae",
+      "alumni",
+      "alumnas",
+      "alumnaes"
+     ],
+     "a": 0,
+     "steps": [
+      "Latin -a → -ae."
+     ],
+     "id": "eg.noun.plural.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “datum”.",
+     "o": [
+      "data",
+      "datas",
+      "datae",
+      "datii"
+     ],
+     "a": 0,
+     "steps": [
+      "Latin -um → -a."
+     ],
+     "id": "eg.noun.plural.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “crisis”.",
+     "o": [
+      "crisises",
+      "crises",
+      "crisis’s",
+      "crisii"
+     ],
+     "a": 1,
+     "steps": [
+      "-is → -es."
+     ],
+     "id": "eg.noun.plural.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “analysis”.",
+     "o": [
+      "analyses",
+      "analysises",
+      "analysii",
+      "analysi"
+     ],
+     "a": 0,
+     "steps": [
+      "-is → -es."
+     ],
+     "id": "eg.noun.plural.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “hypothesis”.",
+     "o": [
+      "hypothesises",
+      "hypothesii",
+      "hypotheses",
+      "hypothesi"
+     ],
+     "a": 2,
+     "steps": [
+      "-is → -es."
+     ],
+     "id": "eg.noun.plural.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “oasis”.",
+     "o": [
+      "oasises",
+      "oases",
+      "oasii",
+      "oasi"
+     ],
+     "a": 1,
+     "steps": [
+      "-is → -es."
+     ],
+     "id": "eg.noun.plural.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “stimulus”.",
+     "o": [
+      "stimuluses",
+      "stimuli",
+      "stimula",
+      "stimulae"
+     ],
+     "a": 1,
+     "steps": [
+      "-us → -i."
+     ],
+     "id": "eg.noun.plural.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “bacterium”.",
+     "o": [
+      "bacteria",
+      "bacteriums",
+      "bacterias",
+      "bacteriae"
+     ],
+     "a": 0,
+     "steps": [
+      "-um → -a."
+     ],
+     "id": "eg.noun.plural.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “ox”.",
+     "o": [
+      "oxes",
+      "oxen",
+      "oxs",
+      "oxi"
+     ],
+     "a": 1,
+     "steps": [
+      "An old -en plural, like children."
+     ],
+     "id": "eg.noun.plural.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “mouse (the animal)”.",
+     "o": [
+      "mouses",
+      "mice",
+      "mices",
+      "meese"
+     ],
+     "a": 1,
+     "steps": [
+      "Vowel-change plural."
+     ],
+     "id": "eg.noun.plural.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “goose”.",
+     "o": [
+      "gooses",
+      "geeses",
+      "geese",
+      "goosen"
+     ],
+     "a": 2,
+     "steps": [
+      "Vowel-change plural (oo → ee)."
+     ],
+     "id": "eg.noun.plural.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “knife”.",
+     "o": [
+      "knifes",
+      "knives",
+      "knifves",
+      "knive"
+     ],
+     "a": 1,
+     "steps": [
+      "-fe → -ves."
+     ],
+     "id": "eg.noun.plural.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “chief”.",
+     "o": [
+      "chieves",
+      "chiefs",
+      "chiefes",
+      "chievs"
+     ],
+     "a": 1,
+     "steps": [
+      "“Chief” is an exception to -f → -ves."
+     ],
+     "id": "eg.noun.plural.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “roof”.",
+     "o": [
+      "rooves",
+      "roofs",
+      "roofes",
+      "roovs"
+     ],
+     "a": 1,
+     "steps": [
+      "“Roof” keeps -f and adds -s."
+     ],
+     "id": "eg.noun.plural.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “hero”.",
+     "o": [
+      "heros",
+      "heroes",
+      "heroies",
+      "heroez"
+     ],
+     "a": 1,
+     "steps": [
+      "Consonant + o → -oes."
+     ],
+     "id": "eg.noun.plural.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “photo”.",
+     "o": [
+      "photoes",
+      "photos",
+      "photi",
+      "photoies"
+     ],
+     "a": 1,
+     "steps": [
+      "Shortened words (photograph) just add -s."
+     ],
+     "id": "eg.noun.plural.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “monkey”.",
+     "o": [
+      "monkies",
+      "monkeys",
+      "monkeies",
+      "monkeyes"
+     ],
+     "a": 1,
+     "steps": [
+      "Vowel + y → just add -s."
+     ],
+     "id": "eg.noun.plural.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “German”.",
+     "o": [
+      "Germen",
+      "Germans",
+      "Germanes",
+      "Germanmen"
+     ],
+     "a": 1,
+     "steps": [
+      "“German” is not a compound of “man”, so it just adds -s."
+     ],
+     "id": "eg.noun.plural.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The selection / (B) criterias were / (C) announced last week. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Criteria” is already plural; “criterias” does not exist."
+     ],
+     "keep": true,
+     "id": "eg.noun.plural.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Three thiefs / (B) were arrested / (C) near the market. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "thief → thieves."
+     ],
+     "keep": true,
+     "id": "eg.noun.plural.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The farmer bought / (B) two oxen and / (C) a dozen geese. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "oxen and geese are the correct plurals. No error."
+     ],
+     "keep": true,
+     "id": "eg.noun.plural.24"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which singular–plural pair is wrong?",
+     "o": [
+      "cactus – cacti",
+      "leaf – leaves",
+      "belief – believes",
+      "tomato – tomatoes"
+     ],
+     "a": 2,
+     "steps": [
+      "The plural of the noun “belief” is “beliefs”; “believes” is a verb form."
+     ],
+     "id": "eg.noun.plural.25"
+    }
+   ]
+  },
+  "eg.noun.number": {
+   "concept": "eg.noun.number",
+   "title": "Nouns always plural, always singular, or the same in both",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The scissors ____ on the table.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Scissors” is always plural."
+     ],
+     "id": "eg.noun.number.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A pair of scissors ____ lying on the table.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject is “a pair” – singular."
+     ],
+     "id": "eg.noun.number.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The news ____ very encouraging.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“News” is singular in spite of the -s."
+     ],
+     "id": "eg.noun.number.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Mathematics ____ my favourite subject.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "Names of subjects ending in -ics are singular."
+     ],
+     "id": "eg.noun.number.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The cattle ____ grazing in the field.",
+     "o": [
+      "is",
+      "are",
+      "was",
+      "has been"
+     ],
+     "a": 1,
+     "steps": [
+      "“Cattle” is always plural."
+     ],
+     "id": "eg.noun.number.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The police ____ arrested the thief.",
+     "o": [
+      "has",
+      "have",
+      "is",
+      "was"
+     ],
+     "a": 1,
+     "steps": [
+      "“Police” is a plural noun."
+     ],
+     "id": "eg.noun.number.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) My trousers / (B) is torn / (C) at the knee. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Trousers” is plural: My trousers are torn."
+     ],
+     "keep": true,
+     "id": "eg.noun.number.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Measles / (B) is a contagious disease / (C) common in children. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Names of diseases like measles and mumps are singular. No error."
+     ],
+     "keep": true,
+     "id": "eg.noun.number.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He bought / (B) two sheeps / (C) at the fair. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Sheep” has the same form in the plural: two sheep."
+     ],
+     "keep": true,
+     "id": "eg.noun.number.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We saw a herd of ____ in the forest.",
+     "o": [
+      "deer",
+      "deers",
+      "deeres",
+      "a deer"
+     ],
+     "a": 0,
+     "steps": [
+      "“Deer” does not change in the plural."
+     ],
+     "id": "eg.noun.number.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The premise / (B) of the factory / (C) were sealed by the officials. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "For a building use “premises” (always plural); “premise” means an assumption."
+     ],
+     "keep": true,
+     "id": "eg.noun.number.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The outskirts of the city ____ quiet at night.",
+     "o": [
+      "is",
+      "are",
+      "was",
+      "has been"
+     ],
+     "a": 1,
+     "steps": [
+      "“Outskirts” is always plural."
+     ],
+     "id": "eg.noun.number.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Please accept my heartfelt ____.",
+     "o": [
+      "congratulations",
+      "congratulation",
+      "congratulation’s",
+      "congratulate"
+     ],
+     "a": 0,
+     "steps": [
+      "“Congratulations” is used in the plural."
+     ],
+     "id": "eg.noun.number.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Economics / (B) are a difficult / (C) subject for many students. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "As the name of a subject “economics” is singular: is a difficult subject."
+     ],
+     "keep": true,
+     "id": "eg.noun.number.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This ____ of transport is cheap and fast.",
+     "o": [
+      "means",
+      "mean",
+      "meanes",
+      "meaning"
+     ],
+     "a": 0,
+     "steps": [
+      "“Means” keeps its -s even in the singular."
+     ],
+     "id": "eg.noun.number.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Five ____ were parked on the runway.",
+     "o": [
+      "aircraft",
+      "aircrafts",
+      "aircraftes",
+      "aircraft’s"
+     ],
+     "a": 0,
+     "steps": [
+      "“Aircraft” is the same in singular and plural."
+     ],
+     "id": "eg.noun.number.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) A new series / (B) of stamps / (C) have been issued. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“A series” is singular: has been issued."
+     ],
+     "keep": true,
+     "id": "eg.noun.number.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The people / (B) of this village / (C) is very friendly. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“People” is plural: are very friendly."
+     ],
+     "keep": true,
+     "id": "eg.noun.number.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Omar received a ____ to appear in court.",
+     "o": [
+      "summons",
+      "summon",
+      "summonses",
+      "summoned"
+     ],
+     "a": 0,
+     "steps": [
+      "The noun is “summons” (singular), plural “summonses”; “summon” is the verb."
+     ],
+     "id": "eg.noun.number.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which noun is always plural?",
+     "o": [
+      "spectacles (glasses)",
+      "news",
+      "physics",
+      "information"
+     ],
+     "a": 0,
+     "steps": [
+      "Things in pairs such as spectacles are always plural; the others take singular verbs."
+     ],
+     "id": "eg.noun.number.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which noun takes a singular verb although it ends in -s?",
+     "o": [
+      "trousers",
+      "billiards",
+      "pliers",
+      "outskirts"
+     ],
+     "a": 1,
+     "steps": [
+      "Names of games like billiards are singular; the others are plural."
+     ],
+     "id": "eg.noun.number.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Where are / (B) my spectacle? / (C) I can’t read without them. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Spectacles” (glasses) is always plural."
+     ],
+     "keep": true,
+     "id": "eg.noun.number.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: His (belonging) were stolen at the station.",
+     "o": [
+      "belongings",
+      "belongs",
+      "belongingses",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“Belongings” (possessions) is always plural."
+     ],
+     "keep": true,
+     "id": "eg.noun.number.23"
+    }
+   ]
+  },
+  "eg.noun.collective": {
+   "concept": "eg.noun.collective",
+   "title": "Collective nouns",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The jury ____ divided in their opinions.",
+     "o": [
+      "were",
+      "was",
+      "is",
+      "has"
+     ],
+     "a": 0,
+     "steps": [
+      "The members hold different opinions (“their”), so the verb is plural."
+     ],
+     "id": "eg.noun.collective.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The committee ____ submitted its report.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "The committee acts as one body (“its”), so the verb is singular."
+     ],
+     "id": "eg.noun.collective.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The team ____ quarrelling among themselves about the captaincy.",
+     "o": [
+      "was",
+      "were",
+      "has",
+      "is"
+     ],
+     "a": 1,
+     "steps": [
+      "The members act separately (“among themselves”), so the verb is plural."
+     ],
+     "id": "eg.noun.collective.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The number of applicants ____ increased this year.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "“The number” is one figure → singular."
+     ],
+     "id": "eg.noun.collective.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A number of students ____ absent today.",
+     "o": [
+      "was",
+      "is",
+      "were",
+      "has"
+     ],
+     "a": 2,
+     "steps": [
+      "“A number of” = many → plural."
+     ],
+     "id": "eg.noun.collective.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The crew ____ taking up their positions.",
+     "o": [
+      "were",
+      "was",
+      "is",
+      "has"
+     ],
+     "a": 0,
+     "steps": [
+      "Each member takes up a position (“their”) → plural."
+     ],
+     "id": "eg.noun.collective.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The board of directors ____ approved its annual budget.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "The board acts as one unit (“its”) → singular."
+     ],
+     "id": "eg.noun.collective.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The orchestra ____ playing its final piece.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "a": 0,
+     "steps": [
+      "Acting as one unit (“its”) → singular."
+     ],
+     "id": "eg.noun.collective.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The family ____ quarrelling among themselves over the property.",
+     "o": [
+      "were",
+      "was",
+      "is",
+      "has"
+     ],
+     "a": 0,
+     "steps": [
+      "Members acting separately (“among themselves”) → plural."
+     ],
+     "id": "eg.noun.collective.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "The committee has elected their chairman.",
+      "The committee has elected its chairman.",
+      "The committee have elected its chairman.",
+      "The committee have elected it chairman."
+     ],
+     "a": 1,
+     "steps": [
+      "Singular verb and singular pronoun agree: the committee acts as one body."
+     ],
+     "id": "eg.noun.collective.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A ____ of lions rested under the tree.",
+     "o": [
+      "pride",
+      "pack",
+      "herd",
+      "swarm"
+     ],
+     "a": 0,
+     "steps": [
+      "A group of lions is a pride."
+     ],
+     "id": "eg.noun.collective.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A ____ of bees attacked the hikers.",
+     "o": [
+      "herd",
+      "swarm",
+      "flock",
+      "pride"
+     ],
+     "a": 1,
+     "steps": [
+      "A group of bees is a swarm."
+     ],
+     "id": "eg.noun.collective.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A ____ of ships sailed into the harbour.",
+     "o": [
+      "fleet",
+      "crew",
+      "gang",
+      "bunch"
+     ],
+     "a": 0,
+     "steps": [
+      "A group of ships is a fleet."
+     ],
+     "id": "eg.noun.collective.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A ____ of wolves howled at night.",
+     "o": [
+      "pack",
+      "pride",
+      "troupe",
+      "fleet"
+     ],
+     "a": 0,
+     "steps": [
+      "A group of wolves is a pack."
+     ],
+     "id": "eg.noun.collective.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Maya lost a ____ of keys at the station.",
+     "o": [
+      "bunch",
+      "flock",
+      "pack",
+      "flight"
+     ],
+     "a": 0,
+     "steps": [
+      "Keys come in a bunch."
+     ],
+     "id": "eg.noun.collective.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A ____ of cattle crossed the road.",
+     "o": [
+      "herd",
+      "flock",
+      "litter",
+      "swarm"
+     ],
+     "a": 0,
+     "steps": [
+      "A group of cattle is a herd."
+     ],
+     "id": "eg.noun.collective.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A ____ of thieves robbed the bank.",
+     "o": [
+      "gang",
+      "pride",
+      "troupe",
+      "bunch"
+     ],
+     "a": 0,
+     "steps": [
+      "A group of thieves (or criminals) is a gang."
+     ],
+     "id": "eg.noun.collective.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A ____ of fish swam past the boat.",
+     "o": [
+      "school",
+      "herd",
+      "pack",
+      "litter"
+     ],
+     "a": 0,
+     "steps": [
+      "A group of fish is a school (or shoal)."
+     ],
+     "id": "eg.noun.collective.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Our dog gave birth to a ____ of puppies.",
+     "o": [
+      "litter",
+      "herd",
+      "gang",
+      "fleet"
+     ],
+     "a": 0,
+     "steps": [
+      "Young animals born at one time form a litter."
+     ],
+     "id": "eg.noun.collective.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A ____ of experts reviewed the report.",
+     "o": [
+      "panel",
+      "herd",
+      "pack",
+      "swarm"
+     ],
+     "a": 0,
+     "steps": [
+      "A group of experts assembled to judge or advise is a panel."
+     ],
+     "id": "eg.noun.collective.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A ____ of dancers performed at the festival.",
+     "o": [
+      "troupe",
+      "flock",
+      "litter",
+      "fleet"
+     ],
+     "a": 0,
+     "steps": [
+      "A touring group of performers is a troupe."
+     ],
+     "id": "eg.noun.collective.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Lina climbed a steep ____ of stairs.",
+     "o": [
+      "flight",
+      "bunch",
+      "pack",
+      "herd"
+     ],
+     "a": 0,
+     "steps": [
+      "A set of stairs is a flight."
+     ],
+     "id": "eg.noun.collective.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which of these is NOT a collective noun?",
+     "o": [
+      "jury",
+      "fleet",
+      "crowd",
+      "courage"
+     ],
+     "a": 3,
+     "steps": [
+      "“Courage” is an abstract noun; the others name groups."
+     ],
+     "id": "eg.noun.collective.23"
+    }
+   ]
+  },
+  "eg.noun.compound": {
+   "concept": "eg.noun.compound",
+   "title": "Plurals of compound nouns",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “mother-in-law”.",
+     "o": [
+      "mother-in-laws",
+      "mothers-in-law",
+      "mothers-in-laws",
+      "mother-ins-law"
+     ],
+     "a": 1,
+     "steps": [
+      "Pluralise the head noun “mother”."
+     ],
+     "id": "eg.noun.compound.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “passer-by”.",
+     "o": [
+      "passer-bys",
+      "passers-by",
+      "passers-bys",
+      "passer-bies"
+     ],
+     "a": 1,
+     "steps": [
+      "The head is “passer”; “by” is an adverb."
+     ],
+     "id": "eg.noun.compound.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “commander-in-chief”.",
+     "o": [
+      "commander-in-chiefs",
+      "commanders-in-chief",
+      "commanders-in-chiefs",
+      "commander-ins-chief"
+     ],
+     "a": 1,
+     "steps": [
+      "Pluralise the head “commander”."
+     ],
+     "id": "eg.noun.compound.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “runner-up”.",
+     "o": [
+      "runner-ups",
+      "runners-up",
+      "runners-ups",
+      "runner-upes"
+     ],
+     "a": 1,
+     "steps": [
+      "Pluralise the noun “runner”; “up” is an adverb."
+     ],
+     "id": "eg.noun.compound.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “son-in-law”.",
+     "o": [
+      "son-in-laws",
+      "sons-in-law",
+      "sons-in-laws",
+      "son-ins-law"
+     ],
+     "a": 1,
+     "steps": [
+      "Pluralise the head “son”."
+     ],
+     "id": "eg.noun.compound.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “looker-on”.",
+     "o": [
+      "looker-ons",
+      "lookers-on",
+      "lookers-ons",
+      "lookeres-on"
+     ],
+     "a": 1,
+     "steps": [
+      "Pluralise the head “looker”."
+     ],
+     "id": "eg.noun.compound.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “woman doctor”.",
+     "o": [
+      "woman doctors",
+      "women doctors",
+      "women doctor",
+      "womans doctors"
+     ],
+     "a": 1,
+     "steps": [
+      "With man/woman + noun, both words become plural."
+     ],
+     "id": "eg.noun.compound.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “grown-up”.",
+     "o": [
+      "growns-up",
+      "grown-ups",
+      "growns-ups",
+      "grown-sup"
+     ],
+     "a": 1,
+     "steps": [
+      "No noun inside the compound, so add -s at the end."
+     ],
+     "id": "eg.noun.compound.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “forget-me-not”.",
+     "o": [
+      "forgets-me-not",
+      "forget-me-nots",
+      "forgets-me-nots",
+      "forget-mes-not"
+     ],
+     "a": 1,
+     "steps": [
+      "No head noun, so -s goes at the end."
+     ],
+     "id": "eg.noun.compound.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “toothbrush”.",
+     "o": [
+      "teethbrushes",
+      "toothbrushes",
+      "teethbrush",
+      "toothbrushs"
+     ],
+     "a": 1,
+     "steps": [
+      "A one-word compound pluralises at the end; -sh → -shes."
+     ],
+     "id": "eg.noun.compound.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “post office”.",
+     "o": [
+      "posts office",
+      "post offices",
+      "posts offices",
+      "post office’s"
+     ],
+     "a": 1,
+     "steps": [
+      "Noun + noun: pluralise the last noun."
+     ],
+     "id": "eg.noun.compound.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “editor-in-chief”.",
+     "o": [
+      "editor-in-chiefs",
+      "editors-in-chief",
+      "editors-in-chiefs",
+      "editor-ins-chief"
+     ],
+     "a": 1,
+     "steps": [
+      "Pluralise the head “editor”."
+     ],
+     "id": "eg.noun.compound.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “hanger-on”.",
+     "o": [
+      "hanger-ons",
+      "hangers-on",
+      "hangers-ons",
+      "hangeres-on"
+     ],
+     "a": 1,
+     "steps": [
+      "Pluralise the head “hanger”."
+     ],
+     "id": "eg.noun.compound.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “take-off”.",
+     "o": [
+      "takes-off",
+      "take-offs",
+      "takes-offs",
+      "take-offes"
+     ],
+     "a": 1,
+     "steps": [
+      "Verb + adverb compound with no noun: add -s at the end."
+     ],
+     "id": "eg.noun.compound.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “man-eater”.",
+     "o": [
+      "men-eaters",
+      "man-eaters",
+      "men-eater",
+      "mans-eater"
+     ],
+     "a": 1,
+     "steps": [
+      "The head is “eater”; “man” is what is eaten, so it does not change."
+     ],
+     "id": "eg.noun.compound.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “fisherman”.",
+     "o": [
+      "fishermans",
+      "fishermen",
+      "fishersmen",
+      "fishmen"
+     ],
+     "a": 1,
+     "steps": [
+      "-man → -men."
+     ],
+     "id": "eg.noun.compound.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct plural of “lady-in-waiting”.",
+     "o": [
+      "lady-in-waitings",
+      "ladies-in-waiting",
+      "ladies-in-waitings",
+      "ladys-in-waiting"
+     ],
+     "a": 1,
+     "steps": [
+      "Pluralise the head “lady” → ladies."
+     ],
+     "id": "eg.noun.compound.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Both his / (B) brother-in-laws / (C) live abroad. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Pluralise the head noun: brothers-in-law."
+     ],
+     "keep": true,
+     "id": "eg.noun.compound.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Several passer-bys / (B) stopped to help / (C) the injured cyclist. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "The plural is passers-by."
+     ],
+     "keep": true,
+     "id": "eg.noun.compound.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The two runners-up / (B) were given / (C) silver medals. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "“Runners-up” is the correct plural. No error."
+     ],
+     "keep": true,
+     "id": "eg.noun.compound.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Both her ____ attended the wedding.",
+     "o": [
+      "daughter-in-laws",
+      "daughters-in-law",
+      "daughters-in-laws",
+      "daughter-ins-law"
+     ],
+     "a": 1,
+     "steps": [
+      "Pluralise the head noun “daughter”."
+     ],
+     "id": "eg.noun.compound.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which plural is correct?",
+     "o": [
+      "man-of-wars",
+      "men-of-war",
+      "mans-of-war",
+      "men-of-wars"
+     ],
+     "a": 1,
+     "steps": [
+      "The head noun “man” changes to “men”."
+     ],
+     "id": "eg.noun.compound.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which plural is wrong?",
+     "o": [
+      "mothers-in-law",
+      "passers-by",
+      "grown-ups",
+      "commander-in-chiefs"
+     ],
+     "a": 3,
+     "steps": [
+      "It should be commanders-in-chief – the head noun takes the plural."
+     ],
+     "id": "eg.noun.compound.23"
+    }
+   ]
+  },
+  "eg.noun.poss": {
+   "concept": "eg.noun.poss",
+   "title": "The possessive case",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Choose the correct form for “the hostel belonging to the boys”.",
+     "o": [
+      "the boys’ hostel",
+      "the boy’s hostel",
+      "the boys’s hostel",
+      "the boyses hostel"
+     ],
+     "a": 0,
+     "steps": [
+      "A plural ending in -s takes only an apostrophe."
+     ],
+     "id": "eg.noun.poss.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct form for “the books belonging to the children”.",
+     "o": [
+      "the childrens’ books",
+      "the children’s books",
+      "the childrens books",
+      "the children’ books"
+     ],
+     "a": 1,
+     "steps": [
+      "“Children” does not end in -s, so add ’s."
+     ],
+     "id": "eg.noun.poss.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct form for “the car belonging to my brother-in-law”.",
+     "o": [
+      "my brother’s-in-law car",
+      "my brother-in-law’s car",
+      "my brothers-in-law’s car",
+      "my brother-in-laws’ car"
+     ],
+     "a": 1,
+     "steps": [
+      "In a compound noun the ’s goes on the last word."
+     ],
+     "id": "eg.noun.poss.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ken’s and Tom’s / (B) father is / (C) a pilot. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "They share one father (joint possession), so only the last name takes ’s: Ken and Tom’s father."
+     ],
+     "keep": true,
+     "id": "eg.noun.poss.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ mother is a teacher; the two girls are sisters.",
+     "o": [
+      "Maya and Priya’s",
+      "Maya’s and Priya’s",
+      "Maya’s and Priya",
+      "Maya and Priya"
+     ],
+     "a": 0,
+     "steps": [
+      "One shared mother = joint possession: ’s on the last name only."
+     ],
+     "id": "eg.noun.poss.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I found ____ bags – one each – in the hall.",
+     "o": [
+      "Leo’s and Ana’s",
+      "Leo and Ana’s",
+      "Leo’s and Ana",
+      "Leo and Ana"
+     ],
+     "a": 0,
+     "steps": [
+      "Separate possession: each name takes ’s."
+     ],
+     "id": "eg.noun.poss.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "He is a friend of mine.",
+      "He is a friend of me.",
+      "He is a my friend.",
+      "He is mine a friend."
+     ],
+     "a": 0,
+     "steps": [
+      "The double possessive uses “of” + possessive pronoun: a friend of mine."
+     ],
+     "id": "eg.noun.poss.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This is no fault of ____.",
+     "o": [
+      "yours",
+      "you",
+      "your",
+      "you’re"
+     ],
+     "a": 0,
+     "steps": [
+      "Double possessive: of + possessive pronoun."
+     ],
+     "id": "eg.noun.poss.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I bought this at / (B) Omar’s the grocer / (C) near the station. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "With nouns in apposition the ’s goes on the second noun: Omar the grocer’s."
+     ],
+     "keep": true,
+     "id": "eg.noun.poss.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The station is only a ____ throw from the hotel.",
+     "o": [
+      "stone’s",
+      "stones’",
+      "stone",
+      "stones"
+     ],
+     "a": 0,
+     "steps": [
+      "“A stone’s throw” is a fixed expression of distance."
+     ],
+     "id": "eg.noun.poss.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She has taken a ____ leave.",
+     "o": [
+      "week’s",
+      "weeks’",
+      "weeks",
+      "week"
+     ],
+     "a": 0,
+     "steps": [
+      "Time expressions take ’s: a week’s leave."
+     ],
+     "id": "eg.noun.poss.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He finished three ____ work in one day.",
+     "o": [
+      "days’",
+      "day’s",
+      "days",
+      "days’s"
+     ],
+     "a": 0,
+     "steps": [
+      "Plural time expression ending in -s: add only an apostrophe."
+     ],
+     "id": "eg.noun.poss.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: For ____ sake, stop shouting!",
+     "o": [
+      "heaven’s",
+      "heavens’",
+      "heaven",
+      "heavens"
+     ],
+     "a": 0,
+     "steps": [
+      "A fixed expression: for heaven’s sake."
+     ],
+     "id": "eg.noun.poss.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This is / (B) somebody’s else / (C) umbrella. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "With “else” the ’s goes after else: somebody else’s."
+     ],
+     "keep": true,
+     "id": "eg.noun.poss.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the phrase that correctly uses ’s with a measure of time.",
+     "o": [
+      "an hour’s delay",
+      "an hours’ delay",
+      "a hour’s delay",
+      "an hours delay"
+     ],
+     "a": 0,
+     "steps": [
+      "Singular time noun + ’s, and “an” before the vowel sound of “hour”."
+     ],
+     "id": "eg.noun.poss.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The children’s / (B) toys were / (C) scattered everywhere. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "“Children’s” is the right possessive of a plural not ending in -s. No error."
+     ],
+     "keep": true,
+     "id": "eg.noun.poss.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct form for “the room used by all the teachers”.",
+     "o": [
+      "the teachers’ room",
+      "the teacher’s room",
+      "the teachers’s room",
+      "the teacher’ room"
+     ],
+     "a": 0,
+     "steps": [
+      "Plural ending in -s → apostrophe only."
+     ],
+     "id": "eg.noun.poss.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The womens’ / (B) team won / (C) the final. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "“Women” does not end in -s: women’s team."
+     ],
+     "keep": true,
+     "id": "eg.noun.poss.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which shows separate possession?",
+     "o": [
+      "Tom and Ana’s house",
+      "Tom’s and Ana’s houses",
+      "Tom and Ana house",
+      "Tom’s and Ana house"
+     ],
+     "a": 1,
+     "steps": [
+      "’s on each name means each owns a separate house."
+     ],
+     "id": "eg.noun.poss.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This bag is ____.",
+     "o": [
+      "hers",
+      "her’s",
+      "hers’",
+      "her"
+     ],
+     "a": 0,
+     "steps": [
+      "Possessive pronouns never take an apostrophe."
+     ],
+     "id": "eg.noun.poss.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The company / (B) has increased / (C) it’s profits. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“It’s” means “it is”; the possessive is “its”."
+     ],
+     "keep": true,
+     "id": "eg.noun.poss.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The ____ decision surprised the players.",
+     "o": [
+      "captain’s",
+      "captains",
+      "captains’s",
+      "captain"
+     ],
+     "a": 0,
+     "steps": [
+      "One captain → singular + ’s."
+     ],
+     "id": "eg.noun.poss.22"
+    }
+   ]
+  },
+  "eg.noun.numtrap": {
+   "concept": "eg.noun.numtrap",
+   "title": "Number and gender traps",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken is a ____ boy.",
+     "o": [
+      "ten-year-old",
+      "ten-years-old",
+      "ten-years old",
+      "ten year olds"
+     ],
+     "a": 0,
+     "steps": [
+      "A hyphenated number + noun before a noun stays singular."
+     ],
+     "id": "eg.noun.numtrap.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She paid with a ____ note.",
+     "o": [
+      "five-dollar",
+      "five-dollars",
+      "five dollars’",
+      "five-dollar’s"
+     ],
+     "a": 0,
+     "steps": [
+      "Used as an adjective, the noun stays singular: a five-dollar note."
+     ],
+     "id": "eg.noun.numtrap.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I bought two ____ eggs.",
+     "o": [
+      "dozen",
+      "dozens",
+      "dozens of",
+      "dozen of"
+     ],
+     "a": 0,
+     "steps": [
+      "After a number “dozen” stays singular and takes no “of”."
+     ],
+     "id": "eg.noun.numtrap.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ of people gathered in the square.",
+     "o": [
+      "Hundreds",
+      "Hundred",
+      "Hundred’s",
+      "Hundreds’"
+     ],
+     "a": 0,
+     "steps": [
+      "Without a number before it: hundreds of."
+     ],
+     "id": "eg.noun.numtrap.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The city has a population of five ____.",
+     "o": [
+      "million",
+      "millions",
+      "millions of",
+      "million of"
+     ],
+     "a": 0,
+     "steps": [
+      "After a number “million” stays singular."
+     ],
+     "id": "eg.noun.numtrap.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We went on / (B) a three-days trip / (C) to the mountains. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Number + noun as an adjective stays singular: a three-day trip."
+     ],
+     "keep": true,
+     "id": "eg.noun.numtrap.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He stayed / (B) in a five-stars hotel / (C) in Rome. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Write “a five-star hotel”."
+     ],
+     "keep": true,
+     "id": "eg.noun.numtrap.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Her daughter / (B) is ten-year-old / (C) and loves music. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "As a complement after “is”, write “ten years old” (no hyphens, plural “years”)."
+     ],
+     "keep": true,
+     "id": "eg.noun.numtrap.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: It was a (ten-kilometres) walk.",
+     "o": [
+      "ten-kilometre",
+      "ten-kilometers",
+      "ten kilometres",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Hyphenated adjective: the noun stays singular."
+     ],
+     "keep": true,
+     "id": "eg.noun.numtrap.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A ____ committee was set up to study the plan.",
+     "o": [
+      "five-member",
+      "five-members",
+      "five members",
+      "five-member’s"
+     ],
+     "a": 0,
+     "steps": [
+      "Hyphenated number + singular noun before “committee”."
+     ],
+     "id": "eg.noun.numtrap.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He paid ____ for the watch.",
+     "o": [
+      "two hundred dollars",
+      "two hundreds dollars",
+      "two hundred dollar",
+      "two hundreds dollar"
+     ],
+     "a": 0,
+     "steps": [
+      "“Hundred” stays singular after a number; “dollars” is a plural noun here, not an adjective."
+     ],
+     "id": "eg.noun.numtrap.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She bought three ____ of shoes.",
+     "o": [
+      "pairs",
+      "pair",
+      "pair’s",
+      "pairs’"
+     ],
+     "a": 0,
+     "steps": [
+      "After a number, use the plural “pairs”."
+     ],
+     "id": "eg.noun.numtrap.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The match / (B) drew a crowd of / (C) two thousands people. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "After a number, “thousand” stays singular: two thousand people."
+     ],
+     "keep": true,
+     "id": "eg.noun.numtrap.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The bridge is ____ long.",
+     "o": [
+      "two hundred metres",
+      "two hundreds metres",
+      "two-hundred-metre",
+      "two hundred metre"
+     ],
+     "a": 0,
+     "steps": [
+      "As a complement the measure is plural (“metres”) with no hyphens."
+     ],
+     "id": "eg.noun.numtrap.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the feminine of “drake”.",
+     "o": [
+      "duck",
+      "drakess",
+      "hen",
+      "goose"
+     ],
+     "a": 0,
+     "steps": [
+      "drake – duck."
+     ],
+     "id": "eg.noun.numtrap.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the masculine of “goose”.",
+     "o": [
+      "gander",
+      "drake",
+      "cock",
+      "stag"
+     ],
+     "a": 0,
+     "steps": [
+      "gander – goose."
+     ],
+     "id": "eg.noun.numtrap.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the feminine of “fox”.",
+     "o": [
+      "vixen",
+      "foxess",
+      "doe",
+      "mare"
+     ],
+     "a": 0,
+     "steps": [
+      "fox – vixen."
+     ],
+     "id": "eg.noun.numtrap.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the feminine of “nephew”.",
+     "o": [
+      "niece",
+      "nephewess",
+      "cousin",
+      "aunt"
+     ],
+     "a": 0,
+     "steps": [
+      "nephew – niece."
+     ],
+     "id": "eg.noun.numtrap.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the feminine of “monk”.",
+     "o": [
+      "nun",
+      "monkess",
+      "abbess",
+      "priestess"
+     ],
+     "a": 0,
+     "steps": [
+      "monk – nun (an abbess is the head of a convent; abbot – abbess)."
+     ],
+     "id": "eg.noun.numtrap.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the masculine of “widow”.",
+     "o": [
+      "widower",
+      "widowman",
+      "bachelor",
+      "widowor"
+     ],
+     "a": 0,
+     "steps": [
+      "A rare case where the masculine is formed from the feminine: widow → widower."
+     ],
+     "id": "eg.noun.numtrap.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the feminine of “lion”.",
+     "o": [
+      "lioness",
+      "lionet",
+      "liones",
+      "lionelle"
+     ],
+     "a": 0,
+     "steps": [
+      "lion – lioness."
+     ],
+     "id": "eg.noun.numtrap.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which noun is of common gender?",
+     "o": [
+      "parent",
+      "father",
+      "queen",
+      "table"
+     ],
+     "a": 0,
+     "steps": [
+      "A parent can be male or female."
+     ],
+     "id": "eg.noun.numtrap.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which noun is of neuter gender?",
+     "o": [
+      "chair",
+      "cousin",
+      "aunt",
+      "king"
+     ],
+     "a": 0,
+     "steps": [
+      "A chair is neither male nor female."
+     ],
+     "id": "eg.noun.numtrap.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the feminine of “hero”.",
+     "o": [
+      "heroine",
+      "heroess",
+      "heroin",
+      "herone"
+     ],
+     "a": 0,
+     "steps": [
+      "hero – heroine (“heroin” is a drug)."
+     ],
+     "id": "eg.noun.numtrap.24"
+    }
+   ]
+  }
+ }
+}

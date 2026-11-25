@@ -1,0 +1,2977 @@
+{
+ "chapter": "egrammar/9",
+ "title": "Tenses: Present",
+ "concepts": {
+  "eg.tense.simplepres": {
+   "concept": "eg.tense.simplepres",
+   "title": "Simple present: habits, facts, timetables, headlines",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Water ____ at 100 °C at sea level.",
+     "o": [
+      "boils",
+      "is boiling",
+      "has boiled",
+      "boiled"
+     ],
+     "a": 0,
+     "steps": [
+      "A scientific fact or general truth takes the simple present."
+     ],
+     "id": "eg.tense.simplepres.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: My brother ____ to the gym every morning.",
+     "o": [
+      "goes",
+      "go",
+      "has gone",
+      "had gone"
+     ],
+     "a": 0,
+     "steps": [
+      "“Every morning” is a habit → simple present; “brother” is third person singular → goes."
+     ],
+     "id": "eg.tense.simplepres.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She does not / (B) likes spicy food / (C) at all. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After does/does not the main verb is the base form: “does not like”."
+     ],
+     "keep": true,
+     "id": "eg.tense.simplepres.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The earth / (B) is moving / (C) round the sun. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A universal truth takes the simple present: “The earth moves round the sun.”"
+     ],
+     "keep": true,
+     "id": "eg.tense.simplepres.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The train to Lyon ____ at 6.15 tomorrow morning.",
+     "o": [
+      "leaves",
+      "left",
+      "has left",
+      "had left"
+     ],
+     "a": 0,
+     "steps": [
+      "A timetabled future event is expressed with the simple present."
+     ],
+     "id": "eg.tense.simplepres.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the usual newspaper headline form:",
+     "o": [
+      "Minister visits flood zone",
+      "Minister visited flood zone",
+      "Minister has been visiting flood zone",
+      "Minister had visited flood zone"
+     ],
+     "a": 0,
+     "steps": [
+      "Headlines report recent events in the simple present to make them vivid."
+     ],
+     "id": "eg.tense.simplepres.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Each of the students (have) a library card.",
+     "o": [
+      "has",
+      "having",
+      "are having",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“Each” is singular, so the simple present takes -s: “has”."
+     ],
+     "keep": true,
+     "id": "eg.tense.simplepres.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Neither Omar / (B) nor his sisters / (C) speaks French. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "With neither … nor the verb agrees with the nearer subject, “sisters” (plural) → “speak”."
+     ],
+     "keep": true,
+     "id": "eg.tense.simplepres.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ your father work on Saturdays?",
+     "o": [
+      "Does",
+      "Do",
+      "Is",
+      "Has"
+     ],
+     "a": 0,
+     "steps": [
+      "Simple present question with he/she/it uses does + base form (“work”)."
+     ],
+     "id": "eg.tense.simplepres.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Lina (doesn’t has) a car.",
+     "o": [
+      "doesn’t have",
+      "don’t have",
+      "doesn’t having",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "After doesn’t use the base form “have”; “Lina” needs does, not do."
+     ],
+     "keep": true,
+     "id": "eg.tense.simplepres.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which is the correct he/she/it form of “watch”?",
+     "o": [
+      "watches",
+      "watchs",
+      "watchies",
+      "watchez"
+     ],
+     "a": 0,
+     "steps": [
+      "Verbs ending in -ch add -es."
+     ],
+     "id": "eg.tense.simplepres.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which is the correct he/she/it form of “fly”?",
+     "o": [
+      "flies",
+      "flys",
+      "flyes",
+      "flyies"
+     ],
+     "a": 0,
+     "steps": [
+      "Consonant + y → change y to i and add -es."
+     ],
+     "id": "eg.tense.simplepres.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: First you ____ the lid, then you pour in the water.",
+     "o": [
+      "remove",
+      "removed",
+      "had removed",
+      "were removing"
+     ],
+     "a": 0,
+     "steps": [
+      "Instructions use the simple present, matching “pour”."
+     ],
+     "id": "eg.tense.simplepres.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the tense: “Ken teaches maths at a school in Oslo.”",
+     "o": [
+      "Simple present",
+      "Present continuous",
+      "Present perfect",
+      "Simple past"
+     ],
+     "a": 0,
+     "steps": [
+      "“teaches” = V1 + -es: a permanent situation in the simple present."
+     ],
+     "id": "eg.tense.simplepres.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Priya / (B) always is reaching / (C) the office before nine. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A habit with “always” takes the simple present, and “always” goes before the main verb: “always reaches”."
+     ],
+     "keep": true,
+     "id": "eg.tense.simplepres.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence:",
+     "o": [
+      "He doesn’t know the answer.",
+      "He don’t know the answer.",
+      "He doesn’t knows the answer.",
+      "He not knows the answer."
+     ],
+     "a": 0,
+     "steps": [
+      "He → does not + base form “know”."
+     ],
+     "id": "eg.tense.simplepres.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The sun ____ in the east.",
+     "o": [
+      "rises",
+      "rise",
+      "is rising",
+      "rose"
+     ],
+     "a": 0,
+     "steps": [
+      "A permanent fact of nature → simple present, third person singular."
+     ],
+     "id": "eg.tense.simplepres.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks: The museum ____ at 10 a.m. and ____ at 5 p.m. every day.",
+     "o": [
+      "opens … closes",
+      "open … close",
+      "is opening … is closing",
+      "opened … closes"
+     ],
+     "a": 0,
+     "steps": [
+      "A fixed daily schedule → simple present; “museum” is singular."
+     ],
+     "id": "eg.tense.simplepres.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The news / (B) are / (C) very encouraging today. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“News” is an uncountable singular noun → “is”."
+     ],
+     "keep": true,
+     "id": "eg.tense.simplepres.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Tom (go not) to the cinema very often.",
+     "o": [
+      "does not go",
+      "do not go",
+      "not goes",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Simple present negative for he/she/it: does not + V1."
+     ],
+     "keep": true,
+     "id": "eg.tense.simplepres.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: My parents ____ in a small flat near the market.",
+     "o": [
+      "live",
+      "lives",
+      "living",
+      "is living"
+     ],
+     "a": 0,
+     "steps": [
+      "Plural subject “parents” → base form without -s."
+     ],
+     "id": "eg.tense.simplepres.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence uses the simple present for a fixed future timetable?",
+     "o": [
+      "The flight lands at 9.40 tomorrow.",
+      "She lands a new job every year.",
+      "Planes land on runways.",
+      "The bird lands softly on the branch."
+     ],
+     "a": 0,
+     "steps": [
+      "“tomorrow” + a scheduled time shows timetabled future; the others are habits or general facts."
+     ],
+     "id": "eg.tense.simplepres.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Every morning / (B) Leo and his sister / (C) walks to school. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Two subjects joined by “and” are plural → “walk”."
+     ],
+     "keep": true,
+     "id": "eg.tense.simplepres.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ana rarely ____ coffee after six.",
+     "o": [
+      "drinks",
+      "drink",
+      "is drinking",
+      "drunk"
+     ],
+     "a": 0,
+     "steps": [
+      "Frequency adverb “rarely” → habit → simple present with -s."
+     ],
+     "id": "eg.tense.simplepres.24"
+    }
+   ]
+  },
+  "eg.tense.futclause": {
+   "concept": "eg.tense.futclause",
+   "title": "Present tense in time and condition clauses",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I will call you / (B) as soon as I will reach / (C) the airport. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After “as soon as” use the present for the future: “as soon as I reach”."
+     ],
+     "keep": true,
+     "id": "eg.tense.futclause.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Wait here until I ____ back.",
+     "o": [
+      "come",
+      "will come",
+      "came",
+      "would come"
+     ],
+     "a": 0,
+     "steps": [
+      "“until” introduces a time clause → simple present, not will."
+     ],
+     "id": "eg.tense.futclause.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If it ____ tomorrow, the match will be cancelled.",
+     "o": [
+      "rains",
+      "will rain",
+      "rained",
+      "would rain"
+     ],
+     "a": 0,
+     "steps": [
+      "First conditional: if + simple present, main clause will + V1."
+     ],
+     "id": "eg.tense.futclause.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: We will start the meeting when the manager (will arrive).",
+     "o": [
+      "arrives",
+      "arrived",
+      "would arrive",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A future time clause after “when” takes the simple present."
+     ],
+     "keep": true,
+     "id": "eg.tense.futclause.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence:",
+     "o": [
+      "I wonder if she will agree to the plan.",
+      "I will be happy if she will agree to the plan.",
+      "Call me when you will be free.",
+      "Unless he will hurry, he will miss the bus."
+     ],
+     "a": 0,
+     "steps": [
+      "After “wonder” the if-clause is a noun clause (object), so “will” is correct; the others are condition/time clauses."
+     ],
+     "id": "eg.tense.futclause.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Unless you / (B) will work harder, / (C) you will fail. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Unless” = if not; condition clauses take the present: “Unless you work harder”."
+     ],
+     "keep": true,
+     "id": "eg.tense.futclause.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Take an umbrella in case it ____.",
+     "o": [
+      "rains",
+      "will rain",
+      "would rain",
+      "is raining"
+     ],
+     "a": 0,
+     "steps": [
+      "“in case” clauses take the present for a future possibility."
+     ],
+     "id": "eg.tense.futclause.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: By the time you ____ this letter, I will have left the city.",
+     "o": [
+      "read",
+      "will read",
+      "would read",
+      "will have read"
+     ],
+     "a": 0,
+     "steps": [
+      "“By the time” introduces a time clause → simple present."
+     ],
+     "id": "eg.tense.futclause.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Once you (will have finished) the test, hand in your paper.",
+     "o": [
+      "have finished",
+      "had finished",
+      "would finish",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A time clause may use the present perfect for a completed future action, never will have."
+     ],
+     "keep": true,
+     "id": "eg.tense.futclause.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The children will play / (B) outside after / (C) the rain will stop. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“after” + simple present: “after the rain stops”."
+     ],
+     "keep": true,
+     "id": "eg.tense.futclause.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I’ll lend you the book provided you ____ it back by Friday.",
+     "o": [
+      "give",
+      "will give",
+      "gave",
+      "would give"
+     ],
+     "a": 0,
+     "steps": [
+      "“provided (that)” is a condition → present tense."
+     ],
+     "id": "eg.tense.futclause.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She will / (B) not leave the office / (C) before she finishes the report. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "“before she finishes” correctly uses the present in a future time clause – no error."
+     ],
+     "keep": true,
+     "id": "eg.tense.futclause.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: As long as you ____ honest with me, I will help you.",
+     "o": [
+      "are",
+      "will be",
+      "were",
+      "would be"
+     ],
+     "a": 0,
+     "steps": [
+      "“As long as” = on condition that → present tense."
+     ],
+     "id": "eg.tense.futclause.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: If he (will come), tell him to wait.",
+     "o": [
+      "comes",
+      "came",
+      "would come",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A condition about the future → if + simple present."
+     ],
+     "keep": true,
+     "id": "eg.tense.futclause.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is correct?",
+     "o": [
+      "I’ll text you when the parcel arrives.",
+      "I’ll text you when the parcel will arrive.",
+      "I text you when the parcel will arrive.",
+      "I’ll text you when the parcel arrived."
+     ],
+     "a": 0,
+     "steps": [
+      "Main clause: will + V1; time clause after “when”: simple present."
+     ],
+     "id": "eg.tense.futclause.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We can’t leave until the rain ____.",
+     "o": [
+      "stops",
+      "will stop",
+      "stopped",
+      "would stop"
+     ],
+     "a": 0,
+     "steps": [
+      "“until” + simple present for a future time."
+     ],
+     "id": "eg.tense.futclause.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) If you / (B) will heat ice, / (C) it melts. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Zero conditional (a general truth): present in both clauses – “If you heat ice”."
+     ],
+     "keep": true,
+     "id": "eg.tense.futclause.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken will phone us the moment he ____ any news.",
+     "o": [
+      "gets",
+      "will get",
+      "got",
+      "would get"
+     ],
+     "a": 0,
+     "steps": [
+      "“the moment” works like “as soon as” → simple present."
+     ],
+     "id": "eg.tense.futclause.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I will not sign / (B) the contract until / (C) my lawyer will read it. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“until” + present: “until my lawyer reads (has read) it”."
+     ],
+     "keep": true,
+     "id": "eg.tense.futclause.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ana will be very tired when she ____ from the trip.",
+     "o": [
+      "returns",
+      "will return",
+      "returned",
+      "would return"
+     ],
+     "a": 0,
+     "steps": [
+      "A future time clause with “when” → simple present."
+     ],
+     "id": "eg.tense.futclause.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "In which sentence is “will” after “if” correct?",
+     "o": [
+      "If you will wait here a moment, I’ll fetch the doctor.",
+      "If it will rain, we will stay in.",
+      "If she will come late, we will start without her.",
+      "If the price will rise, we will buy less."
+     ],
+     "a": 0,
+     "steps": [
+      "“If you will …” here is a polite request meaning “if you are willing”; the others are plain conditions and need the present."
+     ],
+     "id": "eg.tense.futclause.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Before you / (B) will cross the road, / (C) look both ways. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“before” + simple present: “Before you cross the road”."
+     ],
+     "keep": true,
+     "id": "eg.tense.futclause.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I will give her the message as soon as I ____ her.",
+     "o": [
+      "see",
+      "will see",
+      "saw",
+      "would see"
+     ],
+     "a": 0,
+     "steps": [
+      "“as soon as” + simple present for the future."
+     ],
+     "id": "eg.tense.futclause.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Nobody knows when the new results ____ announced.",
+     "o": [
+      "will be",
+      "is",
+      "were",
+      "have been being"
+     ],
+     "a": 0,
+     "steps": [
+      "“when … announced” is the object of “knows” (a noun clause), so the future “will be” is correct here."
+     ],
+     "id": "eg.tense.futclause.24"
+    }
+   ]
+  },
+  "eg.tense.prescont": {
+   "concept": "eg.tense.prescont",
+   "title": "Present continuous: now, temporary, planned future",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Listen! Someone ____ at the door.",
+     "o": [
+      "is knocking",
+      "knocks",
+      "knocked",
+      "has knocked"
+     ],
+     "a": 0,
+     "steps": [
+      "“Listen!” signals an action happening at this moment → present continuous."
+     ],
+     "id": "eg.tense.prescont.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Please be quiet; the baby ____.",
+     "o": [
+      "is sleeping",
+      "sleeps",
+      "slept",
+      "has slept"
+     ],
+     "a": 0,
+     "steps": [
+      "The request “be quiet” shows the action is in progress now."
+     ],
+     "id": "eg.tense.prescont.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Look! The bus / (B) comes / (C) down the hill. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Look!” → action in progress: “is coming”."
+     ],
+     "keep": true,
+     "id": "eg.tense.prescont.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ with my cousin this week because my flat is being painted.",
+     "o": [
+      "am staying",
+      "stay",
+      "had stayed",
+      "was staying"
+     ],
+     "a": 0,
+     "steps": [
+      "A temporary present situation (“this week”) → present continuous."
+     ],
+     "id": "eg.tense.prescont.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We ____ dinner with Omar tomorrow evening; it’s all arranged.",
+     "o": [
+      "are having",
+      "have",
+      "had",
+      "have had"
+     ],
+     "a": 0,
+     "steps": [
+      "A fixed personal arrangement in the near future → present continuous."
+     ],
+     "id": "eg.tense.prescont.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He (is always losing) his keys – it drives me mad!",
+     "o": [
+      "always lose",
+      "has always loses",
+      "always lost",
+      "No improvement"
+     ],
+     "a": 3,
+     "steps": [
+      "always + present continuous expresses an annoying repeated habit; the sentence is correct."
+     ],
+     "keep": true,
+     "id": "eg.tense.prescont.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct -ing form of “lie” (tell an untruth):",
+     "o": [
+      "lying",
+      "lieing",
+      "liing",
+      "lyeing"
+     ],
+     "a": 0,
+     "steps": [
+      "-ie changes to -y before -ing."
+     ],
+     "id": "eg.tense.prescont.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct -ing form of “run”:",
+     "o": [
+      "running",
+      "runing",
+      "runeing",
+      "runnning"
+     ],
+     "a": 0,
+     "steps": [
+      "One short stressed vowel + one consonant → double the consonant."
+     ],
+     "id": "eg.tense.prescont.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct -ing form of “write”:",
+     "o": [
+      "writing",
+      "writeing",
+      "writting",
+      "wrighting"
+     ],
+     "a": 0,
+     "steps": [
+      "Drop the silent -e; the t is not doubled because the vowel is long."
+     ],
+     "id": "eg.tense.prescont.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The world’s population / (B) grows / (C) rapidly at present. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“at present” + a developing situation → “is growing”."
+     ],
+     "keep": true,
+     "id": "eg.tense.prescont.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Maya can’t come to the phone right now; she ____ a shower.",
+     "o": [
+      "is taking",
+      "takes",
+      "took",
+      "has taken"
+     ],
+     "a": 0,
+     "steps": [
+      "“right now” → present continuous."
+     ],
+     "id": "eg.tense.prescont.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) At the moment / (B) Leo writes / (C) an email to his manager. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“At the moment” → “Leo is writing”."
+     ],
+     "keep": true,
+     "id": "eg.tense.prescont.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the tense: “They are building a new bridge over the river.”",
+     "o": [
+      "Present continuous",
+      "Simple present",
+      "Present perfect continuous",
+      "Past continuous"
+     ],
+     "a": 0,
+     "steps": [
+      "are + V-ing = present continuous."
+     ],
+     "id": "eg.tense.prescont.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Why ____ you ____ a coat? It’s really warm today.",
+     "o": [
+      "are … wearing",
+      "do … wears",
+      "did … wore",
+      "have … wear"
+     ],
+     "a": 0,
+     "steps": [
+      "The question is about what the person is wearing now → present continuous."
+     ],
+     "id": "eg.tense.prescont.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Sara (works) at a café at the moment until she finds a better job.",
+     "o": [
+      "is working",
+      "worked",
+      "has work",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“at the moment” and “until she finds a better job” show a temporary situation → present continuous."
+     ],
+     "keep": true,
+     "id": "eg.tense.prescont.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The climate ____ warmer every decade.",
+     "o": [
+      "is getting",
+      "get",
+      "got",
+      "have got"
+     ],
+     "a": 0,
+     "steps": [
+      "A gradually changing situation → present continuous."
+     ],
+     "id": "eg.tense.prescont.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence:",
+     "o": [
+      "I am seeing the dentist at four today.",
+      "I seeing the dentist at four today.",
+      "I am see the dentist at four today.",
+      "I sees the dentist at four today."
+     ],
+     "a": 0,
+     "steps": [
+      "A fixed appointment → am + V-ing; “see” = meet/visit is dynamic, so -ing is fine."
+     ],
+     "id": "eg.tense.prescont.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ken and Lina / (B) is preparing / (C) for their exams now. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Plural subject → “are preparing”."
+     ],
+     "keep": true,
+     "id": "eg.tense.prescont.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: “What ____ you ____?” “I’m reading a novel by a new author.”",
+     "o": [
+      "are … doing",
+      "do … do",
+      "did … do",
+      "have … done"
+     ],
+     "a": 0,
+     "steps": [
+      "The answer “I’m reading” shows the question is about now."
+     ],
+     "id": "eg.tense.prescont.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Don’t disturb her; / (B) she is talk / (C) to a client. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Present continuous = is + V-ing: “is talking”."
+     ],
+     "keep": true,
+     "id": "eg.tense.prescont.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Prices ____ again this month.",
+     "o": [
+      "are going up",
+      "goes up",
+      "is going up",
+      "has go up"
+     ],
+     "a": 0,
+     "steps": [
+      "A current trend (“this month”) with a plural subject → “are going up”."
+     ],
+     "id": "eg.tense.prescont.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence uses the present continuous for a fixed future arrangement?",
+     "o": [
+      "We are flying to Cairo on Monday.",
+      "We are flying over the sea now.",
+      "Look, the birds are flying south.",
+      "She is always flying into a temper."
+     ],
+     "a": 0,
+     "steps": [
+      "“on Monday” shows a planned future arrangement; the others describe now or an annoying habit."
+     ],
+     "id": "eg.tense.prescont.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Omar is / (B) constantly interrupt / (C) his teacher in class. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "is + constantly + V-ing: “constantly interrupting”."
+     ],
+     "keep": true,
+     "id": "eg.tense.prescont.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct -ing form of “begin”:",
+     "o": [
+      "beginning",
+      "begining",
+      "beginnig",
+      "begineing"
+     ],
+     "a": 0,
+     "steps": [
+      "The stress is on the last syllable (be-GIN), so the final n is doubled."
+     ],
+     "id": "eg.tense.prescont.24"
+    }
+   ]
+  },
+  "eg.tense.stative": {
+   "concept": "eg.tense.stative",
+   "title": "Stative verbs: no -ing for states",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I am knowing / (B) the answer / (C) to this question. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "“know” is stative → “I know”."
+     ],
+     "keep": true,
+     "id": "eg.tense.stative.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This box ____ old letters and photographs.",
+     "o": [
+      "contains",
+      "is containing",
+      "are containing",
+      "contain"
+     ],
+     "a": 0,
+     "steps": [
+      "“contain” is stative; singular subject → contains."
+     ],
+     "id": "eg.tense.stative.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She ____ a new car – it’s a red one.",
+     "o": [
+      "has",
+      "is having",
+      "are having",
+      "have"
+     ],
+     "a": 0,
+     "steps": [
+      "“have” meaning own/possess is stative."
+     ],
+     "id": "eg.tense.stative.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We ____ lunch at the moment; can I call you back?",
+     "o": [
+      "are having",
+      "have",
+      "has",
+      "had"
+     ],
+     "a": 0,
+     "steps": [
+      "“have lunch” = eat, a dynamic meaning, and “at the moment” → continuous."
+     ],
+     "id": "eg.tense.stative.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: I (am understanding) what you mean now.",
+     "o": [
+      "understand",
+      "was understanding",
+      "am understand",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“understand” is a stative mental verb → simple present."
+     ],
+     "keep": true,
+     "id": "eg.tense.stative.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This book / (B) is belonging / (C) to the library. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“belong” is stative → “belongs”."
+     ],
+     "keep": true,
+     "id": "eg.tense.stative.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: “What ____ you ____ of the new manager?” “She seems very capable.”",
+     "o": [
+      "do … think",
+      "are … thinking",
+      "did … thought",
+      "have … think"
+     ],
+     "a": 0,
+     "steps": [
+      "“think of/about” asking for an opinion is stative → do you think."
+     ],
+     "id": "eg.tense.stative.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Quiet, please – I ____ about what to say in my speech.",
+     "o": [
+      "am thinking",
+      "think",
+      "thinks",
+      "thought"
+     ],
+     "a": 0,
+     "steps": [
+      "“think about” = consider, a mental activity in progress → continuous is correct."
+     ],
+     "id": "eg.tense.stative.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The soup / (B) is tasting / (C) too salty. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“taste” describing a quality is stative → “tastes”."
+     ],
+     "keep": true,
+     "id": "eg.tense.stative.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Look – the chef ____ the sauce to check the salt.",
+     "o": [
+      "is tasting",
+      "taste",
+      "tasting",
+      "are tasting"
+     ],
+     "a": 0,
+     "steps": [
+      "Here “taste” is a deliberate action (dynamic) happening now."
+     ],
+     "id": "eg.tense.stative.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence:",
+     "o": [
+      "He seems tired today.",
+      "He is seeming tired today.",
+      "He seem tired today.",
+      "He seeming tired today."
+     ],
+     "a": 0,
+     "steps": [
+      "“seem” is stative → simple present with -s."
+     ],
+     "id": "eg.tense.stative.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) How much / (B) is this jacket costing / (C) in the sale? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“cost” is stative → “does this jacket cost”."
+     ],
+     "keep": true,
+     "id": "eg.tense.stative.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ Sara tonight – we’re going to a concert.",
+     "o": [
+      "am seeing",
+      "see",
+      "sees",
+      "seen"
+     ],
+     "a": 0,
+     "steps": [
+      "“see” = meet is dynamic; a fixed plan → present continuous."
+     ],
+     "id": "eg.tense.stative.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I can ____ a strange noise from the engine.",
+     "o": [
+      "hear",
+      "am hearing",
+      "hears",
+      "hearing"
+     ],
+     "a": 0,
+     "steps": [
+      "After a modal use the base form; “hear” (perception) is stative anyway."
+     ],
+     "id": "eg.tense.stative.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) You are / (B) being very rude / (C) to the waiter tonight. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "“be” + -ing is correct for temporary behaviour – no error."
+     ],
+     "keep": true,
+     "id": "eg.tense.stative.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Ana (is preferring) tea to coffee.",
+     "o": [
+      "prefers",
+      "prefer",
+      "preferring",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“prefer” is stative → “prefers”."
+     ],
+     "keep": true,
+     "id": "eg.tense.stative.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which of these verbs is normally stative?",
+     "o": [
+      "belong",
+      "run",
+      "write",
+      "build"
+     ],
+     "a": 0,
+     "steps": [
+      "“belong” describes a state of possession; the others are actions."
+     ],
+     "id": "eg.tense.stative.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "In which sentence is the verb used in a dynamic (action) sense?",
+     "o": [
+      "The doctor is weighing the baby.",
+      "The baby weighs four kilos.",
+      "This bag weighs a lot.",
+      "The parcel weighs two kilos."
+     ],
+     "a": 0,
+     "steps": [
+      "“weigh” = put on a scale is an action, so -ing is fine."
+     ],
+     "id": "eg.tense.stative.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Most students / (B) are wanting / (C) a longer break. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“want” is stative → “want”."
+     ],
+     "keep": true,
+     "id": "eg.tense.stative.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This flower ____ lovely.",
+     "o": [
+      "smells",
+      "is smelling",
+      "smell",
+      "are smelling"
+     ],
+     "a": 0,
+     "steps": [
+      "“smell” describing a quality is stative."
+     ],
+     "id": "eg.tense.stative.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo has / (B) been knowing Ken / (C) since childhood. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Stative “know” takes the present perfect simple: “has known”."
+     ],
+     "keep": true,
+     "id": "eg.tense.stative.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Whether we go out ____ on the weather.",
+     "o": [
+      "depends",
+      "is depending",
+      "depend",
+      "are depending"
+     ],
+     "a": 0,
+     "steps": [
+      "“depend” is stative; a whether-clause subject is singular."
+     ],
+     "id": "eg.tense.stative.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is correct?",
+     "o": [
+      "I believe you are right.",
+      "I am believing you are right.",
+      "I am believe you are right.",
+      "I believing you are right."
+     ],
+     "a": 0,
+     "steps": [
+      "“believe” is a stative mental verb."
+     ],
+     "id": "eg.tense.stative.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Tom / (B) is owning / (C) two shops in the market. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“own” is stative → “owns”."
+     ],
+     "keep": true,
+     "id": "eg.tense.stative.24"
+    }
+   ]
+  },
+  "eg.tense.presperf": {
+   "concept": "eg.tense.presperf",
+   "title": "Present perfect: experience, result, unfinished time",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: I (have seen) that film last week.",
+     "o": [
+      "saw",
+      "had seen",
+      "was seeing",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“last week” is a finished past time → simple past."
+     ],
+     "keep": true,
+     "id": "eg.tense.presperf.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ never ____ a kangaroo.",
+     "o": [
+      "have … seen",
+      "had … see",
+      "did … saw",
+      "am … seeing"
+     ],
+     "a": 0,
+     "steps": [
+      "Life experience with “never” → present perfect."
+     ],
+     "id": "eg.tense.presperf.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Have you ____ finished your homework? That was quick!",
+     "o": [
+      "already",
+      "yet",
+      "ago",
+      "since"
+     ],
+     "a": 0,
+     "steps": [
+      "“already” before the main verb shows surprise that something happened sooner than expected; “yet” goes at the end."
+     ],
+     "id": "eg.tense.presperf.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She hasn’t replied to my email ____.",
+     "o": [
+      "yet",
+      "already",
+      "ago",
+      "since"
+     ],
+     "a": 0,
+     "steps": [
+      "“yet” is used at the end of negatives and questions in the present perfect."
+     ],
+     "id": "eg.tense.presperf.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This is the first time / (B) I visit / (C) this museum. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“This is the first time …” takes the present perfect: “I have visited”."
+     ],
+     "keep": true,
+     "id": "eg.tense.presperf.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It is the best meal I ____.",
+     "o": [
+      "have ever eaten",
+      "ever eat",
+      "had ever eaten",
+      "am ever eating"
+     ],
+     "a": 0,
+     "steps": [
+      "Superlative + ever (up to now) → present perfect."
+     ],
+     "id": "eg.tense.presperf.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: When (have you arrived) in Paris?",
+     "o": [
+      "did you arrive",
+      "had you arrived",
+      "you arrived",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“When?” asks for a definite past time → simple past."
+     ],
+     "keep": true,
+     "id": "eg.tense.presperf.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Maya isn’t here; she ____ to the bank.",
+     "o": [
+      "has gone",
+      "has been",
+      "have gone",
+      "had been"
+     ],
+     "a": 0,
+     "steps": [
+      "“has gone” = she went and is still there; “has been” would mean she has returned."
+     ],
+     "id": "eg.tense.presperf.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: “Where have you ____?” “At the dentist. I’m back now.”",
+     "o": [
+      "been",
+      "gone",
+      "go",
+      "went"
+     ],
+     "a": 0,
+     "steps": [
+      "The person has come back → “been”."
+     ],
+     "id": "eg.tense.presperf.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Tom / (B) has finished / (C) the report just now. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“just now” means a moment ago (a finished time) → “finished”."
+     ],
+     "keep": true,
+     "id": "eg.tense.presperf.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We ____ three tests so far this term.",
+     "o": [
+      "have had",
+      "had",
+      "have",
+      "are having"
+     ],
+     "a": 0,
+     "steps": [
+      "“so far this term” is an unfinished period → present perfect."
+     ],
+     "id": "eg.tense.presperf.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Lina ____ in an accident and is now in hospital.",
+     "o": [
+      "has been injured",
+      "has injured",
+      "is injuring",
+      "had injured"
+     ],
+     "a": 0,
+     "steps": [
+      "A past event with a present result; passive because Lina receives the action."
+     ],
+     "id": "eg.tense.presperf.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ken / (B) has lost / (C) his wallet in 2019. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“in 2019” is a definite past time → “lost”."
+     ],
+     "keep": true,
+     "id": "eg.tense.presperf.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence:",
+     "o": [
+      "I have lived here since 2018.",
+      "I have lived here in 2018.",
+      "I have lived here since five years.",
+      "I live here since 2018."
+     ],
+     "a": 0,
+     "steps": [
+      "A situation from 2018 till now → present perfect + since + point of time."
+     ],
+     "id": "eg.tense.presperf.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "“I’ve lost my key, so I can’t get in.” The present perfect here shows …",
+     "o": [
+      "a past action with a present result",
+      "a habit",
+      "a future plan",
+      "an action in progress"
+     ],
+     "a": 0,
+     "steps": [
+      "Losing the key happened before, and its result (can’t get in) is now."
+     ],
+     "id": "eg.tense.presperf.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: How many cups of coffee ____ you ____ today?",
+     "o": [
+      "have … drunk",
+      "did … drank",
+      "are … drunk",
+      "had … drunk"
+     ],
+     "a": 0,
+     "steps": [
+      "“today” is still going on → present perfect, have + V3."
+     ],
+     "id": "eg.tense.presperf.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I didn’t / (B) see him / (C) since Monday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "An action from Monday up to now with “since” → “I haven’t seen him”."
+     ],
+     "keep": true,
+     "id": "eg.tense.presperf.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He (has gone) to Japan twice.",
+     "o": [
+      "has been",
+      "have been",
+      "had gone",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "For experience (visits that ended), use “been”; “gone” means he is still there, which can’t happen twice."
+     ],
+     "keep": true,
+     "id": "eg.tense.presperf.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ my keys. Can you help me look for them?",
+     "o": [
+      "have lost",
+      "had lost",
+      "am losing",
+      "have losing"
+     ],
+     "a": 0,
+     "steps": [
+      "A past action with a result now (the keys are missing) → present perfect."
+     ],
+     "id": "eg.tense.presperf.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The guests / (B) have arrived / (C) two hours ago. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“ago” marks a finished time → “arrived”."
+     ],
+     "keep": true,
+     "id": "eg.tense.presperf.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Up to now, we ____ any complaints about the new system.",
+     "o": [
+      "haven’t received",
+      "didn’t receive",
+      "don’t receive",
+      "hadn’t received"
+     ],
+     "a": 0,
+     "steps": [
+      "“Up to now” → present perfect."
+     ],
+     "id": "eg.tense.presperf.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which time expression can NOT go with the present perfect?",
+     "o": [
+      "last Sunday",
+      "so far",
+      "recently",
+      "this year"
+     ],
+     "a": 0,
+     "steps": [
+      "“last Sunday” is a definite finished time; it needs the simple past."
+     ],
+     "id": "eg.tense.presperf.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Omar has / (B) just wrote / (C) a letter to the bank. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "has + past participle: “has just written”."
+     ],
+     "keep": true,
+     "id": "eg.tense.presperf.23"
+    }
+   ]
+  },
+  "eg.tense.ppc": {
+   "concept": "eg.tense.ppc",
+   "title": "Present perfect continuous: duration up to now",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She is waiting / (B) for the bus / (C) for forty minutes. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Duration up to now (“for forty minutes”) → “has been waiting”."
+     ],
+     "keep": true,
+     "id": "eg.tense.ppc.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: They ____ football since two o’clock.",
+     "o": [
+      "have been playing",
+      "are playing",
+      "play",
+      "were playing"
+     ],
+     "a": 0,
+     "steps": [
+      "“since two o’clock” + an ongoing activity → present perfect continuous."
+     ],
+     "id": "eg.tense.ppc.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You’re out of breath. ____ you ____?",
+     "o": [
+      "Have … been running",
+      "Do … run",
+      "Had … been running",
+      "Were … run"
+     ],
+     "a": 0,
+     "steps": [
+      "A recent activity with a visible present result → present perfect continuous."
+     ],
+     "id": "eg.tense.ppc.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ this book for a week, but I haven’t finished it yet.",
+     "o": [
+      "have been reading",
+      "am reading",
+      "read",
+      "was reading"
+     ],
+     "a": 0,
+     "steps": [
+      "An unfinished activity lasting “for a week” up to now."
+     ],
+     "id": "eg.tense.ppc.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Priya ____ five emails this morning.",
+     "o": [
+      "has written",
+      "has been writing",
+      "is writing",
+      "writes"
+     ],
+     "a": 0,
+     "steps": [
+      "A number of completed items (“five emails”) → present perfect simple, not continuous."
+     ],
+     "id": "eg.tense.ppc.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: How long ____ you ____ for this company?",
+     "o": [
+      "have … been working",
+      "are … working",
+      "do … work",
+      "were … work"
+     ],
+     "a": 0,
+     "steps": [
+      "“How long” about a situation still going on → present perfect continuous."
+     ],
+     "id": "eg.tense.ppc.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: It (is raining) since early morning.",
+     "o": [
+      "has been raining",
+      "was raining",
+      "rains",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“since early morning” + still raining → present perfect continuous."
+     ],
+     "keep": true,
+     "id": "eg.tense.ppc.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo has been / (B) knowing / (C) Ana for ten years. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“know” is stative → “Leo has known Ana”."
+     ],
+     "keep": true,
+     "id": "eg.tense.ppc.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We have been / (B) living in this / (C) town since 2012. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "have been + living + since + point of time – correct."
+     ],
+     "keep": true,
+     "id": "eg.tense.ppc.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The children are tired because they ____ all afternoon.",
+     "o": [
+      "have been swimming",
+      "are swimming",
+      "swim",
+      "had been swimming"
+     ],
+     "a": 0,
+     "steps": [
+      "Present tiredness caused by an activity lasting up to now."
+     ],
+     "id": "eg.tense.ppc.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the tense: “Ken has been studying since dawn.”",
+     "o": [
+      "Present perfect continuous",
+      "Present perfect",
+      "Past perfect continuous",
+      "Present continuous"
+     ],
+     "a": 0,
+     "steps": [
+      "has been + V-ing = present perfect continuous."
+     ],
+     "id": "eg.tense.ppc.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Omar (has been owning) this shop since 2005.",
+     "o": [
+      "has owned",
+      "owns",
+      "is owning",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“own” is stative, so use the present perfect simple with since."
+     ],
+     "keep": true,
+     "id": "eg.tense.ppc.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She ____ for a new job for months, and she still hasn’t found one.",
+     "o": [
+      "has been looking",
+      "looks",
+      "is looking",
+      "looked"
+     ],
+     "a": 0,
+     "steps": [
+      "An activity lasting “for months” up to now."
+     ],
+     "id": "eg.tense.ppc.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) How long / (B) are you learning / (C) the piano? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“How long” → “have you been learning”."
+     ],
+     "keep": true,
+     "id": "eg.tense.ppc.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ in the garden. That’s why my shoes are muddy.",
+     "o": [
+      "have been working",
+      "am working",
+      "work",
+      "had been working"
+     ],
+     "a": 0,
+     "steps": [
+      "A recent activity explains a present result (muddy shoes)."
+     ],
+     "id": "eg.tense.ppc.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence:",
+     "o": [
+      "Sara has been teaching here for six years.",
+      "Sara is teaching here for six years.",
+      "Sara teaches here since six years.",
+      "Sara has been teaching here since six years."
+     ],
+     "a": 0,
+     "steps": [
+      "Duration up to now → has been + V-ing; a period (“six years”) takes “for”."
+     ],
+     "id": "eg.tense.ppc.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The phone ____ for ages. Why doesn’t anybody answer it?",
+     "o": [
+      "has been ringing",
+      "rings",
+      "rang",
+      "had rung"
+     ],
+     "a": 0,
+     "steps": [
+      "Still ringing now after a long time → present perfect continuous."
+     ],
+     "id": "eg.tense.ppc.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Lina / (B) have been waiting / (C) for her results since June. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Singular subject “Lina” → “has been waiting”."
+     ],
+     "keep": true,
+     "id": "eg.tense.ppc.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ three chapters so far.",
+     "o": [
+      "have read",
+      "have been reading",
+      "am reading",
+      "read"
+     ],
+     "a": 0,
+     "steps": [
+      "A completed amount (“three chapters”) → present perfect simple."
+     ],
+     "id": "eg.tense.ppc.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Tom (works) in the garden since lunch and is exhausted.",
+     "o": [
+      "has been working",
+      "is working",
+      "had worked",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“since lunch” up to now → present perfect continuous."
+     ],
+     "keep": true,
+     "id": "eg.tense.ppc.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Prices ____ steadily over the last six months.",
+     "o": [
+      "have been rising",
+      "are rising",
+      "rise",
+      "had been rising"
+     ],
+     "a": 0,
+     "steps": [
+      "“over the last six months” is a period up to now."
+     ],
+     "id": "eg.tense.ppc.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct form: They ____ (wait) since noon.",
+     "o": [
+      "have been waiting",
+      "have been wait",
+      "has been waiting",
+      "are been waiting"
+     ],
+     "a": 0,
+     "steps": [
+      "they + have been + V-ing."
+     ],
+     "id": "eg.tense.ppc.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I have been trying / (B) to call you / (C) since an hour. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“an hour” is a period → “for an hour”."
+     ],
+     "keep": true,
+     "id": "eg.tense.ppc.23"
+    }
+   ]
+  },
+  "eg.tense.sincefor": {
+   "concept": "eg.tense.sincefor",
+   "title": "Since vs for (and ago, from)",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I have lived here ____ 2015.",
+     "o": [
+      "since",
+      "for",
+      "from",
+      "ago"
+     ],
+     "a": 0,
+     "steps": [
+      "2015 is a point in time → since."
+     ],
+     "id": "eg.tense.sincefor.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She has been ill ____ three days.",
+     "o": [
+      "for",
+      "since",
+      "from",
+      "ago"
+     ],
+     "a": 0,
+     "steps": [
+      "“three days” is a period → for."
+     ],
+     "id": "eg.tense.sincefor.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He has worked / (B) in this bank / (C) since ten years. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“ten years” is a period → “for ten years”."
+     ],
+     "keep": true,
+     "id": "eg.tense.sincefor.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We moved to Rome two years ____.",
+     "o": [
+      "ago",
+      "since",
+      "for",
+      "from"
+     ],
+     "a": 0,
+     "steps": [
+      "A period counted back from now with the simple past → ago."
+     ],
+     "id": "eg.tense.sincefor.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) They are married / (B) for / (C) twenty years. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Duration up to now needs the present perfect: “They have been married”."
+     ],
+     "keep": true,
+     "id": "eg.tense.sincefor.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It has been five years ____ I last saw Maya.",
+     "o": [
+      "since",
+      "for",
+      "from",
+      "when"
+     ],
+     "a": 0,
+     "steps": [
+      "It has been + period + since + simple past."
+     ],
+     "id": "eg.tense.sincefor.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I have known Ken ____ we were at school.",
+     "o": [
+      "since",
+      "for",
+      "from",
+      "during"
+     ],
+     "a": 0,
+     "steps": [
+      "A clause naming the starting point (“we were at school”) → since."
+     ],
+     "id": "eg.tense.sincefor.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: I have been waiting (since) half an hour.",
+     "o": [
+      "for",
+      "from",
+      "ago",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“half an hour” is a period → for."
+     ],
+     "keep": true,
+     "id": "eg.tense.sincefor.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I have been / (B) waiting here / (C) from nine o’clock. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Starting point with the present perfect → “since nine o’clock”."
+     ],
+     "keep": true,
+     "id": "eg.tense.sincefor.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The shop is open ____ 9 a.m. to 6 p.m.",
+     "o": [
+      "from",
+      "since",
+      "for",
+      "ago"
+     ],
+     "a": 0,
+     "steps": [
+      "“from … to” gives start and end points."
+     ],
+     "id": "eg.tense.sincefor.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Lina hasn’t eaten anything ____ breakfast.",
+     "o": [
+      "since",
+      "for",
+      "from",
+      "ago"
+     ],
+     "a": 0,
+     "steps": [
+      "“breakfast” marks a point in time → since."
+     ],
+     "id": "eg.tense.sincefor.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We have had this car ____ ages.",
+     "o": [
+      "for",
+      "since",
+      "from",
+      "ago"
+     ],
+     "a": 0,
+     "steps": [
+      "“ages” is a (long) period → for."
+     ],
+     "id": "eg.tense.sincefor.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Omar has known / (B) his best friend / (C) since he has been five. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "A since-clause takes the simple past: “since he was five”."
+     ],
+     "keep": true,
+     "id": "eg.tense.sincefor.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence:",
+     "o": [
+      "I haven’t seen her since last July.",
+      "I haven’t seen her for last July.",
+      "I didn’t see her since last July.",
+      "I don’t see her since last July."
+     ],
+     "a": 0,
+     "steps": [
+      "“last July” is a point → since, with the present perfect in the main clause."
+     ],
+     "id": "eg.tense.sincefor.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He ____ in Berlin since he finished university.",
+     "o": [
+      "has lived",
+      "lives",
+      "lived",
+      "is living"
+     ],
+     "a": 0,
+     "steps": [
+      "Main clause with since → present perfect."
+     ],
+     "id": "eg.tense.sincefor.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "“I last saw Ana ten years ago.” = “I haven’t seen Ana ____ ten years.”",
+     "o": [
+      "for",
+      "since",
+      "from",
+      "ago"
+     ],
+     "a": 0,
+     "steps": [
+      "“ten years” is a period → for."
+     ],
+     "id": "eg.tense.sincefor.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: It is three months since I (have met) her.",
+     "o": [
+      "met",
+      "meet",
+      "had met",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "It is + period + since + simple past."
+     ],
+     "keep": true,
+     "id": "eg.tense.sincefor.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Tom has been / (B) working on the project / (C) since the last two weeks. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“the last two weeks” is a period → “for the last two weeks”."
+     ],
+     "keep": true,
+     "id": "eg.tense.sincefor.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Sara has been a teacher ____ a long time.",
+     "o": [
+      "for",
+      "since",
+      "from",
+      "ago"
+     ],
+     "a": 0,
+     "steps": [
+      "“a long time” is a period → for."
+     ],
+     "id": "eg.tense.sincefor.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which expression takes “since”?",
+     "o": [
+      "Tuesday",
+      "a week",
+      "two hours",
+      "ages"
+     ],
+     "a": 0,
+     "steps": [
+      "Tuesday is a point in time."
+     ],
+     "id": "eg.tense.sincefor.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which expression takes “for”?",
+     "o": [
+      "a fortnight",
+      "Christmas",
+      "2019",
+      "yesterday"
+     ],
+     "a": 0,
+     "steps": [
+      "A fortnight is a period (two weeks)."
+     ],
+     "id": "eg.tense.sincefor.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo has been in the army ____ he was eighteen.",
+     "o": [
+      "since",
+      "for",
+      "from",
+      "ago"
+     ],
+     "a": 0,
+     "steps": [
+      "“he was eighteen” names the starting point."
+     ],
+     "id": "eg.tense.sincefor.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The workers / (B) have been on strike / (C) since a month. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“a month” is a period → “for a month”."
+     ],
+     "keep": true,
+     "id": "eg.tense.sincefor.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ana is living / (B) in Toronto / (C) since she got married. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "A situation from a past point until now → “Ana has been living / has lived”."
+     ],
+     "keep": true,
+     "id": "eg.tense.sincefor.24"
+    }
+   ]
+  },
+  "eg.tense.presmix": {
+   "concept": "eg.tense.presmix",
+   "title": "Choosing the right present tense",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blanks: Ken ____ in a bank, but this month he ____ at the branch in Madrid.",
+     "o": [
+      "works … is working",
+      "is working … works",
+      "has worked … works",
+      "work … is working"
+     ],
+     "a": 0,
+     "steps": [
+      "Permanent job → simple present; temporary arrangement “this month” → present continuous."
+     ],
+     "id": "eg.tense.presmix.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ana is living / (B) in Toronto / (C) ever since her wedding. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "“ever since her wedding” = from a past point till now → “has been living”."
+     ],
+     "keep": true,
+     "id": "eg.tense.presmix.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Look! The river ____ its banks.",
+     "o": [
+      "is overflowing",
+      "overflows",
+      "overflow",
+      "overflowed"
+     ],
+     "a": 0,
+     "steps": [
+      "“Look!” → happening now."
+     ],
+     "id": "eg.tense.presmix.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She ____ already ____ the tickets, so we can go straight in.",
+     "o": [
+      "has … bought",
+      "is … buying",
+      "does … buy",
+      "had … buy"
+     ],
+     "a": 0,
+     "steps": [
+      "“already” + a present result → present perfect."
+     ],
+     "id": "eg.tense.presmix.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Every day he (is going) for a walk after dinner.",
+     "o": [
+      "goes",
+      "has gone",
+      "go",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“Every day” is a habit → simple present."
+     ],
+     "keep": true,
+     "id": "eg.tense.presmix.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ you for ages! Where have you been?",
+     "o": [
+      "haven’t seen",
+      "don’t see",
+      "am not seeing",
+      "not seen"
+     ],
+     "a": 0,
+     "steps": [
+      "“for ages” up to now → present perfect."
+     ],
+     "id": "eg.tense.presmix.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Oil / (B) is floating / (C) on water. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A general scientific fact → “floats”."
+     ],
+     "keep": true,
+     "id": "eg.tense.presmix.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Name the tense: “The guests have been arriving since six.”",
+     "o": [
+      "Present perfect continuous",
+      "Present continuous",
+      "Present perfect",
+      "Past perfect continuous"
+     ],
+     "a": 0,
+     "steps": [
+      "have been + V-ing."
+     ],
+     "id": "eg.tense.presmix.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: “Why are you so tired?” “I ____ for my exams all night.”",
+     "o": [
+      "have been studying",
+      "study",
+      "am studying",
+      "have studying"
+     ],
+     "a": 0,
+     "steps": [
+      "An activity that has just stopped and explains the present tiredness."
+     ],
+     "id": "eg.tense.presmix.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He / (B) is going / (C) to church every Sunday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“every Sunday” is a habit → “goes”."
+     ],
+     "keep": true,
+     "id": "eg.tense.presmix.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ what you mean.",
+     "o": [
+      "see",
+      "am seeing",
+      "have been seeing",
+      "sees"
+     ],
+     "a": 0,
+     "steps": [
+      "“see” = understand is stative → simple present."
+     ],
+     "id": "eg.tense.presmix.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This is the third time you ____ late this week.",
+     "o": [
+      "have been",
+      "are",
+      "were",
+      "had been"
+     ],
+     "a": 0,
+     "steps": [
+      "“This is the … time” → present perfect."
+     ],
+     "id": "eg.tense.presmix.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Maya (has been knowing) the answer all along.",
+     "o": [
+      "has known",
+      "knows",
+      "is knowing",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Stative “know” + “all along” (up to now) → present perfect simple."
+     ],
+     "keep": true,
+     "id": "eg.tense.presmix.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) When I will retire, / (B) I will / (C) travel the world. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "A future time clause takes the present: “When I retire”."
+     ],
+     "keep": true,
+     "id": "eg.tense.presmix.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Sara ____ her keys again! She’s always doing that.",
+     "o": [
+      "has lost",
+      "loses",
+      "is losing",
+      "lose"
+     ],
+     "a": 0,
+     "steps": [
+      "A just-completed event with a present result (keys missing now) → present perfect."
+     ],
+     "id": "eg.tense.presmix.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence:",
+     "o": [
+      "He has been playing tennis since he was six.",
+      "He is playing tennis since he was six.",
+      "He plays tennis since he was six.",
+      "He has been playing tennis since he has been six."
+     ],
+     "a": 0,
+     "steps": [
+      "Main clause: present perfect continuous; since-clause: simple past."
+     ],
+     "id": "eg.tense.presmix.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Our team ____ every match so far this season.",
+     "o": [
+      "has won",
+      "wins",
+      "is winning",
+      "win"
+     ],
+     "a": 0,
+     "steps": [
+      "“so far this season” → present perfect."
+     ],
+     "id": "eg.tense.presmix.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Hurry up! Everyone ____ for you.",
+     "o": [
+      "is waiting",
+      "waits",
+      "are waiting",
+      "wait"
+     ],
+     "a": 0,
+     "steps": [
+      "Happening now; “everyone” is singular → is waiting."
+     ],
+     "id": "eg.tense.presmix.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The baby / (B) has been sleeping / (C) for three hours now. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Duration up to now with for → present perfect continuous – no error."
+     ],
+     "keep": true,
+     "id": "eg.tense.presmix.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: I (don’t see) Omar since last summer.",
+     "o": [
+      "haven’t seen",
+      "didn’t see",
+      "am not seeing",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“since last summer” → present perfect."
+     ],
+     "keep": true,
+     "id": "eg.tense.presmix.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The manager ____ the staff a short talk every Monday.",
+     "o": [
+      "gives",
+      "is giving",
+      "has given",
+      "give"
+     ],
+     "a": 0,
+     "steps": [
+      "“every Monday” → habit → simple present."
+     ],
+     "id": "eg.tense.presmix.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: “Where’s Leo?” “He ____ to the library. He’ll be back soon.”",
+     "o": [
+      "has gone",
+      "has been",
+      "goes",
+      "had gone"
+     ],
+     "a": 0,
+     "steps": [
+      "He is there now (not back) → “has gone”."
+     ],
+     "id": "eg.tense.presmix.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I have / (B) already wrote / (C) the letter. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "have + past participle: “already written”."
+     ],
+     "keep": true,
+     "id": "eg.tense.presmix.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The bus to the airport ____ every twenty minutes.",
+     "o": [
+      "runs",
+      "is running",
+      "has run",
+      "run"
+     ],
+     "a": 0,
+     "steps": [
+      "A regular timetable → simple present, singular subject."
+     ],
+     "id": "eg.tense.presmix.24"
+    }
+   ]
+  }
+ }
+}

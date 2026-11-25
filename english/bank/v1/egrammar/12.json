@@ -1,0 +1,3267 @@
+{
+ "chapter": "egrammar/12",
+ "title": "Subject-Verb Agreement",
+ "concepts": {
+  "eg.sva.basic": {
+   "concept": "eg.sva.basic",
+   "title": "Basic agreement, compound subjects and intervening phrases",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The list of items ____ on the desk.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject is “list” (singular); “of items” is only a phrase."
+     ],
+     "id": "eg.sva.basic.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The quality of the apples / (B) were not / (C) good this season. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The subject is “quality” (singular) → “was not”."
+     ],
+     "keep": true,
+     "id": "eg.sva.basic.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The captain, along with his players, ____ arrived.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "“Along with …” adds information; the verb agrees with “captain”."
+     ],
+     "id": "eg.sva.basic.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The teacher, as well as her students, / (B) were / (C) present at the function. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“As well as” does not make the subject plural → “was”."
+     ],
+     "keep": true,
+     "id": "eg.sva.basic.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Maya, together with her friends, ____ going to the concert.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Together with her friends” is extra; Maya → is."
+     ],
+     "id": "eg.sva.basic.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The minister, accompanied by his aides, ____ the hospital now.",
+     "o": [
+      "is visiting",
+      "are visiting",
+      "have visited",
+      "were visiting"
+     ],
+     "a": 0,
+     "steps": [
+      "“Accompanied by …” is extra; the minister → is visiting."
+     ],
+     "id": "eg.sva.basic.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Tom and Lina ____ cousins.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "Two subjects joined by and → plural."
+     ],
+     "id": "eg.sva.basic.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Bread and butter ____ my usual breakfast.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "Two nouns forming one dish/idea → singular."
+     ],
+     "id": "eg.sva.basic.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The secretary and treasurer ____ been arrested.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "One article (“The”) before both titles → one person holding two posts → singular."
+     ],
+     "id": "eg.sva.basic.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The secretary and the treasurer ____ attending the meeting.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has"
+     ],
+     "a": 0,
+     "steps": [
+      "The article is repeated → two different people → plural."
+     ],
+     "id": "eg.sva.basic.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Every boy and every girl / (B) were given / (C) a prize. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Every … and every …” → singular: “was given”."
+     ],
+     "keep": true,
+     "id": "eg.sva.basic.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The cost of these books / (B) have / (C) gone up sharply. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The subject is “cost” (singular) → “has gone up”."
+     ],
+     "keep": true,
+     "id": "eg.sva.basic.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The pictures on the wall (looks) old.",
+     "o": [
+      "look",
+      "is looking",
+      "has looked",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject is “pictures” (plural); “on the wall” is a phrase → look."
+     ],
+     "keep": true,
+     "id": "eg.sva.basic.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A bouquet of roses ____ on the table.",
+     "o": [
+      "lies",
+      "lie",
+      "are lying",
+      "have lain"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject is “bouquet” (singular)."
+     ],
+     "id": "eg.sva.basic.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) My brother, in addition to my parents, / (B) are / (C) coming to the wedding. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“In addition to …” is extra; “My brother” → “is”."
+     ],
+     "keep": true,
+     "id": "eg.sva.basic.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Slow and steady ____ the race.",
+     "o": [
+      "wins",
+      "win",
+      "are winning",
+      "have won"
+     ],
+     "a": 0,
+     "steps": [
+      "A proverb naming one idea → singular."
+     ],
+     "id": "eg.sva.basic.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The students in the back row / (B) was / (C) talking loudly. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The subject is “students” (plural) → “were”."
+     ],
+     "keep": true,
+     "id": "eg.sva.basic.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo, like his sisters, ____ fond of music.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Like his sisters” is extra; Leo → is."
+     ],
+     "id": "eg.sva.basic.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) One of my friends / (B) live / (C) in Toronto. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The subject is “One” (singular) → “lives”."
+     ],
+     "keep": true,
+     "id": "eg.sva.basic.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The furniture in these rooms ____ new.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "Furniture is uncountable → singular."
+     ],
+     "id": "eg.sva.basic.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The behaviour of the players / (B) was / (C) excellent throughout the match. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "The subject is “behaviour” (singular) → was; correct."
+     ],
+     "keep": true,
+     "id": "eg.sva.basic.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The manager, rather than the workers, ____ to blame.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "a": 0,
+     "steps": [
+      "“Rather than the workers” is extra; the manager → is."
+     ],
+     "id": "eg.sva.basic.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence (agreement with the true subject):",
+     "o": [
+      "The colour of the walls is pale blue.",
+      "The colour of the walls are pale blue.",
+      "The colour of the walls were pale blue.",
+      "The colour of the walls have been pale blue."
+     ],
+     "a": 0,
+     "steps": [
+      "The subject is “colour”, not “walls”."
+     ],
+     "id": "eg.sva.basic.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Advice from experts ____ always useful.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "Advice is uncountable → singular."
+     ],
+     "id": "eg.sva.basic.24"
+    }
+   ]
+  },
+  "eg.sva.either": {
+   "concept": "eg.sva.either",
+   "title": "Either … or, neither … nor, not only … but also",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Either the manager or his assistants ____ responsible.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "The nearer subject “assistants” is plural."
+     ],
+     "id": "eg.sva.either.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Neither the students nor the teacher ____ aware of the change.",
+     "o": [
+      "was",
+      "were",
+      "are",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "The nearer subject “teacher” is singular."
+     ],
+     "id": "eg.sva.either.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Either you or he / (B) are / (C) to blame. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The nearer subject is “he” → “is”."
+     ],
+     "keep": true,
+     "id": "eg.sva.either.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Not only the players but also the coach ____ disappointed.",
+     "o": [
+      "was",
+      "were",
+      "are",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "The nearer subject “coach” is singular."
+     ],
+     "id": "eg.sva.either.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Neither he nor I ____ ready.",
+     "o": [
+      "am",
+      "is",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "The nearer subject is “I” → am."
+     ],
+     "id": "eg.sva.either.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Neither the doors / (B) nor the window / (C) were locked. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "The nearer subject “window” is singular → “was locked”."
+     ],
+     "keep": true,
+     "id": "eg.sva.either.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Either of the two roads ____ to the station.",
+     "o": [
+      "leads",
+      "lead",
+      "are leading",
+      "have led"
+     ],
+     "a": 0,
+     "steps": [
+      "“Either of + plural noun” → singular verb."
+     ],
+     "id": "eg.sva.either.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Neither of the candidates ____ suitable.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Neither of + plural noun” → singular verb."
+     ],
+     "id": "eg.sva.either.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Tea or coffee ____ served after dinner.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "Two singular subjects joined by or → singular."
+     ],
+     "id": "eg.sva.either.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Not only Sara / (B) but also her brothers / (C) is coming. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "The nearer subject “brothers” is plural → “are coming”."
+     ],
+     "keep": true,
+     "id": "eg.sva.either.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Either Ana or her parents (is) going to collect the parcel.",
+     "o": [
+      "are",
+      "was",
+      "has",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The nearer subject “parents” → are."
+     ],
+     "keep": true,
+     "id": "eg.sva.either.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Neither the price nor the colours ____ me.",
+     "o": [
+      "suit",
+      "suits",
+      "is suiting",
+      "has suited"
+     ],
+     "a": 0,
+     "steps": [
+      "The nearer subject “colours” is plural → suit."
+     ],
+     "id": "eg.sva.either.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Either my sister / (B) or my brother / (C) are bringing the cake. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Both are singular → “is bringing”."
+     ],
+     "keep": true,
+     "id": "eg.sva.either.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Either you or I ____ wrong.",
+     "o": [
+      "am",
+      "are",
+      "is",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "The nearer subject is “I” → am."
+     ],
+     "id": "eg.sva.either.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Neither Omar nor Ken ____ the answer.",
+     "o": [
+      "knows",
+      "know",
+      "are knowing",
+      "have known"
+     ],
+     "a": 0,
+     "steps": [
+      "Two singular subjects joined by nor → singular."
+     ],
+     "id": "eg.sva.either.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Neither of the two answers / (B) are / (C) correct. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Neither of …” → singular: “is”."
+     ],
+     "keep": true,
+     "id": "eg.sva.either.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence (either … or):",
+     "o": [
+      "Either the bus or the trains are late.",
+      "Either the bus or the trains is late.",
+      "Either the bus or the trains was late.",
+      "Either the bus or the trains has been late."
+     ],
+     "a": 0,
+     "steps": [
+      "The nearer subject “trains” is plural."
+     ],
+     "id": "eg.sva.either.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Neither the teacher nor the students ____ happy with the result.",
+     "o": [
+      "were",
+      "was",
+      "is",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "The nearer subject “students” is plural."
+     ],
+     "id": "eg.sva.either.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Not only the house / (B) but also the garden / (C) need repairs. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "The nearer subject “garden” is singular → “needs”."
+     ],
+     "keep": true,
+     "id": "eg.sva.either.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Either Priya or Tom ____ to speak first.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "Two singular subjects joined by or → singular."
+     ],
+     "id": "eg.sva.either.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Neither the manager nor his staff members (was) present at the meeting.",
+     "o": [
+      "were",
+      "is",
+      "has been",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The nearer subject “staff members” is plural → were."
+     ],
+     "keep": true,
+     "id": "eg.sva.either.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “Neither the boys nor the girl …”, the verb agrees with:",
+     "o": [
+      "the girl (the nearer subject)",
+      "the boys (the first subject)",
+      "both subjects together",
+      "neither subject"
+     ],
+     "a": 0,
+     "steps": [
+      "Principle of proximity."
+     ],
+     "id": "eg.sva.either.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Neither the coach / (B) nor the players / (C) have arrived yet. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "The nearer subject “players” is plural → have; correct."
+     ],
+     "keep": true,
+     "id": "eg.sva.either.23"
+    }
+   ]
+  },
+  "eg.sva.each": {
+   "concept": "eg.sva.each",
+   "title": "Each, every, many a, more than one and indefinite pronouns",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Each of the students ____ a laptop.",
+     "o": [
+      "has",
+      "have",
+      "are having",
+      "were having"
+     ],
+     "a": 0,
+     "steps": [
+      "“Each of + plural noun” → singular verb."
+     ],
+     "id": "eg.sva.each.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Every one of the windows / (B) were broken / (C) in the storm. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Every one” is singular → “was broken”."
+     ],
+     "keep": true,
+     "id": "eg.sva.each.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Many a student ____ failed this test.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "“Many a” + singular noun → singular verb."
+     ],
+     "id": "eg.sva.each.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Many a man / (B) have / (C) tried and failed. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Many a man” → singular: “has tried”."
+     ],
+     "keep": true,
+     "id": "eg.sva.each.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Everybody ____ to be happy.",
+     "o": [
+      "wants",
+      "want",
+      "are wanting",
+      "have wanted"
+     ],
+     "a": 0,
+     "steps": [
+      "Everybody is singular."
+     ],
+     "id": "eg.sva.each.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: More than one passenger ____ injured in the accident.",
+     "o": [
+      "was",
+      "were",
+      "are",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“More than one” + singular noun → singular verb."
+     ],
+     "id": "eg.sva.each.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Each boy and each girl / (B) have / (C) a locker. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Each … and each …” → singular: “has”."
+     ],
+     "keep": true,
+     "id": "eg.sva.each.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Nobody in the team ____ the rules.",
+     "o": [
+      "knows",
+      "know",
+      "are knowing",
+      "have known"
+     ],
+     "a": 0,
+     "steps": [
+      "Nobody is singular."
+     ],
+     "id": "eg.sva.each.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Each of the players / (B) have signed / (C) the contract. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Each of …” → singular: “has signed”."
+     ],
+     "keep": true,
+     "id": "eg.sva.each.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Every child in the village (go) to school.",
+     "o": [
+      "goes",
+      "are going",
+      "have gone",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Every + singular noun → singular verb."
+     ],
+     "keep": true,
+     "id": "eg.sva.each.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Someone ____ left an umbrella in the hall.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "Someone is singular."
+     ],
+     "id": "eg.sva.each.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Either of these dresses ____ you.",
+     "o": [
+      "suits",
+      "suit",
+      "are suiting",
+      "have suited"
+     ],
+     "a": 0,
+     "steps": [
+      "“Either of …” → singular verb."
+     ],
+     "id": "eg.sva.each.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Everyone in the two classes ____ invited.",
+     "o": [
+      "was",
+      "were",
+      "are",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "Everyone is singular; “in the two classes” is a phrase."
+     ],
+     "id": "eg.sva.each.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The students each ____ a different project.",
+     "o": [
+      "have",
+      "has",
+      "is having",
+      "was having"
+     ],
+     "a": 0,
+     "steps": [
+      "“Each” placed after a plural subject does not change it: students → have."
+     ],
+     "id": "eg.sva.each.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Each of the girls / (B) has brought / (C) her own lunch. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Each → singular verb and singular pronoun: correct."
+     ],
+     "keep": true,
+     "id": "eg.sva.each.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Many a beautiful flower ____ unseen in the forest.",
+     "o": [
+      "blooms",
+      "bloom",
+      "are blooming",
+      "have bloomed"
+     ],
+     "a": 0,
+     "steps": [
+      "“Many a” → singular verb."
+     ],
+     "id": "eg.sva.each.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Every man, woman and child / (B) were / (C) given a blanket. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Every” before the list → singular: “was given”."
+     ],
+     "keep": true,
+     "id": "eg.sva.each.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: More than one bridge ____ been damaged by the flood.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "“More than one” + singular noun → singular verb."
+     ],
+     "id": "eg.sva.each.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence (indefinite pronouns):",
+     "o": [
+      "Everything is ready for the party.",
+      "Everything are ready for the party.",
+      "Everything were ready for the party.",
+      "Everything have been ready for the party."
+     ],
+     "a": 0,
+     "steps": [
+      "Everything is singular."
+     ],
+     "id": "eg.sva.each.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Anyone who wants tickets / (B) have to / (C) register first. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Anyone is singular → “has to”."
+     ],
+     "keep": true,
+     "id": "eg.sva.each.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Each day and each night ____ its own beauty.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "“Each … and each …” → singular."
+     ],
+     "id": "eg.sva.each.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Many ____ in the queue were tired.",
+     "o": [
+      "people",
+      "a person",
+      "a people",
+      "person"
+     ],
+     "a": 0,
+     "steps": [
+      "“Many” + plural noun takes the plural verb “were”; “many a person” would need “was”."
+     ],
+     "id": "eg.sva.each.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Each of the reports (contain) errors.",
+     "o": [
+      "contains",
+      "are containing",
+      "have contained",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“Each of …” → singular verb."
+     ],
+     "keep": true,
+     "id": "eg.sva.each.23"
+    }
+   ]
+  },
+  "eg.sva.collective": {
+   "concept": "eg.sva.collective",
+   "title": "Collective nouns and always-singular/plural nouns",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The jury ____ given its verdict.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "“Its verdict” shows the jury acting as one unit → singular."
+     ],
+     "id": "eg.sva.collective.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The jury ____ divided in their opinions.",
+     "o": [
+      "were",
+      "was",
+      "is",
+      "has"
+     ],
+     "a": 0,
+     "steps": [
+      "Divided opinions = members acting separately → plural (their)."
+     ],
+     "id": "eg.sva.collective.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The committee ____ submitted its report.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "One unit, singular pronoun “its” → singular verb."
+     ],
+     "id": "eg.sva.collective.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The police ____ investigating the case.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Police” is always plural."
+     ],
+     "id": "eg.sva.collective.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The cattle / (B) is grazing / (C) in the field. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Cattle” is always plural → “are grazing”."
+     ],
+     "keep": true,
+     "id": "eg.sva.collective.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The people of this town ____ very friendly.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“People” (persons) is plural."
+     ],
+     "id": "eg.sva.collective.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The family ____ quarrelling among themselves.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Among themselves” = members acting individually → plural."
+     ],
+     "id": "eg.sva.collective.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: My family ____ a large one.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "The family as one unit → singular."
+     ],
+     "id": "eg.sva.collective.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The poultry / (B) is being / (C) fed now. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Poultry” is plural → “are being fed”."
+     ],
+     "keep": true,
+     "id": "eg.sva.collective.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The audience ____ taking their seats.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Their seats” = members acting individually → plural."
+     ],
+     "id": "eg.sva.collective.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A flock of sheep ____ grazing on the hill.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject is “flock” (singular)."
+     ],
+     "id": "eg.sva.collective.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The government ____ announced its new policy.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "One unit (its) → singular."
+     ],
+     "id": "eg.sva.collective.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The information / (B) you gave me / (C) were useful. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“Information” is uncountable → “was useful”."
+     ],
+     "keep": true,
+     "id": "eg.sva.collective.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The luggage ____ been loaded onto the bus.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "“Luggage” is uncountable → singular."
+     ],
+     "id": "eg.sva.collective.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The machinery in the factory / (B) are / (C) very old. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Machinery” is uncountable → “is”."
+     ],
+     "keep": true,
+     "id": "eg.sva.collective.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The scenery of Switzerland (are) beautiful.",
+     "o": [
+      "is",
+      "were",
+      "have been",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“Scenery” is uncountable → is."
+     ],
+     "keep": true,
+     "id": "eg.sva.collective.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The board of directors ____ approved its annual budget.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "“Its” → the board acts as one unit → singular."
+     ],
+     "id": "eg.sva.collective.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The class ____ arguing about which of them should be monitor.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has"
+     ],
+     "a": 0,
+     "steps": [
+      "Members arguing among themselves → plural."
+     ],
+     "id": "eg.sva.collective.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence (collective noun as one unit):",
+     "o": [
+      "The army has its own hospital.",
+      "The army have its own hospital.",
+      "The army are having its own hospital.",
+      "The army were its own hospital."
+     ],
+     "a": 0,
+     "steps": [
+      "One unit + “its” → singular verb."
+     ],
+     "id": "eg.sva.collective.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Vermin ____ spreading disease in the old warehouse.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Vermin” is always plural."
+     ],
+     "id": "eg.sva.collective.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "“The team are arguing among themselves.” Why is “are” correct?",
+     "o": [
+      "the members are acting individually",
+      "team is always plural",
+      "team is an uncountable noun",
+      "it is a universal truth"
+     ],
+     "a": 0,
+     "steps": [
+      "A collective noun takes a plural verb when its members act separately."
+     ],
+     "id": "eg.sva.collective.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The advice he gave me ____ very helpful.",
+     "o": [
+      "was",
+      "were",
+      "are",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Advice” is uncountable → singular."
+     ],
+     "id": "eg.sva.collective.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The cabinet ____ unanimous in its decision.",
+     "o": [
+      "was",
+      "were",
+      "are",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Unanimous … its decision” = one unit → singular."
+     ],
+     "id": "eg.sva.collective.23"
+    }
+   ]
+  },
+  "eg.sva.number": {
+   "concept": "eg.sva.number",
+   "title": "A number of, the number of and other quantity phrases",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A number of students ____ absent today.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“A number of” = many → plural."
+     ],
+     "id": "eg.sva.number.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The number of students ____ increased this year.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "“The number of” = the count → singular."
+     ],
+     "id": "eg.sva.number.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The number of cars / (B) on the roads / (C) are rising every year. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“The number” is singular → “is rising”."
+     ],
+     "keep": true,
+     "id": "eg.sva.number.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) A number of complaints / (B) has been / (C) received. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“A number of” → plural: “have been”."
+     ],
+     "keep": true,
+     "id": "eg.sva.number.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A lot of people ____ waiting outside.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“A lot of” + plural noun → plural."
+     ],
+     "id": "eg.sva.number.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A lot of money ____ been wasted.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "“A lot of” + uncountable noun → singular."
+     ],
+     "id": "eg.sva.number.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Plenty of food ____ left after the party.",
+     "o": [
+      "was",
+      "were",
+      "are",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Plenty of” + uncountable → singular."
+     ],
+     "id": "eg.sva.number.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Plenty of chairs ____ available.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Plenty of” + plural noun → plural."
+     ],
+     "id": "eg.sva.number.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The majority of the voters ____ in favour.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“The majority of” + plural noun → plural."
+     ],
+     "id": "eg.sva.number.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: A large number of birds (migrates) south in winter.",
+     "o": [
+      "migrate",
+      "is migrating",
+      "has migrated",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“A large number of” = many → plural."
+     ],
+     "keep": true,
+     "id": "eg.sva.number.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The number of accidents ____ fallen since the new law.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "“The number of” → singular."
+     ],
+     "id": "eg.sva.number.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) A great many people / (B) has / (C) visited the exhibition. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“A great many” → plural: “have visited”."
+     ],
+     "keep": true,
+     "id": "eg.sva.number.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence (“the number of”):",
+     "o": [
+      "The number of applicants is very high.",
+      "The number of applicants are very high.",
+      "The number of applicants were very high.",
+      "The number of applicants have been very high."
+     ],
+     "a": 0,
+     "steps": [
+      "“The number” is the subject → singular."
+     ],
+     "id": "eg.sva.number.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A variety of dishes ____ served at the wedding.",
+     "o": [
+      "were",
+      "was",
+      "is",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“A variety of” = many kinds → plural."
+     ],
+     "id": "eg.sva.number.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The variety of flowers in this garden ____ amazing.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“The variety” (the range) is the subject → singular."
+     ],
+     "id": "eg.sva.number.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Lots of water / (B) have been / (C) wasted. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Lots of” + uncountable noun → singular: “has been”."
+     ],
+     "keep": true,
+     "id": "eg.sva.number.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The total number of votes ____ not yet known.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“The total number” → singular."
+     ],
+     "id": "eg.sva.number.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which phrase takes a singular verb?",
+     "o": [
+      "The number of …",
+      "A number of …",
+      "A large number of …",
+      "A great many …"
+     ],
+     "a": 0,
+     "steps": [
+      "“The number of” refers to a single figure."
+     ],
+     "id": "eg.sva.number.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) A number of / (B) trains was / (C) cancelled due to fog. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“A number of” → plural: “trains were cancelled”."
+     ],
+     "keep": true,
+     "id": "eg.sva.number.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Only a small number of tickets ____ left.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“A small number of” = a few → plural."
+     ],
+     "id": "eg.sva.number.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The number of tourists visiting the city each year ____ about two million.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“The number” → singular."
+     ],
+     "id": "eg.sva.number.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The number of people / (B) who attended / (C) were disappointing. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“The number” → singular: “was disappointing”."
+     ],
+     "keep": true,
+     "id": "eg.sva.number.22"
+    }
+   ]
+  },
+  "eg.sva.plural": {
+   "concept": "eg.sva.plural",
+   "title": "Plural-looking nouns, amounts and titles",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The news ____ very encouraging.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“News” is singular."
+     ],
+     "id": "eg.sva.plural.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Mathematics ____ my favourite subject.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "Names of subjects ending in -ics are singular."
+     ],
+     "id": "eg.sva.plural.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) These scissors / (B) is / (C) very sharp. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Scissors” is a pair noun → plural: “are”."
+     ],
+     "keep": true,
+     "id": "eg.sva.plural.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A pair of scissors ____ on the desk.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“A pair” is the subject → singular."
+     ],
+     "id": "eg.sva.plural.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: My trousers ____ too long.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Trousers” is a pair noun → plural."
+     ],
+     "id": "eg.sva.plural.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ten kilometres ____ a long distance to walk.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "A distance taken as one amount → singular."
+     ],
+     "id": "eg.sva.plural.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Fifty dollars ____ too much for this shirt.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "A sum of money as one amount → singular."
+     ],
+     "id": "eg.sva.plural.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Three years / (B) are / (C) a long time to wait. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A period of time as one amount → “is”."
+     ],
+     "keep": true,
+     "id": "eg.sva.plural.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: “Great Expectations” ____ written by Charles Dickens.",
+     "o": [
+      "was",
+      "were",
+      "are",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "A book title is one work → singular."
+     ],
+     "id": "eg.sva.plural.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The United States ____ a federal republic.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "The name of one country → singular."
+     ],
+     "id": "eg.sva.plural.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Physics / (B) are / (C) taught by Mr Park. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A subject ending in -ics → singular: “is”."
+     ],
+     "keep": true,
+     "id": "eg.sva.plural.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The spectacles you lent me ____ broken.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Spectacles” (glasses) is a pair noun → plural."
+     ],
+     "id": "eg.sva.plural.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Measles ____ a contagious disease.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "Names of diseases ending in -s are singular."
+     ],
+     "id": "eg.sva.plural.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The riches of the old king / (B) was / (C) stolen by thieves. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Riches” is always plural → “were stolen”."
+     ],
+     "keep": true,
+     "id": "eg.sva.plural.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The statistics in this report ____ incorrect.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Statistics” meaning figures → plural."
+     ],
+     "id": "eg.sva.plural.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Statistics ____ a branch of mathematics.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Statistics” as a subject → singular."
+     ],
+     "id": "eg.sva.plural.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Six hours (are) not enough time to finish the job.",
+     "o": [
+      "is",
+      "were",
+      "have been",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A period of time as one amount → singular."
+     ],
+     "keep": true,
+     "id": "eg.sva.plural.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The Netherlands ____ famous for its tulips.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "Name of one country → singular."
+     ],
+     "id": "eg.sva.plural.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The proceeds of the concert / (B) was given / (C) to charity. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Proceeds” is always plural → “were given”."
+     ],
+     "keep": true,
+     "id": "eg.sva.plural.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Billiards ____ played on a cloth-covered table.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "Names of games ending in -s are singular."
+     ],
+     "id": "eg.sva.plural.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence (pair nouns):",
+     "o": [
+      "Her jeans are new.",
+      "Her jeans is new.",
+      "Her jeans was new.",
+      "Her jeans has been new."
+     ],
+     "a": 0,
+     "steps": [
+      "“Jeans” is a pair noun → plural."
+     ],
+     "id": "eg.sva.plural.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: “The Arabian Nights” ____ a famous collection of stories.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "A book title → singular."
+     ],
+     "id": "eg.sva.plural.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Twenty litres of milk / (B) were / (C) spilt on the floor. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A quantity taken as one amount → “was spilt”."
+     ],
+     "keep": true,
+     "id": "eg.sva.plural.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The goods ____ been dispatched.",
+     "o": [
+      "have",
+      "has",
+      "is",
+      "was"
+     ],
+     "a": 0,
+     "steps": [
+      "“Goods” is always plural."
+     ],
+     "id": "eg.sva.plural.24"
+    }
+   ]
+  },
+  "eg.sva.oneof": {
+   "concept": "eg.sva.oneof",
+   "title": "One of, one of those who and the only one",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: One of my cousins ____ in Paris.",
+     "o": [
+      "lives",
+      "live",
+      "are living",
+      "have lived"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject is “One” → singular."
+     ],
+     "id": "eg.sva.oneof.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He is one of those people who ____ never late.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Who” refers to “those people” (plural)."
+     ],
+     "id": "eg.sva.oneof.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She is one of the best singers / (B) that has / (C) ever performed here. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“That” refers to “singers” (plural) → “that have”."
+     ],
+     "keep": true,
+     "id": "eg.sva.oneof.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He is the only one of the students who ____ passed.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "“Who” refers to “the only one” → singular."
+     ],
+     "id": "eg.sva.oneof.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) One of the windows / (B) were / (C) open all night. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The subject is “One” → “was”."
+     ],
+     "keep": true,
+     "id": "eg.sva.oneof.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ana is one of those girls who always ____ their homework on time.",
+     "o": [
+      "finish",
+      "finishes",
+      "is finishing",
+      "has finished"
+     ],
+     "a": 0,
+     "steps": [
+      "“Who” refers to “girls” (plural) → finish (note “their”)."
+     ],
+     "id": "eg.sva.oneof.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: This is one of the most interesting books that (has) ever been written.",
+     "o": [
+      "have",
+      "was",
+      "is",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“That” refers to “books” (plural) → have been written."
+     ],
+     "keep": true,
+     "id": "eg.sva.oneof.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Tom is the only one / (B) of the boys who / (C) have been selected. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“Who” refers to “the only one” → “has been selected”."
+     ],
+     "keep": true,
+     "id": "eg.sva.oneof.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: One of the main reasons for the delays ____ the bad weather.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject is “One” → singular."
+     ],
+     "id": "eg.sva.oneof.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She is one of the few doctors who ____ in the village.",
+     "o": [
+      "work",
+      "works",
+      "is working",
+      "has worked"
+     ],
+     "a": 0,
+     "steps": [
+      "“Who” refers to “doctors” (plural)."
+     ],
+     "id": "eg.sva.oneof.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He is one of those / (B) who believes / (C) in hard work. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Who” refers to “those” (plural) → “who believe”."
+     ],
+     "keep": true,
+     "id": "eg.sva.oneof.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “one of those who …”, the relative pronoun “who” refers to:",
+     "o": [
+      "those (plural), so the verb is plural",
+      "one (singular), so the verb is singular",
+      "the subject of the main clause",
+      "nothing – it has no antecedent"
+     ],
+     "a": 0,
+     "steps": [
+      "The antecedent of who is the plural noun/pronoun right before it."
+     ],
+     "id": "eg.sva.oneof.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Lina is the only one of my friends who ____ how to drive.",
+     "o": [
+      "knows",
+      "know",
+      "are knowing",
+      "have known"
+     ],
+     "a": 0,
+     "steps": [
+      "“The only one … who” → singular."
+     ],
+     "id": "eg.sva.oneof.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This is one of the problems which ____ to be solved urgently.",
+     "o": [
+      "need",
+      "needs",
+      "is needing",
+      "has needed"
+     ],
+     "a": 0,
+     "steps": [
+      "“Which” refers to “problems” (plural)."
+     ],
+     "id": "eg.sva.oneof.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) One of the / (B) most important things / (C) are honesty. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "The subject is “One” → “is honesty”."
+     ],
+     "keep": true,
+     "id": "eg.sva.oneof.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence (one of those who):",
+     "o": [
+      "He is one of those men who are always complaining.",
+      "He is one of those men who is always complaining.",
+      "He is one of those men who has always complaining.",
+      "He is one of those men who was always complaining."
+     ],
+     "a": 0,
+     "steps": [
+      "“Who” refers to “men” (plural)."
+     ],
+     "id": "eg.sva.oneof.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo is one of the boys who ____ selected for the team.",
+     "o": [
+      "were",
+      "was",
+      "is",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Who” refers to “boys” (plural) → were."
+     ],
+     "id": "eg.sva.oneof.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: One of the best players in the club (are) injured.",
+     "o": [
+      "is",
+      "were",
+      "have been",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject is “One” → is."
+     ],
+     "keep": true,
+     "id": "eg.sva.oneof.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Sara is one of the girls / (B) who has won / (C) medals this year. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Who” refers to “girls” (plural) → “who have won”."
+     ],
+     "keep": true,
+     "id": "eg.sva.oneof.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Paris is one of the cities that ____ millions of tourists every year.",
+     "o": [
+      "attract",
+      "attracts",
+      "is attracting",
+      "has attracted"
+     ],
+     "a": 0,
+     "steps": [
+      "“That” refers to “cities” (plural)."
+     ],
+     "id": "eg.sva.oneof.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken is the one person in the office who ____ never late.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Who” refers to “the one person” → singular."
+     ],
+     "id": "eg.sva.oneof.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) One of the employees / (B) who work here / (C) has won an award. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "“Who work” agrees with “employees”; the main verb “has won” agrees with “One”. Correct."
+     ],
+     "keep": true,
+     "id": "eg.sva.oneof.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: One of the reports ____ missing from the file.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject is “One” → singular."
+     ],
+     "id": "eg.sva.oneof.23"
+    }
+   ]
+  },
+  "eg.sva.there": {
+   "concept": "eg.sva.there",
+   "title": "There is / there are, here and inverted sentences",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There ____ many books on the shelf.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject “many books” is plural."
+     ],
+     "id": "eg.sva.there.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There ____ two dogs and a cat in the garden.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject “two dogs and a cat” is plural."
+     ],
+     "id": "eg.sva.there.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) There / (B) is / (C) several reasons for the delay. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The subject “several reasons” is plural → “are”."
+     ],
+     "keep": true,
+     "id": "eg.sva.there.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There ____ a lot of traffic this morning.",
+     "o": [
+      "was",
+      "were",
+      "are",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Traffic” is uncountable → singular."
+     ],
+     "id": "eg.sva.there.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) There / (B) was / (C) many people at the meeting. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The subject “many people” is plural → “were”."
+     ],
+     "keep": true,
+     "id": "eg.sva.there.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There ____ been some changes to the timetable.",
+     "o": [
+      "have",
+      "has",
+      "is",
+      "was"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject “some changes” is plural."
+     ],
+     "id": "eg.sva.there.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Here ____ the documents you asked for.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject “the documents” is plural."
+     ],
+     "id": "eg.sva.there.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Here / (B) comes / (C) the bus. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "The subject “the bus” is singular → comes; correct."
+     ],
+     "keep": true,
+     "id": "eg.sva.there.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: On the hill ____ an old castle.",
+     "o": [
+      "stands",
+      "stand",
+      "are standing",
+      "have stood"
+     ],
+     "a": 0,
+     "steps": [
+      "Inverted sentence; the subject “an old castle” is singular."
+     ],
+     "id": "eg.sva.there.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: In the box ____ three gold coins.",
+     "o": [
+      "were",
+      "was",
+      "is",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject “three gold coins” is plural."
+     ],
+     "id": "eg.sva.there.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: There (is) no reasons to worry.",
+     "o": [
+      "are",
+      "was",
+      "has been",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject “no reasons” is plural."
+     ],
+     "keep": true,
+     "id": "eg.sva.there.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There ____ no water in the tank.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Water” is uncountable → singular."
+     ],
+     "id": "eg.sva.there.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Where / (B) is / (C) my glasses? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Glasses” (spectacles) is plural → “are”."
+     ],
+     "keep": true,
+     "id": "eg.sva.there.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: What ____ the main causes of the problem?",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject “the main causes” is plural."
+     ],
+     "id": "eg.sva.there.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Among the guests / (B) was / (C) two famous actors. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The subject “two famous actors” is plural → “were”."
+     ],
+     "keep": true,
+     "id": "eg.sva.there.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There ____ to be a problem with the engine.",
+     "o": [
+      "seems",
+      "seem",
+      "are seeming",
+      "have seemed"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject “a problem” is singular."
+     ],
+     "id": "eg.sva.there.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There ____ to be many solutions to this problem.",
+     "o": [
+      "seem",
+      "seems",
+      "is seeming",
+      "has seemed"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject “many solutions” is plural."
+     ],
+     "id": "eg.sva.there.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence (there + be):",
+     "o": [
+      "There are fewer students this year.",
+      "There is fewer students this year.",
+      "There was fewer students this year.",
+      "There has been fewer students this year."
+     ],
+     "a": 0,
+     "steps": [
+      "The subject “fewer students” is plural."
+     ],
+     "id": "eg.sva.there.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: How many people ____ there in your family?",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject “people” is plural."
+     ],
+     "id": "eg.sva.there.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) There / (B) has been / (C) many complaints about the noise. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The subject “many complaints” is plural → “have been”."
+     ],
+     "keep": true,
+     "id": "eg.sva.there.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Here ____ some advice for you.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Advice” is uncountable → singular."
+     ],
+     "id": "eg.sva.there.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Such (was) the results of the experiment.",
+     "o": [
+      "were",
+      "is",
+      "has been",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject “the results” is plural."
+     ],
+     "keep": true,
+     "id": "eg.sva.there.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) There / (B) were / (C) a strange noise in the night. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The subject “a strange noise” is singular → “was”."
+     ],
+     "keep": true,
+     "id": "eg.sva.there.23"
+    }
+   ]
+  },
+  "eg.sva.portion": {
+   "concept": "eg.sva.portion",
+   "title": "None, all, some, half, percentages and fractions",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Half of the cake ____ been eaten.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "“Cake” (singular) → singular verb."
+     ],
+     "id": "eg.sva.portion.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Half of the students ____ absent.",
+     "o": [
+      "were",
+      "was",
+      "is",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Students” (plural) → plural verb."
+     ],
+     "id": "eg.sva.portion.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Some of the milk ____ gone sour.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "“Milk” (uncountable) → singular verb."
+     ],
+     "id": "eg.sva.portion.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Some of the apples ____ rotten.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Apples” (plural) → plural verb."
+     ],
+     "id": "eg.sva.portion.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Forty percent of the land / (B) are / (C) covered with forest. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Land” is uncountable → “is covered”."
+     ],
+     "keep": true,
+     "id": "eg.sva.portion.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Sixty percent of the voters / (B) was / (C) women. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Voters” is plural → “were”."
+     ],
+     "keep": true,
+     "id": "eg.sva.portion.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: All of the information ____ correct.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Information” is uncountable → singular."
+     ],
+     "id": "eg.sva.portion.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: All the players ____ ready.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Players” is plural → plural."
+     ],
+     "id": "eg.sva.portion.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: None of the money ____ been found.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "“None of” + uncountable noun → singular."
+     ],
+     "id": "eg.sva.portion.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Most of the work ____ done.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Work” (uncountable) → singular."
+     ],
+     "id": "eg.sva.portion.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Most of the workers ____ on strike.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Workers” (plural) → plural."
+     ],
+     "id": "eg.sva.portion.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Two-thirds of the city / (B) were / (C) destroyed in the fire. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“City” is singular → “was destroyed”."
+     ],
+     "keep": true,
+     "id": "eg.sva.portion.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Three-quarters of the books ____ missing.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Books” is plural → plural."
+     ],
+     "id": "eg.sva.portion.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The rest of the food (were) thrown away.",
+     "o": [
+      "was",
+      "are",
+      "have been",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“Food” is uncountable → singular."
+     ],
+     "keep": true,
+     "id": "eg.sva.portion.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The rest of the guests ____ leaving.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Guests” is plural → plural."
+     ],
+     "id": "eg.sva.portion.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) A part of the roof / (B) have / (C) collapsed. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Roof” is singular → “has collapsed”."
+     ],
+     "keep": true,
+     "id": "eg.sva.portion.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: None of the furniture ____ damaged.",
+     "o": [
+      "was",
+      "were",
+      "are",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Furniture” is uncountable → singular."
+     ],
+     "id": "eg.sva.portion.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence (percentage + of):",
+     "o": [
+      "Ten percent of the employees are on leave.",
+      "Ten percent of the employees is on leave.",
+      "Ten percent of the employees was on leave.",
+      "Ten percent of the employees has been on leave."
+     ],
+     "a": 0,
+     "steps": [
+      "“Employees” is plural."
+     ],
+     "id": "eg.sva.portion.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “Some of the … ”, the verb agrees with:",
+     "o": [
+      "the noun after “of”",
+      "the word “some”, which is always singular",
+      "the word “some”, which is always plural",
+      "the nearest adjective"
+     ],
+     "a": 0,
+     "steps": [
+      "Portion words take their number from the of-phrase."
+     ],
+     "id": "eg.sva.portion.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Half of the oranges / (B) in the box / (C) is bad. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“Oranges” is plural → “are bad”."
+     ],
+     "keep": true,
+     "id": "eg.sva.portion.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A third of the juice ____ spilt.",
+     "o": [
+      "was",
+      "were",
+      "are",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "“Juice” is uncountable → singular."
+     ],
+     "id": "eg.sva.portion.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Lots of the paint ____ peeled off.",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "“Paint” is uncountable → singular."
+     ],
+     "id": "eg.sva.portion.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Some of the sugar / (B) have / (C) spilt on the floor. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Sugar” is uncountable → “has spilt”."
+     ],
+     "keep": true,
+     "id": "eg.sva.portion.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) None of the water / (B) is / (C) fit to drink. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "“None of” + uncountable → singular; correct."
+     ],
+     "keep": true,
+     "id": "eg.sva.portion.24"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,345 @@
+{
+ "chapter": "qarith/11",
+ "title": "Time & Work",
+ "concepts": {
+  "work.together": {
+   "concept": "work.together",
+   "title": "Two people together",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       2,
+       40
+      ],
+      "b": [
+       2,
+       40
+      ]
+     },
+     "q": "A can do a job in {a} days and B in {b} days. How long do they take together?",
+     "answer": "a*b/(a+b)",
+     "wrong": [
+      "(a+b)/2",
+      "a+b",
+      "a*b/(a+b)+1"
+     ],
+     "steps": [
+      "{a} × {b} ÷ ({a} + {b}) = {answer} days."
+     ],
+     "where": "a!=b && int(a*b/(a+b)*10)",
+     "fmt": "1dp",
+     "unit": " days",
+     "id": "work.together.1"
+    }
+   ]
+  },
+  "work.alone": {
+   "concept": "work.alone",
+   "title": "Finding one person’s time from the pair",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       6,
+       60
+      ],
+      "t": [
+       2,
+       30
+      ]
+     },
+     "q": "A and B together finish a job in {t} days. A alone takes {a} days. How long would B take alone?",
+     "answer": "a*t/(a-t)",
+     "wrong": [
+      "a-t",
+      "a*t/(a+t)",
+      "2*t"
+     ],
+     "steps": [
+      "B = {a} × {t} ÷ ({a} − {t}) = {answer} days."
+     ],
+     "where": "a>t && int(a*t/(a-t))",
+     "unit": " days",
+     "id": "work.alone.1"
+    }
+   ]
+  },
+  "work.three": {
+   "concept": "work.three",
+   "title": "Three people together",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "W": {
+       "list": [
+        24,
+        36,
+        60,
+        72,
+        120,
+        180,
+        360
+       ]
+      },
+      "z": [
+       1,
+       3
+      ],
+      "p": [
+       1,
+       3
+      ],
+      "q": [
+       1,
+       3
+      ]
+     },
+     "q": "A, B and C can do a job in {W/x}, {W/y} and {W/z} days. How long do they take together?",
+     "answer": "W/(x+y+z)",
+     "wrong": [
+      "(W/x+W/y+W/z)/3",
+      "W/(x+y)"
+     ],
+     "steps": [
+      "Take the work as {W} units: they do {x}, {y} and {z} units a day.",
+      "Together {x+y+z} a day: {W} ÷ {x+y+z} = {answer} days."
+     ],
+     "calc": {
+      "y": "z+p",
+      "x": "z+p+q"
+     },
+     "where": "int(W/x) && int(W/y) && int(W/z) && int(W/(x+y+z)*10)",
+     "fmt": "1dp",
+     "unit": " days",
+     "id": "work.three.1"
+    }
+   ]
+  },
+  "work.leave": {
+   "concept": "work.leave",
+   "title": "One person leaves part way",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       6,
+       30
+      ],
+      "b": [
+       6,
+       30
+      ],
+      "k": [
+       1,
+       6
+      ]
+     },
+     "q": "A takes {a} days and B {b} days to do a job. They work together for {k} days, then A leaves. How many more days does B need?",
+     "answer": "b*(1-k/a-k/b)",
+     "wrong": [
+      "b-k",
+      "b*(1-k/a)"
+     ],
+     "steps": [
+      "Together they do {k}(1/{a} + 1/{b}) of the job.",
+      "Remaining work × {b} = {answer} days."
+     ],
+     "where": "k/a+k/b<1 && int(b*(1-k/a-k/b)*10)",
+     "fmt": "1dp",
+     "unit": " days",
+     "id": "work.leave.1"
+    }
+   ]
+  },
+  "work.efficiency": {
+   "concept": "work.efficiency",
+   "title": "Efficiency comparisons",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "k": [
+       2,
+       5
+      ],
+      "t": [
+       2,
+       30
+      ]
+     },
+     "q": "A is {k} times as efficient as B. Together they finish a job in {t} days. How long would A take alone?",
+     "answer": "t*(k+1)/k",
+     "wrong": [
+      "t*(k+1)",
+      "t*k",
+      "t/k"
+     ],
+     "steps": [
+      "If B does 1 unit a day, A does {k}; together {k+1}.",
+      "Work = {t} × {k+1}; A alone = that ÷ {k} = {answer} days."
+     ],
+     "where": "int(t*(k+1)/k)",
+     "unit": " days",
+     "id": "work.efficiency.1"
+    }
+   ]
+  },
+  "work.mandays": {
+   "concept": "work.mandays",
+   "title": "Workers and days",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "m": [
+       4,
+       40,
+       2
+      ],
+      "d": [
+       3,
+       30
+      ],
+      "n": [
+       2,
+       60,
+       2
+      ]
+     },
+     "q": "{m} workers build a wall in {d} days. How many days would {n} workers take?",
+     "answer": "m*d/n",
+     "wrong": [
+      "n*d/m",
+      "d+m-n"
+     ],
+     "steps": [
+      "{m} × {d} = {n} × D.",
+      "D = {answer} days."
+     ],
+     "where": "m!=n && int(m*d/n)",
+     "unit": " days",
+     "id": "work.mandays.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "m": [
+       4,
+       30,
+       2
+      ],
+      "d": [
+       4,
+       30
+      ],
+      "h": [
+       4,
+       10
+      ],
+      "n": [
+       4,
+       40,
+       2
+      ],
+      "g": [
+       4,
+       10
+      ]
+     },
+     "q": "{m} workers working {h} hours a day finish a job in {d} days. How many days do {n} workers working {g} hours a day need?",
+     "answer": "m*d*h/(n*g)",
+     "wrong": [
+      "m*d/n",
+      "n*d*g/(m*h)"
+     ],
+     "steps": [
+      "{m} × {d} × {h} = {n} × D × {g}.",
+      "D = {answer} days."
+     ],
+     "where": "int(m*d*h/(n*g)) && m!=n",
+     "unit": " days",
+     "id": "work.mandays.2"
+    }
+   ]
+  },
+  "work.wages": {
+   "concept": "work.wages",
+   "title": "Sharing wages",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       2,
+       30
+      ],
+      "b": [
+       2,
+       30
+      ],
+      "k": [
+       10,
+       200,
+       10
+      ]
+     },
+     "q": "A can do a job in {a} days and B in {b} days. They do it together and are paid {W}. What is A’s share?",
+     "answer": "W*b/(a+b)",
+     "wrong": [
+      "W*a/(a+b)",
+      "W/2"
+     ],
+     "steps": [
+      "Daily work ratio A : B = 1/{a} : 1/{b} = {b} : {a}.",
+      "A gets {W} × {b} ÷ {a+b} = {answer}."
+     ],
+     "calc": {
+      "W": "k*(a+b)"
+     },
+     "where": "a!=b",
+     "id": "work.wages.1"
+    }
+   ]
+  },
+  "work.parts": {
+   "concept": "work.parts",
+   "title": "Doing a fraction of the job",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "p": [
+       1,
+       5
+      ],
+      "q": [
+       2,
+       8
+      ],
+      "d": [
+       2,
+       30
+      ]
+     },
+     "q": "A can do {p}/{q} of a job in {d} days. How long does the whole job take?",
+     "answer": "d*q/p",
+     "wrong": [
+      "d*p/q",
+      "d+q"
+     ],
+     "steps": [
+      "Whole job = {d} × {q} ÷ {p} = {answer} days."
+     ],
+     "where": "p<q && gcd(p,q)==1 && int(d*q/p)",
+     "unit": " days",
+     "id": "work.parts.1"
+    }
+   ]
+  }
+ }
+}

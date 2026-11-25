@@ -1,0 +1,17 @@
+{
+ "chapter": "rpuzzles/3",
+ "title": "Two Parallel Rows",
+ "concepts": {
+  "puz.rows": {
+   "concept": "puz.rows",
+   "title": "Rows facing each other",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "puz.rows",
+     "id": "puz.rows.1"
+    }
+   ]
+  }
+ }
+}

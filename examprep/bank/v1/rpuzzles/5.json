@@ -1,0 +1,17 @@
+{
+ "chapter": "rpuzzles/5",
+ "title": "Square & Rectangular Tables",
+ "concepts": {
+  "puz.square": {
+   "concept": "puz.square",
+   "title": "Corners and middles",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "puz.square",
+     "id": "puz.square.1"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,440 @@
+{
+ "chapter": "qarith/14",
+ "title": "Problems on Trains",
+ "concepts": {
+  "train.pole": {
+   "concept": "train.pole",
+   "title": "Passing a pole or a person standing still",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "L": [
+       100,
+       500,
+       10
+      ],
+      "v": {
+       "list": [
+        18,
+        36,
+        54,
+        72,
+        90,
+        108,
+        126,
+        144
+       ]
+      }
+     },
+     "q": "A train {L} m long runs at {v} km/h. How long does it take to pass a pole?",
+     "answer": "L/(v*5/18)",
+     "wrong": [
+      "L/v",
+      "L*18/(v*5)+1",
+      "L/(v*18/5)"
+     ],
+     "steps": [
+      "{v} km/h = {v*5/18} m/s.",
+      "{L} ÷ {v*5/18} = {answer} s."
+     ],
+     "where": "int(L/(v*5/18))",
+     "unit": " s",
+     "id": "train.pole.1"
+    }
+   ]
+  },
+  "train.platform": {
+   "concept": "train.platform",
+   "title": "Passing a platform or bridge",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "L": [
+       100,
+       400,
+       10
+      ],
+      "P": [
+       100,
+       500,
+       10
+      ],
+      "v": {
+       "list": [
+        18,
+        36,
+        54,
+        72,
+        90,
+        108,
+        126,
+        144
+       ]
+      }
+     },
+     "q": "A train {L} m long at {v} km/h passes a platform {P} m long. How long does it take?",
+     "answer": "(L+P)/(v*5/18)",
+     "wrong": [
+      "L/(v*5/18)",
+      "P/(v*5/18)",
+      "(L+P)/v"
+     ],
+     "steps": [
+      "Distance = {L} + {P} = {L+P} m; speed = {v*5/18} m/s.",
+      "{L+P} ÷ {v*5/18} = {answer} s."
+     ],
+     "where": "int((L+P)/(v*5/18))",
+     "unit": " s",
+     "id": "train.platform.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "v": {
+       "list": [
+        18,
+        36,
+        54,
+        72,
+        90,
+        108,
+        126,
+        144
+       ]
+      },
+      "t": [
+       10,
+       60
+      ],
+      "P": [
+       50,
+       400,
+       10
+      ]
+     },
+     "q": "A train at {v} km/h crosses a {P} m bridge in {t} seconds. How long is the train?",
+     "answer": "v*5/18*t-P",
+     "wrong": [
+      "v*5/18*t",
+      "v*5/18*t+P"
+     ],
+     "steps": [
+      "Distance in {t} s = {v*5/18} × {t} = {v*5/18*t} m.",
+      "Train = {v*5/18*t} − {P} = {answer} m."
+     ],
+     "where": "v*5/18*t-P>50",
+     "unit": " m",
+     "id": "train.platform.2"
+    }
+   ]
+  },
+  "train.length": {
+   "concept": "train.length",
+   "title": "Length or speed from crossing a pole",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "v": {
+       "list": [
+        18,
+        36,
+        54,
+        72,
+        90,
+        108,
+        126,
+        144
+       ]
+      },
+      "t": [
+       5,
+       30
+      ]
+     },
+     "q": "A train at {v} km/h passes a signal post in {t} seconds. How long is it?",
+     "answer": "v*5/18*t",
+     "wrong": [
+      "v*t",
+      "v*18/5*t",
+      "v*5/18*t+t"
+     ],
+     "steps": [
+      "{v*5/18} m/s × {t} s = {answer} m."
+     ],
+     "unit": " m",
+     "id": "train.length.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "u": [
+       10,
+       40,
+       5
+      ],
+      "t": [
+       5,
+       30
+      ]
+     },
+     "q": "A {L} m train passes a pole in {t} seconds. What is its speed in km/h?",
+     "answer": "L/t*18/5",
+     "wrong": [
+      "L/t",
+      "L/t*5/18"
+     ],
+     "steps": [
+      "{L} ÷ {t} = {L/t} m/s.",
+      "× 18/5 = {answer} km/h."
+     ],
+     "calc": {
+      "L": "u*t"
+     },
+     "fmt": "1dp",
+     "unit": " km/h",
+     "id": "train.length.2"
+    }
+   ]
+  },
+  "train.opposite": {
+   "concept": "train.opposite",
+   "title": "Two trains in opposite directions",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       100,
+       300,
+       10
+      ],
+      "b": [
+       100,
+       300,
+       10
+      ],
+      "u": {
+       "list": [
+        18,
+        36,
+        54,
+        72,
+        90,
+        108,
+        126,
+        144
+       ]
+      },
+      "w": {
+       "list": [
+        18,
+        36,
+        54,
+        72,
+        90,
+        108,
+        126,
+        144
+       ]
+      }
+     },
+     "q": "Trains {a} m and {b} m long run on parallel tracks in opposite directions at {u} and {w} km/h. How long do they take to pass each other?",
+     "answer": "(a+b)/((u+w)*5/18)",
+     "wrong": [
+      "(a+b)/((u-w)*5/18)",
+      "a/((u+w)*5/18)"
+     ],
+     "steps": [
+      "Relative speed = {u+w} km/h = {(u+w)*5/18} m/s.",
+      "({a} + {b}) ÷ {(u+w)*5/18} = {answer} s."
+     ],
+     "where": "int((a+b)/((u+w)*5/18))",
+     "unit": " s",
+     "id": "train.opposite.1"
+    }
+   ]
+  },
+  "train.same": {
+   "concept": "train.same",
+   "title": "Two trains in the same direction",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       100,
+       300,
+       10
+      ],
+      "b": [
+       100,
+       300,
+       10
+      ],
+      "u": {
+       "list": [
+        18,
+        36,
+        54,
+        72,
+        90,
+        108,
+        126,
+        144
+       ]
+      },
+      "w": {
+       "list": [
+        18,
+        36,
+        54,
+        72,
+        90,
+        108,
+        126,
+        144
+       ]
+      }
+     },
+     "q": "A {a} m train at {u} km/h overtakes a {b} m train at {w} km/h on a parallel track. How long does overtaking take?",
+     "answer": "(a+b)/((u-w)*5/18)",
+     "wrong": [
+      "(a+b)/((u+w)*5/18)",
+      "a/((u-w)*5/18)"
+     ],
+     "steps": [
+      "Relative speed = {u-w} km/h = {(u-w)*5/18} m/s.",
+      "({a} + {b}) ÷ {(u-w)*5/18} = {answer} s."
+     ],
+     "where": "u>w && int((a+b)/((u-w)*5/18))",
+     "unit": " s",
+     "id": "train.same.1"
+    }
+   ]
+  },
+  "train.walker": {
+   "concept": "train.walker",
+   "title": "Passing a person who is walking or running",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "L": [
+       100,
+       400,
+       10
+      ],
+      "v": [
+       30,
+       120,
+       6
+      ],
+      "u": {
+       "list": [
+        3,
+        6,
+        9,
+        12
+       ]
+      }
+     },
+     "q": "A {L} m train at {v} km/h passes a man walking at {u} km/h in the same direction. How long does it take?",
+     "answer": "L/((v-u)*5/18)",
+     "wrong": [
+      "L/((v+u)*5/18)",
+      "L/(v*5/18)"
+     ],
+     "steps": [
+      "Relative speed = {v-u} km/h = {(v-u)*5/18} m/s.",
+      "{L} ÷ {(v-u)*5/18} = {answer} s."
+     ],
+     "where": "int(L/((v-u)*5/18)) && int((v-u)*5/18*2)",
+     "fmt": "1dp",
+     "unit": " s",
+     "id": "train.walker.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "L": [
+       100,
+       400,
+       10
+      ],
+      "v": [
+       30,
+       120,
+       6
+      ],
+      "u": {
+       "list": [
+        3,
+        6,
+        9,
+        12
+       ]
+      }
+     },
+     "q": "A {L} m train at {v} km/h passes a man walking towards it at {u} km/h. How long does it take?",
+     "answer": "L/((v+u)*5/18)",
+     "wrong": [
+      "L/((v-u)*5/18)",
+      "L/(v*5/18)"
+     ],
+     "steps": [
+      "Relative speed = {v+u} km/h = {(v+u)*5/18} m/s.",
+      "{L} ÷ {(v+u)*5/18} = {answer} s."
+     ],
+     "where": "int(L/((v+u)*5/18)) && int((v+u)*5/18*2)",
+     "fmt": "1dp",
+     "unit": " s",
+     "id": "train.walker.2"
+    }
+   ]
+  },
+  "train.twotimes": {
+   "concept": "train.twotimes",
+   "title": "Pole time and platform time together",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "u": [
+       10,
+       30
+      ],
+      "t1": [
+       8,
+       20
+      ],
+      "P": [
+       100,
+       500,
+       20
+      ]
+     },
+     "q": "A train passes a pole in {t1} seconds and a {P} m platform in {t2} seconds. How long is the train?",
+     "answer": "P*t1/(t2-t1)",
+     "wrong": [
+      "P*t2/(t2-t1)",
+      "P",
+      "u*t2"
+     ],
+     "steps": [
+      "The extra {t2-t1} s is for the platform: speed = {P} ÷ {t2-t1} = {P/(t2-t1)} m/s.",
+      "Length = {P/(t2-t1)} × {t1} = {answer} m."
+     ],
+     "calc": {
+      "t2": "t1+P/u"
+     },
+     "where": "int(t2)",
+     "unit": " m",
+     "id": "train.twotimes.1"
+    }
+   ]
+  }
+ }
+}

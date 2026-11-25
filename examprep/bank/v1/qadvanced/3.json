@@ -1,0 +1,83 @@
+{
+ "chapter": "qadvanced/3",
+ "title": "Quadratic Equations",
+ "concepts": {
+  "quad.roots": {
+   "concept": "quad.roots",
+   "title": "Roots by factorising",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       15
+      ],
+      "b": [
+       1,
+       15
+      ]
+     },
+     "q": "What is the larger root of x² − {a+b}x + {a*b} = 0?",
+     "answer": "max(a,b)",
+     "wrong": [
+      "a+b",
+      "a*b",
+      "min(a,b)"
+     ],
+     "steps": [
+      "Two numbers adding to {a+b} and multiplying to {a*b}: {a} and {b}.",
+      "Larger root = {answer}."
+     ],
+     "where": "a!=b",
+     "id": "quad.roots.1"
+    }
+   ]
+  },
+  "quad.sumprod": {
+   "concept": "quad.sumprod",
+   "title": "Sum and product of roots",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "k": [
+       2,
+       6
+      ],
+      "a": [
+       1,
+       9
+      ],
+      "b": [
+       1,
+       9
+      ]
+     },
+     "q": "What is the product of the roots of {k}x² − {k*(a+b)}x + {k*a*b} = 0?",
+     "answer": "a*b",
+     "wrong": [
+      "a+b",
+      "k*a*b",
+      "a*b+k"
+     ],
+     "steps": [
+      "Product = c/a = {k*a*b} ÷ {k} = {answer}."
+     ],
+     "id": "quad.sumprod.1"
+    }
+   ]
+  },
+  "quad.compare": {
+   "concept": "quad.compare",
+   "title": "Comparing x and y",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "quad.compare",
+     "id": "quad.compare.1"
+    }
+   ]
+  }
+ }
+}

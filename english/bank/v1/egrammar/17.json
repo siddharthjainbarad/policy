@@ -1,0 +1,2899 @@
+{
+ "chapter": "egrammar/17",
+ "title": "Active & Passive Voice",
+ "concepts": {
+  "eg.voice.basics": {
+   "concept": "eg.voice.basics",
+   "title": "Passive basics: who can become passive",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “The chef cooks the meal.”",
+     "o": [
+      "The meal is cooked by the chef.",
+      "The meal was cooked by the chef.",
+      "The meal is being cooked by the chef.",
+      "The meal cooks by the chef."
+     ],
+     "a": 0,
+     "steps": [
+      "Simple present active (cooks) → is/am/are + V3 (is cooked).",
+      "The object “the meal” becomes the subject; the doer follows “by”."
+     ],
+     "id": "eg.voice.basics.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “She helps me.”",
+     "o": [
+      "I am helped by her.",
+      "Me am helped by her.",
+      "I am helped by she.",
+      "I was helped by her."
+     ],
+     "a": 0,
+     "steps": [
+      "The object “me” becomes the subject “I”; the subject “she” becomes “by her”.",
+      "Simple present → am helped."
+     ],
+     "id": "eg.voice.basics.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which of these sentences CANNOT be changed into the passive voice?",
+     "o": [
+      "The baby slept soundly.",
+      "The boy kicked the ball.",
+      "Maya wrote a poem.",
+      "The police caught the thief."
+     ],
+     "a": 0,
+     "steps": [
+      "“Sleep” is intransitive – it has no object.",
+      "Only transitive verbs (verbs with an object) have a passive."
+     ],
+     "id": "eg.voice.basics.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the voice: “The bridge was built in 1990.”",
+     "o": [
+      "Passive voice",
+      "Active voice",
+      "Imperative mood",
+      "Indirect speech"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject (the bridge) receives the action; the verb is was + V3 (built)."
+     ],
+     "id": "eg.voice.basics.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the voice: “The workers built the bridge in 1990.”",
+     "o": [
+      "Active voice",
+      "Passive voice",
+      "Imperative mood",
+      "Indirect speech"
+     ],
+     "a": 0,
+     "steps": [
+      "The subject (the workers) does the action; the verb is a plain past tense."
+     ],
+     "id": "eg.voice.basics.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “They speak English in Canada.”",
+     "o": [
+      "English is spoken in Canada.",
+      "English is spoke in Canada.",
+      "English was spoken in Canada by them.",
+      "English is speaking in Canada."
+     ],
+     "a": 0,
+     "steps": [
+      "Simple present → is + V3 (spoken, not “spoke”).",
+      "“They” here means people in general, so the agent is dropped."
+     ],
+     "id": "eg.voice.basics.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The letters ____ by the postman every morning.",
+     "o": [
+      "are delivered",
+      "is delivered",
+      "are delivering",
+      "delivered"
+     ],
+     "a": 0,
+     "steps": [
+      "The letters receive the action → passive be + V3.",
+      "Plural subject “letters” + simple present (every morning) → are delivered."
+     ],
+     "id": "eg.voice.basics.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The windows / (B) was cleaned / (C) by the new staff yesterday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The passive “be” agrees with the new subject: “windows” is plural → were cleaned."
+     ],
+     "keep": true,
+     "id": "eg.voice.basics.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The thief was caught / (B) by the police / (C) and sent to prison. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "was caught … (was) sent – both are correct simple past passives. No error."
+     ],
+     "keep": true,
+     "id": "eg.voice.basics.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Someone has stolen my bag.”",
+     "o": [
+      "My bag has been stolen.",
+      "My bag has stolen.",
+      "My bag had been stolen.",
+      "My bag is stolen by someone."
+     ],
+     "a": 0,
+     "steps": [
+      "Present perfect → has/have been + V3.",
+      "The doer is unknown (“someone”), so the agent is left out."
+     ],
+     "id": "eg.voice.basics.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "In which situation is the agent (“by …”) usually left out of a passive sentence?",
+     "o": [
+      "When the doer is unknown, obvious or unimportant",
+      "When the verb is in the past tense",
+      "When the object is a pronoun",
+      "When the sentence is a question"
+     ],
+     "a": 0,
+     "steps": [
+      "Drop “by someone / by people / by them” and obvious doers (The thief was arrested – by the police)."
+     ],
+     "id": "eg.voice.basics.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The match (was watch) by thousands of fans.",
+     "o": [
+      "was watched",
+      "watched",
+      "was watching",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A passive needs be + past participle (V3): was watched."
+     ],
+     "keep": true,
+     "id": "eg.voice.basics.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “We love him.”",
+     "o": [
+      "He is loved by us.",
+      "Him is loved by us.",
+      "He is loved by we.",
+      "He loved by us."
+     ],
+     "a": 0,
+     "steps": [
+      "Object “him” → subject “he”; subject “we” → object “us” after by.",
+      "Simple present → is loved."
+     ],
+     "id": "eg.voice.basics.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct active form: “The song was sung by Lina.”",
+     "o": [
+      "Lina sang the song.",
+      "Lina sings the song.",
+      "Lina has sung the song.",
+      "Lina was singing the song."
+     ],
+     "a": 0,
+     "steps": [
+      "“was sung” is simple past passive, so the active is simple past: sang."
+     ],
+     "id": "eg.voice.basics.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which verb is intransitive and therefore has no passive form?",
+     "o": [
+      "arrive",
+      "write",
+      "break",
+      "send"
+     ],
+     "a": 0,
+     "steps": [
+      "You cannot “arrive something”; arrive takes no object.",
+      "write, break, send all take objects and can be passive."
+     ],
+     "id": "eg.voice.basics.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “The teacher punished the boys.”",
+     "o": [
+      "The boys were punished by the teacher.",
+      "The boys was punished by the teacher.",
+      "The boys are punished by the teacher.",
+      "The boys were punish by the teacher."
+     ],
+     "a": 0,
+     "steps": [
+      "Simple past → was/were + V3; “boys” is plural → were punished."
+     ],
+     "id": "eg.voice.basics.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "In the passive voice, the main verb is always in the ____ form.",
+     "o": [
+      "past participle (V3)",
+      "simple past (V2)",
+      "base form (V1)",
+      "-ing form"
+     ],
+     "a": 0,
+     "steps": [
+      "Passive = a form of be + past participle: is written, was taken, has been sung."
+     ],
+     "id": "eg.voice.basics.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) A new hospital / (B) has opened / (C) by the minister / (D) in our town. / (E) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 1,
+     "steps": [
+      "The hospital did not open itself; it received the action → has been opened by the minister."
+     ],
+     "keep": true,
+     "id": "eg.voice.basics.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Omar rides a bicycle.”",
+     "o": [
+      "A bicycle is ridden by Omar.",
+      "A bicycle is rode by Omar.",
+      "A bicycle is riding by Omar.",
+      "A bicycle was ridden by Omar."
+     ],
+     "a": 0,
+     "steps": [
+      "ride – rode – ridden: the passive uses V3 (ridden).",
+      "Simple present → is ridden."
+     ],
+     "id": "eg.voice.basics.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This book ____ by a famous writer in 1950.",
+     "o": [
+      "was written",
+      "is written",
+      "has been written",
+      "wrote"
+     ],
+     "a": 0,
+     "steps": [
+      "A finished past time (in 1950) needs the simple past passive: was written.",
+      "The present perfect cannot go with a definite past date."
+     ],
+     "id": "eg.voice.basics.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Ken broke the window.”",
+     "o": [
+      "The window was broken by Ken.",
+      "The window was broke by Ken.",
+      "The window is broken by Ken.",
+      "The window broken by Ken."
+     ],
+     "a": 0,
+     "steps": [
+      "break – broke – broken: simple past passive = was + broken."
+     ],
+     "id": "eg.voice.basics.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is in the passive voice?",
+     "o": [
+      "The parcel was delivered on time.",
+      "The courier delivered the parcel.",
+      "The parcel arrived on time.",
+      "The courier has gone home."
+     ],
+     "a": 0,
+     "steps": [
+      "was + V3 with the receiver of the action as subject = passive.",
+      "“arrived” and “has gone” are intransitive active verbs."
+     ],
+     "id": "eg.voice.basics.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “The cat chased the mice.”",
+     "o": [
+      "The mice were chased by the cat.",
+      "The mice was chased by the cat.",
+      "The mice were chasing by the cat.",
+      "The mice had been chased by the cat."
+     ],
+     "a": 0,
+     "steps": [
+      "“Mice” is plural → were; simple past → were chased."
+     ],
+     "id": "eg.voice.basics.23"
+    }
+   ]
+  },
+  "eg.voice.tenses": {
+   "concept": "eg.voice.tenses",
+   "title": "Passive in every tense",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Leo is painting the fence.”",
+     "o": [
+      "The fence is being painted by Leo.",
+      "The fence is painted by Leo.",
+      "The fence was being painted by Leo.",
+      "The fence is been painted by Leo."
+     ],
+     "a": 0,
+     "steps": [
+      "Present continuous active → is/am/are + being + V3."
+     ],
+     "id": "eg.voice.tenses.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “They were repairing the road.”",
+     "o": [
+      "The road was being repaired.",
+      "The road was repaired.",
+      "The road had been repaired.",
+      "The road were being repaired."
+     ],
+     "a": 0,
+     "steps": [
+      "Past continuous → was/were + being + V3.",
+      "“The road” is singular → was being repaired."
+     ],
+     "id": "eg.voice.tenses.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “She had finished the report before noon.”",
+     "o": [
+      "The report had been finished by her before noon.",
+      "The report has been finished by her before noon.",
+      "The report was been finished by her before noon.",
+      "The report had finished by her before noon."
+     ],
+     "a": 0,
+     "steps": [
+      "Past perfect → had been + V3."
+     ],
+     "id": "eg.voice.tenses.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Sara will open the shop.”",
+     "o": [
+      "The shop will be opened by Sara.",
+      "The shop will opened by Sara.",
+      "The shop would be opened by Sara.",
+      "The shop will have been opened by Sara."
+     ],
+     "a": 0,
+     "steps": [
+      "Simple future → will be + V3."
+     ],
+     "id": "eg.voice.tenses.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “They will have completed the bridge by June.”",
+     "o": [
+      "The bridge will have been completed by June.",
+      "The bridge will be completed by June.",
+      "The bridge will have completed by June.",
+      "The bridge would have been completed by June."
+     ],
+     "a": 0,
+     "steps": [
+      "Future perfect → will have been + V3.",
+      "“will have completed” without “been” would make the bridge the doer."
+     ],
+     "id": "eg.voice.tenses.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Ana has written three letters.”",
+     "o": [
+      "Three letters have been written by Ana.",
+      "Three letters has been written by Ana.",
+      "Three letters had been written by Ana.",
+      "Three letters have written by Ana."
+     ],
+     "a": 0,
+     "steps": [
+      "Present perfect → has/have been + V3.",
+      "“Three letters” is plural → have been."
+     ],
+     "id": "eg.voice.tenses.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which tense has no passive form in standard grammar?",
+     "o": [
+      "Present perfect continuous",
+      "Present perfect",
+      "Past continuous",
+      "Future perfect"
+     ],
+     "a": 0,
+     "steps": [
+      "Perfect continuous tenses would need “has been being + V3”, which is not used."
+     ],
+     "id": "eg.voice.tenses.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which of these tenses has no passive form in standard grammar?",
+     "o": [
+      "Future continuous",
+      "Future perfect",
+      "Simple future",
+      "Past perfect"
+     ],
+     "a": 0,
+     "steps": [
+      "“will be being + V3” is not used; future continuous has no passive."
+     ],
+     "id": "eg.voice.tenses.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The new airport ____ at the moment.",
+     "o": [
+      "is being built",
+      "is building",
+      "has built",
+      "is been built"
+     ],
+     "a": 0,
+     "steps": [
+      "“at the moment” = present continuous; the airport receives the action → is being built."
+     ],
+     "id": "eg.voice.tenses.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: By the time we arrived, the food ____.",
+     "o": [
+      "had been eaten",
+      "has been eaten",
+      "was eating",
+      "had eaten"
+     ],
+     "a": 0,
+     "steps": [
+      "The earlier of two past actions → past perfect; food is eaten → had been eaten."
+     ],
+     "id": "eg.voice.tenses.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The patient / (B) is been examined / (C) by the doctor now. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“now” = present continuous passive: is being examined.",
+      "“is been” is never correct."
+     ],
+     "keep": true,
+     "id": "eg.voice.tenses.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The letters / (B) have been posting / (C) by the secretary. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Passive needs V3: have been posted.",
+      "“have been posting” is active (perfect continuous)."
+     ],
+     "keep": true,
+     "id": "eg.voice.tenses.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The results ____ next week.",
+     "o": [
+      "will be announced",
+      "will announce",
+      "will be announcing",
+      "are announcing"
+     ],
+     "a": 0,
+     "steps": [
+      "Results do not announce anything; they are announced → future passive will be announced."
+     ],
+     "id": "eg.voice.tenses.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct active form: “The thief was being chased by the police.”",
+     "o": [
+      "The police were chasing the thief.",
+      "The police chased the thief.",
+      "The police had chased the thief.",
+      "The police are chasing the thief."
+     ],
+     "a": 0,
+     "steps": [
+      "“was being chased” is past continuous passive → active past continuous: were chasing."
+     ],
+     "id": "eg.voice.tenses.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct active form: “The cake had been eaten by the children.”",
+     "o": [
+      "The children had eaten the cake.",
+      "The children have eaten the cake.",
+      "The children ate the cake.",
+      "The children had been eating the cake."
+     ],
+     "a": 0,
+     "steps": [
+      "“had been eaten” is past perfect passive → active past perfect: had eaten."
+     ],
+     "id": "eg.voice.tenses.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the tense of the passive verb: “The documents have been signed.”",
+     "o": [
+      "Present perfect",
+      "Simple past",
+      "Past perfect",
+      "Present continuous"
+     ],
+     "a": 0,
+     "steps": [
+      "have been + V3 = present perfect passive."
+     ],
+     "id": "eg.voice.tenses.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the tense of the passive verb: “The room was being cleaned.”",
+     "o": [
+      "Past continuous",
+      "Simple past",
+      "Past perfect",
+      "Present continuous"
+     ],
+     "a": 0,
+     "steps": [
+      "was being + V3 = past continuous passive."
+     ],
+     "id": "eg.voice.tenses.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Our team (has been chose) for the final.",
+     "o": [
+      "has been chosen",
+      "has chosen",
+      "was been chosen",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "choose – chose – chosen: the passive needs V3 (chosen)."
+     ],
+     "keep": true,
+     "id": "eg.voice.tenses.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Someone is following us.”",
+     "o": [
+      "We are being followed.",
+      "We are followed.",
+      "We were being followed.",
+      "Us are being followed."
+     ],
+     "a": 0,
+     "steps": [
+      "Present continuous → are being + V3; the object “us” becomes the subject “we”.",
+      "The unknown doer (someone) is dropped."
+     ],
+     "id": "eg.voice.tenses.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “The company employs five hundred workers.”",
+     "o": [
+      "Five hundred workers are employed by the company.",
+      "Five hundred workers is employed by the company.",
+      "Five hundred workers are being employed by the company.",
+      "Five hundred workers were employed by the company."
+     ],
+     "a": 0,
+     "steps": [
+      "Simple present → are + V3; plural subject → are."
+     ],
+     "id": "eg.voice.tenses.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence:",
+     "o": [
+      "The work will have been finished by six.",
+      "The work will has been finished by six.",
+      "The work will have be finished by six.",
+      "The work will been finished by six."
+     ],
+     "a": 0,
+     "steps": [
+      "Future perfect passive = will + have + been + V3; after will, always the base form “have”."
+     ],
+     "id": "eg.voice.tenses.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The new library / (B) has been being built / (C) for two years / (D) near the station. / (E) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 1,
+     "steps": [
+      "Perfect continuous tenses have no passive; “has been being built” is not used.",
+      "Say “has been under construction” or keep the active."
+     ],
+     "keep": true,
+     "id": "eg.voice.tenses.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: When I reached the office, the meeting ____.",
+     "o": [
+      "was being held",
+      "was holding",
+      "is being held",
+      "has been held"
+     ],
+     "a": 0,
+     "steps": [
+      "In progress at a past moment → past continuous passive: was being held."
+     ],
+     "id": "eg.voice.tenses.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Tom was writing a novel.”",
+     "o": [
+      "A novel was being written by Tom.",
+      "A novel was written by Tom.",
+      "A novel is being written by Tom.",
+      "A novel has been written by Tom."
+     ],
+     "a": 0,
+     "steps": [
+      "Past continuous → was being + V3; keep the tense of the active."
+     ],
+     "id": "eg.voice.tenses.24"
+    }
+   ]
+  },
+  "eg.voice.modals": {
+   "concept": "eg.voice.modals",
+   "title": "Modals, infinitives and gerunds in the passive",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “You must finish this work.”",
+     "o": [
+      "This work must be finished by you.",
+      "This work must finished by you.",
+      "This work must be finish by you.",
+      "This work must have finished by you."
+     ],
+     "a": 0,
+     "steps": [
+      "Modal passive = modal + be + V3."
+     ],
+     "id": "eg.voice.modals.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “We should help the poor.”",
+     "o": [
+      "The poor should be helped by us.",
+      "The poor should helped by us.",
+      "The poor should be help by us.",
+      "The poor should have been helped by us."
+     ],
+     "a": 0,
+     "steps": [
+      "should + be + V3; “we” → “by us”."
+     ],
+     "id": "eg.voice.modals.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Nobody can solve this puzzle.”",
+     "o": [
+      "This puzzle cannot be solved by anybody.",
+      "This puzzle cannot solved by anybody.",
+      "This puzzle could not be solved by anybody.",
+      "This puzzle cannot be solve by anybody."
+     ],
+     "a": 0,
+     "steps": [
+      "can + be + V3; “nobody” becomes “not … by anybody”."
+     ],
+     "id": "eg.voice.modals.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “They might cancel the flight.”",
+     "o": [
+      "The flight might be cancelled.",
+      "The flight might cancelled.",
+      "The flight might have been cancelled.",
+      "The flight may being cancelled."
+     ],
+     "a": 0,
+     "steps": [
+      "might + be + V3; “they” (the airline, obvious) can be dropped."
+     ],
+     "id": "eg.voice.modals.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “He should have posted the letter.”",
+     "o": [
+      "The letter should have been posted by him.",
+      "The letter should be posted by him.",
+      "The letter should have posted by him.",
+      "The letter should had been posted by him."
+     ],
+     "a": 0,
+     "steps": [
+      "Modal + have + V3 → modal + have been + V3."
+     ],
+     "id": "eg.voice.modals.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “You ought to obey the rules.”",
+     "o": [
+      "The rules ought to be obeyed by you.",
+      "The rules ought be obeyed by you.",
+      "The rules ought to obeyed by you.",
+      "The rules ought to have obeyed by you."
+     ],
+     "a": 0,
+     "steps": [
+      "ought to + be + V3 (ought always keeps “to”)."
+     ],
+     "id": "eg.voice.modals.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “We have to complete the project.”",
+     "o": [
+      "The project has to be completed by us.",
+      "The project have to be completed by us.",
+      "The project has to completed by us.",
+      "The project has to be complete by us."
+     ],
+     "a": 0,
+     "steps": [
+      "has/have to + be + V3; “the project” is singular → has to."
+     ],
+     "id": "eg.voice.modals.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “They are going to build a school.”",
+     "o": [
+      "A school is going to be built.",
+      "A school is going to build.",
+      "A school is going to been built.",
+      "A school going to be built."
+     ],
+     "a": 0,
+     "steps": [
+      "be going to + be + V3."
+     ],
+     "id": "eg.voice.modals.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Smoking ____ in the hospital.",
+     "o": [
+      "must not be allowed",
+      "must not allow",
+      "must not be allowing",
+      "must not allowed"
+     ],
+     "a": 0,
+     "steps": [
+      "Smoking does not allow anything; it is allowed → must not be allowed."
+     ],
+     "id": "eg.voice.modals.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The form / (B) must be fill / (C) in black ink. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After “must be” the passive needs V3: must be filled."
+     ],
+     "keep": true,
+     "id": "eg.voice.modals.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) These mistakes / (B) could have been avoided / (C) with more care. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "could + have been + V3 is the correct past modal passive."
+     ],
+     "keep": true,
+     "id": "eg.voice.modals.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I want my car ____ before Friday.",
+     "o": [
+      "to be repaired",
+      "to repair",
+      "to have repaired",
+      "be repaired"
+     ],
+     "a": 0,
+     "steps": [
+      "want + object + passive infinitive (to be + V3): the car is repaired by someone."
+     ],
+     "id": "eg.voice.modals.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She hates ____ by her boss in front of others.",
+     "o": [
+      "being criticised",
+      "criticising",
+      "to criticise",
+      "be criticised"
+     ],
+     "a": 0,
+     "steps": [
+      "“by her boss” shows she receives the action → passive gerund being + V3."
+     ],
+     "id": "eg.voice.modals.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The children enjoy ____ stories by their grandmother.",
+     "o": [
+      "being told",
+      "telling",
+      "to tell",
+      "be told"
+     ],
+     "a": 0,
+     "steps": [
+      "enjoy takes a gerund; the grandmother tells, so the children are told → being told."
+     ],
+     "id": "eg.voice.modals.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “I don’t like people laughing at me.”",
+     "o": [
+      "I don’t like being laughed at.",
+      "I don’t like being laughed.",
+      "I don’t like to laugh at.",
+      "I don’t like been laughed at."
+     ],
+     "a": 0,
+     "steps": [
+      "Passive gerund = being + V3; keep the preposition “at”."
+     ],
+     "id": "eg.voice.modals.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “He expects them to invite him.”",
+     "o": [
+      "He expects to be invited by them.",
+      "He expects to invite by them.",
+      "He expects being invited them.",
+      "He expects to be inviting by them."
+     ],
+     "a": 0,
+     "steps": [
+      "Passive infinitive = to be + V3."
+     ],
+     "id": "eg.voice.modals.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence:",
+     "o": [
+      "The work needs to be done today.",
+      "The work needs to do today.",
+      "The work needs be done today.",
+      "The work needs to done today."
+     ],
+     "a": 0,
+     "steps": [
+      "The work cannot “do”; it must be done → passive infinitive to be done."
+     ],
+     "id": "eg.voice.modals.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct active form: “The match may be postponed by the organisers.”",
+     "o": [
+      "The organisers may postpone the match.",
+      "The organisers might have postponed the match.",
+      "The organisers may be postponing the match.",
+      "The organisers postponed the match."
+     ],
+     "a": 0,
+     "steps": [
+      "may be + V3 → active may + base form."
+     ],
+     "id": "eg.voice.modals.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “You can’t ignore this warning.”",
+     "o": [
+      "This warning can’t be ignored.",
+      "This warning can’t ignored.",
+      "This warning can’t be ignore.",
+      "This warning couldn’t be ignored."
+     ],
+     "a": 0,
+     "steps": [
+      "can’t + be + V3; keep the same modal (can’t, not couldn’t)."
+     ],
+     "id": "eg.voice.modals.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This medicine ____ twice a day.",
+     "o": [
+      "should be taken",
+      "should take",
+      "should be taking",
+      "should taken"
+     ],
+     "a": 0,
+     "steps": [
+      "Medicine is taken by the patient → should be taken."
+     ],
+     "id": "eg.voice.modals.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The application / (B) should have / (C) been submit / (D) last week. / (E) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 2,
+     "steps": [
+      "should have been + V3: been submitted."
+     ],
+     "keep": true,
+     "id": "eg.voice.modals.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The patient needs (to be operate) on immediately.",
+     "o": [
+      "to be operated",
+      "to have operate",
+      "be operated",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Passive infinitive = to be + V3 (operated); “operate on” keeps “on”."
+     ],
+     "keep": true,
+     "id": "eg.voice.modals.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He was lucky ____ for the job.",
+     "o": [
+      "to be selected",
+      "to select",
+      "selecting",
+      "be selected"
+     ],
+     "a": 0,
+     "steps": [
+      "He did not select; he was selected → passive infinitive to be selected after the adjective “lucky”."
+     ],
+     "id": "eg.voice.modals.23"
+    }
+   ]
+  },
+  "eg.voice.questions": {
+   "concept": "eg.voice.questions",
+   "title": "Questions and negatives",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Did Maya write this report?”",
+     "o": [
+      "Was this report written by Maya?",
+      "Did this report written by Maya?",
+      "Was this report wrote by Maya?",
+      "Is this report written by Maya?"
+     ],
+     "a": 0,
+     "steps": [
+      "Did + V1 (simple past question) → Was/Were + subject + V3?"
+     ],
+     "id": "eg.voice.questions.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Who broke the vase?”",
+     "o": [
+      "By whom was the vase broken?",
+      "Who was the vase broken?",
+      "By whom the vase was broken?",
+      "By who was broken the vase?"
+     ],
+     "a": 0,
+     "steps": [
+      "“Who” as the doer becomes “By whom”, followed by question order (was + subject + V3)."
+     ],
+     "id": "eg.voice.questions.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “What did you buy?”",
+     "o": [
+      "What was bought by you?",
+      "What did be bought by you?",
+      "What were bought by you?",
+      "What was buy by you?"
+     ],
+     "a": 0,
+     "steps": [
+      "“What” is the object; it becomes the subject: What was bought by you?"
+     ],
+     "id": "eg.voice.questions.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Why did he beat the dog?”",
+     "o": [
+      "Why was the dog beaten by him?",
+      "Why the dog was beaten by him?",
+      "Why was the dog beat by him?",
+      "Why did the dog beaten by him?"
+     ],
+     "a": 0,
+     "steps": [
+      "Wh-word + was + subject + V3 (beaten) + by …?"
+     ],
+     "id": "eg.voice.questions.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Have you finished the task?”",
+     "o": [
+      "Has the task been finished by you?",
+      "Have the task been finished by you?",
+      "Has the task finished by you?",
+      "Had the task been finished by you?"
+     ],
+     "a": 0,
+     "steps": [
+      "Present perfect question → Has/Have + subject + been + V3?",
+      "“the task” is singular → Has."
+     ],
+     "id": "eg.voice.questions.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Is she cooking dinner?”",
+     "o": [
+      "Is dinner being cooked by her?",
+      "Is dinner cooked by her?",
+      "Is dinner being cook by her?",
+      "Was dinner being cooked by her?"
+     ],
+     "a": 0,
+     "steps": [
+      "Present continuous question → Is/Are + subject + being + V3?"
+     ],
+     "id": "eg.voice.questions.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Whom did you invite?”",
+     "o": [
+      "Who was invited by you?",
+      "Whom was invited by you?",
+      "Who did invited by you?",
+      "By whom was invited you?"
+     ],
+     "a": 0,
+     "steps": [
+      "“Whom” (object) becomes the subject, so it changes to “Who”."
+     ],
+     "id": "eg.voice.questions.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Who is teaching you French?”",
+     "o": [
+      "By whom are you being taught French?",
+      "By whom you are being taught French?",
+      "Who are you being taught French?",
+      "By whom are you taught French?"
+     ],
+     "a": 0,
+     "steps": [
+      "Who (doer) → By whom; present continuous → are + subject + being + V3."
+     ],
+     "id": "eg.voice.questions.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “She did not sign the cheque.”",
+     "o": [
+      "The cheque was not signed by her.",
+      "The cheque did not signed by her.",
+      "The cheque is not signed by her.",
+      "The cheque was not sign by her."
+     ],
+     "a": 0,
+     "steps": [
+      "did not + V1 → was/were not + V3."
+     ],
+     "id": "eg.voice.questions.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Nobody saw the accident.”",
+     "o": [
+      "The accident was not seen by anybody.",
+      "The accident was seen by anybody.",
+      "The accident was not seen by nobody.",
+      "The accident did not see by anybody."
+     ],
+     "a": 0,
+     "steps": [
+      "Nobody → not … by anybody (never a double negative “not … nobody”)."
+     ],
+     "id": "eg.voice.questions.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “He will not tell the truth.”",
+     "o": [
+      "The truth will not be told by him.",
+      "The truth will not told by him.",
+      "The truth would not be told by him.",
+      "The truth will not be tell by him."
+     ],
+     "a": 0,
+     "steps": [
+      "will not + be + V3."
+     ],
+     "id": "eg.voice.questions.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Can you lift this box?”",
+     "o": [
+      "Can this box be lifted by you?",
+      "Can this box lifted by you?",
+      "Can be this box lifted by you?",
+      "Could this box be lifted by you?"
+     ],
+     "a": 0,
+     "steps": [
+      "Modal question → Modal + subject + be + V3?"
+     ],
+     "id": "eg.voice.questions.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Where did they hide the money?”",
+     "o": [
+      "Where was the money hidden by them?",
+      "Where the money was hidden by them?",
+      "Where was the money hid by them?",
+      "Where did the money hidden by them?"
+     ],
+     "a": 0,
+     "steps": [
+      "hide – hid – hidden; question order: Where + was + subject + V3?"
+     ],
+     "id": "eg.voice.questions.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Does he speak Spanish?”",
+     "o": [
+      "Is Spanish spoken by him?",
+      "Does Spanish spoken by him?",
+      "Was Spanish spoken by him?",
+      "Is Spanish speak by him?"
+     ],
+     "a": 0,
+     "steps": [
+      "Does + V1 (simple present question) → Is/Are + subject + V3?"
+     ],
+     "id": "eg.voice.questions.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct active form: “By whom was this poem written?”",
+     "o": [
+      "Who wrote this poem?",
+      "Whom wrote this poem?",
+      "Who has written this poem?",
+      "Who did write this poem by?"
+     ],
+     "a": 0,
+     "steps": [
+      "By whom → Who (doer); was written (simple past) → wrote."
+     ],
+     "id": "eg.voice.questions.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct active form: “Was the door locked by Ken?”",
+     "o": [
+      "Did Ken lock the door?",
+      "Had Ken locked the door?",
+      "Was Ken locking the door?",
+      "Does Ken lock the door?"
+     ],
+     "a": 0,
+     "steps": [
+      "Was + V3 (simple past passive) → Did + subject + V1?"
+     ],
+     "id": "eg.voice.questions.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) By whom / (B) the window was / (C) broken last night? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A question needs the auxiliary before the subject: By whom was the window broken?"
+     ],
+     "keep": true,
+     "id": "eg.voice.questions.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Why was / (B) the meeting / (C) postponed? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Why + was + subject + V3 is correct question order."
+     ],
+     "keep": true,
+     "id": "eg.voice.questions.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ the parcel been delivered yet?",
+     "o": [
+      "Has",
+      "Have",
+      "Is",
+      "Was"
+     ],
+     "a": 0,
+     "steps": [
+      "“been delivered” + “yet” = present perfect passive; singular “parcel” → Has."
+     ],
+     "id": "eg.voice.questions.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: When ____ the bridge opened to the public?",
+     "o": [
+      "was",
+      "did",
+      "has",
+      "were"
+     ],
+     "a": 0,
+     "steps": [
+      "The bridge received the action → passive question: When was the bridge opened?"
+     ],
+     "id": "eg.voice.questions.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “No one has answered my letter.”",
+     "o": [
+      "My letter has not been answered.",
+      "My letter has not answered.",
+      "My letter had not been answered.",
+      "My letter has not been answer."
+     ],
+     "a": 0,
+     "steps": [
+      "No one → not (doer dropped); present perfect → has been + V3."
+     ],
+     "id": "eg.voice.questions.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “How did they solve the problem?”",
+     "o": [
+      "How was the problem solved by them?",
+      "How the problem was solved by them?",
+      "How was the problem solve by them?",
+      "How did the problem solved by them?"
+     ],
+     "a": 0,
+     "steps": [
+      "Wh-word + was + subject + V3?"
+     ],
+     "id": "eg.voice.questions.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Do they sell fresh fruit here?”",
+     "o": [
+      "Is fresh fruit sold here?",
+      "Does fresh fruit sold here?",
+      "Are fresh fruit sold here?",
+      "Was fresh fruit sold here?"
+     ],
+     "a": 0,
+     "steps": [
+      "“Fruit” (uncountable) is singular → Is … sold?",
+      "“they” (sellers in general) is dropped."
+     ],
+     "id": "eg.voice.questions.23"
+    }
+   ]
+  },
+  "eg.voice.imperative": {
+   "concept": "eg.voice.imperative",
+   "title": "Imperative sentences",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Open the door.”",
+     "o": [
+      "Let the door be opened.",
+      "Let the door opened.",
+      "The door be opened.",
+      "Let the door is opened."
+     ],
+     "a": 0,
+     "steps": [
+      "Order → Let + object + be + V3."
+     ],
+     "id": "eg.voice.imperative.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Please help me.”",
+     "o": [
+      "You are requested to help me.",
+      "You are ordered to help me.",
+      "Let me helped.",
+      "Please be helped me."
+     ],
+     "a": 0,
+     "steps": [
+      "“Please/kindly” → You are requested to + V1."
+     ],
+     "id": "eg.voice.imperative.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Do not touch the wires.”",
+     "o": [
+      "Let the wires not be touched.",
+      "Let not the wires touched.",
+      "The wires do not be touched.",
+      "Let the wires be not touch."
+     ],
+     "a": 0,
+     "steps": [
+      "Negative order → Let + object + not be + V3."
+     ],
+     "id": "eg.voice.imperative.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Post this letter at once.”",
+     "o": [
+      "Let this letter be posted at once.",
+      "Let this letter is posted at once.",
+      "This letter let be posted at once.",
+      "Let this letter be post at once."
+     ],
+     "a": 0,
+     "steps": [
+      "Let + object + be + V3."
+     ],
+     "id": "eg.voice.imperative.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Get out of the room.”",
+     "o": [
+      "You are ordered to get out of the room.",
+      "You are requested to get out of the room.",
+      "Let the room be got out.",
+      "You are advised getting out of the room."
+     ],
+     "a": 0,
+     "steps": [
+      "A command with no object to turn → You are ordered to + V1.",
+      "“requested” is for polite requests, not a sharp command."
+     ],
+     "id": "eg.voice.imperative.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Kindly lend me your pen.”",
+     "o": [
+      "You are requested to lend me your pen.",
+      "Let your pen be lent kindly.",
+      "You are ordered to lend me your pen.",
+      "Your pen is requested to be lent."
+     ],
+     "a": 0,
+     "steps": [
+      "“Kindly” marks a request → You are requested to …"
+     ],
+     "id": "eg.voice.imperative.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Let us play chess.”",
+     "o": [
+      "Let chess be played by us.",
+      "Let us be played chess.",
+      "Chess let be played by us.",
+      "Let chess is played by us."
+     ],
+     "a": 0,
+     "steps": [
+      "Let + object (chess) + be + V3 + by us."
+     ],
+     "id": "eg.voice.imperative.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Work hard.”",
+     "o": [
+      "You are advised to work hard.",
+      "Let hard be worked.",
+      "You are requested working hard.",
+      "Hard work be done."
+     ],
+     "a": 0,
+     "steps": [
+      "Advice with no object → You are advised to + V1."
+     ],
+     "id": "eg.voice.imperative.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Never tell a lie.”",
+     "o": [
+      "A lie should never be told.",
+      "Let never a lie told.",
+      "A lie never be told.",
+      "A lie should never told."
+     ],
+     "a": 0,
+     "steps": [
+      "General advice is often made passive with should + be + V3."
+     ],
+     "id": "eg.voice.imperative.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Shut the windows.”",
+     "o": [
+      "Let the windows be shut.",
+      "Let the windows been shut.",
+      "Let the windows are shut.",
+      "Let shut the windows."
+     ],
+     "a": 0,
+     "steps": [
+      "Let + object + be + V3 (shut – shut – shut)."
+     ],
+     "id": "eg.voice.imperative.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: “Switch off the lights.” → Let the lights ____ off.",
+     "o": [
+      "be switched",
+      "been switched",
+      "are switched",
+      "switched"
+     ],
+     "a": 0,
+     "steps": [
+      "After “Let + object” use the base form “be” + V3."
+     ],
+     "id": "eg.voice.imperative.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: “Please wait here.” → You ____ to wait here.",
+     "o": [
+      "are requested",
+      "are ordered",
+      "were requested",
+      "requested"
+     ],
+     "a": 0,
+     "steps": [
+      "“Please” → are requested (present, because the order is given now)."
+     ],
+     "id": "eg.voice.imperative.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Let / (B) the work is / (C) done at once. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After Let + object use “be”, not “is”: Let the work be done."
+     ],
+     "keep": true,
+     "id": "eg.voice.imperative.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) You are requested / (B) to keep / (C) silence in the library. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Request → You are requested to + V1; correct."
+     ],
+     "keep": true,
+     "id": "eg.voice.imperative.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct active form: “Let the gate be closed.”",
+     "o": [
+      "Close the gate.",
+      "The gate closes.",
+      "Let close the gate.",
+      "Close the gate is."
+     ],
+     "a": 0,
+     "steps": [
+      "Let + object + be + V3 is the passive of a plain order."
+     ],
+     "id": "eg.voice.imperative.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct active form: “You are requested to sign here.”",
+     "o": [
+      "Please sign here.",
+      "You sign here.",
+      "Sign here, you are.",
+      "Let here be signed."
+     ],
+     "a": 0,
+     "steps": [
+      "“You are requested to” = a polite order with “please”."
+     ],
+     "id": "eg.voice.imperative.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which is the correct passive of “Don’t waste time.”?",
+     "o": [
+      "Let time not be wasted.",
+      "Let time be not waste.",
+      "Time do not be wasted.",
+      "Let not time wasted."
+     ],
+     "a": 0,
+     "steps": [
+      "Negative imperative → Let + object + not be + V3."
+     ],
+     "id": "eg.voice.imperative.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Let the guests (are welcomed) warmly.",
+     "o": [
+      "be welcomed",
+      "be welcome",
+      "welcomed",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Let + object + be + V3."
+     ],
+     "keep": true,
+     "id": "eg.voice.imperative.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Bring me a glass of water.”",
+     "o": [
+      "Let a glass of water be brought to me.",
+      "Let a glass of water brought to me.",
+      "Let a glass of water be bring to me.",
+      "A glass of water let be brought me."
+     ],
+     "a": 0,
+     "steps": [
+      "bring – brought – brought; the indirect object “me” becomes “to me”."
+     ],
+     "id": "eg.voice.imperative.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "In the passive of an imperative, “Let + object + be + V3” is normally used for ____.",
+     "o": [
+      "plain orders and instructions",
+      "requests beginning with “please”",
+      "questions",
+      "statements of fact"
+     ],
+     "a": 0,
+     "steps": [
+      "“Please/kindly” requests use “You are requested to …” instead."
+     ],
+     "id": "eg.voice.imperative.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Please don’t smoke here.”",
+     "o": [
+      "You are requested not to smoke here.",
+      "You are requested to not smoking here.",
+      "Let smoking not here.",
+      "You are ordered not to smoke here."
+     ],
+     "a": 0,
+     "steps": [
+      "Polite negative → You are requested not to + V1."
+     ],
+     "id": "eg.voice.imperative.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Learn the poem by heart.”",
+     "o": [
+      "Let the poem be learnt by heart.",
+      "Let the poem learnt by heart.",
+      "Let the poem be learn by heart.",
+      "Let the poem is learnt by heart."
+     ],
+     "a": 0,
+     "steps": [
+      "Let + object + be + V3 (learnt/learned)."
+     ],
+     "id": "eg.voice.imperative.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Help the old man.”",
+     "o": [
+      "Let the old man be helped.",
+      "Let the old man helped.",
+      "Let help the old man.",
+      "The old man let be helped."
+     ],
+     "a": 0,
+     "steps": [
+      "Let + object + be + V3."
+     ],
+     "id": "eg.voice.imperative.23"
+    }
+   ]
+  },
+  "eg.voice.objects": {
+   "concept": "eg.voice.objects",
+   "title": "Two objects, prepositional and phrasal verbs",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “The manager gave Leo a bonus.”",
+     "o": [
+      "Leo was given a bonus by the manager.",
+      "Leo was gave a bonus by the manager.",
+      "Leo is given a bonus by the manager.",
+      "A bonus was given Leo to by the manager."
+     ],
+     "a": 0,
+     "steps": [
+      "The person (indirect object) can become the subject; the thing stays after the verb.",
+      "give – gave – given."
+     ],
+     "id": "eg.voice.objects.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “They laughed at the clown.”",
+     "o": [
+      "The clown was laughed at.",
+      "The clown was laughed.",
+      "The clown was laughing at.",
+      "At the clown was laughed."
+     ],
+     "a": 0,
+     "steps": [
+      "A prepositional verb keeps its preposition in the passive: laugh at → was laughed at."
+     ],
+     "id": "eg.voice.objects.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “We must look into this matter.”",
+     "o": [
+      "This matter must be looked into.",
+      "This matter must be looked.",
+      "This matter must look into.",
+      "This matter must be looking into."
+     ],
+     "a": 0,
+     "steps": [
+      "look into (investigate) → be looked into; the preposition stays."
+     ],
+     "id": "eg.voice.objects.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Someone has broken into the house.”",
+     "o": [
+      "The house has been broken into.",
+      "The house has been broken.",
+      "The house has broken into.",
+      "The house had been broken into."
+     ],
+     "a": 0,
+     "steps": [
+      "break into → has been broken into; dropping “into” changes the meaning (to break = smash)."
+     ],
+     "id": "eg.voice.objects.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “They took care of the child.”",
+     "o": [
+      "The child was taken care of.",
+      "The child was taken care.",
+      "The child was took care of.",
+      "The child is taken care of."
+     ],
+     "a": 0,
+     "steps": [
+      "take care of → was taken care of; keep “of”."
+     ],
+     "id": "eg.voice.objects.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is NOT correct?",
+     "o": [
+      "I was explained the rule.",
+      "The rule was explained to me.",
+      "I was told the story.",
+      "The story was told to me."
+     ],
+     "a": 0,
+     "steps": [
+      "“explain” cannot have the person as passive subject; only “The rule was explained to me”.",
+      "“tell” allows both."
+     ],
+     "id": "eg.voice.objects.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which of these passive sentences is NOT correct?",
+     "o": [
+      "She was suggested a new plan.",
+      "A new plan was suggested to her.",
+      "She was offered a new job.",
+      "A new job was offered to her."
+     ],
+     "a": 0,
+     "steps": [
+      "“suggest” (like explain, describe, say) takes only the thing as passive subject."
+     ],
+     "id": "eg.voice.objects.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The rule was explained ____ the new staff by the manager.",
+     "o": [
+      "to",
+      "at",
+      "with",
+      "on"
+     ],
+     "a": 0,
+     "steps": [
+      "explain something to someone → was explained to …"
+     ],
+     "id": "eg.voice.objects.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The children / (B) were told / (C) a story by their teacher. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "“tell” allows the person as subject: The children were told a story."
+     ],
+     "keep": true,
+     "id": "eg.voice.objects.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive of “The witness described the thief to the police.”",
+     "o": [
+      "The thief was described to the police by the witness.",
+      "The police were described the thief by the witness.",
+      "The police was described the thief by the witness.",
+      "The thief described to the police by the witness."
+     ],
+     "a": 0,
+     "steps": [
+      "“describe” takes only the thing as passive subject; the person follows “to”."
+     ],
+     "id": "eg.voice.objects.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The poor man (was made fun) by the boys.",
+     "o": [
+      "was made fun of",
+      "was make fun of",
+      "made fun of",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "make fun of → be made fun of; the preposition cannot be dropped."
+     ],
+     "keep": true,
+     "id": "eg.voice.objects.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The baby (was looked after by) her aunt.",
+     "o": [
+      "was looked by",
+      "looked after by",
+      "was look after by",
+      "No improvement"
+     ],
+     "a": 3,
+     "steps": [
+      "look after → was looked after by; the sentence is correct."
+     ],
+     "keep": true,
+     "id": "eg.voice.objects.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “They sent her a parcel.”",
+     "o": [
+      "She was sent a parcel by them.",
+      "She was sent a parcel to by them.",
+      "She is sent a parcel by them.",
+      "She was send a parcel by them."
+     ],
+     "a": 0,
+     "steps": [
+      "Person as subject: She was sent a parcel. (A parcel was sent to her is also correct.)"
+     ],
+     "id": "eg.voice.objects.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A prize ____ to the best student.",
+     "o": [
+      "was awarded",
+      "was awarding",
+      "awarded",
+      "has awarding"
+     ],
+     "a": 0,
+     "steps": [
+      "Thing as subject + to + person: A prize was awarded to …"
+     ],
+     "id": "eg.voice.objects.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “People made him captain.”",
+     "o": [
+      "He was made captain.",
+      "Captain was made him.",
+      "He made captain.",
+      "He was make captain."
+     ],
+     "a": 0,
+     "steps": [
+      "With an object complement (make/elect/call/appoint), the object becomes the subject and the complement stays after the verb."
+     ],
+     "id": "eg.voice.objects.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “They elected her president.”",
+     "o": [
+      "She was elected president.",
+      "President was elected her.",
+      "She elected president.",
+      "She was elect president."
+     ],
+     "a": 0,
+     "steps": [
+      "Object “her” → subject “she”; the complement “president” stays."
+     ],
+     "id": "eg.voice.objects.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “We should not throw away food.”",
+     "o": [
+      "Food should not be thrown away.",
+      "Food should not be thrown.",
+      "Food should not throw away.",
+      "Food should not be threw away."
+     ],
+     "a": 0,
+     "steps": [
+      "Phrasal verb throw away → be thrown away; keep the particle."
+     ],
+     "id": "eg.voice.objects.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “They put off the meeting.”",
+     "o": [
+      "The meeting was put off.",
+      "The meeting was putted off.",
+      "The meeting put off.",
+      "The meeting is put off."
+     ],
+     "a": 0,
+     "steps": [
+      "put – put – put; past → was put off."
+     ],
+     "id": "eg.voice.objects.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “The teacher asked me a question.”",
+     "o": [
+      "I was asked a question by the teacher.",
+      "I was asked a question to by the teacher.",
+      "I am asked a question by the teacher.",
+      "Me was asked a question by the teacher."
+     ],
+     "a": 0,
+     "steps": [
+      "With “ask”, the person is the usual passive subject: I was asked a question."
+     ],
+     "id": "eg.voice.objects.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive of “They will bring up the issue.”",
+     "o": [
+      "The issue will be brought up.",
+      "The issue will be bring up.",
+      "The issue will be brought.",
+      "The issue will bring up."
+     ],
+     "a": 0,
+     "steps": [
+      "bring up (raise) → be brought up; the particle stays."
+     ],
+     "id": "eg.voice.objects.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Such complaints / (B) should be / (C) dealt / (D) without delay. / (E) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 2,
+     "steps": [
+      "deal with → should be dealt with; the preposition must stay."
+     ],
+     "keep": true,
+     "id": "eg.voice.objects.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The old lady was run ____ by a speeding car.",
+     "o": [
+      "over",
+      "out",
+      "up",
+      "away"
+     ],
+     "a": 0,
+     "steps": [
+      "run over (hit with a vehicle) → was run over."
+     ],
+     "id": "eg.voice.objects.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive form: “Somebody pointed out the mistake to me.”",
+     "o": [
+      "The mistake was pointed out to me.",
+      "The mistake was pointed to me.",
+      "I was pointed out the mistake.",
+      "The mistake pointed out to me."
+     ],
+     "a": 0,
+     "steps": [
+      "point out → was pointed out; like “explain”, it cannot take the person as passive subject."
+     ],
+     "id": "eg.voice.objects.23"
+    }
+   ]
+  },
+  "eg.voice.agent": {
+   "concept": "eg.voice.agent",
+   "title": "by, with and other prepositions after the passive",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The answer is known ____ everyone.",
+     "o": [
+      "to",
+      "at",
+      "with",
+      "from"
+     ],
+     "a": 0,
+     "steps": [
+      "known to = familiar to (people who know it)."
+     ],
+     "id": "eg.voice.agent.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I am pleased ____ your work.",
+     "o": [
+      "with",
+      "to",
+      "from",
+      "on"
+     ],
+     "a": 0,
+     "steps": [
+      "pleased with + a thing or person."
+     ],
+     "id": "eg.voice.agent.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We were surprised ____ his rude reply.",
+     "o": [
+      "at",
+      "with",
+      "to",
+      "on"
+     ],
+     "a": 0,
+     "steps": [
+      "surprised at (or by) something."
+     ],
+     "id": "eg.voice.agent.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The bottle is filled ____ milk.",
+     "o": [
+      "with",
+      "by",
+      "at",
+      "of"
+     ],
+     "a": 0,
+     "steps": [
+      "filled with a substance; milk is not a doer."
+     ],
+     "id": "eg.voice.agent.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The hills were covered ____ snow.",
+     "o": [
+      "with",
+      "from",
+      "at",
+      "to"
+     ],
+     "a": 0,
+     "steps": [
+      "covered with (or in) snow."
+     ],
+     "id": "eg.voice.agent.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The snake was killed ____ a stick by the farmer.",
+     "o": [
+      "with",
+      "by",
+      "at",
+      "to"
+     ],
+     "a": 0,
+     "steps": [
+      "The doer (farmer) takes by; the instrument (stick) takes with."
+     ],
+     "id": "eg.voice.agent.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The tiger was shot ____ the hunter.",
+     "o": [
+      "by",
+      "with",
+      "at",
+      "to"
+     ],
+     "a": 0,
+     "steps": [
+      "The hunter is the doer → by."
+     ],
+     "id": "eg.voice.agent.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She is interested ____ music.",
+     "o": [
+      "in",
+      "at",
+      "with",
+      "by"
+     ],
+     "a": 0,
+     "steps": [
+      "interested in."
+     ],
+     "id": "eg.voice.agent.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The room was crowded ____ tourists.",
+     "o": [
+      "with",
+      "at",
+      "of",
+      "to"
+     ],
+     "a": 0,
+     "steps": [
+      "crowded with people."
+     ],
+     "id": "eg.voice.agent.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The jug is made ____ glass.",
+     "o": [
+      "of",
+      "by",
+      "with",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "made of: the material can still be seen (glass, wood)."
+     ],
+     "id": "eg.voice.agent.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Wine is made ____ grapes.",
+     "o": [
+      "from",
+      "of",
+      "by",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "made from: the material is changed and cannot be seen as it was."
+     ],
+     "id": "eg.voice.agent.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She is married ____ a doctor.",
+     "o": [
+      "to",
+      "with",
+      "by",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "married to someone (never “married with”)."
+     ],
+     "id": "eg.voice.agent.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The streets were lined ____ trees.",
+     "o": [
+      "with",
+      "to",
+      "at",
+      "of"
+     ],
+     "a": 0,
+     "steps": [
+      "lined with."
+     ],
+     "id": "eg.voice.agent.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The children / (B) were satisfied / (C) from the result. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "satisfied with, not from."
+     ],
+     "keep": true,
+     "id": "eg.voice.agent.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She was / (B) disappointed / (C) to the result. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "disappointed with/at/by the result; “to” is wrong."
+     ],
+     "keep": true,
+     "id": "eg.voice.agent.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The hall / (B) was decorated / (C) with flowers. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "decorated with + things used; correct."
+     ],
+     "keep": true,
+     "id": "eg.voice.agent.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We were / (B) shocked to / (C) the news of the accident. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "shocked at (or by) the news."
+     ],
+     "keep": true,
+     "id": "eg.voice.agent.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence:",
+     "o": [
+      "The letter was written with a pen by Omar.",
+      "The letter was written by a pen with Omar.",
+      "The letter was written with Omar by a pen.",
+      "The letter was written by a pen by Omar."
+     ],
+     "a": 0,
+     "steps": [
+      "Instrument → with (a pen); doer → by (Omar)."
+     ],
+     "id": "eg.voice.agent.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The thief was caught ____ the police ____ the help of a dog.",
+     "o": [
+      "by, with",
+      "with, by",
+      "by, by",
+      "with, with"
+     ],
+     "a": 0,
+     "steps": [
+      "by + doer (the police); with the help of + means."
+     ],
+     "id": "eg.voice.agent.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He is devoted ____ his family.",
+     "o": [
+      "to",
+      "with",
+      "at",
+      "by"
+     ],
+     "a": 0,
+     "steps": [
+      "devoted to."
+     ],
+     "id": "eg.voice.agent.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The theatre was packed ____ people.",
+     "o": [
+      "with",
+      "of",
+      "at",
+      "to"
+     ],
+     "a": 0,
+     "steps": [
+      "packed with."
+     ],
+     "id": "eg.voice.agent.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “The cup was broken by Tom with a hammer”, the agent (doer) is ____.",
+     "o": [
+      "Tom",
+      "a hammer",
+      "the cup",
+      "broken"
+     ],
+     "a": 0,
+     "steps": [
+      "The agent follows “by”; the hammer is only the instrument (with)."
+     ],
+     "id": "eg.voice.agent.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The town is known ____ its old bridge.",
+     "o": [
+      "for",
+      "to",
+      "with",
+      "at"
+     ],
+     "a": 0,
+     "steps": [
+      "known for = famous because of; known to = familiar to someone."
+     ],
+     "id": "eg.voice.agent.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I was annoyed ____ his remarks.",
+     "o": [
+      "at",
+      "to",
+      "on",
+      "for"
+     ],
+     "a": 0,
+     "steps": [
+      "annoyed at (or by/with); “to/on/for” are wrong."
+     ],
+     "id": "eg.voice.agent.24"
+    }
+   ]
+  },
+  "eg.voice.impersonal": {
+   "concept": "eg.voice.impersonal",
+   "title": "Impersonal passive: It is said that … / He is said to …",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive: “People say that he is rich.”",
+     "o": [
+      "It is said that he is rich.",
+      "It said that he is rich.",
+      "He is said that he is rich.",
+      "It is saying that he is rich."
+     ],
+     "a": 0,
+     "steps": [
+      "Pattern 1: It + is said + that-clause."
+     ],
+     "id": "eg.voice.impersonal.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive with “he” as subject: “People say that he is rich.”",
+     "o": [
+      "He is said to be rich.",
+      "He is said being rich.",
+      "He said to be rich.",
+      "He is said to rich."
+     ],
+     "a": 0,
+     "steps": [
+      "Pattern 2: subject + is said + to-infinitive; “is” becomes “to be”."
+     ],
+     "id": "eg.voice.impersonal.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive: “People believe that the thief escaped.”",
+     "o": [
+      "The thief is believed to have escaped.",
+      "The thief is believed to escape.",
+      "The thief believed to have escaped.",
+      "The thief is believed having escaped."
+     ],
+     "a": 0,
+     "steps": [
+      "The escape is earlier than the believing → perfect infinitive to have + V3."
+     ],
+     "id": "eg.voice.impersonal.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive: “They think that she is working abroad.”",
+     "o": [
+      "She is thought to be working abroad.",
+      "She is thought to have worked abroad.",
+      "She is thought working abroad.",
+      "She thinks to be working abroad."
+     ],
+     "a": 0,
+     "steps": [
+      "Continuous action now → continuous infinitive to be + -ing."
+     ],
+     "id": "eg.voice.impersonal.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive: “People knew that he was honest.”",
+     "o": [
+      "He was known to be honest.",
+      "He is known to be honest.",
+      "He was known being honest.",
+      "He knew to be honest."
+     ],
+     "a": 0,
+     "steps": [
+      "Past reporting verb (knew) → was known; same-time state → to be."
+     ],
+     "id": "eg.voice.impersonal.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive: “People expect that prices will rise.”",
+     "o": [
+      "Prices are expected to rise.",
+      "Prices are expected rising.",
+      "Prices expected to rise.",
+      "Prices are expect to rise."
+     ],
+     "a": 0,
+     "steps": [
+      "subject + is/are expected + to-infinitive."
+     ],
+     "id": "eg.voice.impersonal.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Rewrite with “ten people” as subject: “It is reported that ten people were injured.”",
+     "o": [
+      "Ten people are reported to have been injured.",
+      "Ten people are reported to have injured.",
+      "Ten people reported to have been injured.",
+      "Ten people are reported being injured."
+     ],
+     "a": 0,
+     "steps": [
+      "Earlier past passive action → to have been + V3."
+     ],
+     "id": "eg.voice.impersonal.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He is said ____ a fortune last year.",
+     "o": [
+      "to have made",
+      "to make",
+      "making",
+      "to be made"
+     ],
+     "a": 0,
+     "steps": [
+      "“last year” is earlier than the saying → perfect infinitive."
+     ],
+     "id": "eg.voice.impersonal.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The old castle is believed ____ haunted.",
+     "o": [
+      "to be",
+      "to have",
+      "being",
+      "be"
+     ],
+     "a": 0,
+     "steps": [
+      "is believed + to be + adjective/V3 for a present state."
+     ],
+     "id": "eg.voice.impersonal.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) It is / (B) said that / (C) she is a good singer. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "It is said that … is the correct impersonal passive."
+     ],
+     "keep": true,
+     "id": "eg.voice.impersonal.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He / (B) is said / (C) to be left the city last week. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "A past action earlier than the saying → to have left."
+     ],
+     "keep": true,
+     "id": "eg.voice.impersonal.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It ____ that the bridge is unsafe.",
+     "o": [
+      "is feared",
+      "fears",
+      "is fearing",
+      "feared"
+     ],
+     "a": 0,
+     "steps": [
+      "Impersonal passive: It is feared/said/believed that …"
+     ],
+     "id": "eg.voice.impersonal.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence means the same as “People consider him a genius.”?",
+     "o": [
+      "He is considered a genius.",
+      "He considers a genius.",
+      "He is considering a genius.",
+      "A genius is considered him."
+     ],
+     "a": 0,
+     "steps": [
+      "consider + object + complement → object becomes subject: He is considered a genius."
+     ],
+     "id": "eg.voice.impersonal.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive: “They say that the minister will resign.”",
+     "o": [
+      "It is said that the minister will resign.",
+      "It says that the minister will resign.",
+      "It was said that the minister will resign.",
+      "It is saying that the minister will resign."
+     ],
+     "a": 0,
+     "steps": [
+      "say (present) → It is said; the that-clause is unchanged."
+     ],
+     "id": "eg.voice.impersonal.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The company ____ to be losing money.",
+     "o": [
+      "is rumoured",
+      "rumours",
+      "is rumouring",
+      "rumoured"
+     ],
+     "a": 0,
+     "steps": [
+      "Impersonal passive: subject + is rumoured + to-infinitive."
+     ],
+     "id": "eg.voice.impersonal.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: She (is supposed to have arrive) yesterday.",
+     "o": [
+      "is supposed to have arrived",
+      "is supposed to arrive",
+      "supposed to have arrived",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Perfect infinitive = to have + V3 (arrived); “yesterday” needs it."
+     ],
+     "keep": true,
+     "id": "eg.voice.impersonal.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “He is said to have won the prize”, the infinitive “to have won” shows that the winning ____.",
+     "o": [
+      "happened before the saying",
+      "happens at the same time as the saying",
+      "will happen in the future",
+      "did not happen"
+     ],
+     "a": 0,
+     "steps": [
+      "to have + V3 = an earlier action; to + V1 = same time or later."
+     ],
+     "id": "eg.voice.impersonal.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence:",
+     "o": [
+      "There is said to be a treasure in the cave.",
+      "There is said to have a treasure in the cave.",
+      "There said to be a treasure in the cave.",
+      "There is saying to be a treasure in the cave."
+     ],
+     "a": 0,
+     "steps": [
+      "“There is …” → There is said to be …"
+     ],
+     "id": "eg.voice.impersonal.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive: “Everyone knows that the earth is round.”",
+     "o": [
+      "It is known to everyone that the earth is round.",
+      "It is known by everyone that the earth was round.",
+      "It knows to everyone that the earth is round.",
+      "It is knowing that the earth is round."
+     ],
+     "a": 0,
+     "steps": [
+      "It is known (to everyone) that …; a general truth stays present."
+     ],
+     "id": "eg.voice.impersonal.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive: “People believed that he was a spy.”",
+     "o": [
+      "He was believed to be a spy.",
+      "He is believed to be a spy.",
+      "He was believed to being a spy.",
+      "He believed to be a spy."
+     ],
+     "a": 0,
+     "steps": [
+      "believed (past) → was believed; same-time state → to be."
+     ],
+     "id": "eg.voice.impersonal.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct passive: “People say that the house was built in 1800.”",
+     "o": [
+      "The house is said to have been built in 1800.",
+      "The house is said to be built in 1800.",
+      "The house is said to have built in 1800.",
+      "The house said to have been built in 1800."
+     ],
+     "a": 0,
+     "steps": [
+      "Earlier passive action → to have been + V3."
+     ],
+     "id": "eg.voice.impersonal.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct active form: “It is believed that he is innocent.”",
+     "o": [
+      "People believe that he is innocent.",
+      "People believed that he is innocent.",
+      "He believes that he is innocent.",
+      "People are believing that he is innocent."
+     ],
+     "a": 0,
+     "steps": [
+      "It is believed (present) → People believe; “believe” is stative, so no -ing."
+     ],
+     "id": "eg.voice.impersonal.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The missing climbers ____ to be alive.",
+     "o": [
+      "are thought",
+      "think",
+      "are thinking",
+      "thought"
+     ],
+     "a": 0,
+     "steps": [
+      "Personal passive: subject + are thought + to-infinitive."
+     ],
+     "id": "eg.voice.impersonal.23"
+    }
+   ]
+  }
+ }
+}

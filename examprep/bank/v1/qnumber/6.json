@@ -1,0 +1,319 @@
+{
+ "chapter": "qnumber/6",
+ "title": "Factors, HCF & LCM",
+ "concepts": {
+  "fac.count": {
+   "concept": "fac.count",
+   "title": "Number of factors",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "p": {
+       "list": [
+        2,
+        3
+       ]
+      },
+      "q": {
+       "list": [
+        5,
+        7
+       ]
+      },
+      "a": [
+       1,
+       5
+      ],
+      "b": [
+       1,
+       3
+      ]
+     },
+     "q": "How many factors does {N} have?",
+     "answer": "(a+1)*(b+1)",
+     "wrong": [
+      "a*b",
+      "a+b+2",
+      "(a+1)*(b+1)+1"
+     ],
+     "steps": [
+      "{N} = {p}^{a} × {q}^{b}.",
+      "Factors = ({a} + 1)({b} + 1) = {answer}."
+     ],
+     "calc": {
+      "N": "p^a*q^b"
+     },
+     "where": "N<=5000",
+     "id": "fac.count.1"
+    }
+   ]
+  },
+  "hcf.basic": {
+   "concept": "hcf.basic",
+   "title": "HCF and LCM of two numbers",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "g": [
+       2,
+       30
+      ],
+      "x": [
+       2,
+       12
+      ],
+      "y": [
+       2,
+       12
+      ]
+     },
+     "q": "What is the HCF of {a} and {b}?",
+     "answer": "gcd(a,b)",
+     "wrong": [
+      "g*x",
+      "lcm(a,b)",
+      "g*2"
+     ],
+     "steps": [
+      "HCF({a}, {b}) = {answer}."
+     ],
+     "calc": {
+      "a": "g*x",
+      "b": "g*y"
+     },
+     "where": "gcd(x,y)==1 && x!=y",
+     "id": "hcf.basic.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       4,
+       60
+      ],
+      "b": [
+       4,
+       60
+      ]
+     },
+     "q": "What is the LCM of {a} and {b}?",
+     "answer": "lcm(a,b)",
+     "wrong": [
+      "a*b",
+      "gcd(a,b)",
+      "lcm(a,b)*2"
+     ],
+     "steps": [
+      "LCM({a}, {b}) = {answer}."
+     ],
+     "where": "a!=b && lcm(a,b)<=2000",
+     "id": "hcf.basic.2"
+    }
+   ]
+  },
+  "hcf.product": {
+   "concept": "hcf.product",
+   "title": "HCF × LCM = product",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "g": [
+       2,
+       20
+      ],
+      "x": [
+       2,
+       9
+      ],
+      "y": [
+       2,
+       9
+      ]
+     },
+     "q": "The HCF of two numbers is {g} and their LCM is {l}. One number is {a}. What is the other?",
+     "answer": "g*l/a",
+     "wrong": [
+      "l/a",
+      "l/g",
+      "g*l"
+     ],
+     "steps": [
+      "Other = {g} × {l} ÷ {a} = {answer}."
+     ],
+     "calc": {
+      "a": "g*x",
+      "l": "g*x*y"
+     },
+     "where": "gcd(x,y)==1 && x!=y",
+     "id": "hcf.product.1"
+    }
+   ]
+  },
+  "lcm.bells": {
+   "concept": "lcm.bells",
+   "title": "Bells, lights and buses together again",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       4,
+       20,
+       2
+      ],
+      "b": [
+       6,
+       30,
+       3
+      ],
+      "c": [
+       5,
+       25,
+       5
+      ]
+     },
+     "q": "Three bells ring every {a}, {b} and {c} minutes. They ring together at noon. After how many minutes do they next ring together?",
+     "answer": "lcm(lcm(a,b),c)",
+     "wrong": [
+      "a*b*c",
+      "a+b+c",
+      "lcm(a,b)"
+     ],
+     "steps": [
+      "LCM({a}, {b}, {c}) = {answer} minutes."
+     ],
+     "where": "lcm(lcm(a,b),c)<=600 && a!=b && b!=c && a!=c",
+     "unit": " minutes",
+     "id": "lcm.bells.1"
+    }
+   ]
+  },
+  "hcf.tiles": {
+   "concept": "hcf.tiles",
+   "title": "Largest tile or length",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "g": [
+       10,
+       60,
+       5
+      ],
+      "x": [
+       2,
+       9
+      ],
+      "y": [
+       2,
+       9
+      ]
+     },
+     "q": "A floor is {a} cm by {b} cm. What is the side of the largest square tile that covers it exactly?",
+     "answer": "gcd(a,b)",
+     "wrong": [
+      "lcm(a,b)",
+      "g*2",
+      "a-b"
+     ],
+     "steps": [
+      "HCF({a}, {b}) = {answer} cm."
+     ],
+     "calc": {
+      "a": "g*x",
+      "b": "g*y"
+     },
+     "where": "gcd(x,y)==1 && x!=y",
+     "unit": " cm",
+     "id": "hcf.tiles.1"
+    }
+   ]
+  },
+  "hcf.remainder": {
+   "concept": "hcf.remainder",
+   "title": "Largest divisor leaving a remainder",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "g": [
+       7,
+       40
+      ],
+      "x": [
+       3,
+       20
+      ],
+      "y": [
+       3,
+       20
+      ],
+      "r": [
+       1,
+       6
+      ]
+     },
+     "q": "What is the largest number that divides {a} and {b} leaving remainder {r} in each case?",
+     "answer": "gcd(a-r,b-r)",
+     "wrong": [
+      "gcd(a,b)",
+      "gcd(a+r,b+r)",
+      "g*2"
+     ],
+     "steps": [
+      "HCF({a-r}, {b-r}) = {answer}."
+     ],
+     "calc": {
+      "a": "g*x+r",
+      "b": "g*y+r"
+     },
+     "where": "gcd(x,y)==1 && x!=y && r<g",
+     "id": "hcf.remainder.1"
+    }
+   ]
+  },
+  "lcm.remainder": {
+   "concept": "lcm.remainder",
+   "title": "Smallest number leaving a remainder",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       3,
+       12
+      ],
+      "b": [
+       4,
+       15
+      ],
+      "c": [
+       5,
+       18
+      ],
+      "r": [
+       1,
+       2
+      ]
+     },
+     "q": "What is the smallest number that leaves remainder {r} when divided by {a}, {b} or {c}?",
+     "answer": "lcm(lcm(a,b),c)+r",
+     "wrong": [
+      "lcm(lcm(a,b),c)",
+      "a*b*c+r",
+      "lcm(lcm(a,b),c)-r"
+     ],
+     "steps": [
+      "LCM({a}, {b}, {c}) = {lcm(lcm(a,b),c)}.",
+      "Add {r}: {answer}."
+     ],
+     "where": "a<b && b<c && lcm(lcm(a,b),c)<=1000",
+     "id": "lcm.remainder.1"
+    }
+   ]
+  }
+ }
+}

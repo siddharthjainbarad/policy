@@ -1,0 +1,203 @@
+{
+ "chapter": "qadvanced/8",
+ "title": "Trigonometry",
+ "concepts": {
+  "trig.values": {
+   "concept": "trig.values",
+   "title": "Using standard values",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       10
+      ],
+      "b": [
+       1,
+       10
+      ],
+      "c": [
+       1,
+       10
+      ]
+     },
+     "q": "What is {a} sin 30° + {b} cos 60° + {c} tan 45°?",
+     "answer": "a/2+b/2+c",
+     "wrong": [
+      "a+b+c",
+      "a/2+b/2",
+      "(a+b+c)/2"
+     ],
+     "steps": [
+      "sin 30° = cos 60° = ½, tan 45° = 1.",
+      "{a}/2 + {b}/2 + {c} = {answer}."
+     ],
+     "fmt": "1dp",
+     "id": "trig.values.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       2,
+       20,
+       2
+      ],
+      "b": [
+       4,
+       40,
+       4
+      ]
+     },
+     "q": "What is {a} sin² 45° + {b} cos² 60°?",
+     "answer": "a/2+b/4",
+     "wrong": [
+      "a+b",
+      "a/2+b/2"
+     ],
+     "steps": [
+      "sin² 45° = ½, cos² 60° = ¼.",
+      "{a}/2 + {b}/4 = {answer}."
+     ],
+     "fmt": "1dp",
+     "id": "trig.values.2"
+    }
+   ]
+  },
+  "trig.triangle": {
+   "concept": "trig.triangle",
+   "title": "Ratios from one known ratio",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {},
+     "q": "If tan θ = 3/4, what is 25 sin θ cos θ?",
+     "answer": "12",
+     "wrong": [
+      "7",
+      "24",
+      "25"
+     ],
+     "steps": [
+      "Sides 3 and 4, hypotenuse 5.",
+      "sin θ cos θ = 3/5 × 4/5, so 25 sin θ cos θ = 3 × 4 = {answer}."
+     ],
+     "id": "trig.triangle.1"
+    },
+    {
+     "kind": "template",
+     "vars": {},
+     "q": "If tan θ = 5/12, what is 169 sin θ cos θ?",
+     "answer": "60",
+     "wrong": [
+      "17",
+      "120",
+      "169"
+     ],
+     "steps": [
+      "Sides 5 and 12, hypotenuse 13.",
+      "sin θ cos θ = 5/13 × 12/13, so 169 sin θ cos θ = 5 × 12 = {answer}."
+     ],
+     "id": "trig.triangle.2"
+    },
+    {
+     "kind": "template",
+     "vars": {},
+     "q": "If tan θ = 8/15, what is 289 sin θ cos θ?",
+     "answer": "120",
+     "wrong": [
+      "23",
+      "240",
+      "289"
+     ],
+     "steps": [
+      "Sides 8 and 15, hypotenuse 17.",
+      "sin θ cos θ = 8/17 × 15/17, so 289 sin θ cos θ = 8 × 15 = {answer}."
+     ],
+     "id": "trig.triangle.3"
+    },
+    {
+     "kind": "template",
+     "vars": {},
+     "q": "If tan θ = 7/24, what is 625 sin θ cos θ?",
+     "answer": "168",
+     "wrong": [
+      "31",
+      "336",
+      "625"
+     ],
+     "steps": [
+      "Sides 7 and 24, hypotenuse 25.",
+      "sin θ cos θ = 7/25 × 24/25, so 625 sin θ cos θ = 7 × 24 = {answer}."
+     ],
+     "id": "trig.triangle.4"
+    }
+   ]
+  },
+  "trig.identity": {
+   "concept": "trig.identity",
+   "title": "Identities",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "k": [
+       2,
+       20
+      ],
+      "m": [
+       2,
+       20
+      ]
+     },
+     "q": "What is {k}(sin²θ + cos²θ) + {m}(sec²θ − tan²θ)?",
+     "answer": "k+m",
+     "wrong": [
+      "k*m",
+      "k-m",
+      "0"
+     ],
+     "steps": [
+      "Each bracket equals 1.",
+      "{k} + {m} = {answer}."
+     ],
+     "id": "trig.identity.1"
+    }
+   ]
+  },
+  "trig.compl": {
+   "concept": "trig.compl",
+   "title": "Complementary angles",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       9
+      ],
+      "b": [
+       1,
+       9
+      ]
+     },
+     "q": "If sin {a}θ = cos {b}θ, what is θ?",
+     "answer": "90/(a+b)",
+     "wrong": [
+      "90/a",
+      "180/(a+b)",
+      "90/(a+b)+5"
+     ],
+     "steps": [
+      "{a}θ + {b}θ = 90°.",
+      "θ = 90 ÷ {a+b} = {answer}°."
+     ],
+     "where": "int(90/(a+b))",
+     "unit": "°",
+     "id": "trig.compl.1"
+    }
+   ]
+  }
+ }
+}

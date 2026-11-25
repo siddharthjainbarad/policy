@@ -1,0 +1,17 @@
+{
+ "chapter": "qdi/6",
+ "title": "Radar Chart DI",
+ "concepts": {
+  "di.radar": {
+   "concept": "di.radar",
+   "title": "Reading a radar chart",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "di.radar",
+     "id": "di.radar.1"
+    }
+   ]
+  }
+ }
+}

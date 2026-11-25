@@ -1,0 +1,2547 @@
+{
+ "chapter": "egrammar/15",
+ "title": "Conjunctions & Linkers",
+ "concepts": {
+  "eg.conj.coord": {
+   "concept": "eg.conj.coord",
+   "title": "Coordinating conjunctions (FANBOYS)",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She was tired, ____ she kept working.",
+     "o": [
+      "so",
+      "for",
+      "but",
+      "or"
+     ],
+     "a": 2,
+     "steps": [
+      "The second clause goes against what we expect from the first: contrast needs <i>but</i>."
+     ],
+     "id": "eg.conj.coord.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He missed the bus, ____ he was late for work.",
+     "o": [
+      "so",
+      "for",
+      "but",
+      "nor"
+     ],
+     "a": 0,
+     "steps": [
+      "Being late is the result of missing the bus: result needs <i>so</i>."
+     ],
+     "id": "eg.conj.coord.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We stayed indoors, ____ it was raining heavily.",
+     "o": [
+      "for",
+      "so",
+      "yet",
+      "or"
+     ],
+     "a": 0,
+     "steps": [
+      "The second clause gives the reason; <i>for</i> (= because) joins a reason clause after a comma."
+     ],
+     "id": "eg.conj.coord.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Hurry up, ____ you will miss the train.",
+     "o": [
+      "or",
+      "and",
+      "so",
+      "for"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Or</i> after an order means “otherwise”: hurry up, otherwise you will miss the train."
+     ],
+     "id": "eg.conj.coord.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Lina does not eat meat, ____ does she eat fish.",
+     "o": [
+      "nor",
+      "or",
+      "and",
+      "but"
+     ],
+     "a": 0,
+     "steps": [
+      "A second negative idea is added with <i>nor</i>, and <i>nor</i> is followed by inversion (does she eat)."
+     ],
+     "id": "eg.conj.coord.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Omar is rich, ____ he is not happy.",
+     "o": [
+      "yet",
+      "so",
+      "for",
+      "or"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Yet</i> joins two contrasting clauses, like <i>but</i>."
+     ],
+     "id": "eg.conj.coord.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correctly joined sentence about the shop.",
+     "o": [
+      "The shop was closed, we went home.",
+      "The shop was closed, so we went home.",
+      "The shop was closed so, we went home.",
+      "The shop was closed, so, we went home."
+     ],
+     "a": 1,
+     "steps": [
+      "Two independent clauses joined by a comma alone make a comma splice.",
+      "The comma goes before the conjunction, not after it."
+     ],
+     "id": "eg.conj.coord.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Sara does not like tea, / (B) nor she likes coffee / (C) very much. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Nor</i> at the head of a clause takes question order: “nor does she like coffee”."
+     ],
+     "keep": true,
+     "id": "eg.conj.coord.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The manager was strict / (B) but however fair / (C) to all his staff. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Two contrast words together (<i>but however</i>) are redundant. Use one: “strict but fair”."
+     ],
+     "keep": true,
+     "id": "eg.conj.coord.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Maya likes reading, / (B) painting and to swim / (C) in her free time. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Items joined by <i>and</i> must be parallel: reading, painting and <b>swimming</b>."
+     ],
+     "keep": true,
+     "id": "eg.conj.coord.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo is clever, / (B) hard-working and / (C) honest in his dealings. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Three adjectives in a list joined by <i>and</i> – parallel and correct."
+     ],
+     "keep": true,
+     "id": "eg.conj.coord.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He was ill, (therefore he could not) come to the office.",
+     "o": [
+      "so he could not",
+      "for he could not",
+      "but he could not",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Therefore</i> is an adverb, not a conjunction; after a comma you need a conjunction.",
+      "The second clause is a result, so <i>so</i>."
+     ],
+     "keep": true,
+     "id": "eg.conj.coord.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The film was long, ____ it was never boring.",
+     "o": [
+      "but",
+      "so",
+      "for",
+      "or"
+     ],
+     "a": 0,
+     "steps": [
+      "Long but not boring – a contrast."
+     ],
+     "id": "eg.conj.coord.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is a coordinating conjunction in “The tea was hot, so Ana waited before drinking it”?",
+     "o": [
+      "so",
+      "before",
+      "was",
+      "hot"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>So</i> is one of FANBOYS; <i>before</i> is a subordinating word of time."
+     ],
+     "id": "eg.conj.coord.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which of these is NOT a coordinating conjunction?",
+     "o": [
+      "because",
+      "yet",
+      "nor",
+      "for"
+     ],
+     "a": 0,
+     "steps": [
+      "FANBOYS: for, and, nor, but, or, yet, so. <i>Because</i> is subordinating."
+     ],
+     "id": "eg.conj.coord.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correctly punctuated sentence about going out.",
+     "o": [
+      "I wanted to go, but I was busy.",
+      "I wanted to go but, I was busy.",
+      "I wanted to go, but, I was busy.",
+      "I wanted to go; but, I was busy."
+     ],
+     "a": 0,
+     "steps": [
+      "One comma, placed before the coordinating conjunction that joins two full clauses."
+     ],
+     "id": "eg.conj.coord.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You can pay in cash ____ by card.",
+     "o": [
+      "or",
+      "nor",
+      "so",
+      "for"
+     ],
+     "a": 0,
+     "steps": [
+      "A choice between two alternatives needs <i>or</i>."
+     ],
+     "id": "eg.conj.coord.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The road was wet / (B) and slippery, so / (C) we drove slowly and careful. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Slowly and carefully</i> – words joined by <i>and</i> must be the same part of speech (two adverbs)."
+     ],
+     "keep": true,
+     "id": "eg.conj.coord.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The bag was heavy, ____ Ana carried it all the way home.",
+     "o": [
+      "yet",
+      "so",
+      "for",
+      "or"
+     ],
+     "a": 0,
+     "steps": [
+      "Heavy, and still she carried it: contrast, so <i>yet</i>."
+     ],
+     "id": "eg.conj.coord.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the sentence with correct parallel structure about the job.",
+     "o": [
+      "The job needs patience, skill and being careful.",
+      "The job needs patience, skill and care.",
+      "The job needs patience, being skilled and care.",
+      "The job needs to be patient, skill and care."
+     ],
+     "a": 1,
+     "steps": [
+      "All three items are nouns: patience, skill, care."
+     ],
+     "id": "eg.conj.coord.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) For he was hungry, / (B) the boy ate / (C) the whole cake. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>For</i> meaning “because” joins clauses in the middle (after a comma); it cannot open a sentence. Use <i>Because</i> or <i>As</i>."
+     ],
+     "keep": true,
+     "id": "eg.conj.coord.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I have no money, ____ have I any friends here.",
+     "o": [
+      "nor",
+      "or",
+      "and",
+      "so"
+     ],
+     "a": 0,
+     "steps": [
+      "A second negative is added with <i>nor</i>, followed by inversion (have I)."
+     ],
+     "id": "eg.conj.coord.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “I was tired, so I went to bed early”, the clause after “so” shows:",
+     "o": [
+      "result",
+      "reason",
+      "contrast",
+      "condition"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>So</i> introduces the result or consequence of the first clause."
+     ],
+     "id": "eg.conj.coord.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “He stayed at home, for he was ill”, the word “for” means:",
+     "o": [
+      "because",
+      "in favour of",
+      "during",
+      "instead of"
+     ],
+     "a": 0,
+     "steps": [
+      "As a conjunction, <i>for</i> gives a reason, like a formal <i>because</i>."
+     ],
+     "id": "eg.conj.coord.24"
+    }
+   ]
+  },
+  "eg.conj.correl": {
+   "concept": "eg.conj.correl",
+   "title": "Correlative pairs",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Neither Tom ____ Sara was at the meeting.",
+     "o": [
+      "nor",
+      "or",
+      "and",
+      "but"
+     ],
+     "a": 0,
+     "steps": [
+      "The fixed pair is <i>neither … nor</i>."
+     ],
+     "id": "eg.conj.correl.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: No sooner had the bell rung ____ the students rushed out.",
+     "o": [
+      "than",
+      "when",
+      "then",
+      "that"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>No sooner</i> is a comparative and always pairs with <i>than</i>."
+     ],
+     "id": "eg.conj.correl.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Hardly had I reached the station ____ the train left.",
+     "o": [
+      "when",
+      "than",
+      "then",
+      "that"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Hardly / scarcely / barely</i> pair with <i>when</i> (or <i>before</i>), never <i>than</i>."
+     ],
+     "id": "eg.conj.correl.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Scarcely had she sat down / (B) than the phone / (C) began to ring. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Scarcely … when</i>: “when the phone began to ring”."
+     ],
+     "keep": true,
+     "id": "eg.conj.correl.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Both the teacher / (B) as well as the students / (C) were praised. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Both</i> pairs only with <i>and</i>: “Both the teacher and the students”."
+     ],
+     "keep": true,
+     "id": "eg.conj.correl.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She is not only intelligent ____ hard-working.",
+     "o": [
+      "but also",
+      "and also",
+      "as well as",
+      "but too"
+     ],
+     "a": 0,
+     "steps": [
+      "The fixed pair is <i>not only … but also</i>."
+     ],
+     "id": "eg.conj.correl.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He is ____ rich that he can buy the whole street.",
+     "o": [
+      "so",
+      "such",
+      "too",
+      "very"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>So + adjective + that</i>; <i>such</i> goes with a noun phrase."
+     ],
+     "id": "eg.conj.correl.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It was ____ a lovely evening that we walked home.",
+     "o": [
+      "such",
+      "so",
+      "too",
+      "very"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Such + a/an + adjective + noun + that</i>."
+     ],
+     "id": "eg.conj.correl.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Such boys ____ work hard will be rewarded.",
+     "o": [
+      "as",
+      "that",
+      "who",
+      "which"
+     ],
+     "a": 0,
+     "steps": [
+      "After <i>such</i>, the relative word is <i>as</i>: “such … as”."
+     ],
+     "id": "eg.conj.correl.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I would ____ die than beg.",
+     "o": [
+      "rather",
+      "better",
+      "prefer",
+      "more"
+     ],
+     "a": 0,
+     "steps": [
+      "The pair is <i>rather … than</i> (would rather X than Y)."
+     ],
+     "id": "eg.conj.correl.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Walk carefully ____ you should fall.",
+     "o": [
+      "lest",
+      "unless",
+      "until",
+      "so"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Lest … should</i> = “so that … not”, for fear that."
+     ],
+     "id": "eg.conj.correl.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Run fast / (B) lest you will / (C) miss the bus. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Lest</i> is followed by <i>should</i> (or the bare verb), never <i>will</i>: “lest you should miss”."
+     ],
+     "keep": true,
+     "id": "eg.conj.correl.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Though he is poor, ____ he is honest.",
+     "o": [
+      "yet",
+      "but",
+      "and",
+      "so"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Though</i> may pair with <i>yet</i>; it never pairs with <i>but</i>."
+     ],
+     "id": "eg.conj.correl.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo is as tall ____ his brother.",
+     "o": [
+      "as",
+      "than",
+      "so",
+      "that"
+     ],
+     "a": 0,
+     "steps": [
+      "Comparison of equality: <i>as … as</i>."
+     ],
+     "id": "eg.conj.correl.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Maya is not so clever ____ her sister.",
+     "o": [
+      "as",
+      "than",
+      "that",
+      "like"
+     ],
+     "a": 0,
+     "steps": [
+      "Negative comparison: <i>not so … as</i>."
+     ],
+     "id": "eg.conj.correl.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I do not know ____ he will come or not.",
+     "o": [
+      "whether",
+      "that",
+      "either",
+      "unless"
+     ],
+     "a": 0,
+     "steps": [
+      "Two alternatives (… or not) take <i>whether … or</i>."
+     ],
+     "id": "eg.conj.correl.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Either you / (B) or your brother / (C) have broken the window. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "With <i>either … or</i>, the verb agrees with the nearer subject (<i>brother</i>): “has broken”."
+     ],
+     "keep": true,
+     "id": "eg.conj.correl.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Neither the manager nor / (B) his assistants / (C) was present at the meeting. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "The verb agrees with the nearer subject, <i>assistants</i> (plural): “were present”."
+     ],
+     "keep": true,
+     "id": "eg.conj.correl.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence with “no sooner”.",
+     "o": [
+      "No sooner did he arrive than it started to rain.",
+      "No sooner he arrived than it started to rain.",
+      "No sooner did he arrive when it started to rain.",
+      "No sooner had he arrived then it started to rain."
+     ],
+     "a": 0,
+     "steps": [
+      "Fronted <i>no sooner</i> needs inversion (did he arrive / had he arrived) and <i>than</i>."
+     ],
+     "id": "eg.conj.correl.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Not only he plays / (B) the guitar but also / (C) the piano. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Fronted <i>not only</i> needs inversion: “Not only does he play …” (or “He plays not only the guitar but also the piano”)."
+     ],
+     "keep": true,
+     "id": "eg.conj.correl.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The film was / (B) such boring that / (C) we left early. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "An adjective alone takes <i>so … that</i>: “so boring that”."
+     ],
+     "keep": true,
+     "id": "eg.conj.correl.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He is ____ weak to walk.",
+     "o": [
+      "too",
+      "so",
+      "such",
+      "very"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Too + adjective + to-infinitive</i>; <i>so</i> needs <i>that</i>."
+     ],
+     "id": "eg.conj.correl.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ana can ____ swim nor ride a bike.",
+     "o": [
+      "neither",
+      "either",
+      "not",
+      "both"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Nor</i> pairs with <i>neither</i>."
+     ],
+     "id": "eg.conj.correl.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You can either wait here ____ come back later.",
+     "o": [
+      "or",
+      "nor",
+      "and",
+      "but"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Either</i> pairs with <i>or</i>."
+     ],
+     "id": "eg.conj.correl.24"
+    }
+   ]
+  },
+  "eg.conj.subord": {
+   "concept": "eg.conj.subord",
+   "title": "Subordinating conjunctions",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Although it was raining, / (B) but we went out / (C) for a walk. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Although / though</i> already shows contrast; it never pairs with <i>but</i>. Drop <i>but</i>: “Although it was raining, we went out”."
+     ],
+     "keep": true,
+     "id": "eg.conj.subord.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Because the shop was closed, / (B) so we bought / (C) nothing. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Because</i> (reason) and <i>so</i> (result) must not both join the same two clauses. Drop <i>so</i>."
+     ],
+     "keep": true,
+     "id": "eg.conj.subord.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Unless you do not / (B) leave now, you / (C) will miss the train. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Unless</i> already means “if not”; adding <i>not</i> makes a double negative. Say “Unless you leave now”."
+     ],
+     "keep": true,
+     "id": "eg.conj.subord.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Please wait here / (B) until I do not / (C) come back. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Until</i> means “up to the time when”; it is not followed by <i>not</i>. Say “until I come back”."
+     ],
+     "keep": true,
+     "id": "eg.conj.subord.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Work hard ____ you should fail.",
+     "o": [
+      "lest",
+      "unless",
+      "so that",
+      "until"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Lest</i> = “for fear that / so that … not”, and it is followed by <i>should</i> + base verb."
+     ],
+     "id": "eg.conj.subord.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He talks as if he ____ the owner of the company, but he is only a clerk.",
+     "o": [
+      "were",
+      "is",
+      "will be",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>As if / as though</i> for something untrue takes the unreal past; with <i>be</i> the standard form is <i>were</i>."
+     ],
+     "id": "eg.conj.subord.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ he is rich, he is not proud.",
+     "o": [
+      "Although",
+      "Because",
+      "Unless",
+      "Lest"
+     ],
+     "a": 0,
+     "steps": [
+      "Being rich and not being proud is a contrast: <i>although</i>."
+     ],
+     "id": "eg.conj.subord.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You will not pass ____ you study regularly.",
+     "o": [
+      "unless",
+      "because",
+      "lest",
+      "although"
+     ],
+     "a": 0,
+     "steps": [
+      "“You will not pass if you do not study” – <i>unless</i> = if not."
+     ],
+     "id": "eg.conj.subord.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo waited at the gate ____ his sister came out.",
+     "o": [
+      "until",
+      "unless",
+      "lest",
+      "as if"
+     ],
+     "a": 0,
+     "steps": [
+      "Waiting continues up to a point in time: <i>until</i>."
+     ],
+     "id": "eg.conj.subord.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I will call you ____ I reach the airport.",
+     "o": [
+      "as soon as",
+      "unless",
+      "lest",
+      "although"
+     ],
+     "a": 0,
+     "steps": [
+      "A time link (immediately when): <i>as soon as</i>."
+     ],
+     "id": "eg.conj.subord.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) When he will arrive, / (B) we will start / (C) the meeting. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Time clauses (when, as soon as, before, until) use the present for future time: “When he arrives”."
+     ],
+     "keep": true,
+     "id": "eg.conj.subord.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken did not come to the party ____ he was invited.",
+     "o": [
+      "though",
+      "because",
+      "so that",
+      "unless"
+     ],
+     "a": 0,
+     "steps": [
+      "Invited but did not come – a contrast: <i>though</i>."
+     ],
+     "id": "eg.conj.subord.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "Although she was ill, she came to work.",
+      "Although she was ill, but she came to work.",
+      "Although ill, but she came to work.",
+      "Although she was ill she, came to work."
+     ],
+     "a": 0,
+     "steps": [
+      "One contrast word only (no <i>but</i> after <i>although</i>); the comma goes after the whole subordinate clause."
+     ],
+     "id": "eg.conj.subord.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (Unless you do not hurry), you will be late.",
+     "o": [
+      "Unless you hurry",
+      "If you do hurry",
+      "Until you hurry",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Unless</i> carries the negative itself: “Unless you hurry” = “If you do not hurry”."
+     ],
+     "keep": true,
+     "id": "eg.conj.subord.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Tie the boat firmly ____ it should drift away.",
+     "o": [
+      "lest",
+      "that",
+      "unless",
+      "until"
+     ],
+     "a": 0,
+     "steps": [
+      "The purpose is to prevent drifting: <i>lest … should</i>."
+     ],
+     "id": "eg.conj.subord.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Speak softly / (B) lest you may / (C) wake the baby. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Lest</i> is followed by <i>should</i> (or the bare verb), not <i>may</i> or <i>will</i>: “lest you should wake the baby”."
+     ],
+     "keep": true,
+     "id": "eg.conj.subord.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She will not leave the office ____ she has finished the report.",
+     "o": [
+      "until",
+      "lest",
+      "as if",
+      "although"
+     ],
+     "a": 0,
+     "steps": [
+      "She stays up to the time the report is finished: <i>until</i>."
+     ],
+     "id": "eg.conj.subord.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “I stayed at home because I was ill”, the part “because I was ill” is:",
+     "o": [
+      "a subordinate (dependent) clause",
+      "the main clause",
+      "a phrase without a verb",
+      "a coordinate clause"
+     ],
+     "a": 0,
+     "steps": [
+      "It has a subject and verb (I was) but cannot stand alone; <i>because</i> makes it depend on the main clause “I stayed at home”."
+     ],
+     "id": "eg.conj.subord.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is a subordinating conjunction?",
+     "o": [
+      "although",
+      "and",
+      "or",
+      "yet"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>And, or, yet</i> are coordinating (FANBOYS); <i>although</i> introduces a dependent clause."
+     ],
+     "id": "eg.conj.subord.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He looked at me / (B) as if he has / (C) never seen me before. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After a past main verb, an unreal past idea after <i>as if</i> takes the past perfect: “as if he had never seen me”."
+     ],
+     "keep": true,
+     "id": "eg.conj.subord.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He ran fast ____ he could catch the bus.",
+     "o": [
+      "so that",
+      "lest",
+      "unless",
+      "although"
+     ],
+     "a": 0,
+     "steps": [
+      "Purpose (in order that) with <i>could/can</i>: <i>so that</i>."
+     ],
+     "id": "eg.conj.subord.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She sings ____ she were a professional, though she has never had a lesson.",
+     "o": [
+      "as if",
+      "unless",
+      "lest",
+      "because"
+     ],
+     "a": 0,
+     "steps": [
+      "An imagined comparison followed by <i>were</i>: <i>as if</i>."
+     ],
+     "id": "eg.conj.subord.22"
+    }
+   ]
+  },
+  "eg.conj.reason": {
+   "concept": "eg.conj.reason",
+   "title": "Since, as, because and because of",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ it was late, we took a taxi.",
+     "o": [
+      "As",
+      "Because of",
+      "Despite",
+      "Unless"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>As</i> + clause gives a reason; <i>because of</i> needs a noun, not a clause."
+     ],
+     "id": "eg.conj.reason.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The match was cancelled ____ the rain.",
+     "o": [
+      "because of",
+      "because",
+      "since",
+      "as"
+     ],
+     "a": 0,
+     "steps": [
+      "“The rain” is a noun phrase with no verb, so it takes the preposition <i>because of</i>."
+     ],
+     "id": "eg.conj.reason.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The match was cancelled ____ it rained all day.",
+     "o": [
+      "because",
+      "because of",
+      "due",
+      "owing"
+     ],
+     "a": 0,
+     "steps": [
+      "“It rained all day” is a clause (subject + verb), so it takes the conjunction <i>because</i>."
+     ],
+     "id": "eg.conj.reason.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The reason he was late / (B) is because / (C) he missed the bus. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“The reason … is because” repeats the idea of reason. Say “The reason he was late is <b>that</b> he missed the bus”."
+     ],
+     "keep": true,
+     "id": "eg.conj.reason.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Since he was tired, / (B) so he went / (C) to bed early. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Since</i> (reason) and <i>so</i> (result) must not be used together."
+     ],
+     "keep": true,
+     "id": "eg.conj.reason.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It is three years ____ I last saw Omar.",
+     "o": [
+      "since",
+      "for",
+      "as",
+      "because"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>It is + period + since + past simple</i> measures time from a past point."
+     ],
+     "id": "eg.conj.reason.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) It has been / (B) two years since / (C) we have met. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "The <i>since</i>-clause names a point in the past, so it takes the simple past: “since we last met”."
+     ],
+     "keep": true,
+     "id": "eg.conj.reason.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “Since you are busy, I will come later”, “since” means:",
+     "o": [
+      "because",
+      "from the time when",
+      "although",
+      "until"
+     ],
+     "a": 0,
+     "steps": [
+      "No time is measured here; <i>since</i> gives a reason the listener already knows."
+     ],
+     "id": "eg.conj.reason.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “I have lived here since I was a child”, “since” means:",
+     "o": [
+      "from the time when",
+      "because",
+      "although",
+      "unless"
+     ],
+     "a": 0,
+     "steps": [
+      "With the present perfect, <i>since</i> marks the starting point in time."
+     ],
+     "id": "eg.conj.reason.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: “Why are you late?” – “____ I missed the bus.”",
+     "o": [
+      "Because",
+      "Because of",
+      "Since of",
+      "Due"
+     ],
+     "a": 0,
+     "steps": [
+      "A short answer to a <i>why</i> question starts with <i>because</i> + clause."
+     ],
+     "id": "eg.conj.reason.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He could not attend / (B) because of he was / (C) ill. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Because of</i> is followed by a noun (because of illness); before a clause use <i>because</i>."
+     ],
+     "keep": true,
+     "id": "eg.conj.reason.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Due to he was ill, / (B) Tom stayed / (C) at home. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Due to</i> is prepositional and takes a noun: “Due to his illness” or use “As he was ill”."
+     ],
+     "keep": true,
+     "id": "eg.conj.reason.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (Because of the traffic was heavy), we were late.",
+     "o": [
+      "Because the traffic was heavy",
+      "Because of the traffic was heavily",
+      "Due to the traffic was heavy",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A full clause (the traffic was heavy) needs the conjunction <i>because</i>, not a preposition."
+     ],
+     "keep": true,
+     "id": "eg.conj.reason.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ his illness, he could not attend the wedding.",
+     "o": [
+      "Owing to",
+      "Because",
+      "As",
+      "Since"
+     ],
+     "a": 0,
+     "steps": [
+      "“His illness” is a noun phrase, so a preposition (<i>owing to</i>) is needed; because/as/since need a clause."
+     ],
+     "id": "eg.conj.reason.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "The reason for his absence is that he is ill.",
+      "The reason for his absence is because he is ill.",
+      "The reason of his absence is that he is ill.",
+      "The reason for his absence is due to he is ill."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>The reason for … is that …</i> – not “because”, not “reason of”."
+     ],
+     "id": "eg.conj.reason.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Sara could not come, ____ she had a fever.",
+     "o": [
+      "as",
+      "so",
+      "unless",
+      "although"
+     ],
+     "a": 0,
+     "steps": [
+      "The fever is the reason: <i>as</i> = because."
+     ],
+     "id": "eg.conj.reason.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Because of / (B) the heavy snow, / (C) the school was closed. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Because of</i> + noun phrase (the heavy snow) is correct."
+     ],
+     "keep": true,
+     "id": "eg.conj.reason.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ you have already eaten, I will not cook.",
+     "o": [
+      "Since",
+      "Until",
+      "Unless",
+      "Though"
+     ],
+     "a": 0,
+     "steps": [
+      "A known reason placed first: <i>since</i> = because."
+     ],
+     "id": "eg.conj.reason.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence correctly gives a reason?",
+     "o": [
+      "I stayed home because of I was tired.",
+      "I stayed home because I was tired.",
+      "I stayed home because tired I was.",
+      "Because I was tired, so I stayed home."
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Because</i> + clause in normal order; no <i>so</i> in the same sentence."
+     ],
+     "id": "eg.conj.reason.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ever since / (B) he joined the firm, / (C) he works very hard. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "A <i>since</i>-clause of time goes with a perfect main clause: “he has worked (has been working) very hard”."
+     ],
+     "keep": true,
+     "id": "eg.conj.reason.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The flight was delayed ____ bad weather.",
+     "o": [
+      "on account of",
+      "because",
+      "since",
+      "as"
+     ],
+     "a": 0,
+     "steps": [
+      "“Bad weather” is a noun phrase, so the prepositional phrase <i>on account of</i> fits."
+     ],
+     "id": "eg.conj.reason.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ the shops were closed, we ate at home.",
+     "o": [
+      "As",
+      "Despite",
+      "Because of",
+      "Owing to"
+     ],
+     "a": 0,
+     "steps": [
+      "A clause (the shops were closed) giving a reason takes <i>as</i>."
+     ],
+     "id": "eg.conj.reason.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “As I was leaving, the phone rang”, “as” shows:",
+     "o": [
+      "time",
+      "reason",
+      "contrast",
+      "condition"
+     ],
+     "a": 0,
+     "steps": [
+      "Here <i>as</i> means “while / at the moment when” – the call came during the leaving."
+     ],
+     "id": "eg.conj.reason.23"
+    }
+   ]
+  },
+  "eg.conj.despite": {
+   "concept": "eg.conj.despite",
+   "title": "Despite / in spite of vs although",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ the rain, the match went on.",
+     "o": [
+      "Despite",
+      "Although",
+      "Though",
+      "Even though"
+     ],
+     "a": 0,
+     "steps": [
+      "“The rain” is a noun phrase; <i>despite</i> is a preposition and takes a noun. Although/though need a clause."
+     ],
+     "id": "eg.conj.despite.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ it was raining, the match went on.",
+     "o": [
+      "Although",
+      "Despite",
+      "In spite of",
+      "Despite of"
+     ],
+     "a": 0,
+     "steps": [
+      "“It was raining” is a clause, so a conjunction (<i>although</i>) is needed."
+     ],
+     "id": "eg.conj.despite.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Despite of / (B) his best efforts, / (C) he failed. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "There is no “despite of”: say <i>despite</i> or <i>in spite of</i>."
+     ],
+     "keep": true,
+     "id": "eg.conj.despite.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) In spite / (B) his illness, / (C) he went to work. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "The full form is <i>in spite of</i>."
+     ],
+     "keep": true,
+     "id": "eg.conj.despite.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Despite he was / (B) tired, Ken / (C) finished the work. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Despite</i> cannot take a clause. Use “Although he was tired” or “Despite being tired”."
+     ],
+     "keep": true,
+     "id": "eg.conj.despite.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (Despite she had little money), she helped others.",
+     "o": [
+      "Despite having little money",
+      "Despite of having little money",
+      "In spite she had little money",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "After <i>despite</i>, change the clause into an <i>-ing</i> form: “Despite having little money”."
+     ],
+     "keep": true,
+     "id": "eg.conj.despite.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He passed the test ____ having missed many classes.",
+     "o": [
+      "despite",
+      "although",
+      "though",
+      "even though"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Having missed</i> is an -ing form, which follows a preposition (despite)."
+     ],
+     "id": "eg.conj.despite.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She went out ____ the fact that it was very cold.",
+     "o": [
+      "despite",
+      "although",
+      "despite of",
+      "in spite"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Despite the fact that</i> + clause is correct; “although the fact” is not."
+     ],
+     "id": "eg.conj.despite.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ his age, he runs every morning.",
+     "o": [
+      "In spite of",
+      "Although",
+      "In spite",
+      "Even though"
+     ],
+     "a": 0,
+     "steps": [
+      "“His age” is a noun phrase: <i>in spite of</i>."
+     ],
+     "id": "eg.conj.despite.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about the heat.",
+     "o": [
+      "Although the heat, we played.",
+      "Despite the heat, we played.",
+      "Despite of the heat, we played.",
+      "In spite the heat, we played."
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Despite</i> + noun; there is no “despite of” and “in spite” needs <i>of</i>."
+     ],
+     "id": "eg.conj.despite.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about the speech.",
+     "o": [
+      "Even though she was nervous, she spoke well.",
+      "Even though her nerves, she spoke well.",
+      "Despite she was nervous, she spoke well.",
+      "In spite of she was nervous, she spoke well."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Even though</i> is a conjunction and takes a clause (she was nervous); despite / in spite of cannot."
+     ],
+     "id": "eg.conj.despite.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ working late every day, Omar never complained.",
+     "o": [
+      "Despite",
+      "Although",
+      "Though",
+      "However"
+     ],
+     "a": 0,
+     "steps": [
+      "An <i>-ing</i> form follows the preposition <i>despite</i>."
+     ],
+     "id": "eg.conj.despite.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Though / (B) his hard work, / (C) he did not get a promotion. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Though</i> needs a clause. With the noun phrase “his hard work” use <i>Despite</i>."
+     ],
+     "keep": true,
+     "id": "eg.conj.despite.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which of these is a preposition, not a conjunction?",
+     "o": [
+      "despite",
+      "although",
+      "though",
+      "whereas"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Despite</i> takes a noun or -ing form; the others join clauses."
+     ],
+     "id": "eg.conj.despite.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The trip was fun ____ the delays.",
+     "o": [
+      "despite",
+      "although",
+      "even though",
+      "though"
+     ],
+     "a": 0,
+     "steps": [
+      "“The delays” is a noun phrase: <i>despite</i>."
+     ],
+     "id": "eg.conj.despite.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (In spite of it was late), the shop was open.",
+     "o": [
+      "Although it was late",
+      "In spite of late it was",
+      "Despite it was late",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A clause (it was late) takes a conjunction such as <i>although</i>."
+     ],
+     "keep": true,
+     "id": "eg.conj.despite.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Lina smiled ____ she was in pain.",
+     "o": [
+      "even though",
+      "despite",
+      "in spite of",
+      "despite of"
+     ],
+     "a": 0,
+     "steps": [
+      "“She was in pain” is a clause: <i>even though</i>."
+     ],
+     "id": "eg.conj.despite.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Despite / (B) being the youngest, / (C) she won the race. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Despite</i> + -ing form (being) is correct."
+     ],
+     "keep": true,
+     "id": "eg.conj.despite.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Though he is rich, he lives simply. → ____ his wealth, he lives simply.",
+     "o": [
+      "Despite",
+      "Although",
+      "Because of",
+      "Owing to"
+     ],
+     "a": 0,
+     "steps": [
+      "Contrast + noun phrase (his wealth) = <i>despite</i>."
+     ],
+     "id": "eg.conj.despite.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Join correctly: “It was cold. We swam in the lake.”",
+     "o": [
+      "Despite the cold, we swam in the lake.",
+      "Despite it was cold, we swam in the lake.",
+      "Although the cold, we swam in the lake.",
+      "In spite it was cold, we swam in the lake."
+     ],
+     "a": 0,
+     "steps": [
+      "Preposition + noun: “Despite the cold”."
+     ],
+     "id": "eg.conj.despite.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: In spite ____ the noise, the baby slept.",
+     "o": [
+      "of",
+      "for",
+      "from",
+      "to"
+     ],
+     "a": 0,
+     "steps": [
+      "The fixed phrase is <i>in spite of</i>."
+     ],
+     "id": "eg.conj.despite.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She failed ____ she had studied hard.",
+     "o": [
+      "although",
+      "despite",
+      "in spite of",
+      "because of"
+     ],
+     "a": 0,
+     "steps": [
+      "A clause showing contrast needs the conjunction <i>although</i>."
+     ],
+     "id": "eg.conj.despite.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Despite the fact / (B) that it rained, / (C) the fair was a success. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Despite the fact that</i> + clause is correct."
+     ],
+     "keep": true,
+     "id": "eg.conj.despite.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "“Despite” is followed by:",
+     "o": [
+      "a noun, pronoun or -ing form",
+      "a full clause with subject and verb",
+      "“of” and then a noun",
+      "a to-infinitive"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Despite</i> is a preposition, so its object is a noun, pronoun or gerund."
+     ],
+     "id": "eg.conj.despite.24"
+    }
+   ]
+  },
+  "eg.conj.linkers": {
+   "concept": "eg.conj.linkers",
+   "title": "Linkers and their punctuation",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Choose the correctly punctuated sentence about the rain.",
+     "o": [
+      "It was raining; however, we went out.",
+      "It was raining, however we went out.",
+      "It was raining however, we went out.",
+      "It was raining, however, we went out."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>However</i> is an adverb, not a conjunction; between two full clauses it needs a semicolon (or full stop) before it and a comma after it."
+     ],
+     "id": "eg.conj.linkers.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He did not study; ____, he failed.",
+     "o": [
+      "therefore",
+      "however",
+      "moreover",
+      "otherwise"
+     ],
+     "a": 0,
+     "steps": [
+      "Failing is the result of not studying: <i>therefore</i>."
+     ],
+     "id": "eg.conj.linkers.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The hotel was cheap; ____, it was close to the beach.",
+     "o": [
+      "moreover",
+      "however",
+      "otherwise",
+      "therefore"
+     ],
+     "a": 0,
+     "steps": [
+      "A second advantage is added, not contrasted: <i>moreover</i> (= in addition)."
+     ],
+     "id": "eg.conj.linkers.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leave now; ____, you will miss the train.",
+     "o": [
+      "otherwise",
+      "moreover",
+      "therefore",
+      "nevertheless"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Otherwise</i> = “if not”: if you do not leave now, you will miss the train."
+     ],
+     "id": "eg.conj.linkers.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The task was difficult; ____, she finished it on time.",
+     "o": [
+      "nevertheless",
+      "therefore",
+      "moreover",
+      "otherwise"
+     ],
+     "a": 0,
+     "steps": [
+      "Difficult, yet finished: an unexpected result needs <i>nevertheless</i>."
+     ],
+     "id": "eg.conj.linkers.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correctly punctuated sentence about the road.",
+     "o": [
+      "The road was blocked; therefore, we took another route.",
+      "The road was blocked, therefore we took another route.",
+      "The road was blocked therefore; we took another route.",
+      "The road was blocked, therefore; we took another route."
+     ],
+     "a": 0,
+     "steps": [
+      "A linker joining two clauses follows a semicolon and is followed by a comma; a comma alone makes a comma splice."
+     ],
+     "id": "eg.conj.linkers.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word is a conjunctive adverb (linker), not a conjunction?",
+     "o": [
+      "however",
+      "but",
+      "because",
+      "although"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>But</i> is coordinating, <i>because/although</i> subordinating; <i>however</i> is an adverb that links ideas."
+     ],
+     "id": "eg.conj.linkers.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I like the city. Its winters, ____, are very cold.",
+     "o": [
+      "however",
+      "therefore",
+      "moreover",
+      "otherwise"
+     ],
+     "a": 0,
+     "steps": [
+      "A contrast with “I like the city”; <i>however</i> can sit mid-sentence between commas."
+     ],
+     "id": "eg.conj.linkers.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The plan is expensive. ____, it will take years to finish.",
+     "o": [
+      "Moreover",
+      "However",
+      "Otherwise",
+      "Instead"
+     ],
+     "a": 0,
+     "steps": [
+      "Both points are drawbacks, so the second is added: <i>moreover</i>."
+     ],
+     "id": "eg.conj.linkers.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Although he was poor, / (B) however he / (C) was generous. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Although</i> and <i>however</i> both show contrast; use only one."
+     ],
+     "keep": true,
+     "id": "eg.conj.linkers.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You must wear a helmet; ____, you may be fined.",
+     "o": [
+      "otherwise",
+      "therefore",
+      "moreover",
+      "nevertheless"
+     ],
+     "a": 0,
+     "steps": [
+      "The fine follows if you do not wear one: <i>otherwise</i>."
+     ],
+     "id": "eg.conj.linkers.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He was injured. ____, he played the whole match.",
+     "o": [
+      "Nevertheless",
+      "Therefore",
+      "Moreover",
+      "Otherwise"
+     ],
+     "a": 0,
+     "steps": [
+      "Playing despite the injury is a contrast: <i>nevertheless</i>."
+     ],
+     "id": "eg.conj.linkers.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “She was tired; therefore, she went to bed”, “therefore” shows:",
+     "o": [
+      "result",
+      "contrast",
+      "addition",
+      "condition"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Therefore</i> introduces a consequence."
+     ],
+     "id": "eg.conj.linkers.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which linker adds a further point?",
+     "o": [
+      "furthermore",
+      "nevertheless",
+      "otherwise",
+      "consequently"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Furthermore</i> = moreover / in addition."
+     ],
+     "id": "eg.conj.linkers.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which linker shows contrast?",
+     "o": [
+      "on the other hand",
+      "as a result",
+      "in addition",
+      "for example"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>On the other hand</i> introduces an opposing point."
+     ],
+     "id": "eg.conj.linkers.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The train was late. ____, we missed the meeting.",
+     "o": [
+      "As a result",
+      "In addition",
+      "For instance",
+      "On the other hand"
+     ],
+     "a": 0,
+     "steps": [
+      "Missing the meeting is the consequence of the late train: <i>as a result</i>."
+     ],
+     "id": "eg.conj.linkers.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correctly punctuated sentence about the flat.",
+     "o": [
+      "The flat is small; moreover, it is noisy.",
+      "The flat is small, moreover it is noisy.",
+      "The flat is small moreover, it is noisy.",
+      "The flat is small; moreover it, is noisy."
+     ],
+     "a": 0,
+     "steps": [
+      "Semicolon before the linker, comma after it."
+     ],
+     "id": "eg.conj.linkers.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Take a map; ____, you might get lost.",
+     "o": [
+      "otherwise",
+      "consequently",
+      "moreover",
+      "hence"
+     ],
+     "a": 0,
+     "steps": [
+      "Getting lost happens if you do not take a map: <i>otherwise</i>."
+     ],
+     "id": "eg.conj.linkers.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the sentence where “however” is used correctly.",
+     "o": [
+      "The test was hard. However, most students passed.",
+      "The test was hard, however most students passed.",
+      "However the test was hard, but most students passed.",
+      "The test was hard however, most students passed."
+     ],
+     "a": 0,
+     "steps": [
+      "Start a new sentence (or use a semicolon) and put a comma after <i>however</i>."
+     ],
+     "id": "eg.conj.linkers.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The shop was closed. ____, we went to the market instead.",
+     "o": [
+      "Therefore",
+      "Moreover",
+      "Nevertheless",
+      "Otherwise"
+     ],
+     "a": 0,
+     "steps": [
+      "Going to the market is the result of the shop being closed: <i>therefore</i>."
+     ],
+     "id": "eg.conj.linkers.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She speaks French; ____, she speaks Spanish and German.",
+     "o": [
+      "in addition",
+      "however",
+      "otherwise",
+      "therefore"
+     ],
+     "a": 0,
+     "steps": [
+      "More languages are added: <i>in addition</i>."
+     ],
+     "id": "eg.conj.linkers.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Because it was late, / (B) therefore we / (C) took a taxi. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Because</i> already links reason and result; <i>therefore</i> is redundant."
+     ],
+     "keep": true,
+     "id": "eg.conj.linkers.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which pair means almost the same?",
+     "o": [
+      "therefore – consequently",
+      "however – moreover",
+      "otherwise – therefore",
+      "nevertheless – furthermore"
+     ],
+     "a": 0,
+     "steps": [
+      "Both <i>therefore</i> and <i>consequently</i> introduce a result."
+     ],
+     "id": "eg.conj.linkers.23"
+    }
+   ]
+  },
+  "eg.conj.parallel": {
+   "concept": "eg.conj.parallel",
+   "title": "Parallel structure",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She likes to swim, / (B) to dance and / (C) singing. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Items in a list must match: to swim, to dance and <b>to sing</b>."
+     ],
+     "keep": true,
+     "id": "eg.conj.parallel.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the sentence with parallel structure about Leo.",
+     "o": [
+      "Leo is tall, handsome and has intelligence.",
+      "Leo is tall, handsome and intelligent.",
+      "Leo is tall, handsome and with intelligence.",
+      "Leo is tall, being handsome and intelligent."
+     ],
+     "a": 1,
+     "steps": [
+      "Three adjectives in a row: tall, handsome, intelligent."
+     ],
+     "id": "eg.conj.parallel.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The new manager is efficient, polite and (has a lot of patience).",
+     "o": [
+      "patient",
+      "having patience",
+      "with patience",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The list is of adjectives after <i>is</i>, so the third item must be an adjective too."
+     ],
+     "keep": true,
+     "id": "eg.conj.parallel.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He not only / (B) speaks English / (C) but also French. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "The words after <i>not only</i> and <i>but also</i> must match. “He speaks not only English but also French” (noun + noun)."
+     ],
+     "keep": true,
+     "id": "eg.conj.parallel.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She is both / (B) intelligent and / (C) has beauty. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Both … and</i> joins equals: “both intelligent and beautiful”."
+     ],
+     "keep": true,
+     "id": "eg.conj.parallel.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about the plans.",
+     "o": [
+      "Either you can come with us or stay at home.",
+      "You can either come with us or stay at home.",
+      "You either can come with us or stay at home.",
+      "You can either come with us or you stay at home."
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Either</i> goes right before the first of the two matched items: either <i>come</i> … or <i>stay</i>."
+     ],
+     "id": "eg.conj.parallel.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Walking is better for you than ____ .",
+     "o": [
+      "driving",
+      "to drive",
+      "drive",
+      "to driving"
+     ],
+     "a": 0,
+     "steps": [
+      "Compare like with like: walking (gerund) … driving (gerund)."
+     ],
+     "id": "eg.conj.parallel.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I would rather walk than ____ a bus.",
+     "o": [
+      "take",
+      "taking",
+      "to take",
+      "took"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Would rather</i> + base verb … <i>than</i> + base verb: walk … take."
+     ],
+     "id": "eg.conj.parallel.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The job involves / (B) meeting clients, writing reports / (C) and to make calls. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Keep the -ing pattern: meeting, writing and <b>making</b> calls."
+     ],
+     "keep": true,
+     "id": "eg.conj.parallel.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He was asked to clean the room and (that he should wash) the dishes.",
+     "o": [
+      "wash",
+      "washing",
+      "he washed",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Two infinitives joined by <i>and</i>: to clean … and (to) wash."
+     ],
+     "keep": true,
+     "id": "eg.conj.parallel.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is parallel?",
+     "o": [
+      "The course teaches you how to plan, how to write and how to edit.",
+      "The course teaches you how to plan, writing and how to edit.",
+      "The course teaches you planning, to write and how to edit.",
+      "The course teaches you how to plan, to write and editing."
+     ],
+     "a": 0,
+     "steps": [
+      "Every item has the same form: how to + verb."
+     ],
+     "id": "eg.conj.parallel.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The climate of Rome / (B) is milder than / (C) Berlin. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Compare climate with climate: “milder than <b>that of</b> Berlin”, not climate with a city."
+     ],
+     "keep": true,
+     "id": "eg.conj.parallel.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Her salary is / (B) higher than / (C) her husband. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Compare salary with salary: “than her husband’s” (or “than that of her husband”)."
+     ],
+     "keep": true,
+     "id": "eg.conj.parallel.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: To know her is ____ her.",
+     "o": [
+      "to love",
+      "loving",
+      "love",
+      "loved"
+     ],
+     "a": 0,
+     "steps": [
+      "An infinitive subject is balanced by an infinitive complement."
+     ],
+     "id": "eg.conj.parallel.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Seeing is ____ .",
+     "o": [
+      "believing",
+      "to believe",
+      "believe",
+      "belief"
+     ],
+     "a": 0,
+     "steps": [
+      "A gerund subject is balanced by a gerund: seeing … believing."
+     ],
+     "id": "eg.conj.parallel.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ana neither / (B) eats meat / (C) nor does she drink milk. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Neither … nor</i> join matching verbs: “neither eats meat nor drinks milk”."
+     ],
+     "keep": true,
+     "id": "eg.conj.parallel.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The report was long, (it was badly written) and full of errors.",
+     "o": [
+      "badly written",
+      "it had bad writing",
+      "writing badly",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Three descriptions of the report: long, badly written, full of errors – no new clause in the middle."
+     ],
+     "keep": true,
+     "id": "eg.conj.parallel.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about Sara’s hobbies.",
+     "o": [
+      "Sara enjoys cooking, reading and to travel.",
+      "Sara enjoys cooking, reading and travelling.",
+      "Sara enjoys to cook, reading and travelling.",
+      "Sara enjoys cook, read and travel."
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Enjoy</i> takes -ing forms, and all three must match."
+     ],
+     "id": "eg.conj.parallel.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We can go by train / (B) or we can take / (C) the bus. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Two matching clauses (we can go … we can take) joined by <i>or</i>."
+     ],
+     "keep": true,
+     "id": "eg.conj.parallel.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He promised to call me and ____ the tickets.",
+     "o": [
+      "to book",
+      "booking",
+      "having booked",
+      "for booking"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Promised</i> takes infinitives: to call … and to book."
+     ],
+     "id": "eg.conj.parallel.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the item that breaks the pattern: “Our aim is to reduce costs, to improve quality and increasing sales.”",
+     "o": [
+      "increasing sales",
+      "to reduce costs",
+      "to improve quality",
+      "Our aim is"
+     ],
+     "a": 0,
+     "steps": [
+      "Two items are infinitives; “increasing sales” should be “to increase sales”."
+     ],
+     "id": "eg.conj.parallel.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The teacher told us / (B) to sit down and / (C) that we should open our books. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Match the infinitive: “to sit down and (to) open our books”."
+     ],
+     "keep": true,
+     "id": "eg.conj.parallel.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The novel is both funny and ____ .",
+     "o": [
+      "moving",
+      "it moves",
+      "a movement",
+      "moves"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Both … and</i> joins two adjectives: funny, moving."
+     ],
+     "id": "eg.conj.parallel.23"
+    }
+   ]
+  }
+ }
+}

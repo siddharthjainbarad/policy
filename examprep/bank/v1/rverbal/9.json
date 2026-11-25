@@ -1,0 +1,17 @@
+{
+ "chapter": "rverbal/9",
+ "title": "Coding-Decoding: Sentence Codes",
+ "concepts": {
+  "code.sentence": {
+   "concept": "code.sentence",
+   "title": "Find a word’s code",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "code.sentence",
+     "id": "code.sentence.1"
+    }
+   ]
+  }
+ }
+}

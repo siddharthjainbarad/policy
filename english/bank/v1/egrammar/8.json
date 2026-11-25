@@ -1,0 +1,2914 @@
+{
+ "chapter": "egrammar/8",
+ "title": "Non-finites",
+ "concepts": {
+  "eg.nf.bare": {
+   "concept": "eg.nf.bare",
+   "title": "Infinitive with and without “to”",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) You must / (B) to submit the form / (C) before Friday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Modals take the bare infinitive: must submit."
+     ],
+     "keep": true,
+     "id": "eg.nf.bare.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) You had better / (B) to consult a doctor / (C) about that cough. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Had better takes the bare infinitive: had better consult."
+     ],
+     "keep": true,
+     "id": "eg.nf.bare.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I would rather / (B) to stay at home / (C) than go out tonight. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Would rather takes the bare infinitive: would rather stay."
+     ],
+     "keep": true,
+     "id": "eg.nf.bare.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Students ought ____ their homework on time.",
+     "o": [
+      "to finish",
+      "finish",
+      "finishing",
+      "finished"
+     ],
+     "a": 0,
+     "steps": [
+      "Ought is the one modal that keeps to: ought to finish."
+     ],
+     "id": "eg.nf.bare.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We saw the thief ____ through the window.",
+     "o": [
+      "climb",
+      "to climb",
+      "climbed",
+      "climbs"
+     ],
+     "a": 0,
+     "steps": [
+      "See + object takes the bare infinitive in the active."
+     ],
+     "id": "eg.nf.bare.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The thief was seen ____ through the window.",
+     "o": [
+      "to climb",
+      "climb",
+      "climbed",
+      "climbs"
+     ],
+     "a": 0,
+     "steps": [
+      "In the passive, verbs of perception take the to-infinitive."
+     ],
+     "id": "eg.nf.bare.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She did nothing but ____ all day.",
+     "o": [
+      "complain",
+      "to complain",
+      "complaining",
+      "complained"
+     ],
+     "a": 0,
+     "steps": [
+      "Do nothing but is followed by the bare infinitive."
+     ],
+     "id": "eg.nf.bare.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I cannot but ____ his courage.",
+     "o": [
+      "admire",
+      "to admire",
+      "admiring",
+      "admired"
+     ],
+     "a": 0,
+     "steps": [
+      "Cannot but + bare infinitive."
+     ],
+     "id": "eg.nf.bare.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Why not (to take) a taxi?",
+     "o": [
+      "take",
+      "taking",
+      "taken",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Why not + bare infinitive."
+     ],
+     "keep": true,
+     "id": "eg.nf.bare.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You need not ____ the whole book; two chapters are enough.",
+     "o": [
+      "read",
+      "to read",
+      "reading",
+      "reads"
+     ],
+     "a": 0,
+     "steps": [
+      "Need not works as a modal and takes the bare infinitive."
+     ],
+     "id": "eg.nf.bare.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ana needs ____ harder before the exam.",
+     "o": [
+      "to work",
+      "work",
+      "working",
+      "worked"
+     ],
+     "a": 0,
+     "steps": [
+      "Needs (with -s) is a main verb, so it takes the to-infinitive."
+     ],
+     "id": "eg.nf.bare.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo can / (B) to speak / (C) three languages. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Can takes the bare infinitive: can speak."
+     ],
+     "keep": true,
+     "id": "eg.nf.bare.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We heard / (B) the bell to ring / (C) at midnight. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Hear + object takes the bare infinitive in the active: heard the bell ring."
+     ],
+     "keep": true,
+     "id": "eg.nf.bare.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He would sooner (to die) than surrender.",
+     "o": [
+      "die",
+      "dying",
+      "died",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Would sooner + bare infinitive."
+     ],
+     "keep": true,
+     "id": "eg.nf.bare.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is incorrect?",
+     "o": [
+      "She made him apologise.",
+      "He was made to apologise.",
+      "She let him to apologise.",
+      "She let him apologise."
+     ],
+     "a": 2,
+     "steps": [
+      "Let + object takes the bare infinitive, so “let him to apologise” is wrong."
+     ],
+     "id": "eg.nf.bare.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You had better not ____ late again.",
+     "o": [
+      "be",
+      "to be",
+      "being",
+      "been"
+     ],
+     "a": 0,
+     "steps": [
+      "Had better not + bare infinitive."
+     ],
+     "id": "eg.nf.bare.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I watched the children ____ the road safely.",
+     "o": [
+      "cross",
+      "to cross",
+      "crossed",
+      "crosses"
+     ],
+     "a": 0,
+     "steps": [
+      "Watch + object takes the bare infinitive for a complete action."
+     ],
+     "id": "eg.nf.bare.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Rather than / (B) to wait for the bus, / (C) we walked home. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Rather than is followed by the bare infinitive or -ing, not to: rather than wait."
+     ],
+     "keep": true,
+     "id": "eg.nf.bare.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He used ____ in a bank before he became a writer.",
+     "o": [
+      "to work",
+      "work",
+      "working",
+      "worked"
+     ],
+     "a": 0,
+     "steps": [
+      "Used to (past habit) keeps to and is followed by the base form."
+     ],
+     "id": "eg.nf.bare.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Omar dare not / (B) to argue / (C) with his boss. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Dare not used as a modal takes the bare infinitive: dare not argue."
+     ],
+     "keep": true,
+     "id": "eg.nf.bare.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "In which sentence is the infinitive without “to” correct?",
+     "o": [
+      "She wants go home.",
+      "She should go home.",
+      "She decided go home.",
+      "She hopes go home."
+     ],
+     "a": 1,
+     "steps": [
+      "Only the modal should takes the bare infinitive; want, decide and hope take to."
+     ],
+     "id": "eg.nf.bare.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The teacher / (B) let the students / (C) leave early. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Let + object + bare infinitive is correct."
+     ],
+     "keep": true,
+     "id": "eg.nf.bare.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I felt the ground ____ beneath my feet.",
+     "o": [
+      "shake",
+      "to shake",
+      "shook",
+      "shaken"
+     ],
+     "a": 0,
+     "steps": [
+      "Feel + object takes the bare infinitive."
+     ],
+     "id": "eg.nf.bare.23"
+    }
+   ]
+  },
+  "eg.nf.gerinf": {
+   "concept": "eg.nf.gerinf",
+   "title": "Gerund or infinitive after verbs",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Lina avoided ____ the boss about the mistake.",
+     "o": [
+      "telling",
+      "to tell",
+      "tell",
+      "told"
+     ],
+     "a": 0,
+     "steps": [
+      "Avoid is followed by the gerund."
+     ],
+     "id": "eg.nf.gerinf.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We decided ____ the earlier train.",
+     "o": [
+      "to take",
+      "taking",
+      "take",
+      "taken"
+     ],
+     "a": 0,
+     "steps": [
+      "Decide is followed by the to-infinitive."
+     ],
+     "id": "eg.nf.gerinf.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Would you mind / (B) to open / (C) the window? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Mind is followed by the gerund: mind opening."
+     ],
+     "keep": true,
+     "id": "eg.nf.gerinf.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Omar has finished / (B) to write / (C) his report. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Finish is followed by the gerund: finished writing."
+     ],
+     "keep": true,
+     "id": "eg.nf.gerinf.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: They hope ____ the project by June.",
+     "o": [
+      "to complete",
+      "completing",
+      "complete",
+      "completed"
+     ],
+     "a": 0,
+     "steps": [
+      "Hope is followed by the to-infinitive."
+     ],
+     "id": "eg.nf.gerinf.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He denied / (B) to take / (C) the money from the drawer. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Deny is followed by the gerund: denied taking."
+     ],
+     "keep": true,
+     "id": "eg.nf.gerinf.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I can’t afford ____ a new car this year.",
+     "o": [
+      "to buy",
+      "buying",
+      "buy",
+      "bought"
+     ],
+     "a": 0,
+     "steps": [
+      "Afford is followed by the to-infinitive."
+     ],
+     "id": "eg.nf.gerinf.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She is interested in ____ Spanish.",
+     "o": [
+      "learning",
+      "to learn",
+      "learn",
+      "learnt"
+     ],
+     "a": 0,
+     "steps": [
+      "After a preposition (in) use the gerund."
+     ],
+     "id": "eg.nf.gerinf.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He left / (B) without to say / (C) goodbye. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Without is a preposition, so the gerund: without saying."
+     ],
+     "keep": true,
+     "id": "eg.nf.gerinf.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Tom insisted (to pay) for the dinner.",
+     "o": [
+      "on paying",
+      "for paying",
+      "to paying",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Insist takes on + gerund."
+     ],
+     "keep": true,
+     "id": "eg.nf.gerinf.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The doctor advised him ____ smoking.",
+     "o": [
+      "to give up",
+      "giving up",
+      "give up",
+      "gave up"
+     ],
+     "a": 0,
+     "steps": [
+      "Advise + object + to-infinitive."
+     ],
+     "id": "eg.nf.gerinf.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken refused ____ the agreement.",
+     "o": [
+      "to sign",
+      "signing",
+      "sign",
+      "signed"
+     ],
+     "a": 0,
+     "steps": [
+      "Refuse is followed by the to-infinitive."
+     ],
+     "id": "eg.nf.gerinf.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Maya enjoys / (B) to read novels / (C) on long train journeys. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Enjoy is followed by the gerund: enjoys reading."
+     ],
+     "keep": true,
+     "id": "eg.nf.gerinf.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It’s no use ____ over spilt milk.",
+     "o": [
+      "crying",
+      "to cry",
+      "cry",
+      "cried"
+     ],
+     "a": 0,
+     "steps": [
+      "It’s no use is followed by the gerund."
+     ],
+     "id": "eg.nf.gerinf.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This museum is worth ____.",
+     "o": [
+      "visiting",
+      "to visit",
+      "visit",
+      "visited"
+     ],
+     "a": 0,
+     "steps": [
+      "Be worth is followed by the gerund."
+     ],
+     "id": "eg.nf.gerinf.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The heavy rain / (B) prevented us / (C) to go out. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Prevent takes from + gerund: prevented us from going out."
+     ],
+     "keep": true,
+     "id": "eg.nf.gerinf.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He managed ____ the exam despite his illness.",
+     "o": [
+      "to pass",
+      "passing",
+      "pass",
+      "passed"
+     ],
+     "a": 0,
+     "steps": [
+      "Manage is followed by the to-infinitive."
+     ],
+     "id": "eg.nf.gerinf.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She succeeded in ____ the record.",
+     "o": [
+      "breaking",
+      "to break",
+      "break",
+      "broke"
+     ],
+     "a": 0,
+     "steps": [
+      "Succeed in + gerund."
+     ],
+     "id": "eg.nf.gerinf.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: We are considering (to move) to a bigger flat.",
+     "o": [
+      "moving",
+      "to moving",
+      "move",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Consider is followed by the gerund."
+     ],
+     "keep": true,
+     "id": "eg.nf.gerinf.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The manager / (B) agreed / (C) extending the deadline. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Agree is followed by the to-infinitive: agreed to extend."
+     ],
+     "keep": true,
+     "id": "eg.nf.gerinf.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I couldn’t help ____ at his joke.",
+     "o": [
+      "laughing",
+      "to laugh",
+      "laugh",
+      "laughed"
+     ],
+     "a": 0,
+     "steps": [
+      "Can’t help (= can’t stop myself) + gerund."
+     ],
+     "id": "eg.nf.gerinf.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The guard warned us / (B) not touching / (C) the paintings. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Warn + object + (not) to-infinitive: warned us not to touch."
+     ],
+     "keep": true,
+     "id": "eg.nf.gerinf.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is correct?",
+     "o": [
+      "She suggested to go to the beach.",
+      "She suggested going to the beach.",
+      "She suggested us to go to the beach.",
+      "She suggested go to the beach."
+     ],
+     "a": 1,
+     "steps": [
+      "Suggest is followed by the gerund (or a that-clause), never by to or object + to."
+     ],
+     "id": "eg.nf.gerinf.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo promised / (B) to return / (C) the book on Monday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Promise is followed by the to-infinitive, so the sentence is correct."
+     ],
+     "keep": true,
+     "id": "eg.nf.gerinf.24"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: They postponed ____ the meeting until spring.",
+     "o": [
+      "holding",
+      "to hold",
+      "hold",
+      "held"
+     ],
+     "a": 0,
+     "steps": [
+      "Postpone is followed by the gerund."
+     ],
+     "id": "eg.nf.gerinf.25"
+    }
+   ]
+  },
+  "eg.nf.meaning": {
+   "concept": "eg.nf.meaning",
+   "title": "Meaning changes: stop, remember, forget, try, regret",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He was tired, so he stopped ____ a cup of coffee.",
+     "o": [
+      "to drink",
+      "drinking",
+      "drink",
+      "drank"
+     ],
+     "a": 0,
+     "steps": [
+      "He stopped (working/driving) in order to drink: stop + to-infinitive of purpose."
+     ],
+     "id": "eg.nf.meaning.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The doctor told him to stop ____ because of his lungs.",
+     "o": [
+      "smoking",
+      "to smoke",
+      "smoke",
+      "smoked"
+     ],
+     "a": 0,
+     "steps": [
+      "Stop + -ing = end the habit."
+     ],
+     "id": "eg.nf.meaning.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Please remember ____ the lights before you leave.",
+     "o": [
+      "to switch off",
+      "switching off",
+      "switch off",
+      "switched off"
+     ],
+     "a": 0,
+     "steps": [
+      "A duty still to be done: remember + to-infinitive."
+     ],
+     "id": "eg.nf.meaning.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I clearly remember ____ the door, but now it is open.",
+     "o": [
+      "locking",
+      "to lock",
+      "lock",
+      "locked"
+     ],
+     "a": 0,
+     "steps": [
+      "Recalling a past action: remember + -ing."
+     ],
+     "id": "eg.nf.meaning.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Sorry, I forgot ____ the letter; it is still in my bag.",
+     "o": [
+      "to post",
+      "posting",
+      "post",
+      "posted"
+     ],
+     "a": 0,
+     "steps": [
+      "The letter was not posted – a duty not done: forget + to-infinitive."
+     ],
+     "id": "eg.nf.meaning.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I will never forget ____ the mountains for the first time.",
+     "o": [
+      "seeing",
+      "to see",
+      "see",
+      "saw"
+     ],
+     "a": 0,
+     "steps": [
+      "The memory of a past experience: forget + -ing."
+     ],
+     "id": "eg.nf.meaning.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The box was too heavy; I tried ____ it but couldn’t.",
+     "o": [
+      "to lift",
+      "lifting",
+      "lift",
+      "lifted"
+     ],
+     "a": 0,
+     "steps": [
+      "An attempt that failed: try + to-infinitive."
+     ],
+     "id": "eg.nf.meaning.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If the soup tastes bland, try ____ a little lemon juice to see if it helps.",
+     "o": [
+      "adding",
+      "to add",
+      "add",
+      "added"
+     ],
+     "a": 0,
+     "steps": [
+      "An experiment to see what happens: try + -ing."
+     ],
+     "id": "eg.nf.meaning.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We regret ____ you that the flight has been cancelled.",
+     "o": [
+      "to inform",
+      "informing",
+      "inform",
+      "informed"
+     ],
+     "a": 0,
+     "steps": [
+      "Being sorry about what you are about to say: regret + to-infinitive."
+     ],
+     "id": "eg.nf.meaning.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo now regrets ____ rude to his teacher last year.",
+     "o": [
+      "being",
+      "to be",
+      "be",
+      "been"
+     ],
+     "a": 0,
+     "steps": [
+      "Being sorry about a past action: regret + -ing."
+     ],
+     "id": "eg.nf.meaning.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "“He stopped to talk to his neighbour” means he:",
+     "o": [
+      "paused what he was doing in order to talk to his neighbour",
+      "no longer talks to his neighbour",
+      "refused to talk to his neighbour",
+      "talked without stopping"
+     ],
+     "a": 0,
+     "steps": [
+      "Stop + to-infinitive expresses purpose."
+     ],
+     "id": "eg.nf.meaning.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "“I stopped talking to Omar” means:",
+     "o": [
+      "I no longer talk to Omar",
+      "I paused in order to talk to Omar",
+      "I started talking to Omar",
+      "I talked to Omar on the way"
+     ],
+     "a": 0,
+     "steps": [
+      "Stop + -ing means the activity ended."
+     ],
+     "id": "eg.nf.meaning.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "“Sara forgot to pay the bill” means:",
+     "o": [
+      "The bill was not paid.",
+      "Sara paid the bill but cannot recall it.",
+      "Sara paid the bill twice.",
+      "Sara refused to pay the bill."
+     ],
+     "a": 0,
+     "steps": [
+      "Forget + to-infinitive = the duty was not done."
+     ],
+     "id": "eg.nf.meaning.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "“I remember meeting her in Rome” means:",
+     "o": [
+      "I met her in Rome and I recall it.",
+      "I must meet her in Rome.",
+      "I forgot to meet her in Rome.",
+      "I plan to meet her in Rome."
+     ],
+     "a": 0,
+     "steps": [
+      "Remember + -ing = recall a past action."
+     ],
+     "id": "eg.nf.meaning.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Don’t forget / (B) sending me / (C) a postcard from Tokyo. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A future duty: forget + to-infinitive: don’t forget to send me."
+     ],
+     "keep": true,
+     "id": "eg.nf.meaning.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) After finishing her degree, / (B) she went on / (C) becoming a famous surgeon. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Moving on to a new stage: went on to become."
+     ],
+     "keep": true,
+     "id": "eg.nf.meaning.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The teacher ignored the noise and went on ____ the story without a pause.",
+     "o": [
+      "reading",
+      "to read",
+      "read",
+      "reads"
+     ],
+     "a": 0,
+     "steps": [
+      "Continuing the same activity: go on + -ing."
+     ],
+     "id": "eg.nf.meaning.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I meant ____ you yesterday, but I was too busy.",
+     "o": [
+      "to call",
+      "calling",
+      "call",
+      "called"
+     ],
+     "a": 0,
+     "steps": [
+      "Mean = intend takes the to-infinitive."
+     ],
+     "id": "eg.nf.meaning.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Taking this job will mean ____ to work every weekend.",
+     "o": [
+      "travelling",
+      "to travel",
+      "travel",
+      "travelled"
+     ],
+     "a": 0,
+     "steps": [
+      "Mean = involve takes the gerund."
+     ],
+     "id": "eg.nf.meaning.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Please remember (posting) this letter on your way to work.",
+     "o": [
+      "to post",
+      "post",
+      "to posting",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A reminder about a future duty needs remember + to-infinitive."
+     ],
+     "keep": true,
+     "id": "eg.nf.meaning.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: I regret (to tell) him my secret; now everyone knows it.",
+     "o": [
+      "telling",
+      "to telling",
+      "tell",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Being sorry about a past action: regret + -ing."
+     ],
+     "keep": true,
+     "id": "eg.nf.meaning.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) On the way home, / (B) we stopped / (C) buying some bread. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Stopped in order to buy: stopped to buy some bread."
+     ],
+     "keep": true,
+     "id": "eg.nf.meaning.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence describes an experiment rather than an effort?",
+     "o": [
+      "Try pressing the red button if the machine stops.",
+      "She tried to climb the wall but failed.",
+      "He tried to stay awake during the lecture.",
+      "They tried to finish on time."
+     ],
+     "a": 0,
+     "steps": [
+      "Try + -ing = do something to see if it works; try + to = make an effort."
+     ],
+     "id": "eg.nf.meaning.23"
+    }
+   ]
+  },
+  "eg.nf.toing": {
+   "concept": "eg.nf.toing",
+   "title": "“To” + -ing: look forward to, object to, be used to",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I look forward to ____ from you soon.",
+     "o": [
+      "hearing",
+      "hear",
+      "heard",
+      "be hearing"
+     ],
+     "a": 0,
+     "steps": [
+      "In look forward to, to is a preposition: + -ing."
+     ],
+     "id": "eg.nf.toing.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We are looking forward / (B) to meet you / (C) at the conference. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Look forward to + -ing: to meeting you."
+     ],
+     "keep": true,
+     "id": "eg.nf.toing.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Many residents / (B) objected to / (C) build a factory near the school. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Object to + -ing: objected to building."
+     ],
+     "keep": true,
+     "id": "eg.nf.toing.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She is used to ____ up early for work.",
+     "o": [
+      "getting",
+      "get",
+      "got",
+      "have got"
+     ],
+     "a": 0,
+     "steps": [
+      "Be used to (accustomed) + -ing."
+     ],
+     "id": "eg.nf.toing.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: When he was a child, he used to ____ in the river.",
+     "o": [
+      "swim",
+      "swimming",
+      "swam",
+      "swims"
+     ],
+     "a": 0,
+     "steps": [
+      "Used to (past habit) + base form."
+     ],
+     "id": "eg.nf.toing.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ken is not used / (B) to drive / (C) on the left side of the road. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Be used to (accustomed) + -ing: to driving."
+     ],
+     "keep": true,
+     "id": "eg.nf.toing.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He went to the library with a view to ____ the old records.",
+     "o": [
+      "studying",
+      "study",
+      "studied",
+      "be studying"
+     ],
+     "a": 0,
+     "steps": [
+      "With a view to + -ing."
+     ],
+     "id": "eg.nf.toing.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Leo soon got used to (live) in a cold country.",
+     "o": [
+      "living",
+      "lived",
+      "be living",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Get used to + -ing."
+     ],
+     "keep": true,
+     "id": "eg.nf.toing.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The minister is committed to ____ the roads.",
+     "o": [
+      "improving",
+      "improve",
+      "improved",
+      "have improved"
+     ],
+     "a": 0,
+     "steps": [
+      "Be committed to + -ing."
+     ],
+     "id": "eg.nf.toing.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The suspect / (B) confessed to / (C) steal the car. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Confess to + -ing: confessed to stealing."
+     ],
+     "keep": true,
+     "id": "eg.nf.toing.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I prefer walking to ____ the bus.",
+     "o": [
+      "taking",
+      "take",
+      "took",
+      "be taking"
+     ],
+     "a": 0,
+     "steps": [
+      "Prefer X-ing to Y-ing."
+     ],
+     "id": "eg.nf.toing.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Omar is addicted to ____ video games late at night.",
+     "o": [
+      "playing",
+      "play",
+      "played",
+      "plays"
+     ],
+     "a": 0,
+     "steps": [
+      "Be addicted to + -ing."
+     ],
+     "id": "eg.nf.toing.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is correct?",
+     "o": [
+      "I used to living in Madrid.",
+      "I am used to live in Madrid.",
+      "I used to live in Madrid.",
+      "I am used to lived in Madrid."
+     ],
+     "a": 2,
+     "steps": [
+      "Used to (past state) + base form; be used to would need living."
+     ],
+     "id": "eg.nf.toing.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence means “I am accustomed to working late”?",
+     "o": [
+      "I used to work late.",
+      "I am used to working late.",
+      "I use to work late.",
+      "I was used to work late."
+     ],
+     "a": 1,
+     "steps": [
+      "Be used to + -ing = be accustomed to."
+     ],
+     "id": "eg.nf.toing.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The union / (B) is opposed to / (C) cut the workers’ wages. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Be opposed to + -ing: cutting."
+     ],
+     "keep": true,
+     "id": "eg.nf.toing.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She devoted her life to ____ the poor.",
+     "o": [
+      "helping",
+      "help",
+      "helped",
+      "have helped"
+     ],
+     "a": 0,
+     "steps": [
+      "Devote … to + -ing."
+     ],
+     "id": "eg.nf.toing.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) In addition to / (B) teach maths, / (C) Ana coaches the football team. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "In addition to + -ing: teaching maths."
+     ],
+     "keep": true,
+     "id": "eg.nf.toing.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: My father is averse to (borrow) money from anyone.",
+     "o": [
+      "borrowing",
+      "borrowed",
+      "have borrowed",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Be averse to + -ing."
+     ],
+     "keep": true,
+     "id": "eg.nf.toing.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: When it comes to ____ decisions, Sara is very careful.",
+     "o": [
+      "making",
+      "make",
+      "made",
+      "be making"
+     ],
+     "a": 0,
+     "steps": [
+      "When it comes to + -ing."
+     ],
+     "id": "eg.nf.toing.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I look forward / (B) to seeing you / (C) at the wedding. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Look forward to + -ing is correct."
+     ],
+     "keep": true,
+     "id": "eg.nf.toing.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There used ____ a cinema on this street.",
+     "o": [
+      "to be",
+      "to being",
+      "being",
+      "be"
+     ],
+     "a": 0,
+     "steps": [
+      "Used to (past state) + base form: there used to be."
+     ],
+     "id": "eg.nf.toing.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Do you object (to my opening) the window?",
+     "o": [
+      "to me open",
+      "for my opening",
+      "to open",
+      "No improvement"
+     ],
+     "a": 3,
+     "steps": [
+      "Object to + (possessive) + -ing is correct."
+     ],
+     "keep": true,
+     "id": "eg.nf.toing.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Lately he has taken / (B) to jog / (C) every morning in the park. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Take to (start a habit) + -ing: has taken to jogging."
+     ],
+     "keep": true,
+     "id": "eg.nf.toing.23"
+    }
+   ]
+  },
+  "eg.nf.poss": {
+   "concept": "eg.nf.poss",
+   "title": "Gerund with a possessive",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: In formal English: I do not mind ____ using my laptop.",
+     "o": [
+      "your",
+      "you",
+      "yours",
+      "yourself"
+     ],
+     "a": 0,
+     "steps": [
+      "The doer of the gerund using takes the possessive."
+     ],
+     "id": "eg.nf.poss.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The teacher / (B) objected to / (C) him coming late every day. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Before a gerund use the possessive: his coming."
+     ],
+     "keep": true,
+     "id": "eg.nf.poss.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Please excuse ____ interrupting you.",
+     "o": [
+      "my",
+      "me",
+      "I",
+      "mine"
+     ],
+     "a": 0,
+     "steps": [
+      "Interrupting is a gerund; its doer takes the possessive."
+     ],
+     "id": "eg.nf.poss.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We were all delighted at ____ winning the prize.",
+     "o": [
+      "Maya’s",
+      "Maya",
+      "Maya herself",
+      "Mayas"
+     ],
+     "a": 0,
+     "steps": [
+      "A noun before a gerund takes ’s."
+     ],
+     "id": "eg.nf.poss.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: There is no chance of (him being) selected this year.",
+     "o": [
+      "his being",
+      "he being",
+      "himself being",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Possessive before the gerund being."
+     ],
+     "keep": true,
+     "id": "eg.nf.poss.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I saw ____ running towards the station.",
+     "o": [
+      "him",
+      "his",
+      "he",
+      "himself"
+     ],
+     "a": 0,
+     "steps": [
+      "After see + object the -ing word is a participle describing him, so the object form."
+     ],
+     "id": "eg.nf.poss.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is correct in formal English?",
+     "o": [
+      "I appreciate you helping me.",
+      "I appreciate your helping me.",
+      "I appreciate you’re helping me.",
+      "I appreciate yours helping me."
+     ],
+     "a": 1,
+     "steps": [
+      "Helping is a gerund (the thing appreciated); its doer is possessive."
+     ],
+     "id": "eg.nf.poss.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The boss / (B) insisted on / (C) me attending the meeting. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Possessive before the gerund: insisted on my attending."
+     ],
+     "keep": true,
+     "id": "eg.nf.poss.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The success of the project depends on ____ working together.",
+     "o": [
+      "our",
+      "us",
+      "we",
+      "ours"
+     ],
+     "a": 0,
+     "steps": [
+      "Possessive before the gerund working."
+     ],
+     "id": "eg.nf.poss.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: I am surprised at (Tom leaving) the job so suddenly.",
+     "o": [
+      "Tom’s leaving",
+      "Tom leave",
+      "Tom left",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A noun before a gerund takes ’s."
+     ],
+     "keep": true,
+     "id": "eg.nf.poss.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Why is “his” correct in “We heard of his winning the prize”?",
+     "o": [
+      "Winning is a gerund (a noun), so its doer takes the possessive.",
+      "Winning is a present participle.",
+      "Hear is always followed by a possessive.",
+      "Of needs a pronoun in the subjective case."
+     ],
+     "a": 0,
+     "steps": [
+      "Heard of his winning = heard of his victory; winning works as a noun."
+     ],
+     "id": "eg.nf.poss.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "In which sentence is the -ing word a participle, so the object pronoun is correct?",
+     "o": [
+      "I watched them playing in the park.",
+      "I dislike their playing loud music.",
+      "Excuse my asking.",
+      "She approved of our leaving early."
+     ],
+     "a": 0,
+     "steps": [
+      "After watch + object, playing describes them (participle); the others are gerunds with possessives."
+     ],
+     "id": "eg.nf.poss.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I cannot / (B) understand / (C) him behaving so rudely. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Behaving is a gerund (what I cannot understand): his behaving."
+     ],
+     "keep": true,
+     "id": "eg.nf.poss.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Would you mind ____ opening the window? I feel hot.",
+     "o": [
+      "my",
+      "me",
+      "I",
+      "mine"
+     ],
+     "a": 0,
+     "steps": [
+      "Asking permission for my own action: my opening (possessive before the gerund)."
+     ],
+     "id": "eg.nf.poss.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The manager was angry about ____ arriving late.",
+     "o": [
+      "their",
+      "them",
+      "they",
+      "theirs"
+     ],
+     "a": 0,
+     "steps": [
+      "Possessive before the gerund arriving."
+     ],
+     "id": "eg.nf.poss.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) His friends / (B) were proud of / (C) his having won the medal. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Possessive + perfect gerund (having won) is correct."
+     ],
+     "keep": true,
+     "id": "eg.nf.poss.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Nobody objected (to us using) the hall for the party.",
+     "o": [
+      "to our using",
+      "to we using",
+      "to ours using",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Possessive before the gerund using."
+     ],
+     "keep": true,
+     "id": "eg.nf.poss.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "I heard him singing in the shower.",
+      "I heard he singing in the shower.",
+      "I heard he was sing in the shower.",
+      "I heard himself singing in the shower."
+     ],
+     "a": 0,
+     "steps": [
+      "After hear + object the -ing word is a participle, so the object pronoun him."
+     ],
+     "id": "eg.nf.poss.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Everyone was annoyed by ____ constantly checking his phone during dinner.",
+     "o": [
+      "Ken’s",
+      "Ken",
+      "Kens",
+      "Ken is"
+     ],
+     "a": 0,
+     "steps": [
+      "A noun before a gerund takes ’s in formal English."
+     ],
+     "id": "eg.nf.poss.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) There is / (B) no hope of / (C) they reaching the summit today. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Never the subject form; possessive: their reaching."
+     ],
+     "keep": true,
+     "id": "eg.nf.poss.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Mother never liked ____ staying out after dark.",
+     "o": [
+      "our",
+      "we",
+      "ours",
+      "ourselves"
+     ],
+     "a": 0,
+     "steps": [
+      "Possessive before the gerund staying."
+     ],
+     "id": "eg.nf.poss.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence uses the gerund correctly in formal English?",
+     "o": [
+      "She resented me being promoted.",
+      "She resented my being promoted.",
+      "She resented I being promoted.",
+      "She resented mine being promoted."
+     ],
+     "a": 1,
+     "steps": [
+      "Being promoted is a gerund phrase; its doer is possessive: my."
+     ],
+     "id": "eg.nf.poss.22"
+    }
+   ]
+  },
+  "eg.nf.part": {
+   "concept": "eg.nf.part",
+   "title": "Participles: present, past and perfect",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The film was so ____ that half the audience fell asleep.",
+     "o": [
+      "boring",
+      "bored",
+      "bore",
+      "bores"
+     ],
+     "a": 0,
+     "steps": [
+      "The film causes the feeling: -ing adjective."
+     ],
+     "id": "eg.nf.part.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The students were ____ by the long lecture.",
+     "o": [
+      "bored",
+      "boring",
+      "bore",
+      "boredom"
+     ],
+     "a": 0,
+     "steps": [
+      "The students feel it: -ed adjective."
+     ],
+     "id": "eg.nf.part.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I was very / (B) interesting in / (C) the history lecture. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A person’s feeling takes -ed: interested in."
+     ],
+     "keep": true,
+     "id": "eg.nf.part.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ his homework, Leo went out to play.",
+     "o": [
+      "Having finished",
+      "Having finish",
+      "Finished",
+      "Has finished"
+     ],
+     "a": 0,
+     "steps": [
+      "The homework was done first: perfect participle having + V3."
+     ],
+     "id": "eg.nf.part.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ by the noise, the baby started crying.",
+     "o": [
+      "Frightened",
+      "Frightening",
+      "Having frightened",
+      "Frighten"
+     ],
+     "a": 0,
+     "steps": [
+      "The baby was frightened (passive meaning): past participle."
+     ],
+     "id": "eg.nf.part.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The ____ window was replaced the next day.",
+     "o": [
+      "broken",
+      "breaking",
+      "broke",
+      "having broken"
+     ],
+     "a": 0,
+     "steps": [
+      "A window that has been broken: past participle as adjective."
+     ],
+     "id": "eg.nf.part.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: A ____ stone gathers no moss.",
+     "o": [
+      "rolling",
+      "rolled",
+      "roll",
+      "having rolled"
+     ],
+     "a": 0,
+     "steps": [
+      "A stone that keeps rolling (active, ongoing): present participle."
+     ],
+     "id": "eg.nf.part.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (Having been warned) about the storm, the sailors stayed in port.",
+     "o": [
+      "Having warned",
+      "Warning",
+      "Being warning",
+      "No improvement"
+     ],
+     "a": 3,
+     "steps": [
+      "The sailors were warned earlier (passive, earlier action): having been + V3 is correct."
+     ],
+     "keep": true,
+     "id": "eg.nf.part.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The news / (B) was very shocked / (C) to everyone. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The news causes the shock: shocking."
+     ],
+     "keep": true,
+     "id": "eg.nf.part.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The letter ____ in French, I could not read it.",
+     "o": [
+      "being written",
+      "writing",
+      "having writing",
+      "was written"
+     ],
+     "a": 0,
+     "steps": [
+      "The letter has its own subject and passive meaning: absolute phrase “The letter being written in French”."
+     ],
+     "id": "eg.nf.part.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “Having lost his keys, Omar climbed in through the window”, “Having lost” is a:",
+     "o": [
+      "perfect participle",
+      "present participle",
+      "gerund",
+      "past participle"
+     ],
+     "a": 0,
+     "steps": [
+      "Having + V3 = perfect participle (an earlier action)."
+     ],
+     "id": "eg.nf.part.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “The man standing at the gate is my uncle”, “standing” is a:",
+     "o": [
+      "present participle",
+      "gerund",
+      "past participle",
+      "finite verb"
+     ],
+     "a": 0,
+     "steps": [
+      "Standing describes the man like an adjective: present participle."
+     ],
+     "id": "eg.nf.part.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “Swimming is good exercise”, “swimming” is a:",
+     "o": [
+      "gerund",
+      "present participle",
+      "past participle",
+      "perfect participle"
+     ],
+     "a": 0,
+     "steps": [
+      "Swimming is the subject of the sentence – a noun use: gerund."
+     ],
+     "id": "eg.nf.part.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I found the instructions very ____.",
+     "o": [
+      "confusing",
+      "confused",
+      "confuse",
+      "confusedly"
+     ],
+     "a": 0,
+     "steps": [
+      "The instructions cause confusion: -ing adjective."
+     ],
+     "id": "eg.nf.part.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The goods ____ yesterday have been damaged.",
+     "o": [
+      "delivered",
+      "delivering",
+      "deliver",
+      "having delivering"
+     ],
+     "a": 0,
+     "steps": [
+      "The goods were delivered (passive): past participle."
+     ],
+     "id": "eg.nf.part.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Having / (B) ate his lunch, / (C) Ken returned to his desk. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Having + V3: having eaten his lunch."
+     ],
+     "keep": true,
+     "id": "eg.nf.part.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The children were (exciting) about the trip.",
+     "o": [
+      "excited",
+      "excite",
+      "being exciting",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The children feel it: -ed adjective."
+     ],
+     "keep": true,
+     "id": "eg.nf.part.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ a stranger in the city, Ana asked for directions.",
+     "o": [
+      "Being",
+      "Been",
+      "Be",
+      "Having being"
+     ],
+     "a": 0,
+     "steps": [
+      "Because she was a stranger (same time): present participle being."
+     ],
+     "id": "eg.nf.part.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There was a ____ child near the gate.",
+     "o": [
+      "crying",
+      "cried",
+      "cry",
+      "having cried"
+     ],
+     "a": 0,
+     "steps": [
+      "A child who is crying: present participle."
+     ],
+     "id": "eg.nf.part.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Not knowing / (B) what to do, / (C) she called her father. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Not knowing (= because she did not know) relates to she: correct."
+     ],
+     "keep": true,
+     "id": "eg.nf.part.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The report, ____ by the committee last week, contains several errors.",
+     "o": [
+      "prepared",
+      "preparing",
+      "having preparing",
+      "prepare"
+     ],
+     "a": 0,
+     "steps": [
+      "The report was prepared (passive): past participle."
+     ],
+     "id": "eg.nf.part.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (Having been finished) the exam, the students went home.",
+     "o": [
+      "Having finished",
+      "Being finished",
+      "Finished",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The students finished the exam (active, earlier action): having finished."
+     ],
+     "keep": true,
+     "id": "eg.nf.part.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is correct?",
+     "o": [
+      "I am satisfying with the result.",
+      "I am satisfied with the result.",
+      "I am satisfy with the result.",
+      "I am satisfaction with the result."
+     ],
+     "a": 1,
+     "steps": [
+      "The speaker’s feeling takes the -ed adjective: satisfied."
+     ],
+     "id": "eg.nf.part.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The tired workers / (B) were exhausting / (C) after the long shift. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The workers feel exhausted: -ed adjective."
+     ],
+     "keep": true,
+     "id": "eg.nf.part.24"
+    }
+   ]
+  },
+  "eg.nf.dangling": {
+   "concept": "eg.nf.dangling",
+   "title": "Dangling (misrelated) participles",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about the walk.",
+     "o": [
+      "Walking down the street, the trees looked beautiful.",
+      "Walking down the street, I found the trees beautiful.",
+      "Walking down the street, the beauty of the trees was seen.",
+      "Walking down the street, beautiful trees were there."
+     ],
+     "a": 1,
+     "steps": [
+      "The walker (I) must be the subject after the participle phrase."
+     ],
+     "id": "eg.nf.dangling.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about the closed office.",
+     "o": [
+      "Being a Sunday, the office was closed.",
+      "It being a Sunday, the office was closed.",
+      "Being Sunday, the office closed.",
+      "Having been a Sunday, the office was closed."
+     ],
+     "a": 1,
+     "steps": [
+      "The office was not a Sunday; the phrase needs its own subject: It being a Sunday (absolute phrase)."
+     ],
+     "id": "eg.nf.dangling.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence has a dangling participle?",
+     "o": [
+      "Opening the door, Ana saw a parcel on the mat.",
+      "Opening the door, a parcel lay on the mat.",
+      "When Ana opened the door, she saw a parcel.",
+      "Ana opened the door and saw a parcel."
+     ],
+     "a": 1,
+     "steps": [
+      "The parcel did not open the door, so the participle dangles."
+     ],
+     "id": "eg.nf.dangling.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (Running for the bus, my bag fell) into a puddle.",
+     "o": [
+      "Running for the bus, I dropped my bag",
+      "While running for the bus, my bag fell",
+      "My bag, running for the bus, fell",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The runner (I) must be the subject of the main clause."
+     ],
+     "keep": true,
+     "id": "eg.nf.dangling.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (Having finished the meal, the bill was paid.)",
+     "o": [
+      "Having finished the meal, Tom paid the bill.",
+      "Having finished the meal, paying the bill was done.",
+      "The meal having finished, the bill paid.",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The person who finished the meal (Tom) must be the subject."
+     ],
+     "keep": true,
+     "id": "eg.nf.dangling.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about Ana?s first language.",
+     "o": [
+      "Born in Lisbon, Portuguese was Ana’s first language.",
+      "Born in Lisbon, Ana spoke Portuguese as her first language.",
+      "Born in Lisbon, Ana’s first language was Portuguese.",
+      "Being born in Lisbon, the first language was Portuguese."
+     ],
+     "a": 1,
+     "steps": [
+      "Ana was born in Lisbon, so Ana (not her language) must be the subject."
+     ],
+     "id": "eg.nf.dangling.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about the picnic.",
+     "o": [
+      "The weather being fine, we went for a picnic.",
+      "Being fine, we went for a picnic.",
+      "Being fine weather, we went for a picnic.",
+      "The weather been fine, we went for a picnic."
+     ],
+     "a": 0,
+     "steps": [
+      "The weather has its own subject in an absolute phrase: The weather being fine."
+     ],
+     "id": "eg.nf.dangling.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is wrong with “Climbing the hill, the view was breathtaking”?",
+     "o": [
+      "It suggests that the view climbed the hill.",
+      "Climbing should be climbed.",
+      "Breathtaking should be breathtaken.",
+      "Nothing is wrong."
+     ],
+     "a": 0,
+     "steps": [
+      "The subject after the comma (the view) becomes the doer of climbing – a dangling participle."
+     ],
+     "id": "eg.nf.dangling.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (Reading the newspaper, the tea went cold.)",
+     "o": [
+      "While I was reading the newspaper, the tea went cold.",
+      "Reading the newspaper, the tea was cold.",
+      "Having read the newspaper, the tea went cold.",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A full clause with its own subject (I) removes the dangling participle."
+     ],
+     "keep": true,
+     "id": "eg.nf.dangling.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about washing the dishes.",
+     "o": [
+      "After eating lunch, the dishes were washed by Sara.",
+      "After eating lunch, Sara washed the dishes.",
+      "After eating lunch, the dishes were washed.",
+      "After eating lunch, washing the dishes was done by Sara."
+     ],
+     "a": 1,
+     "steps": [
+      "The one who ate (Sara) must be the subject of the main clause."
+     ],
+     "id": "eg.nf.dangling.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about returning to the camp.",
+     "o": [
+      "The sun having set, we returned to the camp.",
+      "Having set, we returned to the camp.",
+      "The sun set, returning to the camp.",
+      "Having the sun set, we returned to the camp."
+     ],
+     "a": 0,
+     "steps": [
+      "We did not set; the phrase needs its own subject: The sun having set (absolute phrase)."
+     ],
+     "id": "eg.nf.dangling.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is correct (the participle relates to the subject)?",
+     "o": [
+      "Tired after the journey, the bed looked inviting.",
+      "Tired after the journey, Leo went straight to bed.",
+      "Tired after the journey, sleep came quickly.",
+      "Tired after the journey, the hotel room was welcome."
+     ],
+     "a": 1,
+     "steps": [
+      "Only Leo can be tired."
+     ],
+     "id": "eg.nf.dangling.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (Being a rainy day, the match) was cancelled.",
+     "o": [
+      "It being a rainy day, the match",
+      "Being rainy day, the match",
+      "It is a rainy day, the match",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The match was not a rainy day; add the subject It to form an absolute phrase."
+     ],
+     "keep": true,
+     "id": "eg.nf.dangling.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which of these is accepted in standard English even though the participle has no matching subject?",
+     "o": [
+      "Considering the cost, the trip was worth it.",
+      "Walking home, the rain started.",
+      "Looking out of the window, the mountains were visible.",
+      "Entering the hall, the lights went out."
+     ],
+     "a": 0,
+     "steps": [
+      "Considering is a fixed expression that works like a preposition; the others dangle."
+     ],
+     "id": "eg.nf.dangling.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about the deer.",
+     "o": [
+      "Driving through the forest, a deer jumped onto the road.",
+      "As we were driving through the forest, a deer jumped onto the road.",
+      "Driving through the forest, the road had a deer.",
+      "Driving through the forest, a deer was jumping."
+     ],
+     "a": 1,
+     "steps": [
+      "The full clause names the drivers (we); the others make the deer or the road the driver."
+     ],
+     "id": "eg.nf.dangling.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (Hurrying to catch the train, Omar’s ticket fell) on the platform.",
+     "o": [
+      "Hurrying to catch the train, Omar dropped his ticket",
+      "Hurrying to catch the train, the ticket of Omar fell",
+      "Omar’s ticket, hurrying to catch the train, fell",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Omar was hurrying, so Omar must be the subject."
+     ],
+     "keep": true,
+     "id": "eg.nf.dangling.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence has a misrelated participle?",
+     "o": [
+      "Looking at the map, Lina found the shortcut.",
+      "Looking at the map, the shortcut became clear.",
+      "Lina found the shortcut by looking at the map.",
+      "While looking at the map, Lina found the shortcut."
+     ],
+     "a": 1,
+     "steps": [
+      "The shortcut did not look at the map."
+     ],
+     "id": "eg.nf.dangling.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about the old clock.",
+     "o": [
+      "Having been repaired, the old clock worked again.",
+      "Having repaired, the old clock worked again.",
+      "Repairing, the old clock worked again.",
+      "Having been repairing, the old clock worked again."
+     ],
+     "a": 0,
+     "steps": [
+      "The clock was repaired (passive, earlier): having been repaired relates correctly to the clock."
+     ],
+     "id": "eg.nf.dangling.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about waiting for the doctor.",
+     "o": [
+      "Waiting for the doctor, the magazine kept me busy.",
+      "While I waited for the doctor, a magazine kept me busy.",
+      "Waiting for the doctor, the time passed slowly by me.",
+      "Waiting for the doctor, my patience ran out of me."
+     ],
+     "a": 1,
+     "steps": [
+      "Only the full clause names the person who waited."
+     ],
+     "id": "eg.nf.dangling.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (Being very tired, the work was left unfinished.)",
+     "o": [
+      "Being very tired, Ken left the work unfinished.",
+      "Being very tired, the unfinished work was left.",
+      "Ken being very tired, left the work unfinished.",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The tired person (Ken) must be the subject; no comma splits Ken from left."
+     ],
+     "keep": true,
+     "id": "eg.nf.dangling.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about cleaning the hall.",
+     "o": [
+      "All the guests having left, we cleaned the hall.",
+      "All the guests having left, the hall was cleaning.",
+      "Having left, we cleaned the hall of all the guests.",
+      "All the guests leaving, cleaned the hall."
+     ],
+     "a": 0,
+     "steps": [
+      "An absolute phrase (All the guests having left) followed by a complete main clause."
+     ],
+     "id": "eg.nf.dangling.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Why is “Entering the room, a strange smell surprised me” wrong?",
+     "o": [
+      "The smell did not enter the room; the participle has no proper subject.",
+      "Entering should be entered.",
+      "Surprised should be surprising.",
+      "Strange should be strangely."
+     ],
+     "a": 0,
+     "steps": [
+      "The subject after the comma (a strange smell) becomes the doer of entering."
+     ],
+     "id": "eg.nf.dangling.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about the missed train.",
+     "o": [
+      "On reaching the station, the train had left.",
+      "On reaching the station, we found that the train had left.",
+      "On reaching the station, the train was gone off.",
+      "Reaching the station, the train had already left us."
+     ],
+     "a": 1,
+     "steps": [
+      "We reached the station, so we must be the subject."
+     ],
+     "id": "eg.nf.dangling.23"
+    }
+   ]
+  },
+  "eg.nf.split": {
+   "concept": "eg.nf.split",
+   "title": "Split infinitives and to-infinitive patterns",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Which sentence avoids a split infinitive?",
+     "o": [
+      "She promised to carefully check the figures.",
+      "She promised to check the figures carefully.",
+      "She promised carefully to checking the figures.",
+      "She promised to checking carefully the figures."
+     ],
+     "a": 1,
+     "steps": [
+      "To and check stay together; the adverb goes after the object."
+     ],
+     "id": "eg.nf.split.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He asked me (to not wait) for him.",
+     "o": [
+      "not to wait",
+      "to wait not",
+      "for not waiting",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Not goes before to in a negative infinitive."
+     ],
+     "keep": true,
+     "id": "eg.nf.split.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The box is / (B) too heavy for me / (C) to lift it. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "In too … to, the subject (the box) is already the object: to lift."
+     ],
+     "keep": true,
+     "id": "eg.nf.split.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He is (too weak that he cannot) walk without help.",
+     "o": [
+      "so weak that he cannot",
+      "too weak that he can",
+      "very weak to",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Too pairs with to; so pairs with that: so weak that he cannot walk."
+     ],
+     "keep": true,
+     "id": "eg.nf.split.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ana is not old ____ to drive a car.",
+     "o": [
+      "enough",
+      "too",
+      "so",
+      "very"
+     ],
+     "a": 0,
+     "steps": [
+      "Adjective + enough + to-infinitive."
+     ],
+     "id": "eg.nf.split.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo is / (B) enough tall / (C) to reach the top shelf. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Enough comes after the adjective: tall enough."
+     ],
+     "keep": true,
+     "id": "eg.nf.split.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: She went to the market (for buying) vegetables.",
+     "o": [
+      "to buy",
+      "for to buy",
+      "for buy",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A person’s purpose is shown by the to-infinitive."
+     ],
+     "keep": true,
+     "id": "eg.nf.split.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He left early ____ miss the last train.",
+     "o": [
+      "so as not to",
+      "not so as to",
+      "so not as to",
+      "as not so to"
+     ],
+     "a": 0,
+     "steps": [
+      "The negative purpose pattern is so as not to."
+     ],
+     "id": "eg.nf.split.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: I (want that you finish) the report today.",
+     "o": [
+      "want you to finish",
+      "want you finishing",
+      "want that you will finish",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Want + object + to-infinitive; want is not followed by a that-clause."
+     ],
+     "keep": true,
+     "id": "eg.nf.split.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I don’t know ____ to solve this problem.",
+     "o": [
+      "how",
+      "what",
+      "that",
+      "which"
+     ],
+     "a": 0,
+     "steps": [
+      "Question word + to-infinitive: how to solve."
+     ],
+     "id": "eg.nf.split.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Omar was the first ____ the finish line.",
+     "o": [
+      "to cross",
+      "crossing",
+      "crossed",
+      "cross"
+     ],
+     "a": 0,
+     "steps": [
+      "The first/last/only + to-infinitive."
+     ],
+     "id": "eg.nf.split.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She was eager ____ the new project.",
+     "o": [
+      "to start",
+      "starting",
+      "start",
+      "for start"
+     ],
+     "a": 0,
+     "steps": [
+      "Eager + to-infinitive."
+     ],
+     "id": "eg.nf.split.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The teacher told the students (don’t make) a noise.",
+     "o": [
+      "not to make",
+      "to not making",
+      "not make",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Reported orders: tell + object + not to-infinitive."
+     ],
+     "keep": true,
+     "id": "eg.nf.split.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It is too cold ____ outside today.",
+     "o": [
+      "to play",
+      "for playing",
+      "playing",
+      "that we play"
+     ],
+     "a": 0,
+     "steps": [
+      "Too + adjective + to-infinitive."
+     ],
+     "id": "eg.nf.split.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is correct?",
+     "o": [
+      "The tea is too hot to drink.",
+      "The tea is too hot to drink it.",
+      "The tea is too hot that I cannot drink.",
+      "The tea is very hot to drink."
+     ],
+     "a": 0,
+     "steps": [
+      "Too … to with no extra object; too does not pair with that; very does not take to here."
+     ],
+     "id": "eg.nf.split.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Can you tell me where ____ my bag?",
+     "o": [
+      "to leave",
+      "leaving",
+      "leave",
+      "for leave"
+     ],
+     "a": 0,
+     "steps": [
+      "Question word + to-infinitive."
+     ],
+     "id": "eg.nf.split.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The manager / (B) advised us / (C) to be careful. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Advise + object + to-infinitive is correct."
+     ],
+     "keep": true,
+     "id": "eg.nf.split.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He worked hard (so as to pass) the exam.",
+     "o": [
+      "so to pass",
+      "so as passing",
+      "for to pass",
+      "No improvement"
+     ],
+     "a": 3,
+     "steps": [
+      "So as to + base form shows purpose correctly."
+     ],
+     "keep": true,
+     "id": "eg.nf.split.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which instruction avoids a split infinitive?",
+     "o": [
+      "Try to fully understand the rules.",
+      "Try to understand the rules fully.",
+      "Try fully understand the rules to.",
+      "Try to understanding fully the rules."
+     ],
+     "a": 1,
+     "steps": [
+      "Keep to + understand together and move fully to the end."
+     ],
+     "id": "eg.nf.split.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The rope was / (B) not long enough / (C) for to reach the ground. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“For to” is never correct: long enough to reach."
+     ],
+     "keep": true,
+     "id": "eg.nf.split.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The question was so easy ____ even a child could answer it.",
+     "o": [
+      "that",
+      "to",
+      "as",
+      "for"
+     ],
+     "a": 0,
+     "steps": [
+      "So + adjective + that + clause."
+     ],
+     "id": "eg.nf.split.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Maya has (enough money for buying) a new phone.",
+     "o": [
+      "enough money to buy",
+      "money enough for buy",
+      "enough money buying",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Enough + noun + to-infinitive."
+     ],
+     "keep": true,
+     "id": "eg.nf.split.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The water is not warm ____ for a swim.",
+     "o": [
+      "enough",
+      "too",
+      "so",
+      "very"
+     ],
+     "a": 0,
+     "steps": [
+      "Adjective + enough (+ for + noun)."
+     ],
+     "id": "eg.nf.split.23"
+    }
+   ]
+  }
+ }
+}

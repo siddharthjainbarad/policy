@@ -1,0 +1,2229 @@
+{
+ "chapter": "egrammar/6",
+ "title": "Adverbs",
+ "concepts": {
+  "eg.adv.adjadv": {
+   "concept": "eg.adv.adjadv",
+   "title": "Adjective or adverb? hard/hardly, late/lately, near/nearly",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She worked ____ to pass the exam.",
+     "o": [
+      "hard",
+      "hardly",
+      "harder of",
+      "hardness"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Hard</i> = with great effort."
+     ],
+     "id": "eg.adv.adjadv.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I could ____ hear him over the noise.",
+     "o": [
+      "hardly",
+      "hard",
+      "hardy",
+      "harder"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Hardly</i> = almost not."
+     ],
+     "id": "eg.adv.adjadv.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Have you seen Tom ____?",
+     "o": [
+      "lately",
+      "late",
+      "latter",
+      "latest"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Lately</i> = recently."
+     ],
+     "id": "eg.adv.adjadv.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The train arrived ____ again.",
+     "o": [
+      "late",
+      "lately",
+      "latterly",
+      "latest"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Late</i> = not on time."
+     ],
+     "id": "eg.adv.adjadv.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The project is ____ finished; just one page is left.",
+     "o": [
+      "nearly",
+      "near",
+      "nearby",
+      "nearest"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Nearly</i> = almost."
+     ],
+     "id": "eg.adv.adjadv.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He sings / (B) very good / (C) for a beginner. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "An adverb describes <i>sings</i>: “very well”."
+     ],
+     "keep": true,
+     "id": "eg.adv.adjadv.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She ran / (B) fastly to / (C) catch the bus. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Fast</i> is both adjective and adverb; “fastly” does not exist."
+     ],
+     "keep": true,
+     "id": "eg.adv.adjadv.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The doctor is / (B) a high respected / (C) member of the community. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Very much respected” = <i>highly respected</i>."
+     ],
+     "keep": true,
+     "id": "eg.adv.adjadv.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The eagle flew ____ above the hills.",
+     "o": [
+      "high",
+      "highly",
+      "height",
+      "highness"
+     ],
+     "a": 0,
+     "steps": [
+      "Physical height → <i>high</i>."
+     ],
+     "id": "eg.adv.adjadv.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The manager will see you ____.",
+     "o": [
+      "shortly",
+      "short",
+      "shorter",
+      "shortness"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Shortly</i> = soon."
+     ],
+     "id": "eg.adv.adjadv.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Children under five travel ____ on city buses.",
+     "o": [
+      "free",
+      "freely",
+      "freedom",
+      "freed"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Free</i> = without paying."
+     ],
+     "id": "eg.adv.adjadv.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He was / (B) deep moved / (C) by her speech. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Strong feeling → <i>deeply moved</i>."
+     ],
+     "keep": true,
+     "id": "eg.adv.adjadv.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Please listen ____ to the instructions.",
+     "o": [
+      "carefully",
+      "careful",
+      "care",
+      "caring"
+     ],
+     "a": 0,
+     "steps": [
+      "Describes the action <i>listen</i> → adverb."
+     ],
+     "id": "eg.adv.adjadv.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) After the long illness, she / (B) is feeling well / (C) again. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Well</i> here is the adjective “healthy” – correct."
+     ],
+     "keep": true,
+     "id": "eg.adv.adjadv.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He (hardly works), so he will surely pass.",
+     "o": [
+      "works hard",
+      "hard works",
+      "works hardly",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Passing follows from effort: <i>works hard</i>. <i>Hardly works</i> means he almost does not work."
+     ],
+     "keep": true,
+     "id": "eg.adv.adjadv.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The guests arrived / (B) lately, so dinner / (C) was served at ten. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Not on time → <i>late</i>; <i>lately</i> means recently."
+     ],
+     "keep": true,
+     "id": "eg.adv.adjadv.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “She speaks English well”, the word “well” is:",
+     "o": [
+      "an adverb",
+      "an adjective",
+      "a noun",
+      "a preposition"
+     ],
+     "a": 0,
+     "steps": [
+      "It tells how she speaks."
+     ],
+     "id": "eg.adv.adjadv.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “I am not well today”, the word “well” is:",
+     "o": [
+      "an adjective",
+      "an adverb",
+      "a noun",
+      "a verb"
+     ],
+     "a": 0,
+     "steps": [
+      "After <i>am</i>, <i>well</i> means “healthy” and describes the subject."
+     ],
+     "id": "eg.adv.adjadv.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The new phone sells / (B) good in / (C) all the markets. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The verb <i>sells</i> needs an adverb: “sells well”."
+     ],
+     "keep": true,
+     "id": "eg.adv.adjadv.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The two teams worked ____ together on the bridge.",
+     "o": [
+      "closely",
+      "close",
+      "closed",
+      "closer of"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Closely</i> = in close cooperation."
+     ],
+     "id": "eg.adv.adjadv.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She drives carefully.",
+      "She drives careful.",
+      "She careful drives.",
+      "She drives with careful."
+     ],
+     "a": 0,
+     "steps": [
+      "An adverb of manner describes <i>drives</i>."
+     ],
+     "id": "eg.adv.adjadv.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The audience was / (B) mostly students / (C) from nearby colleges. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Mostly</i> = mainly – correct."
+     ],
+     "keep": true,
+     "id": "eg.adv.adjadv.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken is a ____ worker.",
+     "o": [
+      "hard",
+      "hardly",
+      "hardily",
+      "hards"
+     ],
+     "a": 0,
+     "steps": [
+      "Before a noun we need the adjective <i>hard</i>."
+     ],
+     "id": "eg.adv.adjadv.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Doctors in this city are ____ paid.",
+     "o": [
+      "highly",
+      "high",
+      "height",
+      "higher of"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Highly paid</i> = paid very well; <i>highly</i> = very much."
+     ],
+     "id": "eg.adv.adjadv.24"
+    }
+   ]
+  },
+  "eg.adv.position": {
+   "concept": "eg.adv.position",
+   "title": "Position of adverbs: frequency adverbs, only, even, just, also",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo / (B) goes always / (C) to the gym after work. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A frequency adverb goes before the main verb: “always goes”."
+     ],
+     "keep": true,
+     "id": "eg.adv.position.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She is / (B) always late / (C) for meetings. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "After <i>is</i> the adverb follows the verb – correct."
+     ],
+     "keep": true,
+     "id": "eg.adv.position.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "We often go to the beach.",
+      "We go often to the beach.",
+      "We go to the often beach.",
+      "We go to the beach often always."
+     ],
+     "a": 0,
+     "steps": [
+      "Before a main verb: “often go”."
+     ],
+     "id": "eg.adv.position.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about the trip to Rome.",
+     "o": [
+      "He has never been to Rome.",
+      "He has been never to Rome.",
+      "Never he has been to Rome.",
+      "He has been to Rome never."
+     ],
+     "a": 0,
+     "steps": [
+      "After the first auxiliary: “has never been”."
+     ],
+     "id": "eg.adv.position.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She speaks / (B) very well English / (C) for a beginner. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Do not split verb and object: “speaks English very well”."
+     ],
+     "keep": true,
+     "id": "eg.adv.position.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Ana (plays well the piano).",
+     "o": [
+      "plays the piano well",
+      "well plays the piano",
+      "plays the well piano",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The adverb of manner follows the object."
+     ],
+     "keep": true,
+     "id": "eg.adv.position.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence has the usual order (manner – place – time)?",
+     "o": [
+      "She sang beautifully at the concert last night.",
+      "She sang last night at the concert beautifully.",
+      "She sang at the concert beautifully last night.",
+      "She sang last night beautifully at the concert."
+     ],
+     "a": 0,
+     "steps": [
+      "Manner (beautifully) – place (at the concert) – time (last night)."
+     ],
+     "id": "eg.adv.position.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence means that nobody except Maya passed the test?",
+     "o": [
+      "Only Maya passed the test.",
+      "Maya only passed the test.",
+      "Maya passed only the test.",
+      "Maya passed the test only."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Only</i> goes right before the word it limits: <i>Maya</i>."
+     ],
+     "id": "eg.adv.position.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence clearly means that Leo owns just two shirts?",
+     "o": [
+      "Leo has only two shirts.",
+      "Only Leo has two shirts.",
+      "Leo has two only shirts.",
+      "Leo only two has shirts."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Only</i> before <i>two</i> limits the number."
+     ],
+     "id": "eg.adv.position.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence says that the teacher, of all people, failed to solve the puzzle?",
+     "o": [
+      "Even the teacher could not solve the puzzle.",
+      "The teacher could not solve even the puzzle.",
+      "The teacher even could not solve the puzzle.",
+      "The even teacher could not solve the puzzle."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Even</i> goes before the word it stresses: <i>the teacher</i>."
+     ],
+     "id": "eg.adv.position.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She has ____ left the office; you can still catch her at the gate.",
+     "o": [
+      "just",
+      "yet",
+      "ever",
+      "still"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Just</i> = a moment ago, placed after the auxiliary <i>has</i>."
+     ],
+     "id": "eg.adv.position.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I / (B) usually am / (C) at home by six. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After <i>am</i>: “am usually”."
+     ],
+     "keep": true,
+     "id": "eg.adv.position.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) They have / (B) often visited / (C) the old castle. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "After the auxiliary <i>have</i> – correct."
+     ],
+     "keep": true,
+     "id": "eg.adv.position.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Always he / (B) arrives on time / (C) for class. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Always</i> goes before the main verb: “He always arrives”."
+     ],
+     "keep": true,
+     "id": "eg.adv.position.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Tom ____ drinks coffee; he prefers tea.",
+     "o": [
+      "rarely",
+      "rarely does",
+      "is rarely",
+      "rare"
+     ],
+     "a": 0,
+     "steps": [
+      "Frequency adverb before the main verb <i>drinks</i>."
+     ],
+     "id": "eg.adv.position.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Where does a frequency adverb such as “often” NOT go?",
+     "o": [
+      "between a verb and its object",
+      "before the main verb",
+      "after the verb “be”",
+      "after the first auxiliary"
+     ],
+     "a": 0,
+     "steps": [
+      "Verb and object stay together: ✗ <i>reads often books</i>."
+     ],
+     "id": "eg.adv.position.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He yesterday / (B) went to / (C) the bank. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Time adverbs go at the end or start: “He went to the bank yesterday”."
+     ],
+     "keep": true,
+     "id": "eg.adv.position.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: She (completely has forgotten) the address.",
+     "o": [
+      "has completely forgotten",
+      "has forgotten completely the",
+      "completely forgotten has",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Mid-position adverb after the first auxiliary."
+     ],
+     "keep": true,
+     "id": "eg.adv.position.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We can ____ meet on Sunday.",
+     "o": [
+      "also",
+      "too",
+      "as well",
+      "either"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Also</i> takes mid position after a modal."
+     ],
+     "id": "eg.adv.position.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I / (B) also have seen / (C) that film. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After the first auxiliary: “have also seen”."
+     ],
+     "keep": true,
+     "id": "eg.adv.position.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about Sara.",
+     "o": [
+      "Sara is often late for work.",
+      "Sara often is late for work.",
+      "Sara is late often for work.",
+      "Often Sara late is for work."
+     ],
+     "a": 0,
+     "steps": [
+      "With <i>be</i> as the main verb, the adverb comes after it."
+     ],
+     "id": "eg.adv.position.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The train ____ leaves on time.",
+     "o": [
+      "seldom",
+      "seldomly",
+      "is seldom",
+      "seldom does"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Seldom</i> (no -ly) before the main verb."
+     ],
+     "id": "eg.adv.position.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She will / (B) be probably / (C) late tonight. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After the modal: “will probably be”."
+     ],
+     "keep": true,
+     "id": "eg.adv.position.23"
+    }
+   ]
+  },
+  "eg.adv.degree": {
+   "concept": "eg.adv.degree",
+   "title": "Too, very, much, so, such and enough",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I am / (B) too glad / (C) to meet you. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Too</i> suggests a problem; for strong pleasure use <i>very glad</i>."
+     ],
+     "keep": true,
+     "id": "eg.adv.degree.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The tea is ____ hot to drink.",
+     "o": [
+      "too",
+      "very",
+      "so",
+      "much"
+     ],
+     "a": 0,
+     "steps": [
+      "Too + adjective + to-infinitive = so … that one cannot."
+     ],
+     "id": "eg.adv.degree.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This book is ____ better than the last one.",
+     "o": [
+      "much",
+      "very",
+      "too",
+      "so"
+     ],
+     "a": 0,
+     "steps": [
+      "A comparative is strengthened by <i>much</i>."
+     ],
+     "id": "eg.adv.degree.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He is / (B) not enough old / (C) to drive a car. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Enough</i> follows an adjective: “not old enough”."
+     ],
+     "keep": true,
+     "id": "eg.adv.degree.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We have ____ chairs for everyone.",
+     "o": [
+      "enough",
+      "enough of",
+      "too",
+      "so"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Enough</i> comes before a noun."
+     ],
+     "id": "eg.adv.degree.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The film was ____ interesting.",
+     "o": [
+      "very",
+      "much",
+      "too much",
+      "enough"
+     ],
+     "a": 0,
+     "steps": [
+      "Positive adjective → <i>very</i>."
+     ],
+     "id": "eg.adv.degree.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She was / (B) so tired that / (C) she fell asleep at once. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>So</i> + adjective + <i>that</i> – correct."
+     ],
+     "keep": true,
+     "id": "eg.adv.degree.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It was ____ a cold day that the school closed.",
+     "o": [
+      "such",
+      "so",
+      "too",
+      "very"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Such a</i> + adjective + noun + that."
+     ],
+     "id": "eg.adv.degree.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The box was ____ heavy that Ken could not lift it.",
+     "o": [
+      "so",
+      "such",
+      "too",
+      "very"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>So</i> + adjective (no noun) + that."
+     ],
+     "id": "eg.adv.degree.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence means the same as “The box is too heavy for me to lift”?",
+     "o": [
+      "The box is so heavy that I cannot lift it.",
+      "The box is so heavy that I can lift it.",
+      "The box is very heavy that I cannot lift it.",
+      "The box is such heavy that I cannot lift it."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Too … to</i> = <i>so … that … not</i>."
+     ],
+     "id": "eg.adv.degree.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The bag is / (B) too much heavy / (C) for a child. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Before an adjective use <i>much too</i>: “much too heavy”."
+     ],
+     "keep": true,
+     "id": "eg.adv.degree.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The suitcase is ____ heavy for me; I need help.",
+     "o": [
+      "much too",
+      "too much",
+      "very much",
+      "so much"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Much too</i> + adjective; <i>too much</i> goes before a noun."
+     ],
+     "id": "eg.adv.degree.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Tom eats / (B) too many sugar / (C) every day. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Sugar</i> is uncountable: “too much sugar”."
+     ],
+     "keep": true,
+     "id": "eg.adv.degree.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I am ____ obliged to you for your help.",
+     "o": [
+      "much",
+      "too",
+      "enough",
+      "so much as"
+     ],
+     "a": 0,
+     "steps": [
+      "“Much obliged” is the fixed phrase (much + past participle)."
+     ],
+     "id": "eg.adv.degree.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She is / (B) much intelligent / (C) for her age. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Much</i> does not go with a positive adjective: “very intelligent”."
+     ],
+     "keep": true,
+     "id": "eg.adv.degree.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He ran fast ____ to catch the train.",
+     "o": [
+      "enough",
+      "too",
+      "very",
+      "so"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Enough</i> follows the adverb <i>fast</i>."
+     ],
+     "id": "eg.adv.degree.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The water was / (B) very cold to / (C) swim in. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Excess with a negative result: “too cold to swim in”."
+     ],
+     "keep": true,
+     "id": "eg.adv.degree.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He is (too much tired) to walk any further.",
+     "o": [
+      "too tired",
+      "very much tired to",
+      "much tired",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Too</i> + adjective + to-infinitive; no <i>much</i> after <i>too</i> here."
+     ],
+     "keep": true,
+     "id": "eg.adv.degree.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "This question is too difficult.",
+      "This is a too difficult question.",
+      "This is too a difficult question.",
+      "This question is too much difficult."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Too</i> + adjective; it cannot sit between <i>a</i> and an adjective."
+     ],
+     "id": "eg.adv.degree.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The room is ____ small to hold twenty people.",
+     "o": [
+      "too",
+      "very",
+      "so",
+      "enough"
+     ],
+     "a": 0,
+     "steps": [
+      "Too + adjective + to = it cannot."
+     ],
+     "id": "eg.adv.degree.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This shop is ____ cheaper than the one near the station.",
+     "o": [
+      "far",
+      "very",
+      "too",
+      "so"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Far</i> (like <i>much</i>) strengthens a comparative."
+     ],
+     "id": "eg.adv.degree.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He was / (B) such tired / (C) that he slept all day. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Adjective without a noun → <i>so tired</i>."
+     ],
+     "keep": true,
+     "id": "eg.adv.degree.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The question was / (B) easy enough / (C) for everyone to answer. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Enough</i> after the adjective – correct."
+     ],
+     "keep": true,
+     "id": "eg.adv.degree.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There is not ____ time to finish the report today.",
+     "o": [
+      "enough",
+      "too",
+      "very",
+      "so"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Enough</i> before the noun <i>time</i>."
+     ],
+     "id": "eg.adv.degree.24"
+    }
+   ]
+  },
+  "eg.adv.inversion": {
+   "concept": "eg.adv.inversion",
+   "title": "Inversion after negative adverbs",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Hardly had we sat down ____ the lights went out.",
+     "o": [
+      "when",
+      "than",
+      "then",
+      "that"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Hardly</i> pairs with <i>when</i>."
+     ],
+     "id": "eg.adv.inversion.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: No sooner had she left ____ it began to rain.",
+     "o": [
+      "than",
+      "when",
+      "then",
+      "that"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>No sooner</i> pairs with <i>than</i>."
+     ],
+     "id": "eg.adv.inversion.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) No sooner did / (B) the match start / (C) when it began to rain. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>No sooner</i> takes <i>than</i>, not <i>when</i>."
+     ],
+     "keep": true,
+     "id": "eg.adv.inversion.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Seldom / (B) we have seen / (C) such a crowd. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After <i>seldom</i> at the start: “have we seen”."
+     ],
+     "keep": true,
+     "id": "eg.adv.inversion.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Never (I have heard) such a strange story.",
+     "o": [
+      "have I heard",
+      "I had heard",
+      "did I heard",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Never</i> first → auxiliary before subject."
+     ],
+     "keep": true,
+     "id": "eg.adv.inversion.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Not only / (B) did he lose his job, / (C) but he also lost his house. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Inversion after <i>Not only</i> – correct."
+     ],
+     "keep": true,
+     "id": "eg.adv.inversion.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Not only (he lost) his wallet, but he also missed the train.",
+     "o": [
+      "did he lose",
+      "he did lose",
+      "he had lost",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Not only</i> at the start → did + subject + base verb."
+     ],
+     "keep": true,
+     "id": "eg.adv.inversion.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Little ____ that he was being watched.",
+     "o": [
+      "did he know",
+      "he knew",
+      "he did know",
+      "knew he"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Little</i> (= not at all) at the start → did + subject + V1."
+     ],
+     "id": "eg.adv.inversion.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Only after the results were announced ____ the truth.",
+     "o": [
+      "did we learn",
+      "we learnt",
+      "we did learn",
+      "learnt we"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Only after …</i> → inversion in the main clause."
+     ],
+     "id": "eg.adv.inversion.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Under no circumstances ____ leave the room.",
+     "o": [
+      "should you",
+      "you should",
+      "you must",
+      "you"
+     ],
+     "a": 0,
+     "steps": [
+      "A negative phrase at the start → auxiliary before subject."
+     ],
+     "id": "eg.adv.inversion.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Scarcely had / (B) the teacher entered / (C) than the students stood up. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Scarcely</i> pairs with <i>when</i>."
+     ],
+     "keep": true,
+     "id": "eg.adv.inversion.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Rarely / (B) does Omar miss / (C) a morning walk. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Rarely</i> + does + subject + V1 – correct."
+     ],
+     "keep": true,
+     "id": "eg.adv.inversion.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Not until the bus stopped ____ the door.",
+     "o": [
+      "did she open",
+      "she opened",
+      "she did open",
+      "opened she"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Not until …</i> → inversion in the main clause."
+     ],
+     "id": "eg.adv.inversion.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "Hardly had I reached home when it rained.",
+      "Hardly I had reached home when it rained.",
+      "Hardly had I reached home than it rained.",
+      "Hardly I reached home when it rained."
+     ],
+     "a": 0,
+     "steps": [
+      "Inversion (had I) + <i>when</i>."
+     ],
+     "id": "eg.adv.inversion.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Transform: “As soon as the guard blew the whistle, the train left.”",
+     "o": [
+      "No sooner had the guard blown the whistle than the train left.",
+      "No sooner the guard had blown the whistle than the train left.",
+      "No sooner had the guard blown the whistle when the train left.",
+      "No sooner did the guard blew the whistle than the train left."
+     ],
+     "a": 0,
+     "steps": [
+      "No sooner + had + S + V3 … than."
+     ],
+     "id": "eg.adv.inversion.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: So tired ____ that he fell asleep at his desk.",
+     "o": [
+      "was he",
+      "he was",
+      "he is",
+      "did he"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>So</i> + adjective first → <i>was he</i>."
+     ],
+     "id": "eg.adv.inversion.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Nowhere ____ such beautiful beaches.",
+     "o": [
+      "have I seen",
+      "I have seen",
+      "I saw",
+      "seen I have"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Nowhere</i> at the start → inversion."
+     ],
+     "id": "eg.adv.inversion.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) At no time / (B) the manager mentioned / (C) the new policy. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“At no time did the manager mention”."
+     ],
+     "keep": true,
+     "id": "eg.adv.inversion.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Never before / (B) had the city seen / (C) such heavy snow. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Inversion after <i>Never before</i> – correct."
+     ],
+     "keep": true,
+     "id": "eg.adv.inversion.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence beginning with “Only then”.",
+     "o": [
+      "Only then did I realise my mistake.",
+      "Only then I realised my mistake.",
+      "Only then did I realised my mistake.",
+      "Only then realised I my mistake."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Only then</i> → did + subject + base verb (realise, not realised)."
+     ],
+     "id": "eg.adv.inversion.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word completes “Scarcely had he spoken ____ the audience laughed”?",
+     "o": [
+      "when",
+      "than",
+      "then",
+      "so"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Scarcely</i>, like <i>hardly</i> and <i>barely</i>, pairs with <i>when</i>."
+     ],
+     "id": "eg.adv.inversion.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Barely had / (B) she closed the door / (C) when the phone rang. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Barely + had + S + V3 … when – correct."
+     ],
+     "keep": true,
+     "id": "eg.adv.inversion.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Seldom (he visits) his old school these days.",
+     "o": [
+      "does he visit",
+      "he does visit",
+      "visits he",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Present simple with no auxiliary → add <i>does</i>."
+     ],
+     "keep": true,
+     "id": "eg.adv.inversion.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Not only ____ the exam, but she also topped the class.",
+     "o": [
+      "did she pass",
+      "she passed",
+      "she did pass",
+      "passed she"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Not only</i> first → did + subject + V1."
+     ],
+     "id": "eg.adv.inversion.24"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Hardly had he / (B) finished speaking / (C) then the audience began to clap. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Hardly</i> pairs with <i>when</i>, not <i>then</i>."
+     ],
+     "keep": true,
+     "id": "eg.adv.inversion.25"
+    }
+   ]
+  },
+  "eg.adv.time": {
+   "concept": "eg.adv.time",
+   "title": "Ago/before, already/yet/still",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I have met / (B) her three years ago / (C) at a conference. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Ago</i> fixes a finished time → simple past: “I met”."
+     ],
+     "keep": true,
+     "id": "eg.adv.time.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ana left the office ten minutes ____.",
+     "o": [
+      "ago",
+      "before",
+      "since",
+      "yet"
+     ],
+     "a": 0,
+     "steps": [
+      "Counting back from now → <i>ago</i>."
+     ],
+     "id": "eg.adv.time.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He told me that he had visited Cairo two years ____.",
+     "o": [
+      "before",
+      "ago",
+      "since",
+      "yet"
+     ],
+     "a": 0,
+     "steps": [
+      "Counting back from a past moment (past perfect) → <i>before</i>."
+     ],
+     "id": "eg.adv.time.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The parcel has not arrived ____.",
+     "o": [
+      "yet",
+      "already",
+      "ago",
+      "since"
+     ],
+     "a": 0,
+     "steps": [
+      "Negative sentence, end position → <i>yet</i>."
+     ],
+     "id": "eg.adv.time.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I have ____ finished my homework, so I can go out.",
+     "o": [
+      "already",
+      "yet",
+      "ago",
+      "since"
+     ],
+     "a": 0,
+     "steps": [
+      "Positive sentence, done → <i>already</i>."
+     ],
+     "id": "eg.adv.time.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It is noon and Leo is ____ in bed; he has not got up all morning.",
+     "o": [
+      "still",
+      "yet",
+      "already",
+      "ago"
+     ],
+     "a": 0,
+     "steps": [
+      "A situation continuing → <i>still</i>."
+     ],
+     "id": "eg.adv.time.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She has / (B) not finished / (C) her report already. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "In a negative sentence use <i>yet</i>: “not finished her report yet”."
+     ],
+     "keep": true,
+     "id": "eg.adv.time.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We have known each other / (B) since / (C) ten years. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A period of time takes <i>for</i>: “for ten years”."
+     ],
+     "keep": true,
+     "id": "eg.adv.time.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) It is / (B) three years since / (C) we last met. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "“It is + period + since + past” – correct."
+     ],
+     "keep": true,
+     "id": "eg.adv.time.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: They moved to Oslo a long time ____.",
+     "o": [
+      "ago",
+      "since",
+      "yet",
+      "already"
+     ],
+     "a": 0,
+     "steps": [
+      "Counting back from now → <i>ago</i>."
+     ],
+     "id": "eg.adv.time.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He has / (B) yet left / (C) for the airport. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Positive sentence → <i>already left</i>."
+     ],
+     "keep": true,
+     "id": "eg.adv.time.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "I saw that film two weeks ago.",
+      "I have seen that film two weeks ago.",
+      "I see that film two weeks ago.",
+      "I saw that film since two weeks."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Ago</i> takes the simple past."
+     ],
+     "id": "eg.adv.time.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Have you ever been to Peru ____?",
+     "o": [
+      "before",
+      "ago",
+      "since",
+      "yet"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Before</i> = at any time up to now."
+     ],
+     "id": "eg.adv.time.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ken ____ works at the bank; he has been there for twenty years.",
+     "o": [
+      "still",
+      "yet",
+      "already",
+      "ago"
+     ],
+     "a": 0,
+     "steps": [
+      "Continuing situation → <i>still</i> before the main verb."
+     ],
+     "id": "eg.adv.time.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The guests / (B) have yet arrived, / (C) so we can begin. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Positive sentence → <i>have already arrived</i>."
+     ],
+     "keep": true,
+     "id": "eg.adv.time.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word normally goes at the END of a negative sentence or a question?",
+     "o": [
+      "yet",
+      "already",
+      "still",
+      "ago"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Yet</i> takes end position in negatives and questions."
+     ],
+     "id": "eg.adv.time.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Tom finished school some years ____ and now works in Lima.",
+     "o": [
+      "ago",
+      "before",
+      "since",
+      "yet"
+     ],
+     "a": 0,
+     "steps": [
+      "Simple past counting back from now → <i>ago</i>."
+     ],
+     "id": "eg.adv.time.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) When I reached the platform, / (B) the train had / (C) left ten minutes ago. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "From a past point use <i>before</i> (or earlier): “left ten minutes before”."
+     ],
+     "keep": true,
+     "id": "eg.adv.time.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She ____ hasn’t paid the bill, and it was due a month ago.",
+     "o": [
+      "still",
+      "yet",
+      "already",
+      "ago"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Still</i> before a negative auxiliary = it should have happened by now."
+     ],
+     "id": "eg.adv.time.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: I (have yet not) received the letter.",
+     "o": [
+      "have not yet",
+      "yet have not",
+      "have not already",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Correct order: “have not yet received” (or “have not received … yet”)."
+     ],
+     "keep": true,
+     "id": "eg.adv.time.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is correct?",
+     "o": [
+      "It is two hours since the shop opened.",
+      "It is two hours ago since the shop opened.",
+      "It is since two hours the shop opened.",
+      "It is two hours ago the shop opens."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>It is</i> + period + <i>since</i>; never <i>ago</i> with <i>since</i>."
+     ],
+     "id": "eg.adv.time.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Are you ____ waiting for the results? They came out this morning.",
+     "o": [
+      "still",
+      "yet",
+      "already",
+      "ago"
+     ],
+     "a": 0,
+     "steps": [
+      "An action continuing longer than expected → <i>still</i>."
+     ],
+     "id": "eg.adv.time.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Lina has lived / (B) in this town / (C) since she was a child. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Present perfect + since + point in time – correct."
+     ],
+     "keep": true,
+     "id": "eg.adv.time.23"
+    }
+   ]
+  },
+  "eg.adv.fairly": {
+   "concept": "eg.adv.fairly",
+   "title": "Fairly, rather, quite and pretty",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This exam was ____ harder than the last one.",
+     "o": [
+      "rather",
+      "fairly",
+      "very",
+      "quite a"
+     ],
+     "a": 0,
+     "steps": [
+      "Before a comparative use <i>rather</i> (or much); not <i>fairly</i> or <i>very</i>."
+     ],
+     "id": "eg.adv.fairly.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The bag is ____ too heavy for a child.",
+     "o": [
+      "rather",
+      "fairly",
+      "very",
+      "quite"
+     ],
+     "a": 0,
+     "steps": [
+      "Only <i>rather</i> (or much) goes before <i>too</i>."
+     ],
+     "id": "eg.adv.fairly.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It took us ____ long time to find the hotel.",
+     "o": [
+      "quite a",
+      "a quite",
+      "fairly a",
+      "very a"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Quite</i> comes before <i>a</i>: “quite a long time”."
+     ],
+     "id": "eg.adv.fairly.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She lives ____ long way from here.",
+     "o": [
+      "quite a",
+      "a quite",
+      "fairly a",
+      "too a"
+     ],
+     "a": 0,
+     "steps": [
+      "“Quite a long way”."
+     ],
+     "id": "eg.adv.fairly.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He gave / (B) a quite good / (C) speech at the dinner. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Word order: “quite a good speech”."
+     ],
+     "keep": true,
+     "id": "eg.adv.fairly.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This road is / (B) fairly better / (C) than the old one. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Fairly</i> cannot go before a comparative: “rather better” or “much better”."
+     ],
+     "keep": true,
+     "id": "eg.adv.fairly.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You are ____ right; I was wrong.",
+     "o": [
+      "quite",
+      "fairly",
+      "rather",
+      "a quite"
+     ],
+     "a": 0,
+     "steps": [
+      "With an absolute like <i>right</i>, <i>quite</i> = completely."
+     ],
+     "id": "eg.adv.fairly.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “The task is quite impossible”, the word “quite” means:",
+     "o": [
+      "completely",
+      "somewhat",
+      "hardly",
+      "fairly"
+     ],
+     "a": 0,
+     "steps": [
+      "With an absolute adjective, <i>quite</i> means “completely”."
+     ],
+     "id": "eg.adv.fairly.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "In British English, “The film was quite good” usually means the film was:",
+     "o": [
+      "fairly good",
+      "perfect",
+      "not at all good",
+      "too good"
+     ],
+     "a": 0,
+     "steps": [
+      "With a gradable adjective, <i>quite</i> means “moderately”."
+     ],
+     "id": "eg.adv.fairly.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I would ____ walk than take the bus.",
+     "o": [
+      "rather",
+      "fairly",
+      "quite",
+      "pretty"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Would rather</i> + base verb … <i>than</i>."
+     ],
+     "id": "eg.adv.fairly.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He chose to stay at home ____ than go to the party.",
+     "o": [
+      "rather",
+      "fairly",
+      "quite",
+      "more"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Rather than</i> = instead of."
+     ],
+     "id": "eg.adv.fairly.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I am not / (B) quite sure / (C) about the date. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Not quite sure</i> = not completely sure – correct."
+     ],
+     "keep": true,
+     "id": "eg.adv.fairly.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The weather was / (B) fairly too hot / (C) for a long walk. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Fairly</i> cannot precede <i>too</i>: “rather too hot”."
+     ],
+     "keep": true,
+     "id": "eg.adv.fairly.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word can go directly before a comparative such as “better”?",
+     "o": [
+      "rather",
+      "fairly",
+      "very",
+      "too"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Rather better</i> ✓; fairly/very/too better ✗."
+     ],
+     "id": "eg.adv.fairly.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "It was a fairly easy test.",
+      "It was fairly an easy test.",
+      "It was a fairly easier test.",
+      "It was fairly a easy test."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Fairly</i> goes after the article and before a positive adjective."
+     ],
+     "id": "eg.adv.fairly.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence about the surprise.",
+     "o": [
+      "It was quite a surprise.",
+      "It was a quite surprise.",
+      "It was quite surprise.",
+      "It was a surprise quite."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Quite a</i> + noun."
+     ],
+     "id": "eg.adv.fairly.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I am ____ certain that I locked the door.",
+     "o": [
+      "quite",
+      "fairly a",
+      "rather a",
+      "pretty a"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Quite certain</i> = completely certain; the others wrongly add <i>a</i>."
+     ],
+     "id": "eg.adv.fairly.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) That was / (B) a rather / (C) difficult question. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>A rather difficult</i> – <i>rather</i> may follow <i>a</i>."
+     ],
+     "keep": true,
+     "id": "eg.adv.fairly.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Unlike “fairly”, the word “rather” can be used before:",
+     "o": [
+      "comparatives and “too”",
+      "all pleasant adjectives",
+      "nouns without an article",
+      "numbers"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Rather better, rather too long</i>; ✗ <i>fairly better, fairly too long</i>."
+     ],
+     "id": "eg.adv.fairly.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The test was ____ difficult, so many students failed.",
+     "o": [
+      "rather",
+      "fairly a",
+      "pretty a",
+      "quite a"
+     ],
+     "a": 0,
+     "steps": [
+      "An unwelcome quality → <i>rather</i>; the others wrongly add <i>a</i>."
+     ],
+     "id": "eg.adv.fairly.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: It was (a quite long) journey.",
+     "o": [
+      "quite a long",
+      "a fairly a long",
+      "quite long a",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“Quite a long journey”."
+     ],
+     "keep": true,
+     "id": "eg.adv.fairly.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “I quite agree with you”, the word “quite” means:",
+     "o": [
+      "completely",
+      "slightly",
+      "hardly",
+      "rather"
+     ],
+     "a": 0,
+     "steps": [
+      "With verbs like <i>agree</i>, <i>quite</i> means completely."
+     ],
+     "id": "eg.adv.fairly.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence uses “not quite” correctly?",
+     "o": [
+      "The paint is not quite dry yet.",
+      "The paint is quite not dry yet.",
+      "The paint not is quite dry yet.",
+      "Not quite the paint is dry yet."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Not quite</i> = not completely; <i>not</i> comes before <i>quite</i>."
+     ],
+     "id": "eg.adv.fairly.23"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "chapter": "qadvanced/2",
+ "title": "Linear Equations",
+ "concepts": {
+  "lin.one": {
+   "concept": "lin.one",
+   "title": "One unknown",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       2,
+       15
+      ],
+      "x": [
+       -10,
+       30
+      ],
+      "b": [
+       1,
+       60
+      ]
+     },
+     "q": "Solve {a}x + {b} = {c}.",
+     "answer": "(c-b)/a",
+     "wrong": [
+      "(c+b)/a",
+      "c/a",
+      "c-b"
+     ],
+     "steps": [
+      "{a}x = {c} − {b} = {c-b}.",
+      "x = {answer}."
+     ],
+     "calc": {
+      "c": "a*x+b"
+     },
+     "where": "x>0",
+     "id": "lin.one.1"
+    }
+   ]
+  },
+  "lin.two": {
+   "concept": "lin.two",
+   "title": "Two unknowns",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "x": [
+       5,
+       60
+      ],
+      "y": [
+       1,
+       40
+      ]
+     },
+     "q": "x + y = {s} and x − y = {d}. What is x?",
+     "answer": "(s+d)/2",
+     "wrong": [
+      "(s-d)/2",
+      "s-d",
+      "s+d"
+     ],
+     "steps": [
+      "Add the equations: 2x = {s+d}.",
+      "x = {answer}."
+     ],
+     "calc": {
+      "s": "x+y",
+      "d": "x-y"
+     },
+     "where": "x>y",
+     "id": "lin.two.1"
+    }
+   ]
+  },
+  "lin.price": {
+   "concept": "lin.price",
+   "title": "Prices of two items",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "x": [
+       2,
+       40
+      ],
+      "y": [
+       2,
+       40
+      ]
+     },
+     "q": "2 pens and 3 notebooks cost {A}; 3 pens and 2 notebooks cost {B}. What does one pen cost?",
+     "answer": "x",
+     "wrong": [
+      "y",
+      "(A+B)/5",
+      "x+y"
+     ],
+     "steps": [
+      "Add: 5 pens + 5 notebooks = {A+B}, so pen + notebook = {(A+B)/5}.",
+      "Subtract the first from the second: pen − notebook = {B-A}.",
+      "Pen = ({(A+B)/5} + {B-A}) ÷ 2 = {answer}."
+     ],
+     "calc": {
+      "A": "2*x+3*y",
+      "B": "3*x+2*y"
+     },
+     "where": "x>y",
+     "id": "lin.price.1"
+    }
+   ]
+  },
+  "lin.numbers": {
+   "concept": "lin.numbers",
+   "title": "Numbers from sum and difference",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "x": [
+       10,
+       200
+      ],
+      "y": [
+       2,
+       150
+      ]
+     },
+     "q": "Two numbers add up to {s} and differ by {d}. What is the larger number?",
+     "answer": "(s+d)/2",
+     "wrong": [
+      "(s-d)/2",
+      "s-d",
+      "s/2"
+     ],
+     "steps": [
+      "({s} + {d}) ÷ 2 = {answer}."
+     ],
+     "calc": {
+      "s": "x+y",
+      "d": "x-y"
+     },
+     "where": "x>y",
+     "id": "lin.numbers.1"
+    }
+   ]
+  }
+ }
+}

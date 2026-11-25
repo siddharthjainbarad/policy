@@ -1,0 +1,2848 @@
+{
+ "chapter": "egrammar/18",
+ "title": "Direct & Indirect Speech",
+ "concepts": {
+  "eg.narr.backshift": {
+   "concept": "eg.narr.backshift",
+   "title": "Reporting verb and tense backshift",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Leo said, “I am tired.”",
+     "o": [
+      "Leo said that he was tired.",
+      "Leo said that I was tired.",
+      "Leo said that he is being tired.",
+      "Leo told that he was tired."
+     ],
+     "a": 0,
+     "steps": [
+      "Past reporting verb → present simple becomes past simple (am → was).",
+      "“I” refers to Leo → he; “told” needs an object."
+     ],
+     "id": "eg.narr.backshift.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Maya said, “I am writing a letter.”",
+     "o": [
+      "Maya said that she was writing a letter.",
+      "Maya said that she had written a letter.",
+      "Maya said that she was written a letter.",
+      "Maya said that she writes a letter."
+     ],
+     "a": 0,
+     "steps": [
+      "Present continuous → past continuous (am writing → was writing)."
+     ],
+     "id": "eg.narr.backshift.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Omar said, “I have finished my work.”",
+     "o": [
+      "Omar said that he had finished his work.",
+      "Omar said that he has finished my work.",
+      "Omar said that he had been finishing his work.",
+      "Omar said that he would finish his work."
+     ],
+     "a": 0,
+     "steps": [
+      "Present perfect → past perfect (have finished → had finished)."
+     ],
+     "id": "eg.narr.backshift.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Sara said, “I bought a new phone.”",
+     "o": [
+      "Sara said that she had bought a new phone.",
+      "Sara said that she buys a new phone.",
+      "Sara said that she has been buying a new phone.",
+      "Sara said that she would buy a new phone."
+     ],
+     "a": 0,
+     "steps": [
+      "Simple past → past perfect (bought → had bought)."
+     ],
+     "id": "eg.narr.backshift.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Ken said to me, “I will help you.”",
+     "o": [
+      "Ken told me that he would help me.",
+      "Ken told me that he will help you.",
+      "Ken said me that he would help me.",
+      "Ken told me that I would help him."
+     ],
+     "a": 0,
+     "steps": [
+      "“said to me” → “told me”; will → would.",
+      "I → he (Ken); you → me (the listener)."
+     ],
+     "id": "eg.narr.backshift.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Ana said, “I was reading a novel.”",
+     "o": [
+      "Ana said that she had been reading a novel.",
+      "Ana said that she has been reading a novel.",
+      "Ana said that she is reading a novel.",
+      "Ana said that she would read a novel."
+     ],
+     "a": 0,
+     "steps": [
+      "Past continuous → past perfect continuous (was reading → had been reading)."
+     ],
+     "id": "eg.narr.backshift.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "In indirect speech after a past reporting verb, the present perfect (“has done”) changes to ____.",
+     "o": [
+      "past perfect (“had done”)",
+      "simple past (“did”)",
+      "past continuous (“was doing”)",
+      "future perfect (“will have done”)"
+     ],
+     "a": 0,
+     "steps": [
+      "has/have + V3 → had + V3."
+     ],
+     "id": "eg.narr.backshift.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "“Will” in a direct statement changes to ____ after a past reporting verb.",
+     "o": [
+      "would",
+      "will",
+      "shall",
+      "must"
+     ],
+     "a": 0,
+     "steps": [
+      "will → would; shall → should/would."
+     ],
+     "id": "eg.narr.backshift.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which tense does NOT change in indirect speech, even after a past reporting verb?",
+     "o": [
+      "Past perfect",
+      "Simple present",
+      "Present perfect",
+      "Present continuous"
+     ],
+     "a": 0,
+     "steps": [
+      "There is no tense further back than the past perfect, so it stays."
+     ],
+     "id": "eg.narr.backshift.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He told me / (B) that he / (C) has lost his keys the day before. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“the day before” is a past point; present perfect → past perfect: had lost."
+     ],
+     "keep": true,
+     "id": "eg.narr.backshift.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Lina said / (B) that she / (C) had already eaten. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Present perfect “I have already eaten” → had already eaten; correct."
+     ],
+     "keep": true,
+     "id": "eg.narr.backshift.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Tom said me / (B) that he / (C) would come the next day. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "“say” takes no personal object: use “Tom told me” (or “said to me”)."
+     ],
+     "keep": true,
+     "id": "eg.narr.backshift.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He said, “I have seen the film.” → He said that he ____ the film.",
+     "o": [
+      "had seen",
+      "has seen",
+      "sees",
+      "will see"
+     ],
+     "a": 0,
+     "steps": [
+      "Present perfect → past perfect."
+     ],
+     "id": "eg.narr.backshift.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She said, “I am leaving.” → She said that she ____.",
+     "o": [
+      "was leaving",
+      "had been left",
+      "leaves",
+      "would leave"
+     ],
+     "a": 0,
+     "steps": [
+      "Present continuous → past continuous."
+     ],
+     "id": "eg.narr.backshift.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Priya said, “The train has left.”",
+     "o": [
+      "Priya said that the train had left.",
+      "Priya said that the train has been leaving.",
+      "Priya said that the train leaves.",
+      "Priya said that the train would leave."
+     ],
+     "a": 0,
+     "steps": [
+      "has left → had left."
+     ],
+     "id": "eg.narr.backshift.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "In indirect statements, “said to + person” is replaced by ____.",
+     "o": [
+      "told",
+      "asked",
+      "spoke",
+      "talked"
+     ],
+     "a": 0,
+     "steps": [
+      "“He said to me, …” → “He told me that …”."
+     ],
+     "id": "eg.narr.backshift.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The boy said, “My father works in a bank.”",
+     "o": [
+      "The boy said that his father worked in a bank.",
+      "The boy said that my father worked in a bank.",
+      "The boy said that his father had been working in a bank.",
+      "The boy told that his father worked in a bank."
+     ],
+     "a": 0,
+     "steps": [
+      "works → worked; my → his."
+     ],
+     "id": "eg.narr.backshift.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: They said, “We are planning a trip.”",
+     "o": [
+      "They said that they were planning a trip.",
+      "They said that we were planning a trip.",
+      "They said that they had planned a trip.",
+      "They said they are planned a trip."
+     ],
+     "a": 0,
+     "steps": [
+      "are planning → were planning; we → they."
+     ],
+     "id": "eg.narr.backshift.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into direct speech: She said that she had lost her purse.",
+     "o": [
+      "She said, “I have lost my purse.”",
+      "She said, “I had lose my purse.”",
+      "She said, “She has lost her purse.”",
+      "She said, “I am losing my purse.”"
+     ],
+     "a": 0,
+     "steps": [
+      "Reverse the backshift: had lost → have lost; she/her → I/my."
+     ],
+     "id": "eg.narr.backshift.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into direct speech: He told me that he would call me.",
+     "o": [
+      "He said to me, “I will call you.”",
+      "He said to me, “I would call me.”",
+      "He said to me, “He will call you.”",
+      "He said to me, “I will call me.”"
+     ],
+     "a": 0,
+     "steps": [
+      "would → will; he → I (speaker), me → you (listener)."
+     ],
+     "id": "eg.narr.backshift.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ana told / (B) that she / (C) was busy. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "“told” must have a person after it: Ana told me / Ana said that …"
+     ],
+     "keep": true,
+     "id": "eg.narr.backshift.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Leo said, “I had already paid the bill.”",
+     "o": [
+      "Leo said that he had already paid the bill.",
+      "Leo said that he had already been paid the bill.",
+      "Leo said that he has already paid the bill.",
+      "Leo said that he already pays the bill."
+     ],
+     "a": 0,
+     "steps": [
+      "Past perfect does not change."
+     ],
+     "id": "eg.narr.backshift.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He said, “I was sleeping.” → He said that he ____.",
+     "o": [
+      "had been sleeping",
+      "has been sleeping",
+      "is sleeping",
+      "would sleep"
+     ],
+     "a": 0,
+     "steps": [
+      "Past continuous → past perfect continuous."
+     ],
+     "id": "eg.narr.backshift.23"
+    }
+   ]
+  },
+  "eg.narr.nochange": {
+   "concept": "eg.narr.nochange",
+   "title": "When the tense does not change",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The teacher said, “The sun rises in the east.”",
+     "o": [
+      "The teacher said that the sun rises in the east.",
+      "The teacher said that the sun rose in the east.",
+      "The teacher said that the sun had risen in the east.",
+      "The teacher told that the sun rises in the east."
+     ],
+     "a": 0,
+     "steps": [
+      "A universal truth keeps its present tense."
+     ],
+     "id": "eg.narr.nochange.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Maya says, “I am busy.”",
+     "o": [
+      "Maya says that she is busy.",
+      "Maya says that she was busy.",
+      "Maya said that she was busy.",
+      "Maya says that I am busy."
+     ],
+     "a": 0,
+     "steps": [
+      "Present reporting verb (says) → no tense change; only the pronoun changes.",
+      "Never change the tense of the reporting verb itself."
+     ],
+     "id": "eg.narr.nochange.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: He will say, “I am innocent.”",
+     "o": [
+      "He will say that he is innocent.",
+      "He will say that he was innocent.",
+      "He would say that he was innocent.",
+      "He will say that I am innocent."
+     ],
+     "a": 0,
+     "steps": [
+      "Future reporting verb → no tense change."
+     ],
+     "id": "eg.narr.nochange.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Father said, “Honesty is the best policy.”",
+     "o": [
+      "Father said that honesty is the best policy.",
+      "Father said that honesty was the best policy.",
+      "Father said that honesty had been the best policy.",
+      "Father told that honesty is the best policy."
+     ],
+     "a": 0,
+     "steps": [
+      "Proverbs and maxims keep the present tense."
+     ],
+     "id": "eg.narr.nochange.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The teacher said, “Water boils at 100 °C.”",
+     "o": [
+      "The teacher said that water boils at 100 °C.",
+      "The teacher said that water boiled at 100 °C.",
+      "The teacher said that water had boiled at 100 °C.",
+      "The teacher told that water boils at 100 °C."
+     ],
+     "a": 0,
+     "steps": [
+      "Scientific fact → no backshift."
+     ],
+     "id": "eg.narr.nochange.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Sara has said, “I want to go home.”",
+     "o": [
+      "Sara has said that she wants to go home.",
+      "Sara has said that she wanted to go home.",
+      "Sara has said that I want to go home.",
+      "Sara had said that she wanted to go home."
+     ],
+     "a": 0,
+     "steps": [
+      "Present perfect reporting verb (has said) counts as present → no tense change."
+     ],
+     "id": "eg.narr.nochange.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "After which reporting verb do the tenses of the reported words NOT change?",
+     "o": [
+      "says",
+      "said",
+      "had said",
+      "was saying"
+     ],
+     "a": 0,
+     "steps": [
+      "Present (says, has said) and future (will say) reporting verbs keep the original tenses."
+     ],
+     "id": "eg.narr.nochange.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which kind of reported statement keeps its present tense even after “said”?",
+     "o": [
+      "A universal truth or scientific fact",
+      "A statement about a past event",
+      "A feeling the speaker had at that moment",
+      "A promise about the next day"
+     ],
+     "a": 0,
+     "steps": [
+      "Truths, facts, proverbs and habitual facts are not backshifted."
+     ],
+     "id": "eg.narr.nochange.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The teacher said, “Columbus discovered America in 1492.”",
+     "o": [
+      "The teacher said that Columbus discovered America in 1492.",
+      "The teacher said that Columbus discovers America in 1492.",
+      "The teacher said that Columbus has discovered America in 1492.",
+      "The teacher told that Columbus discovered America in 1492."
+     ],
+     "a": 0,
+     "steps": [
+      "A historical fact in the simple past usually stays unchanged."
+     ],
+     "id": "eg.narr.nochange.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: He said, “If I were rich, I would buy a car.”",
+     "o": [
+      "He said that if he were rich, he would buy a car.",
+      "He said that if he had been rich, he will buy a car.",
+      "He said that if I were rich, I would buy a car.",
+      "He said that if he is rich, he would buy a car."
+     ],
+     "a": 0,
+     "steps": [
+      "Unreal conditions (were … would) do not change."
+     ],
+     "id": "eg.narr.nochange.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: She said, “I would rather stay at home.”",
+     "o": [
+      "She said that she would rather stay at home.",
+      "She said that she will rather stay at home.",
+      "She said that she would rather stayed at home.",
+      "She said that I would rather stay at home."
+     ],
+     "a": 0,
+     "steps": [
+      "“would” does not change; only the pronoun does."
+     ],
+     "id": "eg.narr.nochange.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The child said / (B) that the earth / (C) moved round the sun. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Universal truth → present: moves round the sun."
+     ],
+     "keep": true,
+     "id": "eg.narr.nochange.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) My mother says / (B) that she / (C) was feeling tired today. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Present reporting verb (says) → keep the present: is feeling tired today."
+     ],
+     "keep": true,
+     "id": "eg.narr.nochange.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He said / (B) that two and two / (C) make four. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "A mathematical truth stays present; correct."
+     ],
+     "keep": true,
+     "id": "eg.narr.nochange.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The guide said that light ____ faster than sound.",
+     "o": [
+      "travels",
+      "travelled",
+      "had travelled",
+      "was travelling"
+     ],
+     "a": 0,
+     "steps": [
+      "Scientific fact → present tense."
+     ],
+     "id": "eg.narr.nochange.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Lina says that she ____ the job.",
+     "o": [
+      "likes",
+      "liked",
+      "had liked",
+      "had been liking"
+     ],
+     "a": 0,
+     "steps": [
+      "Present reporting verb → the present tense stays."
+     ],
+     "id": "eg.narr.nochange.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Ken says, “I have lost my keys.”",
+     "o": [
+      "Ken says that he has lost his keys.",
+      "Ken says that he had lost his keys.",
+      "Ken says that I have lost my keys.",
+      "Ken said that he had lost his keys."
+     ],
+     "a": 0,
+     "steps": [
+      "says → no backshift; I/my → he/his."
+     ],
+     "id": "eg.narr.nochange.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: He said, “I had left before she came.”",
+     "o": [
+      "He said that he had left before she came.",
+      "He said that he had left before she had been coming.",
+      "He said that he has left before she came.",
+      "He said that he left before she has come."
+     ],
+     "a": 0,
+     "steps": [
+      "Past perfect stays; the past simple in the time clause is left as it is."
+     ],
+     "id": "eg.narr.nochange.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The old man said, “Time and tide wait for no man.”",
+     "o": [
+      "The old man said that time and tide wait for no man.",
+      "The old man said that time and tide waited for no man.",
+      "The old man said that time and tide had waited for no man.",
+      "The old man said time and tide would wait for no man."
+     ],
+     "a": 0,
+     "steps": [
+      "A proverb keeps its present tense."
+     ],
+     "id": "eg.narr.nochange.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is correct?",
+     "o": [
+      "The scientist said that the earth is round.",
+      "The scientist said that the earth had been round.",
+      "The scientist says that the earth was round.",
+      "The scientist said that the earth will be round."
+     ],
+     "a": 0,
+     "steps": [
+      "A permanent fact keeps the present tense after “said”."
+     ],
+     "id": "eg.narr.nochange.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Omar says to me, “You are late.”",
+     "o": [
+      "Omar tells me that I am late.",
+      "Omar told me that I was late.",
+      "Omar tells me that you are late.",
+      "Omar says me that I am late."
+     ],
+     "a": 0,
+     "steps": [
+      "“says to me” → “tells me”; present reporting verb → no backshift; you → I."
+     ],
+     "id": "eg.narr.nochange.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The teacher said, “The Nile flows into the Mediterranean Sea.”",
+     "o": [
+      "The teacher said that the Nile flows into the Mediterranean Sea.",
+      "The teacher said that the Nile had flowed into the Mediterranean Sea.",
+      "The teacher said that the Nile was flowing into the Mediterranean Sea.",
+      "The teacher said that the Nile would flow into the Mediterranean Sea."
+     ],
+     "a": 0,
+     "steps": [
+      "A geographical fact stays in the present."
+     ],
+     "id": "eg.narr.nochange.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Priya will tell you, “I am not coming.”",
+     "o": [
+      "Priya will tell you that she is not coming.",
+      "Priya will tell you that she was not coming.",
+      "Priya would tell you that she was not coming.",
+      "Priya will tell you that I am not coming."
+     ],
+     "a": 0,
+     "steps": [
+      "Future reporting verb → no backshift."
+     ],
+     "id": "eg.narr.nochange.23"
+    }
+   ]
+  },
+  "eg.narr.pronouns": {
+   "concept": "eg.narr.pronouns",
+   "title": "Pronoun changes (the SON rule)",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: She said to me, “You are my best friend.”",
+     "o": [
+      "She told me that I was her best friend.",
+      "She told me that you were my best friend.",
+      "She told me that I was my best friend.",
+      "She told me that she was her best friend."
+     ],
+     "a": 0,
+     "steps": [
+      "you → I (the object “me”); my → her (the subject “she”)."
+     ],
+     "id": "eg.narr.pronouns.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: He said to them, “I will meet you.”",
+     "o": [
+      "He told them that he would meet them.",
+      "He told them that I would meet you.",
+      "He told them that he would meet you.",
+      "He told them that they would meet him."
+     ],
+     "a": 0,
+     "steps": [
+      "I → he (subject); you → them (object)."
+     ],
+     "id": "eg.narr.pronouns.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: They said, “We have won the match.”",
+     "o": [
+      "They said that they had won the match.",
+      "They said that we had won the match.",
+      "They said that they have won our match.",
+      "They said that he had won the match."
+     ],
+     "a": 0,
+     "steps": [
+      "We → they (the subject of “said”)."
+     ],
+     "id": "eg.narr.pronouns.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Leo said to Ana, “I like your dress.”",
+     "o": [
+      "Leo told Ana that he liked her dress.",
+      "Leo told Ana that I liked your dress.",
+      "Leo told Ana that he liked his dress.",
+      "Leo told Ana that she liked her dress."
+     ],
+     "a": 0,
+     "steps": [
+      "I → he (Leo); your → her (Ana)."
+     ],
+     "id": "eg.narr.pronouns.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: I said to him, “You are wrong.”",
+     "o": [
+      "I told him that he was wrong.",
+      "I told him that you were wrong.",
+      "I told him that I was wrong.",
+      "I told him that he is being wrong."
+     ],
+     "a": 0,
+     "steps": [
+      "you → he (the object “him”)."
+     ],
+     "id": "eg.narr.pronouns.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: You said to me, “I will help you.”",
+     "o": [
+      "You told me that you would help me.",
+      "You told me that I would help you.",
+      "You told me that he would help me.",
+      "You told me that you would help you."
+     ],
+     "a": 0,
+     "steps": [
+      "I → you (subject “you”); you → me (object “me”)."
+     ],
+     "id": "eg.narr.pronouns.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The girls said, “Our teacher is kind.”",
+     "o": [
+      "The girls said that their teacher was kind.",
+      "The girls said that our teacher was kind.",
+      "The girls said that her teacher was kind.",
+      "The girls said that their teacher is kind to us."
+     ],
+     "a": 0,
+     "steps": [
+      "Our → their (subject “the girls”)."
+     ],
+     "id": "eg.narr.pronouns.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "In the SON rule for pronouns, “S” means a first-person pronoun (I, we, my) changes according to the ____ of the reporting verb.",
+     "o": [
+      "subject",
+      "object",
+      "tense",
+      "mood"
+     ],
+     "a": 0,
+     "steps": [
+      "S – 1st person follows the Subject; O – 2nd person follows the Object; N – 3rd person, No change."
+     ],
+     "id": "eg.narr.pronouns.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "In the SON rule, a second-person pronoun (you, your) changes according to the ____ of the reporting verb.",
+     "o": [
+      "object",
+      "subject",
+      "tense",
+      "number"
+     ],
+     "a": 0,
+     "steps": [
+      "“You” refers to the listener, who is the object of the reporting verb."
+     ],
+     "id": "eg.narr.pronouns.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "In the SON rule, a third-person pronoun (he, she, they) ____.",
+     "o": [
+      "does not change",
+      "changes to match the subject",
+      "changes to match the object",
+      "becomes “it”"
+     ],
+     "a": 0,
+     "steps": [
+      "N = No change for third person."
+     ],
+     "id": "eg.narr.pronouns.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Maya said to Tom, “He is my cousin.”",
+     "o": [
+      "Maya told Tom that he was her cousin.",
+      "Maya told Tom that he was my cousin.",
+      "Maya told Tom that Tom was her cousin.",
+      "Maya told Tom that she was his cousin."
+     ],
+     "a": 0,
+     "steps": [
+      "He (third person) → no change; my → her (Maya)."
+     ],
+     "id": "eg.narr.pronouns.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Omar told me / (B) that I / (C) should trust my own judgement. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "“You should trust your own judgement” → I … my (object “me”); correct."
+     ],
+     "keep": true,
+     "id": "eg.narr.pronouns.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She told her brother / (B) that she / (C) would lend you her bike. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "“you” refers to the brother → would lend him her bike."
+     ],
+     "keep": true,
+     "id": "eg.narr.pronouns.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He said to me, “I need your help.” → He told me that he needed ____ help.",
+     "o": [
+      "my",
+      "your",
+      "his",
+      "her"
+     ],
+     "a": 0,
+     "steps": [
+      "your → my (the object “me”)."
+     ],
+     "id": "eg.narr.pronouns.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We said to her, “We trust you.” → We told her that we trusted ____.",
+     "o": [
+      "her",
+      "you",
+      "us",
+      "them"
+     ],
+     "a": 0,
+     "steps": [
+      "you → her (the object of “told”)."
+     ],
+     "id": "eg.narr.pronouns.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ana said, “I hurt myself.” → Ana said that she had hurt ____.",
+     "o": [
+      "herself",
+      "myself",
+      "himself",
+      "yourself"
+     ],
+     "a": 0,
+     "steps": [
+      "I/myself → she/herself (subject Ana)."
+     ],
+     "id": "eg.narr.pronouns.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The manager said to us, “Your reports are late.”",
+     "o": [
+      "The manager told us that our reports were late.",
+      "The manager told us that your reports were late.",
+      "The manager told us that their reports were late.",
+      "The manager told us that our reports are being late."
+     ],
+     "a": 0,
+     "steps": [
+      "your → our (the object “us”)."
+     ],
+     "id": "eg.narr.pronouns.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into direct speech: She told me that she would visit me.",
+     "o": [
+      "She said to me, “I will visit you.”",
+      "She said to me, “She will visit me.”",
+      "She said to me, “I will visit me.”",
+      "She said to me, “You will visit me.”"
+     ],
+     "a": 0,
+     "steps": [
+      "In direct speech the speaker says “I” and calls the listener “you”."
+     ],
+     "id": "eg.narr.pronouns.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into direct speech: He told them that they were late.",
+     "o": [
+      "He said to them, “You are late.”",
+      "He said to them, “They are late.”",
+      "He said to them, “We are late.”",
+      "He said to them, “I am late.”"
+     ],
+     "a": 0,
+     "steps": [
+      "They (the listeners) → you in direct speech."
+     ],
+     "id": "eg.narr.pronouns.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Ken said to his mother, “I have broken your vase.”",
+     "o": [
+      "Ken told his mother that he had broken her vase.",
+      "Ken told his mother that he had broken your vase.",
+      "Ken told his mother that I had broken her vase.",
+      "Ken told his mother that she had broken his vase."
+     ],
+     "a": 0,
+     "steps": [
+      "I → he (Ken); your → her (mother); have broken → had broken."
+     ],
+     "id": "eg.narr.pronouns.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Priya said, “I lost my bag on the bus.”",
+     "o": [
+      "Priya said that she had lost her bag on the bus.",
+      "Priya said that I had lost my bag on the bus.",
+      "Priya said that she had lost my bag on the bus.",
+      "Priya said that she has lost her bag on the bus."
+     ],
+     "a": 0,
+     "steps": [
+      "I/my → she/her."
+     ],
+     "id": "eg.narr.pronouns.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: He said to me, “I saw you at the station.”",
+     "o": [
+      "He told me that he had seen me at the station.",
+      "He told me that I had seen you at the station.",
+      "He told me that he had seen you at the station.",
+      "He told me that he has seen me at the station."
+     ],
+     "a": 0,
+     "steps": [
+      "I → he; you → me; saw → had seen."
+     ],
+     "id": "eg.narr.pronouns.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: They said to us, “We will join you.”",
+     "o": [
+      "They told us that they would join us.",
+      "They told us that we would join them.",
+      "They told us that they would join you.",
+      "They told us that they will join us."
+     ],
+     "a": 0,
+     "steps": [
+      "We → they (subject); you → us (object); will → would."
+     ],
+     "id": "eg.narr.pronouns.23"
+    }
+   ]
+  },
+  "eg.narr.timeplace": {
+   "concept": "eg.narr.timeplace",
+   "title": "Time and place words",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: In indirect speech, “now” usually changes to ____.",
+     "o": [
+      "then",
+      "there",
+      "that day",
+      "soon"
+     ],
+     "a": 0,
+     "steps": [
+      "now → then."
+     ],
+     "id": "eg.narr.timeplace.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: In indirect speech, “tomorrow” changes to ____.",
+     "o": [
+      "the next day",
+      "yesterday",
+      "that day",
+      "the previous day"
+     ],
+     "a": 0,
+     "steps": [
+      "tomorrow → the next/following day."
+     ],
+     "id": "eg.narr.timeplace.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: In indirect speech, “yesterday” changes to ____.",
+     "o": [
+      "the previous day",
+      "the next day",
+      "that day",
+      "tomorrow"
+     ],
+     "a": 0,
+     "steps": [
+      "yesterday → the previous day / the day before."
+     ],
+     "id": "eg.narr.timeplace.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: In indirect speech, “here” changes to ____.",
+     "o": [
+      "there",
+      "where",
+      "hence",
+      "then"
+     ],
+     "a": 0,
+     "steps": [
+      "here → there."
+     ],
+     "id": "eg.narr.timeplace.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: In indirect speech, “ago” changes to ____.",
+     "o": [
+      "before",
+      "after",
+      "then",
+      "later"
+     ],
+     "a": 0,
+     "steps": [
+      "ago → before (two days ago → two days before)."
+     ],
+     "id": "eg.narr.timeplace.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: In indirect speech, “this” (of time or place) changes to ____.",
+     "o": [
+      "that",
+      "those",
+      "these",
+      "it"
+     ],
+     "a": 0,
+     "steps": [
+      "this → that; these → those."
+     ],
+     "id": "eg.narr.timeplace.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: In indirect speech, “last week” changes to ____.",
+     "o": [
+      "the previous week",
+      "the next week",
+      "that week",
+      "the following week"
+     ],
+     "a": 0,
+     "steps": [
+      "last week → the previous week / the week before."
+     ],
+     "id": "eg.narr.timeplace.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: In indirect speech, “next month” changes to ____.",
+     "o": [
+      "the following month",
+      "the previous month",
+      "that month",
+      "last month"
+     ],
+     "a": 0,
+     "steps": [
+      "next month → the following month."
+     ],
+     "id": "eg.narr.timeplace.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: In indirect speech, “tonight” changes to ____.",
+     "o": [
+      "that night",
+      "the previous night",
+      "the next night",
+      "tomorrow night"
+     ],
+     "a": 0,
+     "steps": [
+      "tonight → that night."
+     ],
+     "id": "eg.narr.timeplace.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: He said, “I am busy today.”",
+     "o": [
+      "He said that he was busy that day.",
+      "He said that he was busy today.",
+      "He said that he is busy that day.",
+      "He said that he was busy the next day."
+     ],
+     "a": 0,
+     "steps": [
+      "today → that day; am → was."
+     ],
+     "id": "eg.narr.timeplace.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: She said, “I will leave tomorrow.”",
+     "o": [
+      "She said that she would leave the next day.",
+      "She said that she will leave tomorrow.",
+      "She said that she would leave the previous day.",
+      "She said that she would leave that day."
+     ],
+     "a": 0,
+     "steps": [
+      "tomorrow → the next day; will → would."
+     ],
+     "id": "eg.narr.timeplace.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Tom said, “I met her two days ago.”",
+     "o": [
+      "Tom said that he had met her two days before.",
+      "Tom said that he met her two days after.",
+      "Tom said that he has met her two days before.",
+      "Tom said that he had met her two days later."
+     ],
+     "a": 0,
+     "steps": [
+      "ago → before; met → had met."
+     ],
+     "id": "eg.narr.timeplace.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Lina said, “These books are mine.”",
+     "o": [
+      "Lina said that those books were hers.",
+      "Lina said that these books were mine.",
+      "Lina said that those books are mine.",
+      "Lina said that these books had been hers."
+     ],
+     "a": 0,
+     "steps": [
+      "these → those; mine → hers; are → were."
+     ],
+     "id": "eg.narr.timeplace.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The guide said, “We will stop here.”",
+     "o": [
+      "The guide said that they would stop there.",
+      "The guide said that we will stop here.",
+      "The guide said that they would stop hence.",
+      "The guide said that they will stop there."
+     ],
+     "a": 0,
+     "steps": [
+      "here → there; will → would; we → they."
+     ],
+     "id": "eg.narr.timeplace.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She said that / (B) she had visited / (C) the museum yesterday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "yesterday → the previous day in indirect speech."
+     ],
+     "keep": true,
+     "id": "eg.narr.timeplace.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He told me / (B) that he would / (C) finish the work the next day. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "tomorrow → the next day; correct."
+     ],
+     "keep": true,
+     "id": "eg.narr.timeplace.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) They said that / (B) they were / (C) very happy now. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "now → then."
+     ],
+     "keep": true,
+     "id": "eg.narr.timeplace.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into direct speech: He said that he had arrived the previous day.",
+     "o": [
+      "He said, “I arrived yesterday.”",
+      "He said, “I arrived tomorrow.”",
+      "He said, “I will arrive yesterday.”",
+      "He said, “He arrived yesterday.”"
+     ],
+     "a": 0,
+     "steps": [
+      "the previous day → yesterday; had arrived → arrived; he → I."
+     ],
+     "id": "eg.narr.timeplace.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into direct speech: She said that she was leaving that evening.",
+     "o": [
+      "She said, “I am leaving this evening.”",
+      "She said, “I was leaving this evening.”",
+      "She said, “She is leaving this evening.”",
+      "She said, “I am leaving that evening.”"
+     ],
+     "a": 0,
+     "steps": [
+      "that evening → this evening; was leaving → am leaving."
+     ],
+     "id": "eg.narr.timeplace.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Ken said, “I came here last night.”",
+     "o": [
+      "Ken said that he had come there the previous night.",
+      "Ken said that he had come here last night.",
+      "Ken said that he came there the next night.",
+      "Ken said that he had come there that night."
+     ],
+     "a": 0,
+     "steps": [
+      "here → there; last night → the previous night; came → had come."
+     ],
+     "id": "eg.narr.timeplace.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which pair is NOT a correct direct → indirect change?",
+     "o": [
+      "tomorrow → the previous day",
+      "now → then",
+      "here → there",
+      "today → that day"
+     ],
+     "a": 0,
+     "steps": [
+      "tomorrow → the next day; yesterday → the previous day."
+     ],
+     "id": "eg.narr.timeplace.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Ana said, “I am starting my new job next week.”",
+     "o": [
+      "Ana said that she was starting her new job the following week.",
+      "Ana said that she was starting her new job the previous week.",
+      "Ana said that she is starting my new job next week.",
+      "Ana said that she was starting her new job that week."
+     ],
+     "a": 0,
+     "steps": [
+      "next week → the following week."
+     ],
+     "id": "eg.narr.timeplace.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: In indirect speech, “thus” changes to ____.",
+     "o": [
+      "so",
+      "then",
+      "there",
+      "such"
+     ],
+     "a": 0,
+     "steps": [
+      "thus → so."
+     ],
+     "id": "eg.narr.timeplace.23"
+    }
+   ]
+  },
+  "eg.narr.questions": {
+   "concept": "eg.narr.questions",
+   "title": "Reported questions",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: He said to me, “Are you happy?”",
+     "o": [
+      "He asked me if I was happy.",
+      "He asked me if was I happy.",
+      "He asked me that I was happy.",
+      "He told me if I was happy."
+     ],
+     "a": 0,
+     "steps": [
+      "Yes/no question → asked + if/whether + statement order."
+     ],
+     "id": "eg.narr.questions.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: She said to him, “Where do you live?”",
+     "o": [
+      "She asked him where he lived.",
+      "She asked him where did he live.",
+      "She asked him where does he live.",
+      "She asked him that where he lived."
+     ],
+     "a": 0,
+     "steps": [
+      "Wh-question → asked + wh-word + subject + verb; drop do/does/did."
+     ],
+     "id": "eg.narr.questions.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The teacher said to Leo, “Why are you late?”",
+     "o": [
+      "The teacher asked Leo why he was late.",
+      "The teacher asked Leo why was he late.",
+      "The teacher asked Leo that why he was late.",
+      "The teacher told Leo why he was late."
+     ],
+     "a": 0,
+     "steps": [
+      "Statement word order: why + he + was; no “that”."
+     ],
+     "id": "eg.narr.questions.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Maya said to me, “Did you see the film?”",
+     "o": [
+      "Maya asked me whether I had seen the film.",
+      "Maya asked me whether did I see the film.",
+      "Maya asked me that I had seen the film.",
+      "Maya asked me whether I have seen the film?"
+     ],
+     "a": 0,
+     "steps": [
+      "did + V1 → had + V3; whether + statement order; full stop, not “?”."
+     ],
+     "id": "eg.narr.questions.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: He said to me, “Can you help me?”",
+     "o": [
+      "He asked me if I could help him.",
+      "He asked me if could I help him.",
+      "He asked me if I can help me.",
+      "He asked me that I could help him."
+     ],
+     "a": 0,
+     "steps": [
+      "can → could; you → I; me → him."
+     ],
+     "id": "eg.narr.questions.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The officer said to Omar, “What is your name?”",
+     "o": [
+      "The officer asked Omar what his name was.",
+      "The officer asked Omar what was his name.",
+      "The officer asked Omar what is his name.",
+      "The officer asked Omar that what his name was."
+     ],
+     "a": 0,
+     "steps": [
+      "In a reported question the verb goes after the subject: what his name was."
+     ],
+     "id": "eg.narr.questions.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She asked me / (B) where was I / (C) going. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Reported question → statement order: where I was going."
+     ],
+     "keep": true,
+     "id": "eg.narr.questions.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He asked me / (B) that whether / (C) I liked tea. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Never use “that” before if/whether or a wh-word."
+     ],
+     "keep": true,
+     "id": "eg.narr.questions.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The clerk asked me / (B) if I had / (C) my ticket. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "asked + if + subject + verb; correct."
+     ],
+     "keep": true,
+     "id": "eg.narr.questions.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Tom asked me / (B) what did I want / (C) for dinner. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Drop “did” and use statement order: what I wanted."
+     ],
+     "keep": true,
+     "id": "eg.narr.questions.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He asked me ____ I knew the way.",
+     "o": [
+      "whether",
+      "that",
+      "what",
+      "do"
+     ],
+     "a": 0,
+     "steps": [
+      "Yes/no question → if/whether."
+     ],
+     "id": "eg.narr.questions.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She asked the boy ____ he was crying.",
+     "o": [
+      "why",
+      "that",
+      "if why",
+      "does"
+     ],
+     "a": 0,
+     "steps": [
+      "A wh-question keeps its wh-word as the link."
+     ],
+     "id": "eg.narr.questions.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "In a reported question, the word order is ____.",
+     "o": [
+      "that of a statement (subject + verb)",
+      "that of a question (verb + subject)",
+      "reversed with “do”",
+      "always passive"
+     ],
+     "a": 0,
+     "steps": [
+      "He asked where I was going (not “where was I going”)."
+     ],
+     "id": "eg.narr.questions.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which reporting verb is normally used for questions in indirect speech?",
+     "o": [
+      "asked",
+      "told",
+      "said",
+      "exclaimed"
+     ],
+     "a": 0,
+     "steps": [
+      "said/said to → asked (or inquired, wanted to know)."
+     ],
+     "id": "eg.narr.questions.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into direct speech: He asked me if I was ready.",
+     "o": [
+      "He said to me, “Are you ready?”",
+      "He said to me, “Am I ready?”",
+      "He said to me, “Is he ready?”",
+      "He said to me, “Were you ready?”"
+     ],
+     "a": 0,
+     "steps": [
+      "if → yes/no question; was → are; I → you."
+     ],
+     "id": "eg.narr.questions.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into direct speech: She asked me where I had been.",
+     "o": [
+      "She said to me, “Where have you been?”",
+      "She said to me, “Where had I been?”",
+      "She said to me, “Where you have been?”",
+      "She said to me, “Where has she been?”"
+     ],
+     "a": 0,
+     "steps": [
+      "had been → have been; question order returns in direct speech."
+     ],
+     "id": "eg.narr.questions.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Ana said to Ken, “Do you like coffee?”",
+     "o": [
+      "Ana asked Ken if he liked coffee.",
+      "Ana asked Ken if did he like coffee.",
+      "Ana asked Ken does he like coffee.",
+      "Ana asked Ken that he liked coffee."
+     ],
+     "a": 0,
+     "steps": [
+      "Drop do; like → liked; you → he."
+     ],
+     "id": "eg.narr.questions.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The stranger said to me, “Which way is the station?”",
+     "o": [
+      "The stranger asked me which way the station was.",
+      "The stranger asked me which way was the station.",
+      "The stranger asked me which way is the station.",
+      "The stranger told me which way the station was."
+     ],
+     "a": 0,
+     "steps": [
+      "Statement order: the station + was."
+     ],
+     "id": "eg.narr.questions.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Priya said to her son, “Have you done your homework?”",
+     "o": [
+      "Priya asked her son if he had done his homework.",
+      "Priya asked her son if he has done your homework.",
+      "Priya asked her son had he done his homework.",
+      "Priya told her son if he had done his homework."
+     ],
+     "a": 0,
+     "steps": [
+      "if + he + had done; your → his."
+     ],
+     "id": "eg.narr.questions.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He asked me (how old was I).",
+     "o": [
+      "how old I was",
+      "how old am I",
+      "how I was old",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Wh-phrase (how old) + subject + verb."
+     ],
+     "keep": true,
+     "id": "eg.narr.questions.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: She asked me (whether I would come).",
+     "o": [
+      "whether would I come",
+      "that I would come",
+      "if would I come",
+      "No improvement"
+     ],
+     "a": 3,
+     "steps": [
+      "whether + subject + verb is correct."
+     ],
+     "keep": true,
+     "id": "eg.narr.questions.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: He said, “Who broke the glass?”",
+     "o": [
+      "He asked who had broken the glass.",
+      "He asked who broke the glass?",
+      "He asked that who had broken the glass.",
+      "He asked who had the glass broken."
+     ],
+     "a": 0,
+     "steps": [
+      "“who” is the subject, so it stays first; broke → had broken; end with a full stop."
+     ],
+     "id": "eg.narr.questions.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which word introduces a reported yes/no question?",
+     "o": [
+      "if / whether",
+      "that",
+      "what",
+      "because"
+     ],
+     "a": 0,
+     "steps": [
+      "Yes/no questions have no wh-word, so if/whether is added."
+     ],
+     "id": "eg.narr.questions.23"
+    }
+   ]
+  },
+  "eg.narr.commands": {
+   "concept": "eg.narr.commands",
+   "title": "Commands, requests and suggestions",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The teacher said to the boys, “Sit down.”",
+     "o": [
+      "The teacher ordered the boys to sit down.",
+      "The teacher ordered the boys that they sit down.",
+      "The teacher said the boys to sit down.",
+      "The teacher ordered the boys sit down."
+     ],
+     "a": 0,
+     "steps": [
+      "Command → ordered/told + person + to-infinitive."
+     ],
+     "id": "eg.narr.commands.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: She said to me, “Please open the window.”",
+     "o": [
+      "She requested me to open the window.",
+      "She requested me please to open the window.",
+      "She requested to me to open the window.",
+      "She ordered me please open the window."
+     ],
+     "a": 0,
+     "steps": [
+      "“Please” is dropped; it becomes the verb “requested”."
+     ],
+     "id": "eg.narr.commands.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Mother said to me, “Don’t go out in the rain.”",
+     "o": [
+      "Mother told me not to go out in the rain.",
+      "Mother told me don’t go out in the rain.",
+      "Mother told me that not to go out in the rain.",
+      "Mother told me to go not out in the rain."
+     ],
+     "a": 0,
+     "steps": [
+      "Negative command → not to + V1."
+     ],
+     "id": "eg.narr.commands.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The doctor said to him, “Get plenty of rest.”",
+     "o": [
+      "The doctor advised him to get plenty of rest.",
+      "The doctor advised him get plenty of rest.",
+      "The doctor advised to him to get plenty of rest.",
+      "The doctor advised him that get plenty of rest."
+     ],
+     "a": 0,
+     "steps": [
+      "Advice → advised + person + to-infinitive."
+     ],
+     "id": "eg.narr.commands.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: He said to us, “Let’s go for a walk.”",
+     "o": [
+      "He suggested that we should go for a walk.",
+      "He suggested us to go for a walk.",
+      "He ordered us to go for a walk.",
+      "He told us let’s go for a walk."
+     ],
+     "a": 0,
+     "steps": [
+      "“Let’s” (a proposal) → suggested/proposed that … should …",
+      "“suggest” does not take person + to-infinitive."
+     ],
+     "id": "eg.narr.commands.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The officer said to the soldiers, “Fire!”",
+     "o": [
+      "The officer ordered the soldiers to fire.",
+      "The officer requested the soldiers to fire.",
+      "The officer said the soldiers to fire.",
+      "The officer ordered the soldiers fire."
+     ],
+     "a": 0,
+     "steps": [
+      "A military command → ordered/commanded + to-infinitive."
+     ],
+     "id": "eg.narr.commands.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Leo said to the waiter, “Bring me some water, please.”",
+     "o": [
+      "Leo requested the waiter to bring him some water.",
+      "Leo requested the waiter to bring me some water.",
+      "Leo ordered the waiter please bring him some water.",
+      "Leo requested the waiter bring him some water."
+     ],
+     "a": 0,
+     "steps": [
+      "please → requested; me → him (Leo)."
+     ],
+     "id": "eg.narr.commands.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The coach told / (B) the players / (C) that run faster. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Reported command → to-infinitive: to run faster."
+     ],
+     "keep": true,
+     "id": "eg.narr.commands.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She requested / (B) me / (C) not to make noise. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "requested + person + not to + V1; correct."
+     ],
+     "keep": true,
+     "id": "eg.narr.commands.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He ordered / (B) to the guard / (C) to open the gate. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“order” takes the person directly: ordered the guard."
+     ],
+     "keep": true,
+     "id": "eg.narr.commands.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The manager said / (B) his staff / (C) to be on time. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "“said” cannot take a person + to-infinitive; use “told/asked his staff”."
+     ],
+     "keep": true,
+     "id": "eg.narr.commands.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The teacher told us ____ in the corridor.",
+     "o": [
+      "not to run",
+      "to not running",
+      "don’t run",
+      "not run"
+     ],
+     "a": 0,
+     "steps": [
+      "Negative command → not to + V1."
+     ],
+     "id": "eg.narr.commands.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She ____ me to lend her my notes.",
+     "o": [
+      "requested",
+      "said",
+      "spoke",
+      "suggested"
+     ],
+     "a": 0,
+     "steps": [
+      "requested + person + to-infinitive; said/spoke/suggested cannot take this pattern."
+     ],
+     "id": "eg.narr.commands.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which reporting verb best reports “Please help me”?",
+     "o": [
+      "requested",
+      "ordered",
+      "commanded",
+      "exclaimed"
+     ],
+     "a": 0,
+     "steps": [
+      "“Please” marks a request."
+     ],
+     "id": "eg.narr.commands.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which reporting verb best reports “Leave the room at once!” said by an angry boss?",
+     "o": [
+      "ordered",
+      "requested",
+      "begged",
+      "suggested"
+     ],
+     "a": 0,
+     "steps": [
+      "A sharp command → ordered/commanded."
+     ],
+     "id": "eg.narr.commands.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into direct speech: He told me to wait outside.",
+     "o": [
+      "He said to me, “Wait outside.”",
+      "He said to me, “You waited outside.”",
+      "He said to me, “Waits outside.”",
+      "He said to me, “I wait outside.”"
+     ],
+     "a": 0,
+     "steps": [
+      "told + to-infinitive comes from an imperative."
+     ],
+     "id": "eg.narr.commands.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into direct speech: She advised them not to trust strangers.",
+     "o": [
+      "She said to them, “Don’t trust strangers.”",
+      "She said to them, “They don’t trust strangers.”",
+      "She said to them, “Not to trust strangers.”",
+      "She said to them, “Do trust strangers.”"
+     ],
+     "a": 0,
+     "steps": [
+      "not to + V1 comes from “Don’t + V1”."
+     ],
+     "id": "eg.narr.commands.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The beggar said to the man, “Please give me some food.”",
+     "o": [
+      "The beggar begged the man to give him some food.",
+      "The beggar begged the man to give me some food.",
+      "The beggar ordered the man to give him some food.",
+      "The beggar begged to the man that give him some food."
+     ],
+     "a": 0,
+     "steps": [
+      "An earnest request → begged/implored + person + to-infinitive; me → him."
+     ],
+     "id": "eg.narr.commands.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: He said, “Let me go.”",
+     "o": [
+      "He requested that he might be allowed to go.",
+      "He requested let him go.",
+      "He said that let him go.",
+      "He ordered that he go."
+     ],
+     "a": 0,
+     "steps": [
+      "“Let me/him” (asking permission) → requested that … might be allowed to …"
+     ],
+     "id": "eg.narr.commands.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The guard told us ____ the bags on the table.",
+     "o": [
+      "to put",
+      "put",
+      "putting",
+      "for putting"
+     ],
+     "a": 0,
+     "steps": [
+      "told + person + to-infinitive."
+     ],
+     "id": "eg.narr.commands.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Sara said to Omar, “Don’t be late.”",
+     "o": [
+      "Sara told Omar not to be late.",
+      "Sara told Omar don’t be late.",
+      "Sara told Omar to not being late.",
+      "Sara told Omar that not be late."
+     ],
+     "a": 0,
+     "steps": [
+      "Don’t + V1 → not to + V1."
+     ],
+     "id": "eg.narr.commands.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The teacher asked the students (that they keep) quiet.",
+     "o": [
+      "to keep",
+      "for keeping",
+      "keep",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "asked + person + to-infinitive for a request or command."
+     ],
+     "keep": true,
+     "id": "eg.narr.commands.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Father said to me, “Work hard and you will succeed.”",
+     "o": [
+      "Father told me that if I worked hard I would succeed.",
+      "Father told me to work hard and I will succeed.",
+      "Father said me to work hard and that I would succeed.",
+      "Father told me that work hard and you will succeed."
+     ],
+     "a": 0,
+     "steps": [
+      "“Imperative + and + will” is a condition → if I worked hard I would succeed."
+     ],
+     "id": "eg.narr.commands.23"
+    }
+   ]
+  },
+  "eg.narr.exclaim": {
+   "concept": "eg.narr.exclaim",
+   "title": "Exclamations, wishes and greetings",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: He said, “What a beautiful garden!”",
+     "o": [
+      "He exclaimed that it was a very beautiful garden.",
+      "He asked that it was a very beautiful garden.",
+      "He exclaimed that what a beautiful garden.",
+      "He exclaimed that it is a beautiful garden!"
+     ],
+     "a": 0,
+     "steps": [
+      "“What a …!” → exclaimed that it was a very …",
+      "The exclamation mark becomes a full stop."
+     ],
+     "id": "eg.narr.exclaim.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: She said, “Alas! I have lost my ring.”",
+     "o": [
+      "She exclaimed with sorrow that she had lost her ring.",
+      "She exclaimed with joy that she had lost her ring.",
+      "She said alas that she had lost her ring.",
+      "She exclaimed with sorrow that I have lost my ring."
+     ],
+     "a": 0,
+     "steps": [
+      "Alas → exclaimed with sorrow; interjection dropped."
+     ],
+     "id": "eg.narr.exclaim.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: They said, “Hurrah! We have won.”",
+     "o": [
+      "They exclaimed with joy that they had won.",
+      "They exclaimed with sorrow that they had won.",
+      "They said hurrah that they had won.",
+      "They exclaimed with joy that we have won."
+     ],
+     "a": 0,
+     "steps": [
+      "Hurrah → exclaimed with joy."
+     ],
+     "id": "eg.narr.exclaim.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The old man said to me, “May you live long!”",
+     "o": [
+      "The old man prayed that I might live long.",
+      "The old man ordered that I might live long.",
+      "The old man prayed that you might live long.",
+      "The old man asked me may I live long."
+     ],
+     "a": 0,
+     "steps": [
+      "Wish/blessing with May → prayed/wished that … might …; you → I."
+     ],
+     "id": "eg.narr.exclaim.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: She said to us, “May God bless you!”",
+     "o": [
+      "She prayed that God might bless us.",
+      "She prayed that God might bless you.",
+      "She ordered God to bless us.",
+      "She asked whether God might bless us."
+     ],
+     "a": 0,
+     "steps": [
+      "May → might; you → us (the object)."
+     ],
+     "id": "eg.narr.exclaim.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: He said to me, “Good morning.”",
+     "o": [
+      "He wished me good morning.",
+      "He said me good morning.",
+      "He told me that good morning.",
+      "He exclaimed good morning to me."
+     ],
+     "a": 0,
+     "steps": [
+      "Greetings → wished + person + greeting."
+     ],
+     "id": "eg.narr.exclaim.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Ana said to Tom, “Thank you.”",
+     "o": [
+      "Ana thanked Tom.",
+      "Ana said Tom thank you.",
+      "Ana told Tom that thank you.",
+      "Ana requested Tom to thank."
+     ],
+     "a": 0,
+     "steps": [
+      "“Thank you” → thanked + person."
+     ],
+     "id": "eg.narr.exclaim.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The coach said to Leo, “Bravo! You have done well.”",
+     "o": [
+      "The coach applauded Leo, saying that he had done well.",
+      "The coach applauded Leo, saying that you have done well.",
+      "The coach said bravo to Leo that he had done well.",
+      "The coach exclaimed with sorrow that Leo had done well."
+     ],
+     "a": 0,
+     "steps": [
+      "Bravo → applauded; you → he; have done → had done."
+     ],
+     "id": "eg.narr.exclaim.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which reporting phrase suits “Alas!”?",
+     "o": [
+      "exclaimed with sorrow",
+      "exclaimed with joy",
+      "prayed",
+      "applauded"
+     ],
+     "a": 0,
+     "steps": [
+      "Alas expresses grief."
+     ],
+     "id": "eg.narr.exclaim.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which reporting verb suits a wish such as “May you succeed!”?",
+     "o": [
+      "prayed / wished",
+      "ordered",
+      "asked",
+      "exclaimed with sorrow"
+     ],
+     "a": 0,
+     "steps": [
+      "May + subject + V1! is a wish or blessing."
+     ],
+     "id": "eg.narr.exclaim.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "“Hurrah!” is reported with ____.",
+     "o": [
+      "exclaimed with joy",
+      "exclaimed with sorrow",
+      "requested",
+      "prayed"
+     ],
+     "a": 0,
+     "steps": [
+      "Hurrah expresses joy."
+     ],
+     "id": "eg.narr.exclaim.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: She said, “How clever the girl is!”",
+     "o": [
+      "She exclaimed that the girl was very clever.",
+      "She exclaimed how clever was the girl.",
+      "She asked how clever the girl was.",
+      "She exclaimed that how clever the girl is."
+     ],
+     "a": 0,
+     "steps": [
+      "“How …!” → exclaimed that … very …; is → was."
+     ],
+     "id": "eg.narr.exclaim.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He exclaimed / (B) with joy that / (C) he has passed the exam. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Past reporting verb → had passed."
+     ],
+     "keep": true,
+     "id": "eg.narr.exclaim.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She exclaimed / (B) with sorrow that / (C) her dog had died. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "“My dog has died” → her dog had died; correct."
+     ],
+     "keep": true,
+     "id": "eg.narr.exclaim.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) They wished / (B) to me / (C) a happy journey. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "wish takes the person directly: wished me a happy journey."
+     ],
+     "keep": true,
+     "id": "eg.narr.exclaim.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into direct speech: He exclaimed with joy that he had got the job.",
+     "o": [
+      "He said, “Hurrah! I have got the job.”",
+      "He said, “Alas! I have got the job.”",
+      "He said, “Hurrah! He has got the job.”",
+      "He said, “Hurrah! I had got the job?”"
+     ],
+     "a": 0,
+     "steps": [
+      "with joy → Hurrah; had got → have got; he → I."
+     ],
+     "id": "eg.narr.exclaim.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into direct speech: She prayed that God might grant her success.",
+     "o": [
+      "She said, “May God grant me success!”",
+      "She said, “Might God grant her success?”",
+      "She said, “May God grant her success!”",
+      "She said, “God grants me success.”"
+     ],
+     "a": 0,
+     "steps": [
+      "prayed that … might → May …!; her → me."
+     ],
+     "id": "eg.narr.exclaim.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: “What a fool I am!” he said. → He exclaimed that he was ____ fool.",
+     "o": [
+      "a great",
+      "what a",
+      "how a",
+      "so"
+     ],
+     "a": 0,
+     "steps": [
+      "“What a …” becomes “a great/very …” in a statement."
+     ],
+     "id": "eg.narr.exclaim.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The children said, “Oh! What a lovely surprise!”",
+     "o": [
+      "The children exclaimed with delight that it was a very lovely surprise.",
+      "The children asked what a lovely surprise it was.",
+      "The children exclaimed with sorrow that it was a lovely surprise.",
+      "The children exclaimed that oh what a lovely surprise."
+     ],
+     "a": 0,
+     "steps": [
+      "Oh + pleasure → exclaimed with delight; What a → very."
+     ],
+     "id": "eg.narr.exclaim.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: He said to her, “Goodbye.”",
+     "o": [
+      "He bade her goodbye.",
+      "He said her goodbye.",
+      "He told her that goodbye.",
+      "He requested her goodbye."
+     ],
+     "a": 0,
+     "steps": [
+      "Goodbye → bade (bid) + person + goodbye."
+     ],
+     "id": "eg.narr.exclaim.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "When an exclamation is reported, “What a …!” or “How …!” is usually changed into ____.",
+     "o": [
+      "a statement with “very” or “great”",
+      "a question",
+      "a command",
+      "a passive sentence"
+     ],
+     "a": 0,
+     "steps": [
+      "Exclamatory word order becomes statement order."
+     ],
+     "id": "eg.narr.exclaim.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The boy said, “Oh! I have cut my finger.”",
+     "o": [
+      "The boy exclaimed with pain that he had cut his finger.",
+      "The boy exclaimed with joy that he had cut his finger.",
+      "The boy exclaimed with pain that I had cut my finger.",
+      "The boy asked with pain whether he had cut his finger."
+     ],
+     "a": 0,
+     "steps": [
+      "The feeling (pain) is named in the reporting verb."
+     ],
+     "id": "eg.narr.exclaim.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Sara said, “Congratulations, Omar!”",
+     "o": [
+      "Sara congratulated Omar.",
+      "Sara said Omar congratulations.",
+      "Sara told Omar that congratulations.",
+      "Sara wished congratulation to Omar."
+     ],
+     "a": 0,
+     "steps": [
+      "“Congratulations” → congratulated + person."
+     ],
+     "id": "eg.narr.exclaim.23"
+    }
+   ]
+  },
+  "eg.narr.modals": {
+   "concept": "eg.narr.modals",
+   "title": "Modals in reported speech",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: He said, “I can drive.”",
+     "o": [
+      "He said that he could drive.",
+      "He said that he could drove.",
+      "He said that he might drive.",
+      "He said that I could drive."
+     ],
+     "a": 0,
+     "steps": [
+      "can → could; the verb after a modal stays in the base form."
+     ],
+     "id": "eg.narr.modals.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: She said, “I may come late.”",
+     "o": [
+      "She said that she might come late.",
+      "She said that she could come late.",
+      "She said that she must come late.",
+      "She said that I might come late."
+     ],
+     "a": 0,
+     "steps": [
+      "may → might."
+     ],
+     "id": "eg.narr.modals.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The teacher said to us, “You must submit the work today.”",
+     "o": [
+      "The teacher told us that we had to submit the work that day.",
+      "The teacher told us that we had to submit the work today.",
+      "The teacher told us that you must submit the work that day.",
+      "The teacher told us that we have to submit the work that day."
+     ],
+     "a": 0,
+     "steps": [
+      "must (obligation) → had to; today → that day; you → we."
+     ],
+     "id": "eg.narr.modals.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: He said, “I will be there.”",
+     "o": [
+      "He said that he would be there.",
+      "He said that he will be here.",
+      "He said that he should be there.",
+      "He said that I would be there."
+     ],
+     "a": 0,
+     "steps": [
+      "will → would."
+     ],
+     "id": "eg.narr.modals.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: She said, “I could swim when I was five.”",
+     "o": [
+      "She said that she could swim when she was five.",
+      "She said that she can swim when she was five.",
+      "She said that she could have swum when she had been five.",
+      "She said that I could swim when I was five."
+     ],
+     "a": 0,
+     "steps": [
+      "“could” does not change."
+     ],
+     "id": "eg.narr.modals.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: He said to me, “You should see a doctor.”",
+     "o": [
+      "He told me that I should see a doctor.",
+      "He told me that I shall see a doctor.",
+      "He told me that you should see a doctor.",
+      "He told me that I should have seen a doctor."
+     ],
+     "a": 0,
+     "steps": [
+      "“should” does not change; you → I."
+     ],
+     "id": "eg.narr.modals.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "In indirect speech after a past reporting verb, “can” becomes ____.",
+     "o": [
+      "could",
+      "can",
+      "might",
+      "would"
+     ],
+     "a": 0,
+     "steps": [
+      "can → could."
+     ],
+     "id": "eg.narr.modals.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "In indirect speech after a past reporting verb, “may” becomes ____.",
+     "o": [
+      "might",
+      "may",
+      "could",
+      "must"
+     ],
+     "a": 0,
+     "steps": [
+      "may → might."
+     ],
+     "id": "eg.narr.modals.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which modals do NOT change in indirect speech?",
+     "o": [
+      "could, would, should, might, ought to",
+      "can, may, will, shall",
+      "must, can, will",
+      "will, would, can, could"
+     ],
+     "a": 0,
+     "steps": [
+      "These are already “past” forms, so they stay."
+     ],
+     "id": "eg.narr.modals.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "“must” expressing a present obligation is usually reported as ____.",
+     "o": [
+      "had to",
+      "must have",
+      "could",
+      "might"
+     ],
+     "a": 0,
+     "steps": [
+      "must (obligation) → had to (or stays must)."
+     ],
+     "id": "eg.narr.modals.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "“must” expressing a logical deduction (“He must be rich”) ____ in indirect speech.",
+     "o": [
+      "stays “must”",
+      "becomes “had to”",
+      "becomes “could”",
+      "becomes “might have”"
+     ],
+     "a": 0,
+     "steps": [
+      "Deduction is not obligation: “She said that he must be rich.”"
+     ],
+     "id": "eg.narr.modals.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He said / (B) that he / (C) can lift the box. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Past reporting verb → can becomes could."
+     ],
+     "keep": true,
+     "id": "eg.narr.modals.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She said / (B) that she / (C) might be late. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "“I may be late” → she might be late; correct."
+     ],
+     "keep": true,
+     "id": "eg.narr.modals.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The guide told us / (B) that we / (C) will need warm clothes. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "will → would after a past reporting verb."
+     ],
+     "keep": true,
+     "id": "eg.narr.modals.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He said, “I shall return the book.” → He said that he ____ return the book.",
+     "o": [
+      "would",
+      "shall",
+      "will",
+      "can"
+     ],
+     "a": 0,
+     "steps": [
+      "shall (future) → would/should; would is the usual choice."
+     ],
+     "id": "eg.narr.modals.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She said to me, “You ought to rest.” → She told me that I ____ rest.",
+     "o": [
+      "ought to",
+      "ought",
+      "had ought to",
+      "must to"
+     ],
+     "a": 0,
+     "steps": [
+      "“ought to” does not change."
+     ],
+     "id": "eg.narr.modals.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He said, “I may be wrong.” → He said that he ____ wrong.",
+     "o": [
+      "might be",
+      "may being",
+      "was may",
+      "might been"
+     ],
+     "a": 0,
+     "steps": [
+      "may → might + base form."
+     ],
+     "id": "eg.narr.modals.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into direct speech: She said that she could not come.",
+     "o": [
+      "She said, “I cannot come.”",
+      "She said, “I could not came.”",
+      "She said, “She cannot come.”",
+      "She said, “I might not come.”"
+     ],
+     "a": 0,
+     "steps": [
+      "could → can; she → I."
+     ],
+     "id": "eg.narr.modals.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into direct speech: He told me that I might use his phone.",
+     "o": [
+      "He said to me, “You may use my phone.”",
+      "He said to me, “I may use his phone.”",
+      "He said to me, “You must use my phone.”",
+      "He said to me, “You may use your phone.”"
+     ],
+     "a": 0,
+     "steps": [
+      "might → may; I → you; his → my."
+     ],
+     "id": "eg.narr.modals.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Omar said to me, “Can I borrow your pen?”",
+     "o": [
+      "Omar asked me if he could borrow my pen.",
+      "Omar asked me if I could borrow his pen.",
+      "Omar asked me if he can borrow my pen.",
+      "Omar asked me could he borrow my pen."
+     ],
+     "a": 0,
+     "steps": [
+      "Question → asked if; can → could; I → he; your → my."
+     ],
+     "id": "eg.narr.modals.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: The boss said to us, “You need not stay late.”",
+     "o": [
+      "The boss told us that we did not need to stay late.",
+      "The boss told us that we do not need to stay late.",
+      "The boss told us that you need not stay late.",
+      "The boss told us that we must not stay late."
+     ],
+     "a": 0,
+     "steps": [
+      "need not → did not need to (or needn’t); “must not” means something different (prohibition)."
+     ],
+     "id": "eg.narr.modals.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: Ken said, “I would like some tea.”",
+     "o": [
+      "Ken said that he would like some tea.",
+      "Ken said that he will like some tea.",
+      "Ken said that he would liked some tea.",
+      "Ken said that I would like some tea."
+     ],
+     "a": 0,
+     "steps": [
+      "“would” does not change."
+     ],
+     "id": "eg.narr.modals.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change into indirect speech: She said, “We must hurry, or we will miss the bus.”",
+     "o": [
+      "She said that they had to hurry, or they would miss the bus.",
+      "She said that they must hurried, or they would miss the bus.",
+      "She said that we had to hurry, or we would miss the bus.",
+      "She said that they had to hurry, or they will miss the bus."
+     ],
+     "a": 0,
+     "steps": [
+      "must → had to; will → would; we → they."
+     ],
+     "id": "eg.narr.modals.23"
+    }
+   ]
+  }
+ }
+}

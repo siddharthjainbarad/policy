@@ -1,0 +1,159 @@
+{
+ "chapter": "qarith/10",
+ "title": "Mixtures & Alligation",
+ "concepts": {
+  "mix.alligation": {
+   "concept": "mix.alligation",
+   "title": "The alligation rule",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "c": [
+       2,
+       10
+      ],
+      "e": [
+       5,
+       20
+      ],
+      "m": [
+       3,
+       19
+      ]
+     },
+     "q": "Rice costing {c} a kg is mixed with rice costing {e} a kg to get a mixture worth {m} a kg. In what ratio are they mixed? (Give the cheaper part when the dearer part is 1.)",
+     "answer": "(e-m)/(m-c)",
+     "wrong": [
+      "(m-c)/(e-m)",
+      "(e-c)/(m-c)"
+     ],
+     "steps": [
+      "Cheaper : dearer = ({e} − {m}) : ({m} − {c}) = {e-m} : {m-c}.",
+      "Per 1 part dearer: {answer}."
+     ],
+     "where": "c<m && m<e && int((e-m)/(m-c)*10)",
+     "fmt": "1dp",
+     "id": "mix.alligation.1"
+    }
+   ]
+  },
+  "mix.water": {
+   "concept": "mix.water",
+   "title": "Adding water to change strength",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       2,
+       6
+      ],
+      "b": [
+       1,
+       4
+      ],
+      "c": [
+       2,
+       8
+      ],
+      "k": [
+       2,
+       12
+      ]
+     },
+     "q": "A {V}-litre mixture has milk and water in the ratio {a} : {b}. How much water must be added to make the ratio {a} : {c}?",
+     "answer": "V*a/(a+b)*(c-b)/a",
+     "wrong": [
+      "(c-b)*k*2",
+      "V*(c-b)/(a+b)"
+     ],
+     "steps": [
+      "Milk = {V*a/(a+b)} litres stays the same.",
+      "Water must be {c}/{a} of the milk: {V*a/(a+b)*c/a}. Add {answer} litres."
+     ],
+     "calc": {
+      "V": "k*(a+b)"
+     },
+     "where": "c>b && gcd(a,b)==1 && gcd(a,c)==1 && int(V*a/(a+b)*(c-b)/a)",
+     "unit": " litres",
+     "id": "mix.water.1"
+    }
+   ]
+  },
+  "mix.replace": {
+   "concept": "mix.replace",
+   "title": "Repeated replacement",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "V": {
+       "list": [
+        20,
+        40,
+        50,
+        60,
+        80,
+        100
+       ]
+      },
+      "x": [
+       2,
+       20,
+       2
+      ]
+     },
+     "q": "A container holds {V} litres of milk. {x} litres are taken out and replaced with water, and this is done twice in all. How much milk is left?",
+     "answer": "V*(1-x/V)^2",
+     "wrong": [
+      "V-2*x",
+      "V*(1-x/V)",
+      "V-x"
+     ],
+     "steps": [
+      "Milk left = {V} × (1 − {x}/{V})² = {answer} litres."
+     ],
+     "where": "x<V && int(V*(1-x/V)^2*100)",
+     "fmt": "2dp",
+     "unit": " litres",
+     "id": "mix.replace.1"
+    }
+   ]
+  },
+  "mix.two": {
+   "concept": "mix.two",
+   "title": "Mixing two mixtures",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "p": [
+       4,
+       40,
+       4
+      ],
+      "q": [
+       2,
+       40,
+       2
+      ]
+     },
+     "q": "Mixture A has milk and water in the ratio 3 : 1 and mixture B in the ratio 1 : 1. If {p} litres of A are mixed with {q} litres of B, how many litres of milk are in the result?",
+     "answer": "p*3/4+q/2",
+     "wrong": [
+      "(p+q)/2",
+      "p*3/4",
+      "(p+q)*3/4"
+     ],
+     "steps": [
+      "Milk from A = {p} × 3/4 = {p*3/4}; from B = {q} × 1/2 = {q/2}.",
+      "Total milk = {answer} litres."
+     ],
+     "unit": " litres",
+     "id": "mix.two.1"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "chapter": "qdi/3",
+ "title": "Bar Chart DI",
+ "concepts": {
+  "di.bar": {
+   "concept": "di.bar",
+   "title": "Reading a bar chart",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "di.bar",
+     "id": "di.bar.1"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "chapter": "qdi/4",
+ "title": "Line Chart DI",
+ "concepts": {
+  "di.line": {
+   "concept": "di.line",
+   "title": "Reading a line chart",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "di.line",
+     "id": "di.line.1"
+    }
+   ]
+  }
+ }
+}

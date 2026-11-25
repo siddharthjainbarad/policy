@@ -1,0 +1,280 @@
+{
+ "chapter": "qnumber/9",
+ "title": "Sums & Progressions",
+ "concepts": {
+  "sum.n": {
+   "concept": "sum.n",
+   "title": "Sum of the first n numbers",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       10,
+       200
+      ]
+     },
+     "q": "What is 1 + 2 + 3 + … + {n}?",
+     "answer": "n*(n+1)/2",
+     "wrong": [
+      "n*n/2",
+      "n*(n-1)/2",
+      "n*(n+1)"
+     ],
+     "steps": [
+      "{n} × {n+1} ÷ 2 = {answer}."
+     ],
+     "id": "sum.n.1"
+    }
+   ]
+  },
+  "sum.sq": {
+   "concept": "sum.sq",
+   "title": "Sum of squares and cubes",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       5,
+       30
+      ]
+     },
+     "q": "What is 1² + 2² + … + {n}²?",
+     "answer": "n*(n+1)*(2*n+1)/6",
+     "wrong": [
+      "n*(n+1)/2",
+      "(n*(n+1)/2)^2"
+     ],
+     "steps": [
+      "{n} × {n+1} × {2*n+1} ÷ 6 = {answer}."
+     ],
+     "id": "sum.sq.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       4,
+       20
+      ]
+     },
+     "q": "What is 1³ + 2³ + … + {n}³?",
+     "answer": "(n*(n+1)/2)^2",
+     "wrong": [
+      "n*(n+1)*(2*n+1)/6",
+      "n^3"
+     ],
+     "steps": [
+      "({n} × {n+1} ÷ 2)² = {answer}."
+     ],
+     "id": "sum.sq.2"
+    }
+   ]
+  },
+  "sum.oddeven": {
+   "concept": "sum.oddeven",
+   "title": "Sums of odd and even numbers",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       5,
+       99
+      ]
+     },
+     "q": "What is the sum of the first {n} odd numbers?",
+     "answer": "n*n",
+     "wrong": [
+      "n*(n+1)",
+      "n*(n-1)"
+     ],
+     "steps": [
+      "n² = {answer}."
+     ],
+     "id": "sum.oddeven.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       5,
+       99
+      ]
+     },
+     "q": "What is the sum of the first {n} even numbers?",
+     "answer": "n*(n+1)",
+     "wrong": [
+      "n*n",
+      "n*(n+1)/2"
+     ],
+     "steps": [
+      "n(n + 1) = {answer}."
+     ],
+     "id": "sum.oddeven.2"
+    }
+   ]
+  },
+  "ap.nth": {
+   "concept": "ap.nth",
+   "title": "n-th term of an AP",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       50
+      ],
+      "d": [
+       2,
+       15
+      ],
+      "n": [
+       10,
+       60
+      ]
+     },
+     "q": "What is the {n}th term of {a}, {a+d}, {a+2*d}, …?",
+     "answer": "a+(n-1)*d",
+     "wrong": [
+      "a+n*d",
+      "a*n*d",
+      "a+(n-2)*d"
+     ],
+     "steps": [
+      "{a} + ({n} − 1) × {d} = {answer}."
+     ],
+     "id": "ap.nth.1"
+    }
+   ]
+  },
+  "ap.sum": {
+   "concept": "ap.sum",
+   "title": "Sum of an AP",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       30
+      ],
+      "d": [
+       2,
+       10
+      ],
+      "n": [
+       6,
+       40,
+       2
+      ]
+     },
+     "q": "Find the sum of the first {n} terms of {a}, {a+d}, {a+2*d}, …",
+     "answer": "n/2*(2*a+(n-1)*d)",
+     "wrong": [
+      "n*(a+(n-1)*d)",
+      "n/2*(a+(n-1)*d)"
+     ],
+     "steps": [
+      "{n}/2 × (2 × {a} + {n-1} × {d}) = {answer}."
+     ],
+     "id": "ap.sum.1"
+    }
+   ]
+  },
+  "ap.count": {
+   "concept": "ap.count",
+   "title": "How many terms?",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       40
+      ],
+      "d": [
+       2,
+       12
+      ],
+      "n": [
+       8,
+       80
+      ]
+     },
+     "q": "How many terms are in the series {a}, {a+d}, {a+2*d}, …, {a+(n-1)*d}?",
+     "answer": "n",
+     "wrong": [
+      "n-1",
+      "n+1",
+      "(n-1)*d"
+     ],
+     "steps": [
+      "({a+(n-1)*d} − {a}) ÷ {d} + 1 = {answer}."
+     ],
+     "id": "ap.count.1"
+    }
+   ]
+  },
+  "mult.count": {
+   "concept": "mult.count",
+   "title": "Counting multiples",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "N": [
+       50,
+       1000
+      ],
+      "k": [
+       3,
+       19
+      ]
+     },
+     "q": "How many numbers from 1 to {N} are divisible by {k}?",
+     "answer": "floor(N/k)",
+     "wrong": [
+      "floor(N/k)+1",
+      "ceil(N/k)+1",
+      "floor(N/k)-1"
+     ],
+     "steps": [
+      "⌊{N} ÷ {k}⌋ = {answer}."
+     ],
+     "id": "mult.count.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "N": [
+       100,
+       1000
+      ],
+      "a": [
+       2,
+       9
+      ],
+      "b": [
+       3,
+       11
+      ]
+     },
+     "q": "How many numbers from 1 to {N} are divisible by {a} or {b}?",
+     "answer": "floor(N/a)+floor(N/b)-floor(N/lcm(a,b))",
+     "wrong": [
+      "floor(N/a)+floor(N/b)",
+      "floor(N/lcm(a,b))"
+     ],
+     "steps": [
+      "⌊{N}/{a}⌋ + ⌊{N}/{b}⌋ − ⌊{N}/{lcm(a,b)}⌋ = {answer}."
+     ],
+     "where": "a<b && b%a!=0",
+     "id": "mult.count.2"
+    }
+   ]
+  }
+ }
+}

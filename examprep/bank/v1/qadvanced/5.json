@@ -1,0 +1,213 @@
+{
+ "chapter": "qadvanced/5",
+ "title": "Circles & Polygons",
+ "concepts": {
+  "poly.sum": {
+   "concept": "poly.sum",
+   "title": "Sum of interior angles",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       5,
+       20
+      ]
+     },
+     "q": "What is the sum of the interior angles of a polygon with {n} sides?",
+     "answer": "(n-2)*180",
+     "wrong": [
+      "n*180",
+      "(n-1)*180",
+      "360"
+     ],
+     "steps": [
+      "({n} − 2) × 180 = {answer}°."
+     ],
+     "unit": "°",
+     "id": "poly.sum.1"
+    }
+   ]
+  },
+  "poly.each": {
+   "concept": "poly.each",
+   "title": "Each angle of a regular polygon",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "n": {
+       "list": [
+        5,
+        6,
+        8,
+        9,
+        10,
+        12,
+        15,
+        18,
+        20,
+        24,
+        30,
+        36
+       ]
+      }
+     },
+     "q": "What is each interior angle of a regular polygon with {n} sides?",
+     "answer": "180-360/n",
+     "wrong": [
+      "360/n",
+      "(n-2)*180",
+      "180-180/n"
+     ],
+     "steps": [
+      "Exterior = 360 ÷ {n} = {360/n}°.",
+      "Interior = 180 − {360/n} = {answer}°."
+     ],
+     "unit": "°",
+     "id": "poly.each.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "e": {
+       "list": [
+        10,
+        12,
+        15,
+        18,
+        20,
+        24,
+        30,
+        36,
+        40,
+        45,
+        60,
+        72
+       ]
+      }
+     },
+     "q": "Each exterior angle of a regular polygon is {e}°. How many sides does it have?",
+     "answer": "360/e",
+     "wrong": [
+      "180/e",
+      "360/e+2",
+      "360/e-2"
+     ],
+     "steps": [
+      "360 ÷ {e} = {answer}."
+     ],
+     "id": "poly.each.2"
+    }
+   ]
+  },
+  "poly.diag": {
+   "concept": "poly.diag",
+   "title": "Diagonals of a polygon",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       5,
+       25
+      ]
+     },
+     "q": "How many diagonals does a polygon with {n} sides have?",
+     "answer": "n*(n-3)/2",
+     "wrong": [
+      "n*(n-1)/2",
+      "n*(n-3)"
+     ],
+     "steps": [
+      "{n} × {n-3} ÷ 2 = {answer}."
+     ],
+     "id": "poly.diag.1"
+    }
+   ]
+  },
+  "circle.angle": {
+   "concept": "circle.angle",
+   "title": "Angle at the centre",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       15,
+       85,
+       5
+      ]
+     },
+     "q": "An arc subtends {a}° at a point on the circle. What angle does it subtend at the centre?",
+     "answer": "2*a",
+     "wrong": [
+      "a",
+      "a/2",
+      "180-a"
+     ],
+     "steps": [
+      "Centre angle = 2 × {a} = {answer}°."
+     ],
+     "unit": "°",
+     "id": "circle.angle.1"
+    }
+   ]
+  },
+  "circle.tangent": {
+   "concept": "circle.tangent",
+   "title": "Length of a tangent",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "k": [
+       1,
+       12
+      ]
+     },
+     "q": "A point is {k*5} cm from the centre of a circle of radius {k*3} cm. How long is the tangent from the point to the circle?",
+     "answer": "k*4",
+     "wrong": [
+      "k*2",
+      "k*8",
+      "k*5"
+     ],
+     "steps": [
+      "√({k*5}² − {k*3}²) = {answer} cm."
+     ],
+     "unit": " cm",
+     "id": "circle.tangent.1"
+    }
+   ]
+  },
+  "circle.chord": {
+   "concept": "circle.chord",
+   "title": "Length of a chord",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "k": [
+       1,
+       6
+      ]
+     },
+     "q": "A chord is {k*5} cm from the centre of a circle of radius {k*13} cm. How long is the chord?",
+     "answer": "k*24",
+     "wrong": [
+      "k*12",
+      "k*18",
+      "k*26"
+     ],
+     "steps": [
+      "Half-chord = √({k*13}² − {k*5}²) = {k*12}.",
+      "Chord = {answer} cm."
+     ],
+     "unit": " cm",
+     "id": "circle.chord.1"
+    }
+   ]
+  }
+ }
+}

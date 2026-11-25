@@ -1,0 +1,59 @@
+{
+ "chapter": "qnumber/7",
+ "title": "Number Series (Quant)",
+ "concepts": {
+  "qser.next": {
+   "concept": "qser.next",
+   "title": "Next term (all rules mixed)",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.rule",
+     "id": "qser.next.1"
+    }
+   ]
+  },
+  "qser.missing": {
+   "concept": "qser.missing",
+   "title": "Missing term",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.missing",
+     "opt": {
+      "rules": [
+       "ap_up",
+       "diff2",
+       "diff3",
+       "diff_gp",
+       "gp_up",
+       "mul_add",
+       "mul_sub",
+       "mul_inc",
+       "add_sq",
+       "add_cube",
+       "diff_primes",
+       "squares",
+       "cubes",
+       "n2n",
+       "alt_ap",
+       "fib2"
+      ]
+     },
+     "id": "qser.missing.1"
+    }
+   ]
+  },
+  "qser.wrong": {
+   "concept": "qser.wrong",
+   "title": "Wrong term",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "series.wrong",
+     "id": "qser.wrong.1"
+    }
+   ]
+  }
+ }
+}

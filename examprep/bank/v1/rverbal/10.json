@@ -1,0 +1,87 @@
+{
+ "chapter": "rverbal/10",
+ "title": "Blood Relations",
+ "concepts": {
+  "blood.close": {
+   "concept": "blood.close",
+   "title": "Parents, children, siblings and spouses",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "blood.type",
+     "opt": {
+      "want": "close"
+     },
+     "id": "blood.close.1"
+    }
+   ]
+  },
+  "blood.grand": {
+   "concept": "blood.grand",
+   "title": "Grandparents and grandchildren",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "blood.type",
+     "opt": {
+      "want": "grand"
+     },
+     "id": "blood.grand.1"
+    }
+   ]
+  },
+  "blood.uncle": {
+   "concept": "blood.uncle",
+   "title": "Uncles, aunts, nephews and nieces",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "blood.type",
+     "opt": {
+      "want": "uncle"
+     },
+     "id": "blood.uncle.1"
+    }
+   ]
+  },
+  "blood.cousin": {
+   "concept": "blood.cousin",
+   "title": "Cousins",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "blood.type",
+     "opt": {
+      "want": "cousin"
+     },
+     "id": "blood.cousin.1"
+    }
+   ]
+  },
+  "blood.inlaw": {
+   "concept": "blood.inlaw",
+   "title": "In-laws",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "blood.type",
+     "opt": {
+      "want": "inlaw"
+     },
+     "id": "blood.inlaw.1"
+    }
+   ]
+  },
+  "blood.coded": {
+   "concept": "blood.coded",
+   "title": "Coded relations",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "blood.coded",
+     "id": "blood.coded.1"
+    }
+   ]
+  }
+ }
+}

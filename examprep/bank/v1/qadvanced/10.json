@@ -1,0 +1,152 @@
+{
+ "chapter": "qadvanced/10",
+ "title": "Coordinate Geometry",
+ "concepts": {
+  "coord.distance": {
+   "concept": "coord.distance",
+   "title": "Distance between two points",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "x1": [
+       -9,
+       9
+      ],
+      "y1": [
+       -9,
+       9
+      ],
+      "k": [
+       1,
+       5
+      ]
+     },
+     "q": "What is the distance between ({x1}, {y1}) and ({x1+3*k}, {y1+4*k})?",
+     "answer": "5*k",
+     "wrong": [
+      "7*k",
+      "25*k",
+      "4*k"
+     ],
+     "steps": [
+      "√(({3*k})² + ({4*k})²) = {answer}."
+     ],
+     "id": "coord.distance.1"
+    }
+   ]
+  },
+  "coord.mid": {
+   "concept": "coord.mid",
+   "title": "Midpoint",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       -10,
+       20
+      ],
+      "b": [
+       -10,
+       20
+      ],
+      "c": [
+       -10,
+       20
+      ],
+      "d": [
+       -10,
+       20
+      ]
+     },
+     "q": "What is the x-coordinate of the midpoint of ({a}, {b}) and ({c}, {d})?",
+     "answer": "(a+c)/2",
+     "wrong": [
+      "(b+d)/2",
+      "a+c",
+      "(c-a)/2"
+     ],
+     "steps": [
+      "({a} + {c}) ÷ 2 = {answer}."
+     ],
+     "where": "(a+c)%2==0 && a!=c",
+     "id": "coord.mid.1"
+    }
+   ]
+  },
+  "coord.slope": {
+   "concept": "coord.slope",
+   "title": "Slope of a line",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       -5,
+       10
+      ],
+      "b": [
+       -5,
+       10
+      ],
+      "c": [
+       -5,
+       15
+      ],
+      "m": [
+       1,
+       5
+      ]
+     },
+     "q": "What is the slope of the line through ({a}, {b}) and ({c}, {d})?",
+     "answer": "(d-b)/(c-a)",
+     "wrong": [
+      "(c-a)/(d-b)",
+      "m+1",
+      "d-b"
+     ],
+     "steps": [
+      "({d} − {b}) ÷ ({c} − {a}) = {answer}."
+     ],
+     "calc": {
+      "d": "b+m*(c-a)"
+     },
+     "where": "c!=a",
+     "id": "coord.slope.1"
+    }
+   ]
+  },
+  "coord.area": {
+   "concept": "coord.area",
+   "title": "Area of a triangle from its corners",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       2,
+       30
+      ],
+      "b": [
+       2,
+       30
+      ]
+     },
+     "q": "What is the area of the triangle with corners (0, 0), ({a}, 0) and (0, {b})?",
+     "answer": "a*b/2",
+     "wrong": [
+      "a*b",
+      "a+b",
+      "a*b/4"
+     ],
+     "steps": [
+      "A right triangle with legs {a} and {b}: ½ × {a} × {b} = {answer}."
+     ],
+     "where": "int(a*b/2)",
+     "id": "coord.area.1"
+    }
+   ]
+  }
+ }
+}

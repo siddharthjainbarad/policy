@@ -1,0 +1,488 @@
+{
+ "chapter": "qarith/13",
+ "title": "Time, Speed & Distance",
+ "concepts": {
+  "tsd.basic": {
+   "concept": "tsd.basic",
+   "title": "Speed, distance and time",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "v": [
+       20,
+       120,
+       5
+      ],
+      "t": [
+       2,
+       9
+      ]
+     },
+     "q": "A car travels {d} km in {t} hours. What is its speed?",
+     "answer": "d/t",
+     "wrong": [
+      "d*t",
+      "d/t+t",
+      "d/(t+1)"
+     ],
+     "steps": [
+      "{d} ÷ {t} = {answer} km/h."
+     ],
+     "calc": {
+      "d": "v*t"
+     },
+     "unit": " km/h",
+     "id": "tsd.basic.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "v": [
+       8,
+       40
+      ],
+      "t": [
+       2,
+       9
+      ]
+     },
+     "q": "How far does a cyclist go in {t} hours at {v} km/h?",
+     "answer": "v*t",
+     "wrong": [
+      "v/t",
+      "v+t"
+     ],
+     "steps": [
+      "{v} × {t} = {answer} km."
+     ],
+     "unit": " km",
+     "id": "tsd.basic.2"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "v": [
+       20,
+       100,
+       5
+      ],
+      "t": [
+       2,
+       9
+      ]
+     },
+     "q": "How long does a {d} km journey take at {v} km/h?",
+     "answer": "d/v",
+     "wrong": [
+      "d*v",
+      "v/d*10"
+     ],
+     "steps": [
+      "{d} ÷ {v} = {answer} hours."
+     ],
+     "calc": {
+      "d": "v*t"
+     },
+     "unit": " hours",
+     "id": "tsd.basic.3"
+    }
+   ]
+  },
+  "tsd.convert": {
+   "concept": "tsd.convert",
+   "title": "km/h ↔ m/s",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "v": {
+       "list": [
+        18,
+        36,
+        54,
+        72,
+        90,
+        108,
+        126,
+        144
+       ]
+      }
+     },
+     "q": "What is {v} km/h in metres per second?",
+     "answer": "v*5/18",
+     "wrong": [
+      "v*18/5",
+      "v/3.6+1",
+      "v/10"
+     ],
+     "steps": [
+      "{v} × 5/18 = {answer} m/s."
+     ],
+     "unit": " m/s",
+     "id": "tsd.convert.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "u": [
+       5,
+       50,
+       5
+      ]
+     },
+     "q": "What is {u} m/s in km/h?",
+     "answer": "u*18/5",
+     "wrong": [
+      "u*5/18",
+      "u*3"
+     ],
+     "steps": [
+      "{u} × 18/5 = {answer} km/h."
+     ],
+     "fmt": "1dp",
+     "unit": " km/h",
+     "id": "tsd.convert.2"
+    }
+   ]
+  },
+  "tsd.average": {
+   "concept": "tsd.average",
+   "title": "Average speed for equal distances",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "x": [
+       10,
+       90,
+       5
+      ],
+      "y": [
+       10,
+       90,
+       5
+      ]
+     },
+     "q": "A person goes to a town at {x} km/h and returns by the same road at {y} km/h. What is the average speed for the whole trip?",
+     "answer": "2*x*y/(x+y)",
+     "wrong": [
+      "(x+y)/2",
+      "x*y/(x+y)",
+      "(x+y)/2+1"
+     ],
+     "steps": [
+      "Average = 2 × {x} × {y} ÷ ({x} + {y}) = {answer} km/h."
+     ],
+     "where": "x!=y && int(2*x*y/(x+y)*10)",
+     "fmt": "1dp",
+     "unit": " km/h",
+     "id": "tsd.average.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "x": [
+       20,
+       90,
+       10
+      ],
+      "y": [
+       20,
+       90,
+       10
+      ],
+      "a": [
+       1,
+       4
+      ],
+      "b": [
+       1,
+       4
+      ]
+     },
+     "q": "A car covers {d1} km at {x} km/h and then {d2} km at {y} km/h. What is the average speed for the whole journey?",
+     "answer": "(d1+d2)/(d1/x+d2/y)",
+     "wrong": [
+      "(x+y)/2"
+     ],
+     "steps": [
+      "Time = {d1}/{x} + {d2}/{y} = {d1/x+d2/y} h.",
+      "Average = {d1+d2} ÷ {d1/x+d2/y} = {answer} km/h."
+     ],
+     "calc": {
+      "d1": "x*a",
+      "d2": "y*b"
+     },
+     "where": "x!=y && int((d1+d2)/(d1/x+d2/y)*10)",
+     "fmt": "1dp",
+     "unit": " km/h",
+     "id": "tsd.average.2"
+    }
+   ]
+  },
+  "tsd.late": {
+   "concept": "tsd.late",
+   "title": "Late and early at two speeds",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       2,
+       8
+      ],
+      "b": [
+       3,
+       12
+      ],
+      "m": [
+       5,
+       20,
+       5
+      ],
+      "n": [
+       5,
+       20,
+       5
+      ]
+     },
+     "q": "Walking at {a} km/h, a student reaches school {m} minutes late; at {b} km/h, {n} minutes early. How far is the school?",
+     "answer": "a*b*(m+n)/60/(b-a)",
+     "wrong": [
+      "a*b/(b-a)",
+      "(m+n)/(b-a)"
+     ],
+     "steps": [
+      "Time difference = {m+n} min = {(m+n)/60} h.",
+      "Distance = {a} × {b} × {(m+n)/60} ÷ ({b} − {a}) = {answer} km."
+     ],
+     "where": "b>a && int(a*b*(m+n)/60/(b-a)*10)",
+     "fmt": "1dp",
+     "unit": " km",
+     "id": "tsd.late.1"
+    }
+   ]
+  },
+  "tsd.slower": {
+   "concept": "tsd.slower",
+   "title": "Slower speed, late by some minutes",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "p": [
+       2,
+       6
+      ],
+      "q": [
+       3,
+       7
+      ],
+      "x": [
+       5,
+       40,
+       5
+      ]
+     },
+     "q": "Walking at {p}/{q} of her usual speed, a woman is {x} minutes late. What is her usual time?",
+     "answer": "x*p/(q-p)",
+     "wrong": [
+      "x*q/(q-p)",
+      "x*p/q"
+     ],
+     "steps": [
+      "New time = {q}/{p} × usual, so the extra is ({q} − {p})/{p} × usual = {x} min.",
+      "Usual time = {x} × {p} ÷ {q-p} = {answer} minutes."
+     ],
+     "where": "p<q && gcd(p,q)==1 && int(x*p/(q-p))",
+     "unit": " minutes",
+     "id": "tsd.slower.1"
+    }
+   ]
+  },
+  "tsd.meet": {
+   "concept": "tsd.meet",
+   "title": "Moving towards each other",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       5,
+       40
+      ],
+      "b": [
+       5,
+       40
+      ],
+      "t": [
+       1,
+       6
+      ]
+     },
+     "q": "Two cyclists start {d} km apart and ride towards each other at {a} km/h and {b} km/h. After how long do they meet?",
+     "answer": "d/(a+b)",
+     "wrong": [
+      "d/(a-b)",
+      "d/a",
+      "d/b"
+     ],
+     "steps": [
+      "Closing speed = {a+b} km/h.",
+      "{d} ÷ {a+b} = {answer} hours."
+     ],
+     "calc": {
+      "d": "(a+b)*t"
+     },
+     "unit": " hours",
+     "id": "tsd.meet.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       20,
+       90,
+       10
+      ],
+      "b": [
+       20,
+       90,
+       10
+      ],
+      "t": [
+       1,
+       5
+      ]
+     },
+     "q": "Two cars start from towns {d} km apart and drive towards each other at {a} and {b} km/h. How far from the first town do they meet?",
+     "answer": "d*a/(a+b)",
+     "wrong": [
+      "d*b/(a+b)",
+      "d/2"
+     ],
+     "steps": [
+      "They meet after {d} ÷ {a+b} = {d/(a+b)} h.",
+      "The first car has gone {a} × {d/(a+b)} = {answer} km."
+     ],
+     "calc": {
+      "d": "(a+b)*t"
+     },
+     "where": "a!=b",
+     "unit": " km",
+     "id": "tsd.meet.2"
+    }
+   ]
+  },
+  "tsd.chase": {
+   "concept": "tsd.chase",
+   "title": "Chasing: same direction",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       20,
+       60,
+       5
+      ],
+      "b": [
+       30,
+       100,
+       5
+      ],
+      "h": [
+       1,
+       4
+      ]
+     },
+     "q": "A thief leaves at {a} km/h. A police car starts after him {h} hours later at {b} km/h. How long does the police car take to catch him?",
+     "answer": "a*h/(b-a)",
+     "wrong": [
+      "a*h/(b+a)",
+      "b*h/(b-a)"
+     ],
+     "steps": [
+      "Head start = {a} × {h} = {a*h} km.",
+      "Gap closes at {b-a} km/h: {answer} hours."
+     ],
+     "where": "b>a && int(a*h/(b-a)*10)",
+     "fmt": "1dp",
+     "unit": " hours",
+     "id": "tsd.chase.1"
+    }
+   ]
+  },
+  "tsd.ratio": {
+   "concept": "tsd.ratio",
+   "title": "Speed and time in ratio",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       2,
+       9
+      ],
+      "b": [
+       2,
+       9
+      ],
+      "t": [
+       2,
+       20
+      ]
+     },
+     "q": "The speeds of two trains are in the ratio {a} : {b}. If the first takes {t} hours for a journey, how long does the second take for the same distance?",
+     "answer": "t*a/b",
+     "wrong": [
+      "t*b/a",
+      "t"
+     ],
+     "steps": [
+      "Times are in the ratio {b} : {a}.",
+      "{t} × {a} ÷ {b} = {answer} hours."
+     ],
+     "where": "a!=b && gcd(a,b)==1 && int(t*a/b*10)",
+     "fmt": "1dp",
+     "unit": " hours",
+     "id": "tsd.ratio.1"
+    }
+   ]
+  },
+  "tsd.stoppage": {
+   "concept": "tsd.stoppage",
+   "title": "Speed with and without stops",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       30,
+       90,
+       5
+      ],
+      "b": [
+       20,
+       80,
+       5
+      ]
+     },
+     "q": "Without stops a bus averages {a} km/h; with stops, {b} km/h. For how many minutes does it stop each hour?",
+     "answer": "(a-b)/a*60",
+     "wrong": [
+      "(a-b)/b*60",
+      "a-b"
+     ],
+     "steps": [
+      "({a} − {b}) ÷ {a} × 60 = {answer} minutes."
+     ],
+     "where": "b<a && int((a-b)/a*60)",
+     "unit": " minutes",
+     "id": "tsd.stoppage.1"
+    }
+   ]
+  }
+ }
+}

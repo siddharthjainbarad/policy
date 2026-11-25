@@ -1,0 +1,2836 @@
+{
+ "chapter": "egrammar/11",
+ "title": "Future & Sequence of Tenses",
+ "concepts": {
+  "eg.fut.willgoing": {
+   "concept": "eg.fut.willgoing",
+   "title": "Will, shall and be going to",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Look at those dark clouds! It ____ rain any minute.",
+     "o": [
+      "is going to",
+      "will be",
+      "shall to",
+      "rains"
+     ],
+     "a": 0,
+     "steps": [
+      "The prediction is based on present evidence (the clouds) → be going to."
+     ],
+     "id": "eg.fut.willgoing.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The phone is ringing. – Don’t get up, I ____ answer it.",
+     "o": [
+      "will",
+      "am going to",
+      "answered",
+      "have answered"
+     ],
+     "a": 0,
+     "steps": [
+      "A decision made at the moment of speaking takes will."
+     ],
+     "id": "eg.fut.willgoing.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I have already decided: I ____ sell my old car next month.",
+     "o": [
+      "am going to",
+      "will be",
+      "would",
+      "sold"
+     ],
+     "a": 0,
+     "steps": [
+      "A plan decided before speaking (“already decided”) → be going to."
+     ],
+     "id": "eg.fut.willgoing.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I promise I ____ pay you back on Friday.",
+     "o": [
+      "will",
+      "am paying",
+      "paid",
+      "have paid"
+     ],
+     "a": 0,
+     "steps": [
+      "Promises are made with will."
+     ],
+     "id": "eg.fut.willgoing.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: It’s very warm in here. ____ I open the window?",
+     "o": [
+      "Shall",
+      "Will",
+      "Am going to",
+      "Do"
+     ],
+     "a": 0,
+     "steps": [
+      "An offer with I in a question → Shall I …?"
+     ],
+     "id": "eg.fut.willgoing.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Making a suggestion: ____ we go for a walk after lunch?",
+     "o": [
+      "Shall",
+      "Will",
+      "Are",
+      "Going"
+     ],
+     "a": 0,
+     "steps": [
+      "A suggestion with we → Shall we …?"
+     ],
+     "id": "eg.fut.willgoing.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Be careful! You ____ fall off that ladder.",
+     "o": [
+      "are going to",
+      "will be",
+      "are fall",
+      "falls"
+     ],
+     "a": 0,
+     "steps": [
+      "The danger is visible now – a prediction from present evidence → be going to."
+     ],
+     "id": "eg.fut.willgoing.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She is going to / (B) has a baby / (C) in March. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After “be going to” use the base form: “is going to have”."
+     ],
+     "keep": true,
+     "id": "eg.fut.willgoing.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I think / (B) it will to rain / (C) this evening. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "will is followed by the base form without to: “it will rain”."
+     ],
+     "keep": true,
+     "id": "eg.fut.willgoing.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Why have you bought paint? – / (B) I will paint / (C) my bedroom this weekend. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The intention existed before speaking (that is why the paint was bought) → “I am going to paint”."
+     ],
+     "keep": true,
+     "id": "eg.fut.willgoing.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The weather forecast says (it is snowing) tomorrow.",
+     "o": [
+      "it will snow",
+      "it snowed",
+      "it snows",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A forecast is a prediction → will; the present continuous is for personal arrangements, not the weather."
+     ],
+     "keep": true,
+     "id": "eg.fut.willgoing.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Don’t worry about the exam. I’m sure you ____ pass.",
+     "o": [
+      "will",
+      "are passing",
+      "passed",
+      "shall be"
+     ],
+     "a": 0,
+     "steps": [
+      "A prediction based on opinion (“I’m sure”) → will."
+     ],
+     "id": "eg.fut.willgoing.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: “I’ve forgotten my pen.” – “Don’t worry, I ____ lend you mine.”",
+     "o": [
+      "will",
+      "am going to",
+      "lent",
+      "have lent"
+     ],
+     "a": 0,
+     "steps": [
+      "A spontaneous offer → will."
+     ],
+     "id": "eg.fut.willgoing.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Identify the use of “will”: “I will carry that box for you.”",
+     "o": [
+      "an offer",
+      "a prediction from evidence",
+      "a fixed timetable",
+      "a past habit"
+     ],
+     "a": 0,
+     "steps": [
+      "Offering to do something for someone uses will."
+     ],
+     "id": "eg.fut.willgoing.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "“Hurry up – we’re going to miss the bus!” Here “going to” expresses:",
+     "o": [
+      "a prediction from present evidence",
+      "a promise",
+      "a request",
+      "a decision made while speaking"
+     ],
+     "a": 0,
+     "steps": [
+      "The speaker can see the situation now (they are late) → be going to."
+     ],
+     "id": "eg.fut.willgoing.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Tom has bought a ticket; he ____ fly to Lisbon on Monday.",
+     "o": [
+      "is going to",
+      "will be going",
+      "is go to",
+      "flew"
+     ],
+     "a": 0,
+     "steps": [
+      "Buying the ticket shows a plan made earlier → be going to."
+     ],
+     "id": "eg.fut.willgoing.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Will you ____ the door, please?",
+     "o": [
+      "close",
+      "closing",
+      "to close",
+      "closed"
+     ],
+     "a": 0,
+     "steps": [
+      "A request with “Will you …?” is followed by the base form."
+     ],
+     "id": "eg.fut.willgoing.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I’m sorry. I / (B) won’t to do it / (C) again. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "won’t (will not) takes the base form: “won’t do it again” – a promise."
+     ],
+     "keep": true,
+     "id": "eg.fut.willgoing.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence (a decision made while speaking):",
+     "o": [
+      "It’s cold – I’ll shut the window.",
+      "It’s cold – I shall shutting the window.",
+      "It’s cold – I will to shut the window.",
+      "It’s cold – I going to shut the window."
+     ],
+     "a": 0,
+     "steps": [
+      "A sudden decision → will + base form; the others have broken verb forms."
+     ],
+     "id": "eg.fut.willgoing.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She ____ be thirty next year.",
+     "o": [
+      "will",
+      "is going",
+      "shall to",
+      "was"
+     ],
+     "a": 0,
+     "steps": [
+      "A plain future fact → will + base form."
+     ],
+     "id": "eg.fut.willgoing.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) If you need any help, / (B) I shall to / (C) come at once. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "shall, like will, takes the base form without to: “I shall come”."
+     ],
+     "keep": true,
+     "id": "eg.fut.willgoing.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The sky is clear and the sun is shining – it ____ be a lovely day.",
+     "o": [
+      "is going to",
+      "is being",
+      "was being",
+      "shall to"
+     ],
+     "a": 0,
+     "steps": [
+      "The present signs (clear sky) make this a prediction from evidence → is going to."
+     ],
+     "id": "eg.fut.willgoing.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: (Shall you) help me with this report, please?",
+     "o": [
+      "Will you",
+      "Are you going",
+      "Do you going",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A request to the listener uses Will you …?; Shall is used with I/we for offers and suggestions."
+     ],
+     "keep": true,
+     "id": "eg.fut.willgoing.23"
+    }
+   ]
+  },
+  "eg.fut.present": {
+   "concept": "eg.fut.present",
+   "title": "Present tenses with a future meaning",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The train to Vienna ____ at 6.15 tomorrow morning, according to the timetable.",
+     "o": [
+      "leaves",
+      "is leave",
+      "will leaving",
+      "leave"
+     ],
+     "a": 0,
+     "steps": [
+      "A timetabled event → simple present; train is singular → leaves."
+     ],
+     "id": "eg.fut.present.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ Ken for lunch tomorrow – we booked a table last week.",
+     "o": [
+      "am meeting",
+      "will meeting",
+      "met",
+      "have met"
+     ],
+     "a": 0,
+     "steps": [
+      "A fixed personal arrangement → present continuous."
+     ],
+     "id": "eg.fut.present.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The film ____ at 8 p.m. tonight.",
+     "o": [
+      "starts",
+      "is start",
+      "will starting",
+      "start"
+     ],
+     "a": 0,
+     "steps": [
+      "Cinema programmes are timetables → simple present (singular: starts)."
+     ],
+     "id": "eg.fut.present.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: What ____ you ____ this evening? – I’m going to the theatre.",
+     "o": [
+      "are … doing",
+      "do … do",
+      "will … doing",
+      "did … do"
+     ],
+     "a": 0,
+     "steps": [
+      "Asking about someone’s arrangements → present continuous: What are you doing this evening?"
+     ],
+     "id": "eg.fut.present.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The new term / (B) will begins / (C) on 5 September. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "will takes the base form; better still, a calendar event takes the simple present: “begins”."
+     ],
+     "keep": true,
+     "id": "eg.fut.present.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The shop / (B) is closing at / (C) 6 p.m. every day. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Every day” shows a routine, not a single arrangement → simple present “closes”."
+     ],
+     "keep": true,
+     "id": "eg.fut.present.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) When I / (B) will reach Paris, / (C) I will call you. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "In a time clause the future is shown by the present: “When I reach Paris”."
+     ],
+     "keep": true,
+     "id": "eg.fut.present.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We / (B) are flying / (C) to Cairo on Friday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "An arranged trip with a future time → present continuous is correct."
+     ],
+     "keep": true,
+     "id": "eg.fut.present.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Sara can’t come to the party; she ____ her grandmother in Madrid this weekend.",
+     "o": [
+      "is visiting",
+      "visits",
+      "visited",
+      "has visited"
+     ],
+     "a": 0,
+     "steps": [
+      "A personal arrangement for this weekend → present continuous."
+     ],
+     "id": "eg.fut.present.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "“The museum opens at ten tomorrow.” The simple present here shows:",
+     "o": [
+      "a timetabled future event",
+      "a past habit",
+      "an action happening now",
+      "a promise"
+     ],
+     "a": 0,
+     "steps": [
+      "Opening hours are a fixed schedule."
+     ],
+     "id": "eg.fut.present.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "“I’m seeing the dentist on Thursday.” The present continuous here shows:",
+     "o": [
+      "a fixed personal arrangement",
+      "a general truth",
+      "a habit",
+      "a completed action"
+     ],
+     "a": 0,
+     "steps": [
+      "An appointment already made → present continuous for the future."
+     ],
+     "id": "eg.fut.present.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Hurry up! The bus ____ in five minutes.",
+     "o": [
+      "leaves",
+      "will leaving",
+      "is leave",
+      "left"
+     ],
+     "a": 0,
+     "steps": [
+      "Bus departures follow a timetable → simple present."
+     ],
+     "id": "eg.fut.present.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Leo / (B) is play / (C) football with his cousins tomorrow. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The present continuous is am/is/are + -ing: “is playing”."
+     ],
+     "keep": true,
+     "id": "eg.fut.present.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Next year the summer holidays ____ on 20 July.",
+     "o": [
+      "begin",
+      "begins",
+      "will beginning",
+      "began"
+     ],
+     "a": 0,
+     "steps": [
+      "A calendar event → simple present; the subject holidays is plural → begin."
+     ],
+     "id": "eg.fut.present.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Don’t phone at eight – we ____ dinner with the Parks then; it’s all arranged.",
+     "o": [
+      "are having",
+      "have had",
+      "had",
+      "were having"
+     ],
+     "a": 0,
+     "steps": [
+      "“It’s all arranged” → present continuous for a future arrangement."
+     ],
+     "id": "eg.fut.present.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: I (will see) Omar tonight – we arranged it yesterday.",
+     "o": [
+      "am seeing",
+      "saw",
+      "have seen",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "An arrangement already made → present continuous is the natural form."
+     ],
+     "keep": true,
+     "id": "eg.fut.present.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: My cousin ____ married next Saturday; the invitations went out last month.",
+     "o": [
+      "is getting",
+      "got",
+      "has got",
+      "was getting"
+     ],
+     "a": 0,
+     "steps": [
+      "A wedding already arranged → present continuous."
+     ],
+     "id": "eg.fut.present.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence correctly uses the present for a scheduled event?",
+     "o": [
+      "The concert begins at 7.30 tonight.",
+      "The concert begin at 7.30 tonight.",
+      "The concert beginning at 7.30 tonight.",
+      "The concert is begin at 7.30 tonight."
+     ],
+     "a": 0,
+     "steps": [
+      "Schedule → simple present; singular subject → begins."
+     ],
+     "id": "eg.fut.present.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) As soon as the guests / (B) will arrive, / (C) we will serve dinner. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After “as soon as” use the present for the future: “arrive”."
+     ],
+     "keep": true,
+     "id": "eg.fut.present.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ana’s train / (B) arrives at / (C) platform 4 at 10.25 tomorrow. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "A timetabled arrival → simple present is correct."
+     ],
+     "keep": true,
+     "id": "eg.fut.present.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ to the gym tonight; I’ve already paid for a class at seven.",
+     "o": [
+      "am going",
+      "go to",
+      "went",
+      "have gone"
+     ],
+     "a": 0,
+     "steps": [
+      "A personal arrangement (class booked) → present continuous."
+     ],
+     "id": "eg.fut.present.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Unless the flight ____ late, we will land at noon.",
+     "o": [
+      "is",
+      "will be",
+      "was",
+      "would be"
+     ],
+     "a": 0,
+     "steps": [
+      "In a condition clause (unless) the future is shown by the present."
+     ],
+     "id": "eg.fut.present.22"
+    }
+   ]
+  },
+  "eg.fut.cont": {
+   "concept": "eg.fut.cont",
+   "title": "Future continuous",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: This time tomorrow, I ____ over the Atlantic.",
+     "o": [
+      "will be flying",
+      "fly",
+      "have flown",
+      "had flown"
+     ],
+     "a": 0,
+     "steps": [
+      "“This time tomorrow” = in progress at a future moment → future continuous."
+     ],
+     "id": "eg.fut.cont.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Don’t call me at nine; I ____ my children to bed then.",
+     "o": [
+      "will be putting",
+      "had put",
+      "have put",
+      "was putting"
+     ],
+     "a": 0,
+     "steps": [
+      "At nine the action will be in progress → will be + -ing."
+     ],
+     "id": "eg.fut.cont.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) At 10 a.m. tomorrow / (B) the students will be write / (C) their final paper. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The future continuous is will be + -ing: “will be writing”."
+     ],
+     "keep": true,
+     "id": "eg.fut.cont.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) When you arrive, / (B) we will be waiting / (C) at the gate. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Waiting will be in progress when you arrive → correct future continuous."
+     ],
+     "keep": true,
+     "id": "eg.fut.cont.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: At this time next week, we (will lie) on a beach in Greece.",
+     "o": [
+      "will be lying",
+      "are lie",
+      "lay",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“At this time next week” → an action in progress → future continuous."
+     ],
+     "keep": true,
+     "id": "eg.fut.cont.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ you be using the printer this afternoon? I need to print a report.",
+     "o": [
+      "Will",
+      "Are",
+      "Do",
+      "Have"
+     ],
+     "a": 0,
+     "steps": [
+      "A polite question about someone’s plans → Will you be + -ing?"
+     ],
+     "id": "eg.fut.cont.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Next month / (B) I will be knowing / (C) the results of the test. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Know” is a stative verb and is not used in the continuous → “I will know”."
+     ],
+     "keep": true,
+     "id": "eg.fut.cont.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: At eleven on Sunday, Maya ____ the marathon; it starts at nine and takes her about four hours.",
+     "o": [
+      "will be running",
+      "runs to",
+      "ran",
+      "has run"
+     ],
+     "a": 0,
+     "steps": [
+      "At eleven the race will be in progress → future continuous."
+     ],
+     "id": "eg.fut.cont.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "“They will be travelling all night.” The tense is:",
+     "o": [
+      "future continuous",
+      "future perfect",
+      "future perfect continuous",
+      "present continuous"
+     ],
+     "a": 0,
+     "steps": [
+      "will be + V-ing = future continuous."
+     ],
+     "id": "eg.fut.cont.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Don’t worry about posting the letter – I ____ past the post office anyway on my way to work.",
+     "o": [
+      "will be going",
+      "have gone",
+      "had gone",
+      "was going"
+     ],
+     "a": 0,
+     "steps": [
+      "Something that will happen in the normal course of events → future continuous."
+     ],
+     "id": "eg.fut.cont.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Please don’t phone / (B) between two and four / (C) because I will sleep then. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "An action in progress during a future period → “I will be sleeping”."
+     ],
+     "keep": true,
+     "id": "eg.fut.cont.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: In two hours’ time, the team ____ the final match.",
+     "o": [
+      "will be playing",
+      "was playing",
+      "played",
+      "has played"
+     ],
+     "a": 0,
+     "steps": [
+      "“In two hours’ time” = a future moment when the game is in progress."
+     ],
+     "id": "eg.fut.cont.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) This time next year, / (B) Lina will be study / (C) medicine in Vienna. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "will be + -ing: “will be studying”."
+     ],
+     "keep": true,
+     "id": "eg.fut.cont.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence (action in progress at a future moment):",
+     "o": [
+      "At midnight we will be driving home.",
+      "At midnight we will driving home.",
+      "At midnight we will be drive home.",
+      "At midnight we are be driving home."
+     ],
+     "a": 0,
+     "steps": [
+      "The future continuous needs all three parts: will + be + -ing."
+     ],
+     "id": "eg.fut.cont.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ for you at the station when your train comes in – look for a red umbrella.",
+     "o": [
+      "will be waiting",
+      "have waited",
+      "waited",
+      "had waited"
+     ],
+     "a": 0,
+     "steps": [
+      "Waiting will already be in progress when the train comes → future continuous."
+     ],
+     "id": "eg.fut.cont.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change to the future continuous: “They work in the garden.”",
+     "o": [
+      "They will be working in the garden.",
+      "They will have worked in the garden.",
+      "They will work in the garden.",
+      "They are working in the garden."
+     ],
+     "a": 0,
+     "steps": [
+      "Future continuous = will be + V-ing."
+     ],
+     "id": "eg.fut.cont.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Tomorrow at this time, Priya ____ her driving test.",
+     "o": [
+      "will be taking",
+      "has taken",
+      "had taken",
+      "takes to"
+     ],
+     "a": 0,
+     "steps": [
+      "“Tomorrow at this time” → in progress then → will be taking."
+     ],
+     "id": "eg.fut.cont.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Will you ____ to the market later? Could you buy some milk?",
+     "o": [
+      "be going",
+      "going",
+      "be go",
+      "have go"
+     ],
+     "a": 0,
+     "steps": [
+      "A polite enquiry about plans → Will you be + -ing?"
+     ],
+     "id": "eg.fut.cont.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) From next Monday / (B) Ken will working / (C) the night shift. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The helper be is missing: “Ken will be working”."
+     ],
+     "keep": true,
+     "id": "eg.fut.cont.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "“Will you be staying for dinner?” This form is used to:",
+     "o": [
+      "ask politely about someone’s plans",
+      "give an order",
+      "describe a past habit",
+      "express a completed action"
+     ],
+     "a": 0,
+     "steps": [
+      "The future continuous makes a question about plans sound polite and neutral."
+     ],
+     "id": "eg.fut.cont.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Don’t visit at noon; the workers (will paint) the hall then.",
+     "o": [
+      "will be painting",
+      "will painted",
+      "painted",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“At noon … then” = an action in progress at a future time → future continuous."
+     ],
+     "keep": true,
+     "id": "eg.fut.cont.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: At this time next month, Omar ____ in his new office in Dubai.",
+     "o": [
+      "will be working",
+      "was working",
+      "worked",
+      "has worked"
+     ],
+     "a": 0,
+     "steps": [
+      "“At this time next month” → future continuous."
+     ],
+     "id": "eg.fut.cont.22"
+    }
+   ]
+  },
+  "eg.fut.perf": {
+   "concept": "eg.fut.perf",
+   "title": "Future perfect and future perfect continuous",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: By next June, Omar ____ his degree.",
+     "o": [
+      "will have completed",
+      "completes",
+      "has completed",
+      "had completed"
+     ],
+     "a": 0,
+     "steps": [
+      "“By + a future time” → future perfect."
+     ],
+     "id": "eg.fut.perf.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: By the time you arrive, we ____ dinner.",
+     "o": [
+      "will have finished",
+      "had finished",
+      "have finished",
+      "finish"
+     ],
+     "a": 0,
+     "steps": [
+      "Completed before a future moment (your arrival) → will have + V3."
+     ],
+     "id": "eg.fut.perf.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) By the time / (B) he will reach the airport, / (C) the plane will have taken off. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“By the time” introduces a time clause, which takes the present: “he reaches”."
+     ],
+     "keep": true,
+     "id": "eg.fut.perf.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) By 2028 / (B) she will have work / (C) here for ten years. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After will have use the past participle: “will have worked” (or “will have been working”)."
+     ],
+     "keep": true,
+     "id": "eg.fut.perf.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: By March, Ken ____ at this bank for twenty years.",
+     "o": [
+      "will have been working",
+      "is working",
+      "works",
+      "was working"
+     ],
+     "a": 0,
+     "steps": [
+      "“By March … for twenty years” = duration up to a future point → future perfect continuous."
+     ],
+     "id": "eg.fut.perf.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: By Friday I (will finish) all the reports.",
+     "o": [
+      "will have finished",
+      "have finished",
+      "finished",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“By Friday” → completed before then → future perfect."
+     ],
+     "keep": true,
+     "id": "eg.fut.perf.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "“By evening they will have been driving for nine hours.” The tense is:",
+     "o": [
+      "future perfect continuous",
+      "future perfect",
+      "future continuous",
+      "past perfect continuous"
+     ],
+     "a": 0,
+     "steps": [
+      "will have been + V-ing = future perfect continuous."
+     ],
+     "id": "eg.fut.perf.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The builders ____ the bridge before the rainy season starts.",
+     "o": [
+      "will have completed",
+      "had completed",
+      "have been completing",
+      "completed"
+     ],
+     "a": 0,
+     "steps": [
+      "Completed before a future event → future perfect."
+     ],
+     "id": "eg.fut.perf.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I hope / (B) they will have repaired / (C) the road by next week. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "“By next week” + will have + V3 is correct."
+     ],
+     "keep": true,
+     "id": "eg.fut.perf.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: By the end of this month, the company ____ 500 new cars.",
+     "o": [
+      "will have sold",
+      "sells",
+      "had sold",
+      "was selling"
+     ],
+     "a": 0,
+     "steps": [
+      "“By the end of this month” → future perfect."
+     ],
+     "id": "eg.fut.perf.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: In 2030 Maya ____ in Tokyo for exactly a decade.",
+     "o": [
+      "will have been living",
+      "lives",
+      "lived",
+      "is living"
+     ],
+     "a": 0,
+     "steps": [
+      "Duration (for a decade) up to a future point (2030) → future perfect continuous."
+     ],
+     "id": "eg.fut.perf.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Change to the future perfect: “She writes the letter.”",
+     "o": [
+      "She will have written the letter.",
+      "She will be writing the letter.",
+      "She has written the letter.",
+      "She had written the letter."
+     ],
+     "a": 0,
+     "steps": [
+      "Future perfect = will have + V3."
+     ],
+     "id": "eg.fut.perf.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) When you get home, / (B) I will have went / (C) to bed. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "will have + past participle: “will have gone”."
+     ],
+     "keep": true,
+     "id": "eg.fut.perf.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: By the time the guests ____, everything will be ready.",
+     "o": [
+      "arrive",
+      "will arrive",
+      "will have arrived",
+      "arrived"
+     ],
+     "a": 0,
+     "steps": [
+      "The by-the-time clause takes the simple present even though it refers to the future."
+     ],
+     "id": "eg.fut.perf.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) By next week / (B) the river will has risen / (C) above the danger mark. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After will always use have: “will have risen”."
+     ],
+     "keep": true,
+     "id": "eg.fut.perf.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: By 5 p.m. the team (will be completing) the survey, so we can relax after that.",
+     "o": [
+      "will have completed",
+      "completed",
+      "has completed",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The survey will be finished before 5 p.m. → future perfect."
+     ],
+     "keep": true,
+     "id": "eg.fut.perf.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: When she retires next year, she ____ for forty years.",
+     "o": [
+      "will have been teaching",
+      "is teaching",
+      "has taught",
+      "teaches"
+     ],
+     "a": 0,
+     "steps": [
+      "Duration up to a future point (her retirement) → future perfect continuous."
+     ],
+     "id": "eg.fut.perf.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence (completion before a future point):",
+     "o": [
+      "By Monday I will have read the book.",
+      "By Monday I have read the book.",
+      "By Monday I will have reading the book.",
+      "By Monday I will had read the book."
+     ],
+     "a": 0,
+     "steps": [
+      "will + have + V3; “have read” alone is present perfect and cannot take “by Monday”."
+     ],
+     "id": "eg.fut.perf.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Lina ____ the report by the time her manager returns from lunch.",
+     "o": [
+      "will have written",
+      "writes",
+      "wrote",
+      "has been writing"
+     ],
+     "a": 0,
+     "steps": [
+      "Completed before a future moment → future perfect."
+     ],
+     "id": "eg.fut.perf.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) By the end of the course, / (B) the students will have been studied / (C) for six months. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Future perfect continuous is will have been + V-ing: “will have been studying”."
+     ],
+     "keep": true,
+     "id": "eg.fut.perf.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Don’t call at nine; by then the children ____ asleep.",
+     "o": [
+      "will have fallen",
+      "fell",
+      "have fallen",
+      "had fallen"
+     ],
+     "a": 0,
+     "steps": [
+      "“By then” (a future time) → future perfect."
+     ],
+     "id": "eg.fut.perf.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which time expression most often signals the future perfect?",
+     "o": [
+      "by + a future time",
+      "ago",
+      "yesterday",
+      "since + a past time"
+     ],
+     "a": 0,
+     "steps": [
+      "“By Friday, by 2030, by the time you arrive” mark completion before a future point."
+     ],
+     "id": "eg.fut.perf.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Sara / (B) will have been waiting / (C) for an hour by the time the bus comes. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Duration up to a future point → future perfect continuous; “comes” is correct in the time clause."
+     ],
+     "keep": true,
+     "id": "eg.fut.perf.23"
+    }
+   ]
+  },
+  "eg.fut.about": {
+   "concept": "eg.fut.about",
+   "title": "Be about to, be to and other future expressions",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Hurry! The train is about ____.",
+     "o": [
+      "to leave",
+      "leaving",
+      "leave",
+      "left"
+     ],
+     "a": 0,
+     "steps": [
+      "be about + to + base form = very near future."
+     ],
+     "id": "eg.fut.about.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The match / (B) is about to start / (C) tomorrow evening. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Be about to” means immediately and cannot take a time word like “tomorrow”; use “starts / is to start tomorrow”."
+     ],
+     "keep": true,
+     "id": "eg.fut.about.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The President ____ visit Japan next month, the office announced.",
+     "o": [
+      "is to",
+      "is about to",
+      "is on the point to",
+      "was to have"
+     ],
+     "a": 0,
+     "steps": [
+      "An official arrangement → be to + base form; “about to” cannot take “next month”."
+     ],
+     "id": "eg.fut.about.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You ____ report to the manager by 9 a.m. – that is an order.",
+     "o": [
+      "are to",
+      "are about to",
+      "are on the point of",
+      "were to have"
+     ],
+     "a": 0,
+     "steps": [
+      "An order or instruction → be to + base form."
+     ],
+     "id": "eg.fut.about.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I was on the point of ____ when the phone rang.",
+     "o": [
+      "leaving",
+      "leave",
+      "to leave",
+      "left"
+     ],
+     "a": 0,
+     "steps": [
+      "on the point of + V-ing (of is a preposition)."
+     ],
+     "id": "eg.fut.about.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I was about / (B) to leaving the office / (C) when the boss called me. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "be about to + base form: “to leave”."
+     ],
+     "keep": true,
+     "id": "eg.fut.about.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ met her at the station, but her flight was cancelled.",
+     "o": [
+      "was to have",
+      "am to",
+      "am about to",
+      "will have"
+     ],
+     "a": 0,
+     "steps": [
+      "was/were to have + V3 = a plan that did not happen."
+     ],
+     "id": "eg.fut.about.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "“The meeting is to be held on Monday.” This expresses:",
+     "o": [
+      "an official arrangement",
+      "a past habit",
+      "an ability",
+      "an action happening now"
+     ],
+     "a": 0,
+     "steps": [
+      "be to + V1 states formal plans and arrangements."
+     ],
+     "id": "eg.fut.about.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We were just about to have dinner ____ the lights went out.",
+     "o": [
+      "when",
+      "than",
+      "then",
+      "that"
+     ],
+     "a": 0,
+     "steps": [
+      "The pattern is “was/were about to … when …”."
+     ],
+     "id": "eg.fut.about.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The new bridge (is about to open) next year.",
+     "o": [
+      "is to open",
+      "is about to opened",
+      "was about open",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "“Next year” rules out “about to”; an official plan → is to open."
+     ],
+     "keep": true,
+     "id": "eg.fut.about.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The plane is due ____ at 4.30.",
+     "o": [
+      "to land",
+      "landing",
+      "land",
+      "landed"
+     ],
+     "a": 0,
+     "steps": [
+      "be due + to + base form = scheduled."
+     ],
+     "id": "eg.fut.about.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She / (B) was on the point to resign / (C) when they offered her a raise. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The phrase is “on the point of resigning”."
+     ],
+     "keep": true,
+     "id": "eg.fut.about.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "“He was never to see his homeland again.” This means:",
+     "o": [
+      "it was his fate not to see it again",
+      "he was ordered not to see it",
+      "he refused to see it",
+      "he saw it often"
+     ],
+     "a": 0,
+     "steps": [
+      "was/were to + V1 looking back = destiny."
+     ],
+     "id": "eg.fut.about.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Students ____ not to use mobile phones in the exam hall.",
+     "o": [
+      "are",
+      "have about",
+      "will be about",
+      "were on the point"
+     ],
+     "a": 0,
+     "steps": [
+      "“are not to + V1” states a rule or prohibition."
+     ],
+     "id": "eg.fut.about.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Look, the baby is about ____ – catch her!",
+     "o": [
+      "to fall",
+      "falling",
+      "fall",
+      "fallen"
+     ],
+     "a": 0,
+     "steps": [
+      "Immediate future → is about to + base form."
+     ],
+     "id": "eg.fut.about.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The workers / (B) were about to strike / (C) but the management accepted their demands. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "“were about to + V1” for something that nearly happened is correct."
+     ],
+     "keep": true,
+     "id": "eg.fut.about.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence (immediate future):",
+     "o": [
+      "The show is about to begin.",
+      "The show is about to begin next week.",
+      "The show is about begin.",
+      "The show is about to beginning."
+     ],
+     "a": 0,
+     "steps": [
+      "be about to + V1, with no time expression."
+     ],
+     "id": "eg.fut.about.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If we ____ catch the six o’clock train, we must leave now.",
+     "o": [
+      "are to",
+      "are about",
+      "will be",
+      "were to have"
+     ],
+     "a": 0,
+     "steps": [
+      "“If we are to …” = if we want to …; the main clause states the condition for that plan."
+     ],
+     "id": "eg.fut.about.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The minister (is to have inaugurated) the hospital last week, but the ceremony was postponed.",
+     "o": [
+      "was to have inaugurated",
+      "is about to inaugurate",
+      "is to inaugurate",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A past plan that did not happen → was to have + V3."
+     ],
+     "keep": true,
+     "id": "eg.fut.about.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which expression means “very soon, almost immediately”?",
+     "o": [
+      "be about to",
+      "was to have",
+      "used to",
+      "be used to"
+     ],
+     "a": 0,
+     "steps": [
+      "be about to + V1 = immediate future."
+     ],
+     "id": "eg.fut.about.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The parcel ____ delivered tomorrow, according to the tracking page.",
+     "o": [
+      "is due to be",
+      "is about to be",
+      "was to have been",
+      "is on the point of"
+     ],
+     "a": 0,
+     "steps": [
+      "Scheduled future with a time word → be due to; “about to” cannot take “tomorrow”."
+     ],
+     "id": "eg.fut.about.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) All visitors / (B) are to sign / (C) the register at the gate. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "“are to + V1” for a rule or instruction is correct."
+     ],
+     "keep": true,
+     "id": "eg.fut.about.22"
+    }
+   ]
+  },
+  "eg.seq.rule": {
+   "concept": "eg.seq.rule",
+   "title": "Sequence of tenses: the main rule",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He said that he ____ tired.",
+     "o": [
+      "was",
+      "is",
+      "will be",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "Past main verb (said) → past form in the that-clause."
+     ],
+     "id": "eg.seq.rule.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She told me that she ____ come the next day.",
+     "o": [
+      "would",
+      "will",
+      "shall",
+      "can"
+     ],
+     "a": 0,
+     "steps": [
+      "After a past main verb, will becomes would."
+     ],
+     "id": "eg.seq.rule.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I knew / (B) that he can / (C) swim very well. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Past main verb (knew) → can becomes could."
+     ],
+     "keep": true,
+     "id": "eg.seq.rule.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He worked hard / (B) so that he may / (C) pass the exam. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Past main verb (worked) → may becomes might in the purpose clause."
+     ],
+     "keep": true,
+     "id": "eg.seq.rule.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The manager hoped that the team ____ the target.",
+     "o": [
+      "would meet",
+      "will meet",
+      "meets",
+      "has meet"
+     ],
+     "a": 0,
+     "steps": [
+      "Past main verb (hoped) → would."
+     ],
+     "id": "eg.seq.rule.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She asked me / (B) where I am going / (C) that evening. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Past main verb (asked) → “where I was going”."
+     ],
+     "keep": true,
+     "id": "eg.seq.rule.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I thought you ____ already left.",
+     "o": [
+      "had",
+      "have",
+      "has",
+      "will have"
+     ],
+     "a": 0,
+     "steps": [
+      "Past main verb (thought) + an earlier action → had + V3."
+     ],
+     "id": "eg.seq.rule.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He says that he ____ ill last week.",
+     "o": [
+      "was",
+      "is",
+      "will be",
+      "has been"
+     ],
+     "a": 0,
+     "steps": [
+      "Present main verb (says) → any tense the sense needs; “last week” → was."
+     ],
+     "id": "eg.seq.rule.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Maya says that she ____ the job next month.",
+     "o": [
+      "will start",
+      "started",
+      "had started",
+      "would have started"
+     ],
+     "a": 0,
+     "steps": [
+      "Present main verb → the that-clause follows its own time; “next month” → will start."
+     ],
+     "id": "eg.seq.rule.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Tom promised / (B) that he will / (C) return the book on Monday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Past main verb (promised) → would."
+     ],
+     "keep": true,
+     "id": "eg.seq.rule.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Lina said that she (has finished) the work.",
+     "o": [
+      "had finished",
+      "will finish",
+      "finishes",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Past main verb (said) → has finished becomes had finished."
+     ],
+     "keep": true,
+     "id": "eg.seq.rule.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: They walked fast lest they ____ miss the bus.",
+     "o": [
+      "should",
+      "would",
+      "will",
+      "may"
+     ],
+     "a": 0,
+     "steps": [
+      "“Lest” is followed by should (or the base form)."
+     ],
+     "id": "eg.seq.rule.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We were afraid / (B) that it will rain / (C) during the picnic. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Past main verb (were afraid) → would rain."
+     ],
+     "keep": true,
+     "id": "eg.seq.rule.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He did not know where his keys ____.",
+     "o": [
+      "were",
+      "are",
+      "will be",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "Past main verb (did not know) → past form “were”."
+     ],
+     "id": "eg.seq.rule.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence (sequence of tenses):",
+     "o": [
+      "She said she would call me later.",
+      "She said she shall call me later.",
+      "She said she will calling me later.",
+      "She said she can calls me later."
+     ],
+     "a": 0,
+     "steps": [
+      "Past main verb → would + base form."
+     ],
+     "id": "eg.seq.rule.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He told us / (B) that he had seen / (C) the film twice. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Past main verb → had + V3 for the earlier action; correct."
+     ],
+     "keep": true,
+     "id": "eg.seq.rule.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo felt that he ____ make a mistake by quitting.",
+     "o": [
+      "might",
+      "may",
+      "can",
+      "shall"
+     ],
+     "a": 0,
+     "steps": [
+      "Past main verb (felt) → may becomes might."
+     ],
+     "id": "eg.seq.rule.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The teacher / (B) wanted to know why / (C) Sam is absent the day before. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Past main verb (wanted) and “the day before” → “Sam had been absent” (or “was absent”)."
+     ],
+     "keep": true,
+     "id": "eg.seq.rule.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I was sure that she ____ the truth.",
+     "o": [
+      "was telling",
+      "is telling",
+      "will tell",
+      "tells"
+     ],
+     "a": 0,
+     "steps": [
+      "Past main clause (was sure) → past continuous in the that-clause."
+     ],
+     "id": "eg.seq.rule.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He asked whether I ____ help him with the move.",
+     "o": [
+      "could",
+      "can",
+      "will",
+      "shall"
+     ],
+     "a": 0,
+     "steps": [
+      "Past main verb (asked) → could."
+     ],
+     "id": "eg.seq.rule.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “He said he was busy”, the past tense “was” is used because:",
+     "o": [
+      "the main verb “said” is in the past",
+      "it states a universal truth",
+      "it is a habitual action",
+      "it is a comparison with than"
+     ],
+     "a": 0,
+     "steps": [
+      "This is the basic sequence-of-tenses rule."
+     ],
+     "id": "eg.seq.rule.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ana replied / (B) that she has not / (C) received any letter. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Past main verb (replied) → “had not received”."
+     ],
+     "keep": true,
+     "id": "eg.seq.rule.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: We decided that we ____ leave early the next morning.",
+     "o": [
+      "would",
+      "will",
+      "shall",
+      "can"
+     ],
+     "a": 0,
+     "steps": [
+      "Past main verb (decided) → would."
+     ],
+     "id": "eg.seq.rule.23"
+    }
+   ]
+  },
+  "eg.seq.except": {
+   "concept": "eg.seq.except",
+   "title": "Exceptions to the sequence of tenses",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The teacher said that the earth ____ round the sun.",
+     "o": [
+      "revolves",
+      "revolved",
+      "had revolved",
+      "would revolve"
+     ],
+     "a": 0,
+     "steps": [
+      "A universal truth keeps the present even after a past main verb."
+     ],
+     "id": "eg.seq.except.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Our science teacher said / (B) that water boiled / (C) at 100 °C at sea level. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A scientific fact stays in the present: “boils”."
+     ],
+     "keep": true,
+     "id": "eg.seq.except.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He said that honesty ____ the best policy.",
+     "o": [
+      "is",
+      "was",
+      "had been",
+      "would be"
+     ],
+     "a": 0,
+     "steps": [
+      "A proverb / moral truth keeps the present."
+     ],
+     "id": "eg.seq.except.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ten years ago she liked you more than she ____ me now.",
+     "o": [
+      "likes",
+      "liked",
+      "had liked",
+      "would like"
+     ],
+     "a": 0,
+     "steps": [
+      "In a clause of comparison the verb follows its own time; “now” → likes."
+     ],
+     "id": "eg.seq.except.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He was taller then than he ____ now.",
+     "o": [
+      "is",
+      "was",
+      "had been",
+      "would be"
+     ],
+     "a": 0,
+     "steps": [
+      "Comparison clause with “now” → present."
+     ],
+     "id": "eg.seq.except.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: My grandfather told us that he still ____ for a walk every morning.",
+     "o": [
+      "goes",
+      "went to",
+      "had go",
+      "going"
+     ],
+     "a": 0,
+     "steps": [
+      "A habit that still continues may keep the present."
+     ],
+     "id": "eg.seq.except.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Galileo proved that the earth ____ round.",
+     "o": [
+      "is",
+      "was being",
+      "had been",
+      "would be"
+     ],
+     "a": 0,
+     "steps": [
+      "A scientific truth → present."
+     ],
+     "id": "eg.seq.except.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The guide told us / (B) that the sun rose / (C) in the east. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A universal truth → “the sun rises in the east”."
+     ],
+     "keep": true,
+     "id": "eg.seq.except.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence is a correct exception to the sequence of tenses?",
+     "o": [
+      "He said that the sun rises in the east.",
+      "He said that he is tired yesterday.",
+      "He said that he will come yesterday.",
+      "He said that he has finished last week."
+     ],
+     "a": 0,
+     "steps": [
+      "Only a universal truth keeps the present; the others need past forms."
+     ],
+     "id": "eg.seq.except.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The child learnt that two and two ____ four.",
+     "o": [
+      "make",
+      "made",
+      "had made",
+      "would make"
+     ],
+     "a": 0,
+     "steps": [
+      "A mathematical truth → present."
+     ],
+     "id": "eg.seq.except.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Last year the shop earned more than it ____ so far this year.",
+     "o": [
+      "has earned",
+      "had earned",
+      "was earning",
+      "would earn"
+     ],
+     "a": 0,
+     "steps": [
+      "A comparison clause takes the tense its own time needs: “so far this year” → present perfect."
+     ],
+     "id": "eg.seq.except.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The professor explained / (B) that light travelled / (C) faster than sound. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A scientific fact → “light travels”."
+     ],
+     "keep": true,
+     "id": "eg.seq.except.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ana said that Mount Everest ____ the highest mountain in the world.",
+     "o": [
+      "is",
+      "was being",
+      "had been",
+      "would be"
+     ],
+     "a": 0,
+     "steps": [
+      "A geographical fact still true → present."
+     ],
+     "id": "eg.seq.except.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: In the past people ____ that the earth was flat.",
+     "o": [
+      "believed",
+      "believe",
+      "had believe",
+      "are believing"
+     ],
+     "a": 0,
+     "steps": [
+      "The belief was held in the past; “was flat” stays past because it is not a truth."
+     ],
+     "id": "eg.seq.except.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Old sailors believed / (B) that the earth is / (C) flat. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A false belief is not a universal truth → “the earth was flat”."
+     ],
+     "keep": true,
+     "id": "eg.seq.except.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Priya told me that she ____ to work every day; she still does.",
+     "o": [
+      "cycles",
+      "is cycle",
+      "had cycle",
+      "cycling"
+     ],
+     "a": 0,
+     "steps": [
+      "A habit that still continues → present is allowed."
+     ],
+     "id": "eg.seq.except.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence (universal truth):",
+     "o": [
+      "He said that the moon goes round the earth.",
+      "He said that the moon had gone round the earth.",
+      "He said that the moon would go round the earth.",
+      "He said that the moon has went round the earth."
+     ],
+     "a": 0,
+     "steps": [
+      "A scientific truth keeps the simple present."
+     ],
+     "id": "eg.seq.except.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Our teacher told us that the Pacific (was) the largest ocean.",
+     "o": [
+      "is",
+      "had been",
+      "would be",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A geographical fact still true → present."
+     ],
+     "keep": true,
+     "id": "eg.seq.except.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She is a better singer now than she ____ five years ago.",
+     "o": [
+      "was",
+      "is",
+      "has been",
+      "will be"
+     ],
+     "a": 0,
+     "steps": [
+      "Comparison clause: “five years ago” → past, even though the main verb is present."
+     ],
+     "id": "eg.seq.except.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The teacher said that the Romans ____ a great empire.",
+     "o": [
+      "built",
+      "build",
+      "have built",
+      "builds"
+     ],
+     "a": 0,
+     "steps": [
+      "A historical event stays in the past; the exception is only for things that are always true."
+     ],
+     "id": "eg.seq.except.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "“He said that the earth is round.” The present tense is allowed because:",
+     "o": [
+      "it states a universal truth",
+      "the main verb is in the present",
+      "it is a past habit",
+      "it is a wish"
+     ],
+     "a": 0,
+     "steps": [
+      "Universal truths are the main exception to the sequence of tenses."
+     ],
+     "id": "eg.seq.except.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The book says / (B) that the Nile flowed / (C) into the Mediterranean. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Present main verb (says) and a geographical fact → “flows”."
+     ],
+     "keep": true,
+     "id": "eg.seq.except.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He knew that oil ____ on water.",
+     "o": [
+      "floats",
+      "is float",
+      "had floating",
+      "float"
+     ],
+     "a": 0,
+     "steps": [
+      "A scientific fact → present; oil is singular."
+     ],
+     "id": "eg.seq.except.23"
+    }
+   ]
+  },
+  "eg.seq.consist": {
+   "concept": "eg.seq.consist",
+   "title": "Tense consistency in a sentence",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He entered the room / (B) and sits down / (C) near the window. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Both actions are past and in one sequence → “sat down”."
+     ],
+     "keep": true,
+     "id": "eg.seq.consist.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) When I reached the station, / (B) the train has already left, / (C) so I took a taxi. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The earlier of two past actions → past perfect “had already left”."
+     ],
+     "keep": true,
+     "id": "eg.seq.consist.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She opened the door and ____ a stranger standing outside.",
+     "o": [
+      "saw",
+      "sees",
+      "has seen",
+      "will see"
+     ],
+     "a": 0,
+     "steps": [
+      "Consistent past narrative → saw."
+     ],
+     "id": "eg.seq.consist.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: As soon as the bell rang, the students (rush) out of the class.",
+     "o": [
+      "rushed",
+      "have rushed",
+      "will rush",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The bell rang (past) → the students rushed (past)."
+     ],
+     "keep": true,
+     "id": "eg.seq.consist.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Omar finished his work / (B) and goes / (C) home at six yesterday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Yesterday” and “finished” → “went”."
+     ],
+     "keep": true,
+     "id": "eg.seq.consist.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If it rains, we ____ the match.",
+     "o": [
+      "will cancel",
+      "would cancel",
+      "cancelled",
+      "had cancelled"
+     ],
+     "a": 0,
+     "steps": [
+      "First conditional: present in the if-clause → will + V1."
+     ],
+     "id": "eg.seq.consist.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If I ____ rich, I would travel the world.",
+     "o": [
+      "were",
+      "am",
+      "will be",
+      "have been"
+     ],
+     "a": 0,
+     "steps": [
+      "Second conditional: would in the main clause → past (were) in the if-clause."
+     ],
+     "id": "eg.seq.consist.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If she had studied, she ____ passed.",
+     "o": [
+      "would have",
+      "will have",
+      "would",
+      "had"
+     ],
+     "a": 0,
+     "steps": [
+      "Third conditional: had + V3 → would have + V3."
+     ],
+     "id": "eg.seq.consist.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) If he / (B) would have come / (C) earlier, he would have met her. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The if-clause never takes would: “If he had come earlier”."
+     ],
+     "keep": true,
+     "id": "eg.seq.consist.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Every day she gets up at six, / (B) had a cold shower / (C) and leaves for work. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A present routine → “has a cold shower”."
+     ],
+     "keep": true,
+     "id": "eg.seq.consist.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: While I was walking in the park, I (see) an old friend.",
+     "o": [
+      "saw",
+      "have seen",
+      "had been seen",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "A short past action interrupting a longer one → simple past."
+     ],
+     "keep": true,
+     "id": "eg.seq.consist.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The thief ran away when he ____ the police.",
+     "o": [
+      "saw",
+      "sees",
+      "has seen",
+      "will see"
+     ],
+     "a": 0,
+     "steps": [
+      "Both actions are in the past → saw."
+     ],
+     "id": "eg.seq.consist.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Yesterday Ken / (B) goes to the market / (C) and bought some fruit. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Yesterday … bought” → “went to the market”."
+     ],
+     "keep": true,
+     "id": "eg.seq.consist.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the sentence with consistent tenses:",
+     "o": [
+      "She cooked dinner and washed the dishes.",
+      "She cooked dinner and washes the dishes.",
+      "She cooks dinner and washed the dishes yesterday.",
+      "She has cooked dinner and washed the dishes yesterday."
+     ],
+     "a": 0,
+     "steps": [
+      "Two past actions in one sequence share the simple past."
+     ],
+     "id": "eg.seq.consist.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I will call you as soon as I ____ home.",
+     "o": [
+      "get",
+      "will get",
+      "got",
+      "had got"
+     ],
+     "a": 0,
+     "steps": [
+      "Time clause about the future → simple present."
+     ],
+     "id": "eg.seq.consist.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She looked at me / (B) and smiles / (C) without a word. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Past narrative → “smiled”."
+     ],
+     "keep": true,
+     "id": "eg.seq.consist.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Hardly had we sat down when the lights ____ out.",
+     "o": [
+      "went",
+      "go",
+      "have gone",
+      "will go"
+     ],
+     "a": 0,
+     "steps": [
+      "Hardly had … when + simple past."
+     ],
+     "id": "eg.seq.consist.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He had finished his lunch before his friends (arrive).",
+     "o": [
+      "arrived",
+      "arrives",
+      "will arrive",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The later past action → simple past."
+     ],
+     "keep": true,
+     "id": "eg.seq.consist.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Sara usually takes the bus to work, / (B) but yesterday she drives / (C) because of the strike. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "“Yesterday” → “she drove”."
+     ],
+     "keep": true,
+     "id": "eg.seq.consist.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Unless you ____ harder, you will fail.",
+     "o": [
+      "work",
+      "will work",
+      "worked",
+      "would work"
+     ],
+     "a": 0,
+     "steps": [
+      "Unless = if not; first conditional → present in the condition clause."
+     ],
+     "id": "eg.seq.consist.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) The children / (B) were playing in the garden / (C) when it starts to rain. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "Past narrative → “when it started to rain”."
+     ],
+     "keep": true,
+     "id": "eg.seq.consist.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Had I known about the delay, I ____ a later train.",
+     "o": [
+      "would have taken",
+      "will take",
+      "would take",
+      "had taken"
+     ],
+     "a": 0,
+     "steps": [
+      "Inverted third conditional (Had I known) → would have + V3."
+     ],
+     "id": "eg.seq.consist.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Tom will join us / (B) after he finishes / (C) his exam tomorrow. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Future main clause + present in the time clause: correct."
+     ],
+     "keep": true,
+     "id": "eg.seq.consist.23"
+    }
+   ]
+  }
+ }
+}

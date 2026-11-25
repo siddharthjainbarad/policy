@@ -1,0 +1,17 @@
+{
+ "chapter": "rpuzzles/6",
+ "title": "Floor Puzzles",
+ "concepts": {
+  "puz.floor": {
+   "concept": "puz.floor",
+   "title": "People on floors",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "puz.floor",
+     "id": "puz.floor.1"
+    }
+   ]
+  }
+ }
+}

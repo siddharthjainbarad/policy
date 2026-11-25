@@ -1,0 +1,629 @@
+{
+ "chapter": "qarith/1",
+ "title": "Percentage",
+ "concepts": {
+  "pct.of": {
+   "concept": "pct.of",
+   "title": "Finding a percentage of a number",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "x": [
+       5,
+       95,
+       5
+      ],
+      "y": [
+       40,
+       900,
+       20
+      ]
+     },
+     "q": "What is {x}% of {y}?",
+     "answer": "x*y/100",
+     "wrong": [
+      "x*y/10",
+      "y-x",
+      "x*y/1000"
+     ],
+     "steps": [
+      "{x}% of {y} = {x} × {y} ÷ 100 = {answer}."
+     ],
+     "where": "int(x*y/100)",
+     "id": "pct.of.1"
+    }
+   ]
+  },
+  "pct.what": {
+   "concept": "pct.what",
+   "title": "What percent is one number of another",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "b": [
+       20,
+       800,
+       20
+      ],
+      "k": [
+       1,
+       19
+      ]
+     },
+     "q": "{a} is what percent of {b}?",
+     "answer": "a/b*100",
+     "wrong": [
+      "b/a*100",
+      "a/b*10",
+      "100-a/b*100"
+     ],
+     "steps": [
+      "{a} ÷ {b} × 100 = {answer}%."
+     ],
+     "calc": {
+      "a": "b*k/20"
+     },
+     "where": "int(a) && a<b",
+     "fmt": "1dp",
+     "unit": "%",
+     "id": "pct.what.1"
+    }
+   ]
+  },
+  "pct.change": {
+   "concept": "pct.change",
+   "title": "Percentage increase or decrease",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       20,
+       500,
+       10
+      ],
+      "r": [
+       5,
+       60,
+       5
+      ]
+     },
+     "q": "A price rises from {a} to {b}. What is the percentage increase?",
+     "answer": "(b-a)/a*100",
+     "wrong": [
+      "(b-a)/b*100",
+      "b-a",
+      "(b-a)/a*10"
+     ],
+     "steps": [
+      "Increase = {b} − {a} = {b-a}.",
+      "{b-a} ÷ {a} × 100 = {answer}%."
+     ],
+     "calc": {
+      "b": "a*(100+r)/100"
+     },
+     "where": "int(b)",
+     "fmt": "1dp",
+     "unit": "%",
+     "id": "pct.change.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       40,
+       500,
+       20
+      ],
+      "r": [
+       5,
+       50,
+       5
+      ]
+     },
+     "q": "A price falls from {a} to {b}. What is the percentage decrease?",
+     "answer": "(a-b)/a*100",
+     "wrong": [
+      "(a-b)/b*100",
+      "a-b"
+     ],
+     "steps": [
+      "Fall = {a-b}.",
+      "{a-b} ÷ {a} × 100 = {answer}%."
+     ],
+     "calc": {
+      "b": "a*(100-r)/100"
+     },
+     "where": "int(b)",
+     "fmt": "1dp",
+     "unit": "%",
+     "id": "pct.change.2"
+    }
+   ]
+  },
+  "pct.successive": {
+   "concept": "pct.successive",
+   "title": "Two changes one after another",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       5,
+       50,
+       5
+      ],
+      "b": [
+       5,
+       50,
+       5
+      ]
+     },
+     "q": "A value increases by {a}% and then by another {b}%. What is the total percentage increase?",
+     "answer": "a+b+a*b/100",
+     "wrong": [
+      "a+b",
+      "a*b/100",
+      "a+b-a*b/100"
+     ],
+     "steps": [
+      "Net = {a} + {b} + ({a} × {b}) ÷ 100 = {answer}%."
+     ],
+     "where": "int(a*b/10)",
+     "fmt": "1dp",
+     "unit": "%",
+     "id": "pct.successive.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       20,
+       60,
+       5
+      ],
+      "b": [
+       5,
+       15,
+       5
+      ]
+     },
+     "q": "A value increases by {a}% and then decreases by {b}%. What is the net percentage change? (Give the increase; it is positive here.)",
+     "answer": "a-b-a*b/100",
+     "wrong": [
+      "a-b",
+      "a-b+a*b/100"
+     ],
+     "steps": [
+      "Net = {a} − {b} − ({a} × {b}) ÷ 100 = {answer}%."
+     ],
+     "where": "a-b-a*b/100>0 && int(a*b/10)",
+     "fmt": "1dp",
+     "unit": "%",
+     "id": "pct.successive.2"
+    }
+   ]
+  },
+  "pct.updown": {
+   "concept": "pct.updown",
+   "title": "Up and down by the same percentage",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "x": [
+       5,
+       50,
+       5
+      ]
+     },
+     "q": "A price is raised by {x}% and then reduced by {x}%. What is the net percentage loss?",
+     "answer": "x*x/100",
+     "wrong": [
+      "0",
+      "x/10",
+      "2*x"
+     ],
+     "steps": [
+      "Net loss = {x}² ÷ 100 = {answer}%."
+     ],
+     "fmt": "2dp",
+     "unit": "%",
+     "id": "pct.updown.1"
+    }
+   ]
+  },
+  "pct.consume": {
+   "concept": "pct.consume",
+   "title": "Price up, use less: keeping spending the same",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "r": {
+       "list": [
+        10,
+        20,
+        25,
+        50,
+        60,
+        100,
+        150
+       ]
+      }
+     },
+     "q": "The price of sugar rises by {r}%. By what percent must a family cut its use to spend the same?",
+     "answer": "r/(100+r)*100",
+     "wrong": [
+      "r",
+      "r/(100-r)*100"
+     ],
+     "steps": [
+      "Cut = {r} ÷ {100+r} × 100 = {answer}%."
+     ],
+     "where": "int(r/(100+r)*1000)",
+     "fmt": "2dp",
+     "unit": "%",
+     "id": "pct.consume.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "r": {
+       "list": [
+        10,
+        20,
+        25,
+        50,
+        60,
+        75
+       ]
+      }
+     },
+     "q": "The price of rice falls by {r}%. By what percent can a family increase its use for the same spending?",
+     "answer": "r/(100-r)*100",
+     "wrong": [
+      "r",
+      "r/(100+r)*100"
+     ],
+     "steps": [
+      "Increase = {r} ÷ {100-r} × 100 = {answer}%."
+     ],
+     "where": "int(r/(100-r)*1000)",
+     "fmt": "2dp",
+     "unit": "%",
+     "id": "pct.consume.2"
+    }
+   ]
+  },
+  "pct.moreless": {
+   "concept": "pct.moreless",
+   "title": "“A is x% more than B”: how much is B less than A?",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "r": {
+       "list": [
+        10,
+        20,
+        25,
+        50,
+        60,
+        100
+       ]
+      }
+     },
+     "q": "Asha’s salary is {r}% more than Ben’s. By what percent is Ben’s salary less than Asha’s?",
+     "answer": "r/(100+r)*100",
+     "wrong": [
+      "r",
+      "r/(100-r)*100"
+     ],
+     "steps": [
+      "{r} ÷ {100+r} × 100 = {answer}%."
+     ],
+     "where": "int(r/(100+r)*1000)",
+     "fmt": "2dp",
+     "unit": "%",
+     "id": "pct.moreless.1"
+    }
+   ]
+  },
+  "pct.growth": {
+   "concept": "pct.growth",
+   "title": "Population growth and depreciation",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "P": [
+       1000,
+       90000,
+       1000
+      ],
+      "r": [
+       5,
+       20,
+       5
+      ]
+     },
+     "q": "A town has {P} people. Its population grows by {r}% a year. What will it be after 2 years?",
+     "answer": "P*(1+r/100)^2",
+     "wrong": [
+      "P*(1+2*r/100)",
+      "P*(1+r/100)",
+      "P*(1+r/100)^3"
+     ],
+     "steps": [
+      "{P} × {1+r/100} × {1+r/100} = {answer}."
+     ],
+     "where": "int(P*(1+r/100)^2)",
+     "id": "pct.growth.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "P": [
+       10000,
+       200000,
+       2000
+      ],
+      "r": [
+       5,
+       20,
+       5
+      ]
+     },
+     "q": "A machine worth {P} loses {r}% of its value each year. What is it worth after 2 years?",
+     "answer": "P*(1-r/100)^2",
+     "wrong": [
+      "P*(1-2*r/100)",
+      "P*(1-r/100)"
+     ],
+     "steps": [
+      "{P} × {1-r/100} × {1-r/100} = {answer}."
+     ],
+     "where": "int(P*(1-r/100)^2)",
+     "id": "pct.growth.2"
+    }
+   ]
+  },
+  "pct.votes": {
+   "concept": "pct.votes",
+   "title": "Elections: winning margin",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "w": [
+       52,
+       80,
+       1
+      ],
+      "k": [
+       10,
+       900,
+       10
+      ]
+     },
+     "q": "In an election between two candidates, the winner got {w}% of the votes and won by {m} votes. How many votes were cast?",
+     "answer": "m*100/(2*w-100)",
+     "wrong": [
+      "m*100/w",
+      "m*100/(100-w)",
+      "m*2"
+     ],
+     "steps": [
+      "The margin is {w}% − {100-w}% = {2*w-100}% of all votes.",
+      "{2*w-100}% = {m} → total = {answer}."
+     ],
+     "calc": {
+      "m": "k*(2*w-100)"
+     },
+     "id": "pct.votes.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "w": [
+       55,
+       70,
+       5
+      ],
+      "inv": [
+       10,
+       20,
+       10
+      ],
+      "k": [
+       100,
+       900,
+       100
+      ]
+     },
+     "q": "In an election between two candidates, {inv}% of votes were invalid. The winner got {w}% of the valid votes and won by {m} votes. How many votes were cast in all?",
+     "answer": "m*100/(2*w-100)*100/(100-inv)",
+     "wrong": [
+      "m*100/(2*w-100)",
+      "m*100/w"
+     ],
+     "steps": [
+      "Margin = {2*w-100}% of valid votes = {m}, so valid votes = {m*100/(2*w-100)}.",
+      "Valid votes are {100-inv}% of all votes: total = {answer}."
+     ],
+     "calc": {
+      "m": "k*(2*w-100)"
+     },
+     "where": "int(m*100/(2*w-100)*100/(100-inv))",
+     "id": "pct.votes.2"
+    }
+   ]
+  },
+  "pct.exam": {
+   "concept": "pct.exam",
+   "title": "Pass marks",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "p": {
+       "list": [
+        25,
+        30,
+        33,
+        35,
+        40,
+        50
+       ]
+      },
+      "M": [
+       100,
+       900,
+       50
+      ],
+      "f": [
+       5,
+       40,
+       5
+      ]
+     },
+     "q": "A student needs {p}% to pass. She scores {m} marks and fails by {f} marks. What are the maximum marks?",
+     "answer": "(m+f)*100/p",
+     "wrong": [
+      "m*100/p",
+      "(m-f)*100/p",
+      "m+f"
+     ],
+     "steps": [
+      "Pass mark = {m} + {f} = {m+f}.",
+      "{m+f} is {p}% of the maximum → {m+f} × 100 ÷ {p} = {answer}."
+     ],
+     "calc": {
+      "m": "M*p/100-f"
+     },
+     "where": "int(m) && m>0 && int(M*p/100)",
+     "id": "pct.exam.1"
+    }
+   ]
+  },
+  "pct.salary": {
+   "concept": "pct.salary",
+   "title": "Spending and saving out of income",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       10,
+       50,
+       10
+      ],
+      "b": [
+       10,
+       50,
+       10
+      ],
+      "X": [
+       1000,
+       40000,
+       1000
+      ]
+     },
+     "q": "A man spends {a}% of his salary on rent and {b}% of the rest on food. He saves the remaining {S}. What is his salary?",
+     "answer": "S*100/(100-a)*100/(100-b)",
+     "wrong": [
+      "S*100/(100-a-b)",
+      "S*2"
+     ],
+     "steps": [
+      "After rent, {100-a}% is left; after food, {100-b}% of that.",
+      "Salary × {100-a}/100 × {100-b}/100 = {S} → salary = {answer}."
+     ],
+     "calc": {
+      "S": "X*(100-a)*(100-b)/10000"
+     },
+     "where": "int(S)",
+     "id": "pct.salary.1"
+    }
+   ]
+  },
+  "pct.fraction": {
+   "concept": "pct.fraction",
+   "title": "Turning fractions into percentages",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       1,
+       7
+      ],
+      "b": {
+       "list": [
+        2,
+        4,
+        5,
+        8,
+        10,
+        16,
+        20,
+        25,
+        40
+       ]
+      }
+     },
+     "q": "What is {a}/{b} as a percentage?",
+     "answer": "a/b*100",
+     "wrong": [
+      "b/a*100",
+      "a/b*10"
+     ],
+     "steps": [
+      "{a} ÷ {b} × 100 = {answer}%."
+     ],
+     "where": "a<b && gcd(a,b)==1 && int(a/b*10000)",
+     "fmt": "2dp",
+     "unit": "%",
+     "id": "pct.fraction.1"
+    }
+   ]
+  },
+  "pct.area": {
+   "concept": "pct.area",
+   "title": "Percentage change in area",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       5,
+       50,
+       5
+      ],
+      "b": [
+       5,
+       50,
+       5
+      ]
+     },
+     "q": "The length of a rectangle is increased by {a}% and its width by {b}%. By what percent does its area increase?",
+     "answer": "a+b+a*b/100",
+     "wrong": [
+      "a+b",
+      "a*b/100"
+     ],
+     "steps": [
+      "Area change = {a} + {b} + {a} × {b} ÷ 100 = {answer}%."
+     ],
+     "where": "int(a*b/10)",
+     "fmt": "1dp",
+     "unit": "%",
+     "id": "pct.area.1"
+    }
+   ]
+  }
+ }
+}

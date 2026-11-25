@@ -1,0 +1,391 @@
+{
+ "chapter": "rverbal/6",
+ "title": "Dictionary & Logical Order",
+ "concepts": {
+  "dict.order": {
+   "concept": "dict.order",
+   "title": "Dictionary order",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "dict.order",
+     "id": "dict.order.1"
+    }
+   ]
+  },
+  "dict.meaningful": {
+   "concept": "dict.meaningful",
+   "title": "Logical order of stages",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Adult, 2. Baby, 3. Child, 4. Teenager",
+     "o": [
+      "2, 3, 4, 1",
+      "1, 3, 4, 2",
+      "2, 4, 3, 1",
+      "1, 3, 2, 4"
+     ],
+     "a": 0,
+     "steps": [
+      "Baby → Child → Teenager → Adult.",
+      "Order: <b>2, 3, 4, 1</b>."
+     ],
+     "id": "dict.meaningful.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Tree, 2. Seed, 3. Plant, 4. Seedling",
+     "o": [
+      "2, 4, 3, 1",
+      "1, 4, 3, 2",
+      "2, 4, 1, 3",
+      "1, 4, 2, 3"
+     ],
+     "a": 0,
+     "steps": [
+      "Seed → Seedling → Plant → Tree.",
+      "Order: <b>2, 4, 3, 1</b>."
+     ],
+     "id": "dict.meaningful.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Bake, 2. Mix, 3. Eat, 4. Buy flour",
+     "o": [
+      "4, 2, 1, 3",
+      "1, 2, 4, 3",
+      "4, 1, 2, 3",
+      "1, 4, 2, 3"
+     ],
+     "a": 0,
+     "steps": [
+      "Buy flour → Mix → Bake → Eat.",
+      "Order: <b>4, 2, 1, 3</b>."
+     ],
+     "id": "dict.meaningful.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Month, 2. Day, 3. Year, 4. Week",
+     "o": [
+      "2, 4, 1, 3",
+      "1, 4, 2, 3",
+      "2, 4, 3, 1",
+      "1, 4, 3, 2"
+     ],
+     "a": 0,
+     "steps": [
+      "Day → Week → Month → Year.",
+      "Order: <b>2, 4, 1, 3</b>."
+     ],
+     "id": "dict.meaningful.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Village, 2. Country, 3. District, 4. State",
+     "o": [
+      "1, 3, 4, 2",
+      "1, 2, 4, 3",
+      "2, 3, 4, 1",
+      "1, 4, 2, 3"
+     ],
+     "a": 0,
+     "steps": [
+      "Village → District → State → Country.",
+      "Order: <b>1, 3, 4, 2</b>."
+     ],
+     "id": "dict.meaningful.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Sentence, 2. Letter, 3. Word, 4. Paragraph",
+     "o": [
+      "2, 3, 1, 4",
+      "1, 3, 2, 4",
+      "2, 4, 1, 3",
+      "1, 3, 4, 2"
+     ],
+     "a": 0,
+     "steps": [
+      "Letter → Word → Sentence → Paragraph.",
+      "Order: <b>2, 3, 1, 4</b>."
+     ],
+     "id": "dict.meaningful.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Cloth, 2. Cotton, 3. Thread, 4. Shirt",
+     "o": [
+      "2, 3, 1, 4",
+      "1, 3, 2, 4",
+      "2, 4, 1, 3",
+      "1, 3, 4, 2"
+     ],
+     "a": 0,
+     "steps": [
+      "Cotton → Thread → Cloth → Shirt.",
+      "Order: <b>2, 3, 1, 4</b>."
+     ],
+     "id": "dict.meaningful.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Rain, 2. Cloud, 3. Sea, 4. Vapour",
+     "o": [
+      "3, 4, 2, 1",
+      "1, 4, 2, 3",
+      "3, 2, 4, 1",
+      "1, 4, 3, 2"
+     ],
+     "a": 0,
+     "steps": [
+      "Sea → Vapour → Cloud → Rain.",
+      "Order: <b>3, 4, 2, 1</b>."
+     ],
+     "id": "dict.meaningful.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Cook, 2. Eat, 3. Wash vegetables, 4. Cut",
+     "o": [
+      "3, 4, 1, 2",
+      "1, 4, 3, 2",
+      "3, 2, 1, 4",
+      "1, 4, 2, 3"
+     ],
+     "a": 0,
+     "steps": [
+      "Wash → Cut → Cook → Eat.",
+      "Order: <b>3, 4, 1, 2</b>."
+     ],
+     "id": "dict.meaningful.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Second, 2. Hour, 3. Minute, 4. Day",
+     "o": [
+      "1, 3, 2, 4",
+      "1, 2, 3, 4",
+      "2, 3, 1, 4",
+      "1, 4, 3, 2"
+     ],
+     "a": 0,
+     "steps": [
+      "Second → Minute → Hour → Day.",
+      "Order: <b>1, 3, 2, 4</b>."
+     ],
+     "id": "dict.meaningful.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Admission, 2. Exam, 3. Study, 4. Result",
+     "o": [
+      "1, 3, 2, 4",
+      "1, 2, 3, 4",
+      "2, 3, 1, 4",
+      "1, 4, 3, 2"
+     ],
+     "a": 0,
+     "steps": [
+      "Admission → Study → Exam → Result.",
+      "Order: <b>1, 3, 2, 4</b>."
+     ],
+     "id": "dict.meaningful.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Kilometre, 2. Centimetre, 3. Metre, 4. Millimetre",
+     "o": [
+      "4, 2, 3, 1",
+      "1, 2, 3, 4",
+      "4, 1, 3, 2",
+      "1, 4, 3, 2"
+     ],
+     "a": 0,
+     "steps": [
+      "Millimetre → Centimetre → Metre → Kilometre.",
+      "Order: <b>4, 2, 3, 1</b>."
+     ],
+     "id": "dict.meaningful.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Book, 2. Print, 3. Write, 4. Read",
+     "o": [
+      "3, 2, 1, 4",
+      "1, 2, 3, 4",
+      "3, 2, 4, 1",
+      "1, 3, 2, 4"
+     ],
+     "a": 0,
+     "steps": [
+      "Write → Print → Book → Read.",
+      "Order: <b>3, 2, 1, 4</b>."
+     ],
+     "id": "dict.meaningful.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Flower, 2. Bud, 3. Fruit, 4. Plant",
+     "o": [
+      "4, 2, 1, 3",
+      "1, 2, 4, 3",
+      "4, 1, 2, 3",
+      "1, 4, 2, 3"
+     ],
+     "a": 0,
+     "steps": [
+      "Plant → Bud → Flower → Fruit.",
+      "Order: <b>4, 2, 1, 3</b>."
+     ],
+     "id": "dict.meaningful.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Wedding, 2. Engagement, 3. Honeymoon, 4. Meeting",
+     "o": [
+      "4, 2, 1, 3",
+      "1, 2, 4, 3",
+      "4, 1, 2, 3",
+      "1, 4, 2, 3"
+     ],
+     "a": 0,
+     "steps": [
+      "Meeting → Engagement → Wedding → Honeymoon.",
+      "Order: <b>4, 2, 1, 3</b>."
+     ],
+     "id": "dict.meaningful.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Planet, 2. Galaxy, 3. Star system, 4. Universe",
+     "o": [
+      "1, 3, 2, 4",
+      "1, 2, 3, 4",
+      "2, 3, 1, 4",
+      "1, 4, 3, 2"
+     ],
+     "a": 0,
+     "steps": [
+      "Planet → Star system → Galaxy → Universe.",
+      "Order: <b>1, 3, 2, 4</b>."
+     ],
+     "id": "dict.meaningful.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Diagnose, 2. Recover, 3. Fall ill, 4. Treat",
+     "o": [
+      "3, 1, 4, 2",
+      "1, 3, 4, 2",
+      "3, 2, 4, 1",
+      "1, 4, 3, 2"
+     ],
+     "a": 0,
+     "steps": [
+      "Fall ill → Diagnose → Treat → Recover.",
+      "Order: <b>3, 1, 4, 2</b>."
+     ],
+     "id": "dict.meaningful.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Ore, 2. Steel, 3. Mining, 4. Iron",
+     "o": [
+      "3, 1, 4, 2",
+      "1, 3, 4, 2",
+      "3, 2, 4, 1",
+      "1, 4, 3, 2"
+     ],
+     "a": 0,
+     "steps": [
+      "Mining → Ore → Iron → Steel.",
+      "Order: <b>3, 1, 4, 2</b>."
+     ],
+     "id": "dict.meaningful.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Order, 2. Menu, 3. Pay, 4. Eat",
+     "o": [
+      "2, 1, 4, 3",
+      "1, 2, 4, 3",
+      "2, 4, 1, 3",
+      "1, 4, 2, 3"
+     ],
+     "a": 0,
+     "steps": [
+      "Menu → Order → Eat → Pay.",
+      "Order: <b>2, 1, 4, 3</b>."
+     ],
+     "id": "dict.meaningful.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Infant, 2. Old age, 3. Youth, 4. Middle age",
+     "o": [
+      "1, 3, 4, 2",
+      "1, 2, 4, 3",
+      "2, 3, 4, 1",
+      "1, 4, 2, 3"
+     ],
+     "a": 0,
+     "steps": [
+      "Infant → Youth → Middle age → Old age.",
+      "Order: <b>1, 3, 4, 2</b>."
+     ],
+     "id": "dict.meaningful.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Plough, 2. Sow, 3. Harvest, 4. Water",
+     "o": [
+      "1, 2, 4, 3",
+      "1, 2, 3, 4",
+      "2, 1, 4, 3",
+      "1, 4, 3, 2"
+     ],
+     "a": 0,
+     "steps": [
+      "Plough → Sow → Water → Harvest.",
+      "Order: <b>1, 2, 4, 3</b>."
+     ],
+     "id": "dict.meaningful.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Interview, 2. Apply, 3. Join, 4. Offer letter",
+     "o": [
+      "2, 1, 4, 3",
+      "1, 2, 4, 3",
+      "2, 4, 1, 3",
+      "1, 4, 2, 3"
+     ],
+     "a": 0,
+     "steps": [
+      "Apply → Interview → Offer letter → Join.",
+      "Order: <b>2, 1, 4, 3</b>."
+     ],
+     "id": "dict.meaningful.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Arrange in a meaningful order:<br>1. Dough, 2. Wheat, 3. Bread, 4. Flour",
+     "o": [
+      "2, 4, 1, 3",
+      "1, 4, 2, 3",
+      "2, 4, 3, 1",
+      "1, 4, 3, 2"
+     ],
+     "a": 0,
+     "steps": [
+      "Wheat → Flour → Dough → Bread.",
+      "Order: <b>2, 4, 1, 3</b>."
+     ],
+     "id": "dict.meaningful.23"
+    }
+   ]
+  }
+ }
+}

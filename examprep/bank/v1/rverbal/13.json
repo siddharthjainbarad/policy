@@ -1,0 +1,17 @@
+{
+ "chapter": "rverbal/13",
+ "title": "Mathematical Operations",
+ "concepts": {
+  "ops.swap": {
+   "concept": "ops.swap",
+   "title": "Swapped signs",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "ops.swap",
+     "id": "ops.swap.1"
+    }
+   ]
+  }
+ }
+}

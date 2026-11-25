@@ -1,0 +1,192 @@
+{
+ "chapter": "qarith/16",
+ "title": "Races & Circular Tracks",
+ "concepts": {
+  "race.beats": {
+   "concept": "race.beats",
+   "title": "A beats B, B beats C",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "L": {
+       "list": [
+        100,
+        200,
+        400,
+        500,
+        1000
+       ]
+      },
+      "x": [
+       5,
+       100,
+       5
+      ],
+      "y": [
+       5,
+       100,
+       5
+      ]
+     },
+     "q": "In a {L} m race, A beats B by {x} m and B beats C by {y} m. By how many metres does A beat C?",
+     "answer": "L-(L-x)*(L-y)/L",
+     "wrong": [
+      "x+y",
+      "L-(L-x)*(L-y)/L+x"
+     ],
+     "steps": [
+      "When A finishes, B has run {L-x} m.",
+      "C runs {L-y}/{L} of B’s distance: {(L-x)*(L-y)/L} m.",
+      "A beats C by {answer} m."
+     ],
+     "where": "x<L/2 && y<L/2 && int((L-x)*(L-y)/L)",
+     "unit": " m",
+     "id": "race.beats.1"
+    }
+   ]
+  },
+  "race.start": {
+   "concept": "race.start",
+   "title": "Giving a start",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       3,
+       8
+      ],
+      "b": [
+       2,
+       7
+      ],
+      "L": {
+       "list": [
+        100,
+        200,
+        400,
+        1000
+       ]
+      }
+     },
+     "q": "A runs {a}/{b} times as fast as B. In a {L} m race, how much start can A give B so that they finish together?",
+     "answer": "L*(a-b)/a",
+     "wrong": [
+      "L*(a-b)/b",
+      "L/a"
+     ],
+     "steps": [
+      "When A runs {L} m, B runs {L} × {b}/{a} = {L*b/a} m.",
+      "Start = {answer} m."
+     ],
+     "where": "a>b && gcd(a,b)==1 && int(L*(a-b)/a)",
+     "unit": " m",
+     "id": "race.start.1"
+    }
+   ]
+  },
+  "race.circle": {
+   "concept": "race.circle",
+   "title": "Meeting on a circular track",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "L": [
+       200,
+       1200,
+       100
+      ],
+      "a": [
+       3,
+       12
+      ],
+      "b": [
+       2,
+       10
+      ]
+     },
+     "q": "Two runners start together on a {L} m circular track at {a} m/s and {b} m/s in the same direction. When do they first meet?",
+     "answer": "L/(a-b)",
+     "wrong": [
+      "L/(a+b)",
+      "L/a"
+     ],
+     "steps": [
+      "The faster gains {a-b} m/s.",
+      "Gaining one lap takes {L} ÷ {a-b} = {answer} s."
+     ],
+     "where": "a>b && int(L/(a-b))",
+     "unit": " s",
+     "id": "race.circle.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "L": [
+       200,
+       1200,
+       100
+      ],
+      "a": [
+       2,
+       12
+      ],
+      "b": [
+       2,
+       10
+      ]
+     },
+     "q": "Two runners start together on a {L} m circular track at {a} m/s and {b} m/s in opposite directions. When do they first meet?",
+     "answer": "L/(a+b)",
+     "wrong": [
+      "L/(a-b)",
+      "L/b"
+     ],
+     "steps": [
+      "Closing speed {a+b} m/s.",
+      "{L} ÷ {a+b} = {answer} s."
+     ],
+     "where": "a!=b && int(L/(a+b))",
+     "unit": " s",
+     "id": "race.circle.2"
+    }
+   ]
+  },
+  "race.start_point": {
+   "concept": "race.start_point",
+   "title": "Meeting again at the starting point",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "a": [
+       10,
+       60,
+       2
+      ],
+      "b": [
+       10,
+       60,
+       2
+      ]
+     },
+     "q": "On a circular track, A completes a lap in {a} seconds and B in {b} seconds. They start together. After how long are they next at the start together?",
+     "answer": "lcm(a,b)",
+     "wrong": [
+      "a*b",
+      "a+b",
+      "gcd(a,b)"
+     ],
+     "steps": [
+      "LCM({a}, {b}) = {answer} seconds."
+     ],
+     "where": "a!=b && lcm(a,b)<=600",
+     "unit": " s",
+     "id": "race.start_point.1"
+    }
+   ]
+  }
+ }
+}

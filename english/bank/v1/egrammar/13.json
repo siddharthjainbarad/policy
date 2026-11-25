@@ -1,0 +1,2504 @@
+{
+ "chapter": "egrammar/13",
+ "title": "Modals",
+ "concepts": {
+  "eg.modal.can": {
+   "concept": "eg.modal.can",
+   "title": "Can, could and be able to",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Maya ____ swim when she was five.",
+     "o": [
+      "could",
+      "can",
+      "is able",
+      "could to"
+     ],
+     "a": 0,
+     "steps": [
+      "General ability in the past = <i>could</i> + bare infinitive."
+     ],
+     "id": "eg.modal.can.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: After hours of climbing, the team ____ reach the top.",
+     "o": [
+      "were able to",
+      "could",
+      "can",
+      "are able"
+     ],
+     "a": 0,
+     "steps": [
+      "One specific success in the past takes <i>was/were able to</i> (or <i>managed to</i>), not affirmative <i>could</i>."
+     ],
+     "id": "eg.modal.can.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I hope I ____ attend the meeting next week.",
+     "o": [
+      "will be able to",
+      "will can",
+      "can to",
+      "could to"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Can</i> has no future form; use <i>will be able to</i>.",
+      "Two modals (<i>will can</i>) never stand together."
+     ],
+     "id": "eg.modal.can.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo has not ____ sleep well since he moved house.",
+     "o": [
+      "been able to",
+      "could",
+      "can",
+      "be able to"
+     ],
+     "a": 0,
+     "steps": [
+      "The present perfect needs a participle: <i>has not been able to</i>. <i>Can/could</i> have no participle."
+     ],
+     "id": "eg.modal.can.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She will can / (B) finish the report / (C) by Monday. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Two modals cannot combine: “She will be able to finish”."
+     ],
+     "keep": true,
+     "id": "eg.modal.can.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He cans / (B) speak three languages / (C) fluently. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Modals never take -s: “He can speak”."
+     ],
+     "keep": true,
+     "id": "eg.modal.can.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Omar can / (B) to drive / (C) a lorry. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A modal is followed by the bare infinitive: “can drive”."
+     ],
+     "keep": true,
+     "id": "eg.modal.can.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Although the fire spread fast, / (B) all the guests could escape / (C) from the hotel. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "A single past achievement takes <i>were able to</i> / <i>managed to</i>: “all the guests were able to escape”."
+     ],
+     "keep": true,
+     "id": "eg.modal.can.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) When I was young, / (B) I could run / (C) very fast. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "General past ability – <i>could run</i> is correct."
+     ],
+     "keep": true,
+     "id": "eg.modal.can.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ana could not / (B) opened the jar, / (C) so she asked Tom for help. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After a modal use the bare infinitive: “could not open”."
+     ],
+     "keep": true,
+     "id": "eg.modal.can.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: We (could not to find) the station.",
+     "o": [
+      "could not find",
+      "did not could find",
+      "could not found",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Modal + not + bare infinitive: <i>could not find</i>."
+     ],
+     "keep": true,
+     "id": "eg.modal.can.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ you pass me the salt, please?",
+     "o": [
+      "Could",
+      "Must",
+      "Should",
+      "Ought"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Could you …?</i> is a polite request."
+     ],
+     "id": "eg.modal.can.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence shows permission?",
+     "o": [
+      "You can use my phone.",
+      "She can speak French.",
+      "It can get very cold here at night.",
+      "He can lift that box easily."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Can</i> here means “you are allowed to”; the others show ability or general possibility."
+     ],
+     "id": "eg.modal.can.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “It can be very windy on the coast”, “can” expresses:",
+     "o": [
+      "general possibility",
+      "ability",
+      "permission",
+      "obligation"
+     ],
+     "a": 0,
+     "steps": [
+      "It describes what is sometimes true – a general possibility, not anyone’s ability."
+     ],
+     "id": "eg.modal.can.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I ____ read without glasses until last year.",
+     "o": [
+      "could",
+      "can",
+      "am able to",
+      "have been able"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Until last year</i> puts it in the past: general past ability = <i>could</i>."
+     ],
+     "id": "eg.modal.can.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: I (have never could understand) algebra.",
+     "o": [
+      "have never been able to understand",
+      "never could understood",
+      "have never can understand",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Perfect tenses need <i>been able to</i>; <i>could</i> has no participle."
+     ],
+     "keep": true,
+     "id": "eg.modal.can.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Don’t worry – the doctor ____ see you in ten minutes.",
+     "o": [
+      "will be able to",
+      "can be able to",
+      "could to",
+      "will can"
+     ],
+     "a": 0,
+     "steps": [
+      "Future ability = <i>will be able to</i>; <i>can be able</i> doubles the idea of ability."
+     ],
+     "id": "eg.modal.can.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She might be able to help us.",
+      "She might can help us.",
+      "She may could help us.",
+      "She can might help us."
+     ],
+     "a": 0,
+     "steps": [
+      "Only one modal per verb phrase; after <i>might</i> use <i>be able to</i>."
+     ],
+     "id": "eg.modal.can.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Despite the heavy traffic, Sara ____ catch the last train.",
+     "o": [
+      "managed to",
+      "could",
+      "can",
+      "is able to"
+     ],
+     "a": 0,
+     "steps": [
+      "One particular past success: <i>managed to</i> / <i>was able to</i>, not affirmative <i>could</i>."
+     ],
+     "id": "eg.modal.can.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You ____ park here; it is a no-parking zone.",
+     "o": [
+      "cannot",
+      "could",
+      "can",
+      "might"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Cannot</i> = not allowed; the sign forbids parking."
+     ],
+     "id": "eg.modal.can.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which is the correct question?",
+     "o": [
+      "Can you swim?",
+      "Do you can swim?",
+      "Can you to swim?",
+      "Are you can swim?"
+     ],
+     "a": 0,
+     "steps": [
+      "Modals form questions by inversion, without <i>do</i>, and take a bare infinitive."
+     ],
+     "id": "eg.modal.can.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: By next year, Priya ____ speak Spanish quite well.",
+     "o": [
+      "will be able to",
+      "can",
+      "could",
+      "is able"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>By next year</i> points to the future: <i>will be able to</i>."
+     ],
+     "id": "eg.modal.can.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “Could you open the window?”, “could” expresses:",
+     "o": [
+      "a polite request",
+      "past ability",
+      "past possibility",
+      "obligation"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Could you …?</i> is a softer, more polite form of <i>Can you …?</i>"
+     ],
+     "id": "eg.modal.can.23"
+    }
+   ]
+  },
+  "eg.modal.may": {
+   "concept": "eg.modal.may",
+   "title": "May and might",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ you both live long and happy lives!",
+     "o": [
+      "May",
+      "Might",
+      "Can",
+      "Shall"
+     ],
+     "a": 0,
+     "steps": [
+      "A wish or blessing begins with <i>May</i>: “May you live long!”"
+     ],
+     "id": "eg.modal.may.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Take an umbrella; it ____ rain later.",
+     "o": [
+      "may",
+      "must",
+      "ought",
+      "need"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>May</i> expresses present or future possibility."
+     ],
+     "id": "eg.modal.may.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Yesterday Ken said that he ____ visit us, but he never came.",
+     "o": [
+      "might",
+      "may",
+      "can",
+      "must"
+     ],
+     "a": 0,
+     "steps": [
+      "In reported speech after a past verb, <i>may</i> becomes <i>might</i>."
+     ],
+     "id": "eg.modal.may.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She studied hard so that she ____ pass the exam.",
+     "o": [
+      "might",
+      "may",
+      "can",
+      "will"
+     ],
+     "a": 0,
+     "steps": [
+      "Purpose clause after a past main verb: <i>so that … might</i> (sequence of tenses)."
+     ],
+     "id": "eg.modal.may.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Students ____ not use calculators in this exam; it is against the rules.",
+     "o": [
+      "may",
+      "might",
+      "need",
+      "ought"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>May not</i> = not permitted (formal prohibition)."
+     ],
+     "id": "eg.modal.may.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “You may leave now”, “may” expresses:",
+     "o": [
+      "permission",
+      "possibility",
+      "a wish",
+      "purpose"
+     ],
+     "a": 0,
+     "steps": [
+      "The speaker is allowing the listener to leave."
+     ],
+     "id": "eg.modal.may.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “The train may be late because of the snow”, “may” expresses:",
+     "o": [
+      "possibility",
+      "permission",
+      "a wish",
+      "obligation"
+     ],
+     "a": 0,
+     "steps": [
+      "It is perhaps true that the train will be late."
+     ],
+     "id": "eg.modal.may.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) May God / (B) blesses you / (C) and your family. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After <i>may</i> use the bare infinitive: “May God bless you”."
+     ],
+     "keep": true,
+     "id": "eg.modal.may.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He may comes / (B) to the office / (C) tomorrow morning. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Modals take the bare infinitive: “He may come”."
+     ],
+     "keep": true,
+     "id": "eg.modal.may.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I worked late / (B) so that I may finish / (C) the project on time. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "The main verb is past (<i>worked</i>), so use <i>might</i>: “so that I might finish”."
+     ],
+     "keep": true,
+     "id": "eg.modal.may.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She might / (B) be at the library / (C) right now. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Might be</i> = possibly is – correct."
+     ],
+     "keep": true,
+     "id": "eg.modal.may.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: It (may rains) this evening.",
+     "o": [
+      "may rain",
+      "may to rain",
+      "mays rain",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Modal + bare infinitive, and no -s on the modal."
+     ],
+     "keep": true,
+     "id": "eg.modal.may.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: There is no bus now, so we ____ as well walk.",
+     "o": [
+      "may",
+      "must",
+      "should",
+      "can"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>May as well</i> / <i>might as well</i> = there is no better option."
+     ],
+     "id": "eg.modal.may.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She may not come today.",
+      "She may not to come today.",
+      "She mays not come today.",
+      "She not may come today."
+     ],
+     "a": 0,
+     "steps": [
+      "Negative: modal + not + bare infinitive."
+     ],
+     "id": "eg.modal.may.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: “____ I come in, sir?” asked the student.",
+     "o": [
+      "May",
+      "Ought",
+      "Would",
+      "Dare to"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>May I …?</i> asks for permission politely."
+     ],
+     "id": "eg.modal.may.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ana may ____ the keys at the office.",
+     "o": [
+      "have left",
+      "left",
+      "leaving",
+      "leaves"
+     ],
+     "a": 0,
+     "steps": [
+      "Possibility about the past: <i>may have</i> + past participle."
+     ],
+     "id": "eg.modal.may.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He asked if / (B) he may / (C) use my laptop. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Reported after a past verb (<i>asked</i>): <i>may</i> → <i>might</i>."
+     ],
+     "keep": true,
+     "id": "eg.modal.may.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “He might be right, but I doubt it”, “might” expresses:",
+     "o": [
+      "a weak possibility",
+      "permission",
+      "certainty",
+      "obligation"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>But I doubt it</i> shows the speaker thinks it is only slightly possible."
+     ],
+     "id": "eg.modal.may.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Whatever you ____ say, I will not change my mind.",
+     "o": [
+      "may",
+      "must",
+      "need",
+      "ought"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>May</i> is used in concession clauses: “whatever you may say”."
+     ],
+     "id": "eg.modal.may.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: You (might to need) a coat tonight.",
+     "o": [
+      "might need",
+      "might needs",
+      "might needed",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Might</i> + bare infinitive."
+     ],
+     "keep": true,
+     "id": "eg.modal.may.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ the new year bring you joy and success.",
+     "o": [
+      "May",
+      "Might",
+      "Can",
+      "Must"
+     ],
+     "a": 0,
+     "steps": [
+      "Wishes take <i>May</i> + subject + bare infinitive."
+     ],
+     "id": "eg.modal.may.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence uses “may” to express purpose?",
+     "o": [
+      "They eat so that they may live.",
+      "You may go now.",
+      "It may snow tonight.",
+      "May you be happy!"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>So that … may</i> shows purpose; the others are permission, possibility and a wish."
+     ],
+     "id": "eg.modal.may.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You ____ smoke here. It is strictly forbidden.",
+     "o": [
+      "may not",
+      "need not",
+      "might",
+      "may"
+     ],
+     "a": 0,
+     "steps": [
+      "Forbidden = not permitted = <i>may not</i>. <i>Need not</i> would mean it is merely unnecessary."
+     ],
+     "id": "eg.modal.may.23"
+    }
+   ]
+  },
+  "eg.modal.must": {
+   "concept": "eg.modal.must",
+   "title": "Must, have to, need and dare",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You ____ smoke in the hospital; it is forbidden.",
+     "o": [
+      "must not",
+      "need not",
+      "do not have to",
+      "have not to"
+     ],
+     "a": 0,
+     "steps": [
+      "Prohibition = <i>must not</i>. <i>Need not / don’t have to</i> only mean “not necessary”."
+     ],
+     "id": "eg.modal.must.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Tomorrow is a holiday, so you ____ come to the office.",
+     "o": [
+      "need not",
+      "must not",
+      "must",
+      "ought"
+     ],
+     "a": 0,
+     "steps": [
+      "It is not necessary (but not forbidden): <i>need not</i>."
+     ],
+     "id": "eg.modal.must.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Yesterday I ____ wait two hours for the bus.",
+     "o": [
+      "had to",
+      "must",
+      "must have",
+      "have to"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Must</i> has no past form for obligation; use <i>had to</i>."
+     ],
+     "id": "eg.modal.must.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He need not / (B) to worry about / (C) the result. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Modal <i>need not</i> takes a bare infinitive: “need not worry”."
+     ],
+     "keep": true,
+     "id": "eg.modal.must.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She needs not / (B) go to school / (C) today. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "Modal <i>need</i> takes no -s: “She need not go” (or “She does not need to go”)."
+     ],
+     "keep": true,
+     "id": "eg.modal.must.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He dare not / (B) to speak / (C) to his boss. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Modal <i>dare not</i> takes a bare infinitive: “dare not speak”."
+     ],
+     "keep": true,
+     "id": "eg.modal.must.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Tom does not dare / (B) to complain / (C) about the noise. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "Main verb <i>dare</i> with <i>does not</i> + to-infinitive is correct."
+     ],
+     "keep": true,
+     "id": "eg.modal.must.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He ____ to finish the work by Friday.",
+     "o": [
+      "needs",
+      "need",
+      "needn’t",
+      "must"
+     ],
+     "a": 0,
+     "steps": [
+      "Followed by <i>to</i>, <i>need</i> is a main verb and takes -s: <i>he needs to</i>."
+     ],
+     "id": "eg.modal.must.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ I fill in this form again?",
+     "o": [
+      "Need",
+      "Needs",
+      "Do need",
+      "Must to"
+     ],
+     "a": 0,
+     "steps": [
+      "Modal <i>need</i> is used in questions: “Need I fill in …?”"
+     ],
+     "id": "eg.modal.must.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You will ____ show your passport at the border.",
+     "o": [
+      "have to",
+      "must",
+      "need",
+      "ought"
+     ],
+     "a": 0,
+     "steps": [
+      "Future obligation = <i>will have to</i>; <i>will must</i> is impossible."
+     ],
+     "id": "eg.modal.must.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The lights are on; someone ____ be at home.",
+     "o": [
+      "must",
+      "need",
+      "has",
+      "ought"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Must</i> expresses a confident deduction about the present."
+     ],
+     "id": "eg.modal.must.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence shows that something is NOT necessary?",
+     "o": [
+      "You don’t have to pay; it is free.",
+      "You mustn’t pay; it is free.",
+      "You must pay; it is free.",
+      "You have to pay; it is free."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Don’t have to</i> = no obligation; <i>mustn’t</i> = prohibition."
+     ],
+     "id": "eg.modal.must.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "Does he need to leave early?",
+      "Does he need leave early?",
+      "Needs he to leave early?",
+      "Does he needs to leave early?"
+     ],
+     "a": 0,
+     "steps": [
+      "Main verb <i>need</i> with <i>does</i> takes <i>to</i>; modal <i>need</i> would be “Need he leave early?”"
+     ],
+     "id": "eg.modal.must.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: She (must to) finish the report today.",
+     "o": [
+      "must",
+      "has must",
+      "musts",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Must</i> + bare infinitive: “She must finish”."
+     ],
+     "keep": true,
+     "id": "eg.modal.must.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: Last week we (must work) late every night.",
+     "o": [
+      "had to work",
+      "must have worked",
+      "have to work",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Past obligation = <i>had to</i>. <i>Must have worked</i> would be a guess, not an obligation."
+     ],
+     "keep": true,
+     "id": "eg.modal.must.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ you speak to me like that!",
+     "o": [
+      "How dare",
+      "How need",
+      "How must",
+      "How can to"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>How dare you …!</i> expresses outrage; <i>dare</i> is modal here."
+     ],
+     "id": "eg.modal.must.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “He must be tired after the long journey”, “must” expresses:",
+     "o": [
+      "logical deduction",
+      "obligation",
+      "prohibition",
+      "permission"
+     ],
+     "a": 0,
+     "steps": [
+      "The speaker concludes from evidence (the long journey) that he is tired."
+     ],
+     "id": "eg.modal.must.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Children ____ play with matches; it is very dangerous.",
+     "o": [
+      "must not",
+      "need not",
+      "do not need to",
+      "dare"
+     ],
+     "a": 0,
+     "steps": [
+      "Danger calls for a prohibition: <i>must not</i>."
+     ],
+     "id": "eg.modal.must.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) You must not / (B) to park / (C) in front of the gate. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Must not</i> + bare infinitive: “must not park”."
+     ],
+     "keep": true,
+     "id": "eg.modal.must.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Ana did not needed / (B) to buy a ticket / (C) because entry was free. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "After <i>did</i> use the base form: “did not need”."
+     ],
+     "keep": true,
+     "id": "eg.modal.must.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Do you ____ to wear a uniform at work?",
+     "o": [
+      "have",
+      "must",
+      "need to",
+      "ought"
+     ],
+     "a": 0,
+     "steps": [
+      "Questions with <i>do</i> use <i>have to</i>: “Do you have to wear …?”"
+     ],
+     "id": "eg.modal.must.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence uses “need” as a modal verb?",
+     "o": [
+      "You needn’t wait for me.",
+      "She needs a new phone.",
+      "We need to leave now.",
+      "Does he need help?"
+     ],
+     "a": 0,
+     "steps": [
+      "Modal <i>need</i>: no -s, no <i>do</i>, bare infinitive – <i>needn’t wait</i>."
+     ],
+     "id": "eg.modal.must.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She ____ not tell her parents about the broken vase.",
+     "o": [
+      "dared",
+      "daring",
+      "dare to",
+      "dares to"
+     ],
+     "a": 0,
+     "steps": [
+      "Modal <i>dare</i> in the past: “She dared not tell” – bare infinitive after it."
+     ],
+     "id": "eg.modal.must.23"
+    }
+   ]
+  },
+  "eg.modal.should": {
+   "concept": "eg.modal.should",
+   "title": "Should and ought to",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You ____ to respect your elders.",
+     "o": [
+      "ought",
+      "should",
+      "must",
+      "need"
+     ],
+     "a": 0,
+     "steps": [
+      "Only <i>ought</i> is followed by <i>to</i>; the blank is followed by “to respect”."
+     ],
+     "id": "eg.modal.should.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We / (B) ought help / (C) the poor. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Ought</i> always takes <i>to</i>: “ought to help”."
+     ],
+     "keep": true,
+     "id": "eg.modal.should.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) You ought not / (B) to have told / (C) him the secret. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Ought not to have</i> + past participle is correct."
+     ],
+     "keep": true,
+     "id": "eg.modal.should.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He should / (B) to see a doctor / (C) about that cough. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Should</i> + bare infinitive: “should see”."
+     ],
+     "keep": true,
+     "id": "eg.modal.should.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Walk carefully lest you ____ fall.",
+     "o": [
+      "should",
+      "would",
+      "will",
+      "might not"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Lest</i> (= for fear that) is followed by <i>should</i>."
+     ],
+     "id": "eg.modal.should.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Hide the gift / (B) lest she should not / (C) see it. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Lest</i> is already negative; drop <i>not</i>: “lest she should see it”."
+     ],
+     "keep": true,
+     "id": "eg.modal.should.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The parcel was sent on Monday, so it ____ arrive today.",
+     "o": [
+      "should",
+      "must to",
+      "ought",
+      "need"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Should</i> expresses what we expect to happen."
+     ],
+     "id": "eg.modal.should.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “You should eat more vegetables”, “should” expresses:",
+     "o": [
+      "advice",
+      "prohibition",
+      "ability",
+      "permission"
+     ],
+     "a": 0,
+     "steps": [
+      "The speaker recommends an action – advice."
+     ],
+     "id": "eg.modal.should.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: You (oughtn’t smoke) in here.",
+     "o": [
+      "oughtn’t to smoke",
+      "ought not smoking",
+      "ought smoke not",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Negative of <i>ought to</i> is <i>ought not to</i> / <i>oughtn’t to</i>."
+     ],
+     "keep": true,
+     "id": "eg.modal.should.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ we to leave now?",
+     "o": [
+      "Ought",
+      "Should",
+      "Must",
+      "Need"
+     ],
+     "a": 0,
+     "steps": [
+      "The <i>to</i> after <i>we</i> shows the question form of <i>ought to</i>: “Ought we to leave?”"
+     ],
+     "id": "eg.modal.should.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She ought to apologise.",
+      "She oughts to apologise.",
+      "She ought apologise.",
+      "She ought to apologises."
+     ],
+     "a": 0,
+     "steps": [
+      "No -s on <i>ought</i>; <i>to</i> + base form after it."
+     ],
+     "id": "eg.modal.should.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: If you ____ see Omar, tell him to call me.",
+     "o": [
+      "should",
+      "would",
+      "ought",
+      "shall"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>If you should …</i> = if by chance you …; a formal open condition."
+     ],
+     "id": "eg.modal.should.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The doctor advised that he ____ more rest.",
+     "o": [
+      "should take",
+      "takes",
+      "took",
+      "will take"
+     ],
+     "a": 0,
+     "steps": [
+      "After verbs of advice or suggestion, British usage takes <i>should</i> + base form."
+     ],
+     "id": "eg.modal.should.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Every citizen / (B) should obeys / (C) the law. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Should</i> + bare infinitive: “should obey”."
+     ],
+     "keep": true,
+     "id": "eg.modal.should.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Drivers ____ to stop at red lights.",
+     "o": [
+      "ought",
+      "should",
+      "must",
+      "had better"
+     ],
+     "a": 0,
+     "steps": [
+      "Only <i>ought</i> fits before <i>to</i> + verb."
+     ],
+     "id": "eg.modal.should.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence expresses a moral duty?",
+     "o": [
+      "We ought to help those in need.",
+      "We can help those in need.",
+      "We may help those in need.",
+      "We might help those in need."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Ought to</i> expresses duty or what is morally right."
+     ],
+     "id": "eg.modal.should.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: He (should has) called earlier.",
+     "o": [
+      "should have",
+      "should had",
+      "should to have",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Modal perfect: <i>should have</i> + past participle."
+     ],
+     "keep": true,
+     "id": "eg.modal.should.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Lina studied all week, so she ____ do well in the test.",
+     "o": [
+      "should",
+      "ought",
+      "must to",
+      "dare"
+     ],
+     "a": 0,
+     "steps": [
+      "A reasonable expectation: <i>should</i>."
+     ],
+     "id": "eg.modal.should.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Work hard / (B) lest you will / (C) fail. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Lest</i> takes <i>should</i>, never <i>will</i>: “lest you should fail”."
+     ],
+     "keep": true,
+     "id": "eg.modal.should.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "What is the negative of “We ought to go”?",
+     "o": [
+      "We ought not to go.",
+      "We don’t ought to go.",
+      "We ought to not going.",
+      "We not ought to go."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Not</i> goes straight after <i>ought</i>; <i>do</i> is never used."
+     ],
+     "id": "eg.modal.should.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You look tired; you ____ go to bed early.",
+     "o": [
+      "should",
+      "ought",
+      "dare",
+      "need"
+     ],
+     "a": 0,
+     "steps": [
+      "Advice + bare infinitive: <i>should go</i>. <i>Ought</i> would need <i>to</i>."
+     ],
+     "id": "eg.modal.should.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ought he ____ the truth?",
+     "o": [
+      "to tell",
+      "tell",
+      "telling",
+      "told"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Ought</i> always takes <i>to</i>, even in questions."
+     ],
+     "id": "eg.modal.should.22"
+    }
+   ]
+  },
+  "eg.modal.will": {
+   "concept": "eg.modal.will",
+   "title": "Will, would and shall",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ I carry your bag for you?",
+     "o": [
+      "Shall",
+      "Will",
+      "Would",
+      "Am"
+     ],
+     "a": 0,
+     "steps": [
+      "Offers with <i>I/we</i> use <i>Shall I …?</i>"
+     ],
+     "id": "eg.modal.will.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Making a suggestion: ____ we go for a walk after lunch?",
+     "o": [
+      "Shall",
+      "Are",
+      "Have",
+      "Were"
+     ],
+     "a": 0,
+     "steps": [
+      "Suggestions with <i>we</i>: <i>Shall we …?</i>"
+     ],
+     "id": "eg.modal.will.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: When we were children, we ____ play in the park every evening.",
+     "o": [
+      "would",
+      "will",
+      "shall",
+      "are"
+     ],
+     "a": 0,
+     "steps": [
+      "A repeated action in the past: <i>would</i> + base form."
+     ],
+     "id": "eg.modal.will.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) As a child, / (B) Maya would have / (C) long hair. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Past habit <i>would</i> is not used with states (have, be, know): “Maya used to have long hair”."
+     ],
+     "keep": true,
+     "id": "eg.modal.will.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: ____ you mind closing the door?",
+     "o": [
+      "Would",
+      "Shall",
+      "Should",
+      "Must"
+     ],
+     "a": 0,
+     "steps": [
+      "A polite request: <i>Would you mind + -ing?</i>"
+     ],
+     "id": "eg.modal.will.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Would you like / (B) come with us / (C) to the cinema? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Would like</i> takes a to-infinitive: “to come”."
+     ],
+     "keep": true,
+     "id": "eg.modal.will.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Last month he promised that he ____ help me, but he forgot.",
+     "o": [
+      "would",
+      "will",
+      "shall",
+      "should"
+     ],
+     "a": 0,
+     "steps": [
+      "Future in the past (reported promise): <i>will</i> → <i>would</i>."
+     ],
+     "id": "eg.modal.will.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I have asked him many times, but he ____ listen.",
+     "o": [
+      "won’t",
+      "shan’t",
+      "wouldn’t to",
+      "doesn’t to"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Won’t</i> expresses refusal or unwillingness."
+     ],
+     "id": "eg.modal.will.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “Would you pass the sugar, please?”, “would” expresses:",
+     "o": [
+      "a polite request",
+      "a past habit",
+      "a condition",
+      "a past intention"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Would you …?</i> is a polite way of asking someone to do something."
+     ],
+     "id": "eg.modal.will.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “Every evening, Grandpa would tell us stories”, “would” expresses:",
+     "o": [
+      "a repeated past action",
+      "a polite request",
+      "future in the past",
+      "a wish"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Every evening</i> shows a habit in the past."
+     ],
+     "id": "eg.modal.will.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “All members shall pay the fee by 1 May”, “shall” expresses:",
+     "o": [
+      "a formal rule",
+      "an offer",
+      "a suggestion",
+      "a past habit"
+     ],
+     "a": 0,
+     "steps": [
+      "In rules and legal documents, <i>shall</i> states an obligation."
+     ],
+     "id": "eg.modal.will.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: If I won the lottery, I (will buy) a house by the sea.",
+     "o": [
+      "would buy",
+      "shall buy to",
+      "would bought",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "An imaginary present/future situation (<i>If I won</i>) takes <i>would</i> + bare infinitive in the result."
+     ],
+     "keep": true,
+     "id": "eg.modal.will.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She said she ____ call me the next day.",
+     "o": [
+      "would",
+      "will",
+      "shall",
+      "can"
+     ],
+     "a": 0,
+     "steps": [
+      "Reported speech after <i>said</i>: <i>will</i> → <i>would</i>."
+     ],
+     "id": "eg.modal.will.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I will / (B) to meet you / (C) at the station. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Will</i> + bare infinitive: “I will meet you”."
+     ],
+     "keep": true,
+     "id": "eg.modal.will.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The car ____ start this morning, so I took a taxi.",
+     "o": [
+      "wouldn’t",
+      "won’t",
+      "shan’t",
+      "mustn’t"
+     ],
+     "a": 0,
+     "steps": [
+      "Past refusal (even of a machine) = <i>wouldn’t</i>; <i>this morning … took</i> is past."
+     ],
+     "id": "eg.modal.will.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "I would like to order a coffee.",
+      "I would like order a coffee.",
+      "I would liked to order a coffee.",
+      "I would like ordering a coffee."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Would like</i> + to-infinitive."
+     ],
+     "id": "eg.modal.will.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: “The phone is ringing.” “I ____ answer it.”",
+     "o": [
+      "will",
+      "shall to",
+      "would to",
+      "am"
+     ],
+     "a": 0,
+     "steps": [
+      "A decision made at the moment of speaking: <i>will</i>."
+     ],
+     "id": "eg.modal.will.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) Shall I / (B) opened the window / (C) for you? / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Shall</i> + bare infinitive: “Shall I open”."
+     ],
+     "keep": true,
+     "id": "eg.modal.will.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence uses “would” for a past habit?",
+     "o": [
+      "On Sundays we would visit our grandparents.",
+      "Would you like some tea?",
+      "I would help if I could.",
+      "She said she would be late."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>On Sundays</i> shows a repeated past action."
+     ],
+     "id": "eg.modal.will.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Let’s go to the market, ____ we?",
+     "o": [
+      "shall",
+      "will",
+      "won’t",
+      "do"
+     ],
+     "a": 0,
+     "steps": [
+      "The question tag after <i>Let’s</i> is <i>shall we</i>."
+     ],
+     "id": "eg.modal.will.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: We (would to go) fishing every summer as children.",
+     "o": [
+      "would go",
+      "would went",
+      "will go",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Past habit: <i>would</i> + base form."
+     ],
+     "keep": true,
+     "id": "eg.modal.will.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Don’t worry, I ____ forget your birthday this year.",
+     "o": [
+      "won’t",
+      "will not to",
+      "shan’t to",
+      "haven’t to"
+     ],
+     "a": 0,
+     "steps": [
+      "A promise about the future: <i>won’t</i> + bare infinitive."
+     ],
+     "id": "eg.modal.will.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He would always / (B) arrives late / (C) for meetings. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "After <i>would</i> use the base form: “would always arrive”."
+     ],
+     "keep": true,
+     "id": "eg.modal.will.23"
+    }
+   ]
+  },
+  "eg.modal.perfect": {
+   "concept": "eg.modal.perfect",
+   "title": "Modal perfects (must have, should have, needn’t have …)",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The ground is wet; it ____ rained last night.",
+     "o": [
+      "must have",
+      "should have",
+      "need have",
+      "ought have"
+     ],
+     "a": 0,
+     "steps": [
+      "A confident deduction about the past: <i>must have</i> + past participle."
+     ],
+     "id": "eg.modal.perfect.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You ____ told me earlier; now it is too late.",
+     "o": [
+      "should have",
+      "can have",
+      "need have",
+      "ought have"
+     ],
+     "a": 0,
+     "steps": [
+      "Criticism of something that did not happen: <i>should have</i> + past participle."
+     ],
+     "id": "eg.modal.perfect.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "What does “You needn’t have cooked” mean?",
+     "o": [
+      "You cooked, but it was not necessary.",
+      "You did not cook because it was not necessary.",
+      "You had to cook.",
+      "You were not allowed to cook."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Needn’t have</i> + V3 = the action was done, but it was unnecessary."
+     ],
+     "id": "eg.modal.perfect.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "What does “We didn’t need to buy tickets” tell us?",
+     "o": [
+      "Buying tickets was not necessary.",
+      "We bought tickets that we had to buy.",
+      "We were forbidden to buy tickets.",
+      "We certainly bought tickets."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Didn’t need to</i> only says it was unnecessary (usually we did not do it)."
+     ],
+     "id": "eg.modal.perfect.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She ____ seen me; she walked straight past without a word.",
+     "o": [
+      "can’t have",
+      "needn’t have",
+      "shouldn’t have",
+      "mustn’t"
+     ],
+     "a": 0,
+     "steps": [
+      "A confident negative deduction about the past: <i>can’t have</i> + past participle."
+     ],
+     "id": "eg.modal.perfect.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) He must have / (B) forget / (C) his keys at home. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Modal perfect needs the past participle: “must have forgotten”."
+     ],
+     "keep": true,
+     "id": "eg.modal.perfect.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) You should have / (B) came / (C) earlier. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Should have</i> + past participle: “come”, not “came”."
+     ],
+     "keep": true,
+     "id": "eg.modal.perfect.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I could have / (B) won the match / (C) if I had trained harder. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "<i>Could have won</i> = it was possible but did not happen – correct."
+     ],
+     "keep": true,
+     "id": "eg.modal.perfect.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) She ought have / (B) told you / (C) the truth. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Ought</i> needs <i>to</i>: “She ought to have told you”."
+     ],
+     "keep": true,
+     "id": "eg.modal.perfect.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Leo isn’t answering. He ____ gone to bed already.",
+     "o": [
+      "may have",
+      "need have",
+      "must to have",
+      "ought have"
+     ],
+     "a": 0,
+     "steps": [
+      "A possibility about the past: <i>may have</i> + past participle."
+     ],
+     "id": "eg.modal.perfect.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: You (needn’t to have) brought a gift.",
+     "o": [
+      "needn’t have",
+      "didn’t need have",
+      "needn’t had",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Modal <i>need</i> takes no <i>to</i>: <i>needn’t have</i> + past participle."
+     ],
+     "keep": true,
+     "id": "eg.modal.perfect.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: The streets are completely dry. It ____ rained last night.",
+     "o": [
+      "can’t have",
+      "must have",
+      "should have",
+      "needn’t have"
+     ],
+     "a": 0,
+     "steps": [
+      "Dry streets show it is impossible that it rained: <i>can’t have</i>."
+     ],
+     "id": "eg.modal.perfect.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence shows regret about a past action?",
+     "o": [
+      "I should have studied harder.",
+      "I must study harder.",
+      "I can study harder.",
+      "I may study harder."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Should have</i> + V3 looks back at what was not done."
+     ],
+     "id": "eg.modal.perfect.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He ran very fast; he ____ won if he had not fallen.",
+     "o": [
+      "would have",
+      "must have",
+      "ought have",
+      "need have"
+     ],
+     "a": 0,
+     "steps": [
+      "The result in a past unreal condition: <i>would have</i> + past participle."
+     ],
+     "id": "eg.modal.perfect.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "They might have missed the bus.",
+      "They might had missed the bus.",
+      "They might have miss the bus.",
+      "They might missed the bus."
+     ],
+     "a": 0,
+     "steps": [
+      "Modal + <i>have</i> + past participle."
+     ],
+     "id": "eg.modal.perfect.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We needn’t have / (B) hurry, because / (C) the train was late. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Needn’t have</i> + past participle: “hurried”."
+     ],
+     "keep": true,
+     "id": "eg.modal.perfect.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I took an umbrella, but it didn’t rain. I ____ taken it.",
+     "o": [
+      "needn’t have",
+      "mustn’t have",
+      "can’t have",
+      "shouldn’t"
+     ],
+     "a": 0,
+     "steps": [
+      "I did take it, and it proved unnecessary: <i>needn’t have taken</i>."
+     ],
+     "id": "eg.modal.perfect.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Ana knew the way, so she ____ use the map, and she left it at home.",
+     "o": [
+      "didn’t need to",
+      "needn’t have",
+      "mustn’t",
+      "hadn’t"
+     ],
+     "a": 0,
+     "steps": [
+      "She did not use it and it was unnecessary: <i>didn’t need to use</i>. (<i>Needn’t have</i> would need <i>used</i>.)"
+     ],
+     "id": "eg.modal.perfect.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “You could have called me!”, the speaker is:",
+     "o": [
+      "complaining that the person did not call",
+      "saying that the person called",
+      "giving permission to call",
+      "asking for a call later"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Could have</i> + V3 = it was possible but did not happen; often a reproach."
+     ],
+     "id": "eg.modal.perfect.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: The thief (must entered) through the window.",
+     "o": [
+      "must have entered",
+      "must had entered",
+      "must enter",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Deduction about the past: <i>must have</i> + past participle."
+     ],
+     "keep": true,
+     "id": "eg.modal.perfect.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Omar ____ have known about the meeting; nobody had told him.",
+     "o": [
+      "couldn’t",
+      "oughtn’t",
+      "needn’t",
+      "shouldn’t"
+     ],
+     "a": 0,
+     "steps": [
+      "It was impossible for him to know: <i>couldn’t have</i> + V3."
+     ],
+     "id": "eg.modal.perfect.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) By now the guests / (B) should have / (C) arrive at the hotel. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Should have</i> + past participle: “arrived”."
+     ],
+     "keep": true,
+     "id": "eg.modal.perfect.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence means “It is possible that she left”?",
+     "o": [
+      "She may have left.",
+      "She must have left.",
+      "She should have left.",
+      "She needn’t have left."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>May have</i> = perhaps she did; <i>must have</i> is near-certainty."
+     ],
+     "id": "eg.modal.perfect.23"
+    }
+   ]
+  },
+  "eg.modal.rather": {
+   "concept": "eg.modal.rather",
+   "title": "Had better and would rather",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You had better ____ a taxi; it is late.",
+     "o": [
+      "take",
+      "to take",
+      "taking",
+      "took"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Had better</i> + bare infinitive."
+     ],
+     "id": "eg.modal.rather.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) You had better / (B) not to go / (C) out in this storm. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "Negative: <i>had better not</i> + bare infinitive: “had better not go”."
+     ],
+     "keep": true,
+     "id": "eg.modal.rather.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) We would rather / (B) to stay / (C) at home tonight. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Would rather</i> + bare infinitive: “would rather stay”."
+     ],
+     "keep": true,
+     "id": "eg.modal.rather.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I would rather you ____ here tomorrow.",
+     "o": [
+      "came",
+      "come",
+      "will come",
+      "coming"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Would rather</i> + another subject takes the past subjunctive for present/future meaning."
+     ],
+     "id": "eg.modal.rather.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I would rather / (B) you do not / (C) tell anyone about this. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Would rather</i> + new subject + past form: “you did not tell”."
+     ],
+     "keep": true,
+     "id": "eg.modal.rather.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: She would rather walk ____ take the bus.",
+     "o": [
+      "than",
+      "to",
+      "then",
+      "from"
+     ],
+     "a": 0,
+     "steps": [
+      "The pattern is <i>would rather X than Y</i>."
+     ],
+     "id": "eg.modal.rather.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: I would rather (to read than to watch) TV.",
+     "o": [
+      "read than watch",
+      "reading than watching",
+      "read to watch",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Both verbs are bare infinitives: <i>would rather read than watch</i>."
+     ],
+     "keep": true,
+     "id": "eg.modal.rather.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I prefer tea ____ coffee.",
+     "o": [
+      "to",
+      "than",
+      "over than",
+      "from"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Prefer X to Y</i> – never <i>than</i>."
+     ],
+     "id": "eg.modal.rather.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) I prefer walking / (B) than / (C) driving to work. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "steps": [
+      "<i>Prefer … to …</i>: “I prefer walking to driving”."
+     ],
+     "keep": true,
+     "id": "eg.modal.rather.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I would rather you ____ told me the truth yesterday.",
+     "o": [
+      "had",
+      "have",
+      "would have",
+      "did"
+     ],
+     "a": 0,
+     "steps": [
+      "For a past situation, <i>would rather</i> + subject takes the past perfect."
+     ],
+     "id": "eg.modal.rather.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: You (would better) see a doctor.",
+     "o": [
+      "had better",
+      "have better",
+      "would rather better",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "The fixed phrase is <i>had better</i>."
+     ],
+     "keep": true,
+     "id": "eg.modal.rather.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: You’d better not ____ late again.",
+     "o": [
+      "be",
+      "to be",
+      "being",
+      "been"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Had better not</i> + bare infinitive."
+     ],
+     "id": "eg.modal.rather.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "In “You’d better hurry”, what does “You’d” stand for?",
+     "o": [
+      "You had",
+      "You would",
+      "You did",
+      "You could"
+     ],
+     "a": 0,
+     "steps": [
+      "The phrase is <i>had better</i>, so <i>’d</i> = <i>had</i>."
+     ],
+     "id": "eg.modal.rather.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She would rather starve than steal.",
+      "She would rather to starve than steal.",
+      "She would rather starving than stealing.",
+      "She would rather starve than stole."
+     ],
+     "a": 0,
+     "steps": [
+      "Both verbs after <i>would rather … than</i> are bare infinitives."
+     ],
+     "id": "eg.modal.rather.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) It is late; / (B) we had better / (C) leaving now. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 2,
+     "steps": [
+      "<i>Had better</i> + bare infinitive: “leave”."
+     ],
+     "keep": true,
+     "id": "eg.modal.rather.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Would you rather ____ now or later?",
+     "o": [
+      "eat",
+      "to eat",
+      "eating",
+      "ate"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Would rather</i> + bare infinitive, also in questions."
+     ],
+     "id": "eg.modal.rather.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Which sentence gives a warning?",
+     "o": [
+      "You had better finish on time, or you will lose the bonus.",
+      "I would rather finish on time.",
+      "I prefer finishing on time.",
+      "She would sooner finish on time."
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Had better</i> gives strong advice with a warning of a bad result."
+     ],
+     "id": "eg.modal.rather.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: Lina would rather her brother ____ smoke in the house.",
+     "o": [
+      "didn’t",
+      "doesn’t",
+      "don’t",
+      "won’t"
+     ],
+     "a": 0,
+     "steps": [
+      "New subject after <i>would rather</i> → past form: <i>didn’t smoke</i>."
+     ],
+     "id": "eg.modal.rather.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Improve the bracketed part: I would rather (stayed) at home than go out.",
+     "o": [
+      "stay",
+      "staying",
+      "to stay",
+      "No improvement"
+     ],
+     "a": 0,
+     "steps": [
+      "Same subject: <i>would rather</i> + bare infinitive."
+     ],
+     "keep": true,
+     "id": "eg.modal.rather.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: I would sooner starve ____ eat that food.",
+     "o": [
+      "than",
+      "to",
+      "that",
+      "rather"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Would sooner</i> works like <i>would rather</i>: <i>… than …</i>."
+     ],
+     "id": "eg.modal.rather.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Find the part with an error: (A) My parents would rather / (B) I studied medicine / (C) than art. / (D) No error",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 3,
+     "steps": [
+      "New subject (<i>I</i>) + past form (<i>studied</i>) – correct."
+     ],
+     "keep": true,
+     "id": "eg.modal.rather.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Fill in the blank: He had better ____ his homework before his father comes home.",
+     "o": [
+      "finish",
+      "finished",
+      "to finish",
+      "finishing"
+     ],
+     "a": 0,
+     "steps": [
+      "<i>Had better</i> + bare infinitive, even though it refers to the future."
+     ],
+     "id": "eg.modal.rather.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Choose the correct sentence using “prefer”.",
+     "o": [
+      "I prefer to walk rather than drive.",
+      "I prefer to walk than drive.",
+      "I prefer walk rather than drive.",
+      "I prefer to walk rather to drive."
+     ],
+     "a": 0,
+     "steps": [
+      "With a to-infinitive, use <i>prefer to X rather than Y</i>."
+     ],
+     "id": "eg.modal.rather.23"
+    }
+   ]
+  }
+ }
+}

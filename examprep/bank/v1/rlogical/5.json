@@ -1,0 +1,480 @@
+{
+ "chapter": "rlogical/5",
+ "title": "Statement & Assumptions",
+ "concepts": {
+  "stmt.assumption": {
+   "concept": "stmt.assumption",
+   "title": "Is the assumption implicit?",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Statement: “Use this cream to remove dark spots in a week,” says an advert.<br>Assumptions: I. People want to remove dark spots. &nbsp; II. This cream is the only product for dark spots.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 0,
+     "steps": [
+      "The advert assumes people want the result; it does not assume no other product exists.",
+      "Answer: <b>Only I is implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: “Please bring your ID card to the exam hall,” says the notice.<br>Assumptions: I. Candidates have ID cards. &nbsp; II. Candidates will read the notice.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 4,
+     "steps": [
+      "Asking only makes sense if both are true.",
+      "Answer: <b>Both are implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: “Start a savings account for your child’s education.”<br>Assumptions: I. Education costs money. &nbsp; II. Savings accounts pay the highest interest of any investment.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 0,
+     "steps": [
+      "Only the need for money is assumed.",
+      "Answer: <b>Only I is implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: The government has decided to plant one million trees in the city.<br>Assumptions: I. Trees benefit the city. &nbsp; II. There is room in and around the city to plant them.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 4,
+     "steps": [
+      "The plan assumes both benefit and space.",
+      "Answer: <b>Both are implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: “Let us take the train instead of the bus to save time.”<br>Assumptions: I. The train is faster than the bus on this route. &nbsp; II. The train is cheaper than the bus.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 0,
+     "steps": [
+      "Saving time assumes speed, not price.",
+      "Answer: <b>Only I is implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: “Book your tickets early; seats are filling fast.”<br>Assumptions: I. Seats are limited. &nbsp; II. People want to travel.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 4,
+     "steps": [
+      "“Filling fast” assumes limited seats and demand.",
+      "Answer: <b>Both are implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: The school has decided to start an evening music class.<br>Assumptions: I. Some students are interested in music. &nbsp; II. Music is more important than mathematics.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 0,
+     "steps": [
+      "A class assumes interest, not a ranking of subjects.",
+      "Answer: <b>Only I is implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: “Switch off the lights when you leave the room.”<br>Assumptions: I. Saving electricity is worthwhile. &nbsp; II. Electricity is free.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 0,
+     "steps": [
+      "The request assumes saving matters; II contradicts it.",
+      "Answer: <b>Only I is implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: “If you want a good job, learn a computer language.”<br>Assumptions: I. Knowing a computer language helps in getting a good job. &nbsp; II. Every good job needs a computer language.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 0,
+     "steps": [
+      "Helping is assumed; “every” goes too far.",
+      "Answer: <b>Only I is implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: The company announced a bonus to improve productivity.<br>Assumptions: I. A bonus can motivate employees. &nbsp; II. Productivity is already the highest in the industry.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 0,
+     "steps": [
+      "The bonus assumes it can motivate; II would make it pointless.",
+      "Answer: <b>Only I is implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: “Medicines must be kept out of the reach of children.”<br>Assumptions: I. Children like medicines. &nbsp; II. Medicines can harm children.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 1,
+     "steps": [
+      "The warning assumes harm, not liking.",
+      "Answer: <b>Only II is implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: The city should build more parking spaces near the market.<br>Assumptions: I. More parking would ease traffic problems at the market. &nbsp; II. Many people drive to the market.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 4,
+     "steps": [
+      "The proposal needs both to make sense.",
+      "Answer: <b>Both are implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: “Carry an umbrella; the forecast says it will rain.”<br>Assumptions: I. The forecast is usually reliable. &nbsp; II. An umbrella protects you from rain.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 4,
+     "steps": [
+      "The advice relies on both.",
+      "Answer: <b>Both are implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: “Our new phone’s battery lasts two days,” says the maker.<br>Assumptions: I. People prefer phones with long battery life. &nbsp; II. Other phones’ batteries last longer.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 0,
+     "steps": [
+      "The claim assumes it is a selling point; II would undercut it.",
+      "Answer: <b>Only I is implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: “Do not lean out of the window while the train is moving.”<br>Assumptions: I. Leaning out of a moving train is dangerous. &nbsp; II. Passengers might lean out.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 4,
+     "steps": [
+      "A warning assumes the danger and that people might do it.",
+      "Answer: <b>Both are implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: The library has extended its hours to 10 p.m.<br>Assumptions: I. People will use the library in the evening. &nbsp; II. The library used to be open 24 hours a day.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 0,
+     "steps": [
+      "Extending assumes evening use; II contradicts “extended”.",
+      "Answer: <b>Only I is implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: Mira decided to take a loan to open a bakery.<br>Assumptions: I. Mira does not have all the money she needs. &nbsp; II. The bakery will fail.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 0,
+     "steps": [
+      "A loan assumes a shortfall; nobody borrows expecting failure.",
+      "Answer: <b>Only I is implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: Traffic police have installed cameras at all busy crossings.<br>Assumptions: I. Cameras help catch people who break traffic rules. &nbsp; II. There were no traffic rules before.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 0,
+     "steps": [
+      "II is absurd; I is the reason for cameras.",
+      "Answer: <b>Only I is implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: “Children under 12 must be with an adult in the pool.”<br>Assumptions: I. Children under 12 can swim perfectly. &nbsp; II. Children under 12 may need help in the pool.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 1,
+     "steps": [
+      "The rule assumes they may need help.",
+      "Answer: <b>Only II is implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: The airline will serve only vegetarian meals on short flights.<br>Assumptions: I. Passengers eat meat only on long flights. &nbsp; II. Vegetarian meals are acceptable to most passengers on short flights.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 1,
+     "steps": [
+      "The change assumes acceptance; I is not needed.",
+      "Answer: <b>Only II is implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: “Answers may be written in English or French.”<br>Assumptions: I. Candidates know at least one of the two languages. &nbsp; II. Examiners can read both languages.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 4,
+     "steps": [
+      "Both are needed for the rule to work.",
+      "Answer: <b>Both are implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: “Take a sweater; it gets cold in the hills at night.”<br>Assumptions: I. The listener is going to the hills. &nbsp; II. A sweater keeps you warm.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 4,
+     "steps": [
+      "The advice assumes both.",
+      "Answer: <b>Both are implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: “Ban plastic bags to keep the rivers clean.”<br>Assumptions: I. Plastic bags pollute rivers. &nbsp; II. Rivers were always clean before plastic.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 0,
+     "steps": [
+      "Only the link between bags and pollution is assumed.",
+      "Answer: <b>Only I is implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.23"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: “Do not use the lift in case of fire.”<br>Assumptions: I. Lifts may be unsafe in a fire. &nbsp; II. The building has stairs.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 4,
+     "steps": [
+      "The instruction assumes danger and another way out.",
+      "Answer: <b>Both are implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.24"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: The cinema will show the film again this weekend because of public demand.<br>Assumptions: I. Everyone in the city has already seen the film. &nbsp; II. The film is a comedy.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 3,
+     "steps": [
+      "Neither is needed; I even works against “demand”.",
+      "Answer: <b>Neither is implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.25"
+    },
+    {
+     "kind": "fixed",
+     "q": "Statement: Shops in the market will stay closed on Friday for the festival.<br>Assumptions: I. Nobody needs to buy anything on Friday. &nbsp; II. The festival is on Saturday.",
+     "o": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither is implicit",
+      "Both are implicit"
+     ],
+     "a": 3,
+     "steps": [
+      "The closure does not assume either.",
+      "Answer: <b>Neither is implicit</b>."
+     ],
+     "keep": true,
+     "id": "stmt.assumption.26"
+    }
+   ]
+  }
+ }
+}

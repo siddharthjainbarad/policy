@@ -1,0 +1,17 @@
+{
+ "chapter": "rpuzzles/10",
+ "title": "Two-Variable Puzzles",
+ "concepts": {
+  "puz.mixed": {
+   "concept": "puz.mixed",
+   "title": "Floor + colour",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "puz.mixed",
+     "id": "puz.mixed.1"
+    }
+   ]
+  }
+ }
+}

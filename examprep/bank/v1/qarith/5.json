@@ -1,0 +1,278 @@
+{
+ "chapter": "qarith/5",
+ "title": "Compound Interest",
+ "concepts": {
+  "ci.amount": {
+   "concept": "ci.amount",
+   "title": "Amount and interest, yearly compounding",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "P": [
+       1000,
+       50000,
+       1000
+      ],
+      "R": [
+       5,
+       20,
+       5
+      ]
+     },
+     "q": "What is the compound interest on {P} at {R}% a year for 2 years?",
+     "answer": "P*((1+R/100)^2-1)",
+     "wrong": [
+      "P*R*2/100",
+      "P*(1+R/100)^2",
+      "P*R/100"
+     ],
+     "steps": [
+      "A = {P} × {1+R/100}² = {P*(1+R/100)^2}.",
+      "CI = A − P = {answer}."
+     ],
+     "where": "int(P*(1+R/100)^2)",
+     "id": "ci.amount.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "P": [
+       1000,
+       20000,
+       1000
+      ],
+      "R": {
+       "list": [
+        10,
+        20
+       ]
+      }
+     },
+     "q": "What does {P} amount to at {R}% compound interest a year after 3 years?",
+     "answer": "P*(1+R/100)^3",
+     "wrong": [
+      "P+P*R*3/100",
+      "P*(1+R/100)^2"
+     ],
+     "steps": [
+      "{P} × {1+R/100}³ = {answer}."
+     ],
+     "where": "int(P*(1+R/100)^3)",
+     "id": "ci.amount.2"
+    }
+   ]
+  },
+  "ci.half": {
+   "concept": "ci.half",
+   "title": "Half-yearly and quarterly compounding",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "P": [
+       1000,
+       40000,
+       1000
+      ],
+      "R": {
+       "list": [
+        10,
+        20,
+        8,
+        4
+       ]
+      }
+     },
+     "q": "Find the amount on {P} at {R}% a year, compounded half-yearly, for 1 year.",
+     "answer": "P*(1+R/200)^2",
+     "wrong": [
+      "P*(1+R/100)",
+      "P*(1+R/200)"
+     ],
+     "steps": [
+      "Rate per half-year = {R/2}%, periods = 2.",
+      "{P} × {1+R/200}² = {answer}."
+     ],
+     "where": "int(P*(1+R/200)^2)",
+     "id": "ci.half.1"
+    }
+   ]
+  },
+  "ci.diff2": {
+   "concept": "ci.diff2",
+   "title": "Difference between CI and SI for 2 years",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "P": [
+       1000,
+       50000,
+       1000
+      ],
+      "R": [
+       2,
+       20
+      ]
+     },
+     "q": "The difference between compound and simple interest on {P} for 2 years at {R}% is:",
+     "answer": "P*R*R/10000",
+     "wrong": [
+      "P*R/100",
+      "P*R*R/1000"
+     ],
+     "steps": [
+      "CI − SI = {P} × ({R}/100)² = {answer}."
+     ],
+     "where": "int(P*R*R/100)",
+     "fmt": "2dp",
+     "id": "ci.diff2.1"
+    },
+    {
+     "kind": "template",
+     "vars": {
+      "P": [
+       1000,
+       50000,
+       1000
+      ],
+      "R": {
+       "list": [
+        4,
+        5,
+        10,
+        20
+       ]
+      }
+     },
+     "q": "The difference between CI and SI for 2 years at {R}% is {d}. What is the sum?",
+     "answer": "d*10000/(R*R)",
+     "wrong": [
+      "d*100/R",
+      "d*10000/R"
+     ],
+     "steps": [
+      "P = {d} × 100² ÷ {R}² = {answer}."
+     ],
+     "calc": {
+      "d": "P*R*R/10000"
+     },
+     "where": "int(d)",
+     "id": "ci.diff2.2"
+    }
+   ]
+  },
+  "ci.diff3": {
+   "concept": "ci.diff3",
+   "title": "Difference between CI and SI for 3 years",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "P": [
+       1000,
+       40000,
+       1000
+      ],
+      "R": {
+       "list": [
+        5,
+        10,
+        20
+       ]
+      }
+     },
+     "q": "Find the difference between CI and SI on {P} for 3 years at {R}%.",
+     "answer": "P*(R/100)^2*(3+R/100)",
+     "wrong": [
+      "P*(R/100)^2",
+      "P*(R/100)^2*3"
+     ],
+     "steps": [
+      "{P} × ({R}/100)² × (3 + {R}/100) = {answer}."
+     ],
+     "where": "int(P*(R/100)^2*(3+R/100)*100)",
+     "fmt": "2dp",
+     "id": "ci.diff3.1"
+    }
+   ]
+  },
+  "ci.multiple": {
+   "concept": "ci.multiple",
+   "title": "Money that multiplies at compound interest",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "n": [
+       2,
+       10
+      ],
+      "k": {
+       "list": [
+        4,
+        8,
+        16
+       ]
+      }
+     },
+     "q": "A sum doubles in {n} years at compound interest. In how many years will it become {k} times itself?",
+     "answer": "n*log10(k)/log10(2)",
+     "wrong": [
+      "n*k/2",
+      "n*k",
+      "n*(k-1)"
+     ],
+     "steps": [
+      "{k} = 2^{log10(k)/log10(2)}, so it takes {log10(k)/log10(2)} × {n} = {answer} years."
+     ],
+     "unit": " years",
+     "id": "ci.multiple.1"
+    }
+   ]
+  },
+  "ci.rate": {
+   "concept": "ci.rate",
+   "title": "Finding the rate from two amounts",
+   "items": [
+    {
+     "kind": "template",
+     "vars": {
+      "P": [
+       1000,
+       20000,
+       1000
+      ],
+      "R": {
+       "list": [
+        5,
+        10,
+        20,
+        25
+       ]
+      }
+     },
+     "q": "A sum amounts to {a} in 2 years and {b} in 3 years at compound interest. What is the rate?",
+     "answer": "(b-a)/a*100",
+     "wrong": [
+      "(b-a)/b*100",
+      "(b-a)/P*100"
+     ],
+     "steps": [
+      "Interest in year 3 = {b-a} on {a}.",
+      "{b-a} ÷ {a} × 100 = {answer}%."
+     ],
+     "calc": {
+      "a": "P*(1+R/100)^2",
+      "b": "P*(1+R/100)^3"
+     },
+     "where": "int(a) && int(b)",
+     "fmt": "1dp",
+     "unit": "%",
+     "id": "ci.rate.1"
+    }
+   ]
+  }
+ }
+}

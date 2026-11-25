@@ -1,0 +1,143 @@
+{
+ "chapter": "rverbal/4",
+ "title": "Letter & Alphanumeric Series",
+ "concepts": {
+  "letters.const": {
+   "concept": "letters.const",
+   "title": "Letters with a fixed jump",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "letters.skip",
+     "opt": {
+      "mode": "const"
+     },
+     "id": "letters.const.1"
+    }
+   ]
+  },
+  "letters.grow": {
+   "concept": "letters.grow",
+   "title": "Letters with a growing jump",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "letters.skip",
+     "opt": {
+      "mode": "grow"
+     },
+     "id": "letters.grow.1"
+    }
+   ]
+  },
+  "letters.back": {
+   "concept": "letters.back",
+   "title": "Letters going backwards",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "letters.skip",
+     "opt": {
+      "mode": "back"
+     },
+     "id": "letters.back.1"
+    }
+   ]
+  },
+  "letters.pairs2": {
+   "concept": "letters.pairs2",
+   "title": "Two-letter groups",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "letters.groups",
+     "opt": {
+      "size": 2
+     },
+     "id": "letters.pairs2.1"
+    }
+   ]
+  },
+  "letters.triples": {
+   "concept": "letters.triples",
+   "title": "Three-letter groups",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "letters.groups",
+     "opt": {
+      "size": 3
+     },
+     "id": "letters.triples.1"
+    }
+   ]
+  },
+  "letters.opp": {
+   "concept": "letters.opp",
+   "title": "Opposite pairs",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "letters.groups",
+     "opt": {
+      "opp": true
+     },
+     "id": "letters.opp.1"
+    }
+   ]
+  },
+  "letters.alpos": {
+   "concept": "letters.alpos",
+   "title": "Letter with its position",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "letters.alnum",
+     "opt": {
+      "rule": "pos"
+     },
+     "id": "letters.alpos.1"
+    }
+   ]
+  },
+  "letters.aldouble": {
+   "concept": "letters.aldouble",
+   "title": "Letter with twice its position",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "letters.alnum",
+     "opt": {
+      "rule": "pos2"
+     },
+     "id": "letters.aldouble.1"
+    }
+   ]
+  },
+  "letters.alsq": {
+   "concept": "letters.alsq",
+   "title": "Letter with the square of its position",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "letters.alnum",
+     "opt": {
+      "rule": "sq"
+     },
+     "id": "letters.alsq.1"
+    }
+   ]
+  },
+  "letters.blanks": {
+   "concept": "letters.blanks",
+   "title": "Fill the blanks in a repeating pattern",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "letters.blanks",
+     "id": "letters.blanks.1"
+    }
+   ]
+  }
+ }
+}

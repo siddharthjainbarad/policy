@@ -1,0 +1,17 @@
+{
+ "chapter": "qdi/7",
+ "title": "Caselet DI",
+ "concepts": {
+  "di.caselet": {
+   "concept": "di.caselet",
+   "title": "Data in words",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "di.caselet",
+     "id": "di.caselet.1"
+    }
+   ]
+  }
+ }
+}

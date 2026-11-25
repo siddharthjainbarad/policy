@@ -1,0 +1,28 @@
+{
+ "chapter": "rpuzzles/8",
+ "title": "Scheduling Puzzles",
+ "concepts": {
+  "puz.day": {
+   "concept": "puz.day",
+   "title": "Days of the week",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "puz.day",
+     "id": "puz.day.1"
+    }
+   ]
+  },
+  "puz.month": {
+   "concept": "puz.month",
+   "title": "Months of the year",
+   "items": [
+    {
+     "kind": "gen",
+     "gen": "puz.month",
+     "id": "puz.month.1"
+    }
+   ]
+  }
+ }
+}

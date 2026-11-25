@@ -1,0 +1,828 @@
+{
+ "chapter": "rlogical/6",
+ "title": "Arguments & Courses of Action",
+ "concepts": {
+  "stmt.argument": {
+   "concept": "stmt.argument",
+   "title": "Strong or weak argument?",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Should mobile phones be banned in classrooms?<br>I. Yes, they distract students during lessons.<br>II. No, every student should be free to do whatever they like.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 0,
+     "steps": [
+      "I gives a real, relevant reason; II is a vague slogan.",
+      "Answer: <b>Only argument I is strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should cities build more cycle lanes?<br>I. Yes, they make cycling safer and cut traffic.<br>II. No, bicycles are slower than cars.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 0,
+     "steps": [
+      "II is true but does not address whether lanes help.",
+      "Answer: <b>Only argument I is strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should every school have a library?<br>I. Yes, it helps students read beyond their textbooks.<br>II. No, books are boring.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 0,
+     "steps": [
+      "II is an opinion, not a reason.",
+      "Answer: <b>Only argument I is strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should the minimum driving age be raised to 25?<br>I. Yes, younger drivers have more accidents.<br>II. No, it would stop many young adults getting to work or college.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 4,
+     "steps": [
+      "Both are serious, relevant reasons.",
+      "Answer: <b>Both are strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should all exams be held online?<br>I. Yes, it saves paper and gives faster results.<br>II. No, many candidates lack reliable internet or computers.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 4,
+     "steps": [
+      "Both give real effects of the change.",
+      "Answer: <b>Both are strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should junk food be sold in school canteens?<br>I. No, it harms children’s health.<br>II. Yes, children like it.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 0,
+     "steps": [
+      "Liking something is not a strong reason to sell it in schools.",
+      "Answer: <b>Only argument I is strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should smoking be banned in public places?<br>I. Yes, passive smoking harms people nearby.<br>II. No, smokers will be unhappy.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 0,
+     "steps": [
+      "Harm to others outweighs unhappiness; II is weak.",
+      "Answer: <b>Only argument I is strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should shops charge for plastic bags?<br>I. Yes, it reduces plastic waste.<br>II. No, the charge would be small.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 0,
+     "steps": [
+      "II does not argue against the purpose.",
+      "Answer: <b>Only argument I is strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should all roads be made toll roads?<br>I. Yes, all developed countries do it.<br>II. No, it would make travel costly for people on low incomes.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 1,
+     "steps": [
+      "I is a false generalisation; II is a real consequence.",
+      "Answer: <b>Only argument II is strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should schools stop giving homework?<br>I. Yes, homework is not fun.<br>II. No, homework helps students practise what they learn.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 1,
+     "steps": [
+      "Fun is not the point of homework; practice is.",
+      "Answer: <b>Only argument II is strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should the working week be cut to four days?<br>I. Yes, everybody wants more holidays.<br>II. No, it could reduce output in essential services such as hospitals.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 1,
+     "steps": [
+      "I is a vague wish; II is a specific risk.",
+      "Answer: <b>Only argument II is strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should libraries open on Sundays?<br>I. Yes, many people are free only at weekends.<br>II. No, library staff also need a day off.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 4,
+     "steps": [
+      "Both are reasonable, relevant points.",
+      "Answer: <b>Both are strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should cars be banned from the city centre?<br>I. Yes, it would cut air pollution in the busiest area.<br>II. No, people with disabilities and delivery vehicles need access.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 4,
+     "steps": [
+      "Both are important consequences.",
+      "Answer: <b>Both are strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should students wear uniforms?<br>I. Yes, uniforms are always blue.<br>II. No, uniforms are worn in many schools.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 3,
+     "steps": [
+      "Neither statement is a reason for or against.",
+      "Answer: <b>Neither is strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should the government control medicine prices?<br>I. Yes, it keeps essential medicines affordable.<br>II. No, medicines are sold in shops.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 0,
+     "steps": [
+      "II is irrelevant.",
+      "Answer: <b>Only argument I is strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should a second airport be built near the city?<br>I. Yes, the present airport handles far more flights than it was built for.<br>II. No, airports are noisy.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 0,
+     "steps": [
+      "II is too general to decide this case.",
+      "Answer: <b>Only argument I is strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should voting be compulsory?<br>I. Yes, results would reflect the views of all citizens.<br>II. No, forcing people to vote takes away their freedom to choose.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 4,
+     "steps": [
+      "Both are strong, relevant principles.",
+      "Answer: <b>Both are strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should children under 13 have social media accounts?<br>I. No, they can be exposed to harmful content.<br>II. Yes, other children have them.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 0,
+     "steps": [
+      "“Others do it” is a weak reason.",
+      "Answer: <b>Only argument I is strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should old buildings be pulled down to build new ones?<br>I. Yes, new buildings look nicer.<br>II. No, some old buildings have historical value.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 1,
+     "steps": [
+      "Looks are a weak reason; heritage is a strong one.",
+      "Answer: <b>Only argument II is strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should exams have negative marking?<br>I. Yes, it discourages blind guessing.<br>II. No, students do not like it.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 0,
+     "steps": [
+      "Disliking something is not a strong argument.",
+      "Answer: <b>Only argument I is strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should cricket be the only sport taught in schools?<br>I. Yes, cricket is popular.<br>II. No, students have different interests and abilities.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 1,
+     "steps": [
+      "Popularity does not justify excluding all other sports.",
+      "Answer: <b>Only argument II is strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Should all shops close at 6 p.m.?<br>I. Yes, shops closed at 6 p.m. in the past.<br>II. No, some shops open late.",
+     "o": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Neither is strong",
+      "Both are strong"
+     ],
+     "a": 3,
+     "steps": [
+      "Neither gives a reason why it would be good or bad.",
+      "Answer: <b>Neither is strong</b>."
+     ],
+     "keep": true,
+     "id": "stmt.argument.22"
+    }
+   ]
+  },
+  "stmt.action": {
+   "concept": "stmt.action",
+   "title": "Does the course of action follow?",
+   "items": [
+    {
+     "kind": "fixed",
+     "q": "Problem: Many people fell ill after eating at a street stall.<br>Courses of action: I. Food inspectors should check the stall’s hygiene. &nbsp; II. All street food should be banned in the country.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "I is practical; II is extreme.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.1"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: Floodwater is entering homes in low-lying areas.<br>Courses of action: I. People in those homes should be moved to safer places. &nbsp; II. Relief camps with food and water should be set up.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 4,
+     "steps": [
+      "Both help and are practical.",
+      "Answer: <b>Both follow</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.2"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: A school’s exam results have fallen sharply this year.<br>Courses of action: I. The school should find out why and support weak students. &nbsp; II. The school should be closed down.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "II is far too drastic.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.3"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: Several city bridges have developed cracks.<br>Courses of action: I. Engineers should inspect all the bridges urgently. &nbsp; II. Heavy vehicles should be kept off the cracked bridges until they are checked.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 4,
+     "steps": [
+      "Both are sensible safety steps.",
+      "Answer: <b>Both follow</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.4"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: Shops in a market report many thefts at night.<br>Courses of action: I. More street lights and night patrols should be arranged. &nbsp; II. All the shops should be closed for good.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "II does not solve the problem sensibly.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.5"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: Accidents near a school have increased.<br>Courses of action: I. A speed limit and a pedestrian crossing should be put in near the school. &nbsp; II. The school should be moved to another city.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "II is impractical.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.6"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: Students miss classes because the bus service is irregular.<br>Courses of action: I. The bus timetable should be fixed and kept. &nbsp; II. Students who miss classes should be fined.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "Fining students punishes them for a problem they did not cause.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.7"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: A new disease is spreading in a village.<br>Courses of action: I. Health workers should be sent to treat people and find the cause. &nbsp; II. People should be told how to protect themselves.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 4,
+     "steps": [
+      "Both are useful.",
+      "Answer: <b>Both follow</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.8"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: Vegetable prices have risen sharply after crops were damaged.<br>Courses of action: I. Supplies should be brought in from other regions. &nbsp; II. People should stop eating vegetables.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "II is not practical.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.9"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: A factory is releasing waste into a lake.<br>Courses of action: I. The factory should be told to treat its waste and fined if it does not. &nbsp; II. Everyone living near the lake should move away.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "I deals with the cause; II is extreme.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.10"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: Exam papers were leaked before a recruitment test.<br>Courses of action: I. The test should be held again with new papers. &nbsp; II. Those responsible for the leak should be found and punished.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 4,
+     "steps": [
+      "Both are needed.",
+      "Answer: <b>Both follow</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.11"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: The city’s water supply runs short in summer.<br>Courses of action: I. People should be asked to save water, and leaking pipes fixed. &nbsp; II. All swimming pools in the country should be filled in.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "II is out of proportion.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.12"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: Many young people in a town are unemployed.<br>Courses of action: I. Training should be offered in skills that local employers need. &nbsp; II. The town’s schools should be shut.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "II makes the problem worse.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.13"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: A popular beach is covered in litter.<br>Courses of action: I. Bins should be put up and littering fined. &nbsp; II. Tourists should be banned from the region forever.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "II is extreme.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.14"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: Hospitals report a shortage of blood.<br>Courses of action: I. Blood donation camps should be held. &nbsp; II. All operations should be stopped everywhere.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "II is not practical.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.15"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: A tree has fallen across a busy road after a storm.<br>Courses of action: I. The tree should be removed quickly. &nbsp; II. Traffic should be diverted until the road is clear.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 4,
+     "steps": [
+      "Both are sensible.",
+      "Answer: <b>Both follow</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.16"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: Children are getting hurt on broken swings in a park.<br>Courses of action: I. The swings should be repaired or replaced. &nbsp; II. Every park in the city should be closed.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "II is far too broad.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.17"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: Some bank customers’ accounts were hacked.<br>Courses of action: I. The affected accounts should be frozen and customers told at once. &nbsp; II. The bank should check its security and fix the weakness.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 4,
+     "steps": [
+      "Both are needed.",
+      "Answer: <b>Both follow</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.18"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: Passengers complain that a train is always late.<br>Courses of action: I. The railway should find the cause of the delays and fix it. &nbsp; II. The train should be cancelled for good.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "II removes a service people need.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.19"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: Students find the new syllabus too hard.<br>Courses of action: I. Teachers should be trained to teach it well, and extra help offered. &nbsp; II. The exam should be scrapped.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 0,
+     "steps": [
+      "II is extreme.",
+      "Answer: <b>Only I follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.20"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: The city’s buses are old and break down often.<br>Courses of action: I. People should stop travelling. &nbsp; II. Old buses should be replaced in stages.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 1,
+     "steps": [
+      "I is not practical.",
+      "Answer: <b>Only II follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.21"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: Power cuts are frequent in a town.<br>Courses of action: I. All the houses in the town should be painted. &nbsp; II. The power company should find and fix the fault in the supply.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 1,
+     "steps": [
+      "I is irrelevant.",
+      "Answer: <b>Only II follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.22"
+    },
+    {
+     "kind": "fixed",
+     "q": "Problem: A road is full of potholes before the rainy season.<br>Courses of action: I. Everyone should stop using roads. &nbsp; II. All roads in the country should be rebuilt in one day.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows",
+      "Both follow"
+     ],
+     "a": 3,
+     "steps": [
+      "Neither is practical.",
+      "Answer: <b>Neither follows</b>."
+     ],
+     "keep": true,
+     "id": "stmt.action.23"
+    }
+   ]
+  }
+ }
+}
