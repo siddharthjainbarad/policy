@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-11-16T11:57:06.443407Z",
+  "updated": "2026-11-30T14:16:38.812163Z",
   "exams": [
     {"id": "jee_main", "name": "JEE Main", "category": "Engineering", "body": "NTA", "url": "https://jeemain.nta.nic.in", "about": "Entrance for NITs, IIITs and other engineering colleges; also the qualifier for JEE Advanced.", "tags": ["iit", "nit", "btech", "class 12", "pcm"], "milestones": [
       {"key": "s1_reg", "label": "Session 1 registration closes", "kind": "registration", "month": 11, "day": 22},
@@ -121,7 +121,7 @@
     ]},
     {"id": "clat", "name": "CLAT", "category": "Law", "body": "Consortium of NLUs", "url": "https://consortiumofnlus.ac.in", "about": "Admission to National Law Universities. Named after the next academic year.", "tags": ["nlu", "llb", "law"], "cycle_offset": 1, "milestones": [
       {"key": "reg", "label": "Registration closes", "kind": "registration", "month": 10, "day": 31},
-      {"key": "exam", "label": "Exam", "kind": "exam", "month": 12, "day": 6, "date": "2026-12-06", "status": "tentative", "source": "https://news.careers360.com/clat-2027-exam-date-out-december-6-application-starts-august-3-deadline-october-31-consortiumofnlus-ac-in-nlus-law-admission"}
+      {"key": "exam", "label": "Exam", "kind": "exam", "month": 12, "day": 6, "date": "2026-12-06", "status": "confirmed", "source": "https://consortiumofnlus.ac.in/clat-2026/notifications/Press_Release_CLAT_2027.pdf"}
     ]},
     {"id": "ailet", "name": "AILET", "category": "Law", "body": "NLU Delhi", "url": "https://nationallawuniversitydelhi.in", "tags": ["nlu delhi", "law"], "cycle_offset": 1, "milestones": [
       {"key": "exam", "label": "Exam", "kind": "exam", "month": 12, "day": 14, "date": "2026-12-13", "status": "tentative", "source": "https://www.barandbench.com/Law-School/ailet-2027-to-be-held-on-december-13-2026"}
@@ -213,7 +213,7 @@
     ]},
     {"id": "ctet", "name": "CTET", "category": "Teaching", "body": "CBSE", "url": "https://ctet.nic.in", "tags": ["teacher", "tet"], "milestones": [
       {"key": "feb", "label": "February session", "kind": "exam", "month": 2, "day": 8},
-      {"key": "dec", "label": "December session", "kind": "exam", "month": 12, "day": 14, "date": "2026-12-12", "end": "2026-12-13", "status": "tentative", "source": "https://news.careers360.com/ctet-exam-date-2026-out-cbse-paper-1-2-ctet-nic-in-admit-card-city-intimation-slip-download-link-updates"}
+      {"key": "dec", "label": "December session", "kind": "exam", "month": 12, "day": 14, "date": "2026-12-12", "end": "2026-12-13", "status": "confirmed", "source": "https://ctet.nic.in"}
     ]},
     {"id": "ioqm", "name": "IOQM", "category": "Olympiad", "body": "MTA India / HBCSE", "url": "https://olympiads.hbcse.tifr.res.in", "tags": ["maths olympiad", "imo"], "milestones": [
       {"key": "exam", "label": "Exam", "kind": "exam", "month": 9, "day": 7}
@@ -228,13 +228,13 @@
       {"key": "exam", "label": "Exam (varies by state)", "kind": "exam", "month": 12, "day": 14}
     ]},
     {"id": "sat", "name": "SAT", "category": "Study abroad", "body": "College Board", "url": "https://satsuite.collegeboard.org", "about": "Admission test for US and many other universities; offered on fixed dates through the year.", "tags": ["usa", "undergraduate", "college board"], "countries": ["*"], "milestones": [
-      {"key": "mar", "label": "March test", "kind": "exam", "month": 3, "day": 14},
-      {"key": "may", "label": "May test", "kind": "exam", "month": 5, "day": 2},
-      {"key": "jun", "label": "June test", "kind": "exam", "month": 6, "day": 6},
+      {"key": "mar", "label": "March test", "kind": "exam", "month": 3, "day": 14, "date": "2027-03-06", "status": "confirmed", "source": "https://satsuite.collegeboard.org/sat/dates-deadlines"},
+      {"key": "may", "label": "May test", "kind": "exam", "month": 5, "day": 2, "date": "2027-05-01", "status": "confirmed", "source": "https://satsuite.collegeboard.org/sat/dates-deadlines"},
+      {"key": "jun", "label": "June test", "kind": "exam", "month": 6, "day": 6, "date": "2027-06-05", "status": "confirmed", "source": "https://satsuite.collegeboard.org/sat/dates-deadlines"},
       {"key": "aug", "label": "August test", "kind": "exam", "month": 8, "day": 22},
       {"key": "oct", "label": "October test", "kind": "exam", "month": 10, "day": 3},
       {"key": "nov", "label": "November test", "kind": "exam", "month": 11, "day": 7},
-      {"key": "dec", "label": "December test", "kind": "exam", "month": 12, "day": 5}
+      {"key": "dec", "label": "December test", "kind": "exam", "month": 12, "day": 5, "date": "2026-12-05", "status": "confirmed", "source": "https://satsuite.collegeboard.org/sat/dates-deadlines"}
     ]},
     {"id": "act", "name": "ACT", "category": "Study abroad", "body": "ACT", "url": "https://www.act.org", "about": "US college admission test, accepted alongside the SAT.", "tags": ["usa", "undergraduate"], "countries": ["*"], "milestones": [
       {"key": "sep", "label": "September test", "kind": "exam", "month": 9, "day": 12},
