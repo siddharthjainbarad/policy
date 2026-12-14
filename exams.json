@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated": "2026-12-07T14:03:28.158418Z",
+  "updated": "2026-12-14T19:56:21.388613Z",
   "exams": [
     {"id": "jee_main", "name": "JEE Main", "category": "Engineering", "body": "NTA", "url": "https://jeemain.nta.nic.in", "about": "Entrance for NITs, IIITs and other engineering colleges; also the qualifier for JEE Advanced.", "tags": ["iit", "nit", "btech", "class 12", "pcm"], "milestones": [
       {"key": "s1_reg", "label": "Session 1 registration closes", "kind": "registration", "month": 11, "day": 22},
-      {"key": "s1", "label": "Session 1", "kind": "exam", "month": 1, "day": 22, "span": 10, "date": "2027-01-22", "end": "2027-01-31", "status": "tentative"},
+      {"key": "s1", "label": "Session 1", "kind": "exam", "month": 1, "day": 22, "span": 10, "date": "2027-01-22", "end": "2027-01-30", "status": "tentative", "source": "https://news.careers360.com/jee-main-2027-exam-date-session-1-entrance-exam-january-22-nta-exam-calendar-btech-engineering-courses"},
       {"key": "s1_result", "label": "Session 1 result", "kind": "result", "month": 2, "day": 12},
       {"key": "s2_reg", "label": "Session 2 registration closes", "kind": "registration", "month": 2, "day": 25},
       {"key": "s2", "label": "Session 2", "kind": "exam", "month": 4, "day": 2, "span": 8, "date": "2027-04-02", "status": "tentative"},
@@ -204,11 +204,11 @@
       {"key": "ii", "label": "AFCAT 2", "kind": "exam", "month": 8, "day": 23, "span": 3}
     ]},
     {"id": "ugc_net", "name": "UGC NET", "category": "Teaching", "body": "NTA", "url": "https://ugcnet.nta.ac.in", "tags": ["jrf", "assistant professor", "phd"], "milestones": [
-      {"key": "dec", "label": "December session", "kind": "exam", "month": 12, "day": 31, "span": 8},
+      {"key": "dec", "label": "December session", "kind": "exam", "month": 12, "day": 31, "span": 8, "date": "2026-12-14", "end": "2026-12-21", "status": "tentative", "source": "https://www.sentinelassam.com/more-news/national-news/nta-releases-subject-wise-schedule-of-ugc-net-december-2026-exam"},
       {"key": "jun", "label": "June session", "kind": "exam", "month": 6, "day": 25, "span": 5}
     ]},
     {"id": "csir_net", "name": "CSIR NET", "category": "Teaching", "body": "NTA", "url": "https://csirnet.nta.ac.in", "tags": ["jrf", "science", "phd"], "milestones": [
-      {"key": "dec", "label": "December session", "kind": "exam", "month": 12, "day": 18},
+      {"key": "dec", "label": "December session", "kind": "exam", "month": 12, "day": 18, "date": "2026-12-19", "end": "2026-12-27", "status": "tentative", "source": "https://www.careerindia.com/news/csir-ugc-net-december-2026-subject-wise-exam-schedule-released-069051.html"},
       {"key": "jun", "label": "June session", "kind": "exam", "month": 7, "day": 26}
     ]},
     {"id": "ctet", "name": "CTET", "category": "Teaching", "body": "CBSE", "url": "https://ctet.nic.in", "tags": ["teacher", "tet"], "milestones": [
